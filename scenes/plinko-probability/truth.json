@@ -1,0 +1,974 @@
+{
+  "schemaVersion": 1,
+  "simId": "plinko-probability",
+  "orbit": "none",
+  "genuine3d": false,
+  "projection": "ortho",
+  "orbitReason": "돌려 보기 없음(두 화면 모두): 칸마다 쌓인 공의 수와 히스토그램·확률·통계는 판의 평면 안에서 읽는 양이다. 장면을 돌리면 공 더미와 PhET 2D 히스토그램·칸 번호가 어긋나 읽기를 흐린다. 고정 3D(살짝 비스듬한 보기, 공이 지나는 면 z = 0은 2D 배치와 같은 자리)만 쓴다",
+  "screenNotes": {
+    "0": "연습 (Intro): 3D = 나무 삼각 판, 강철 핀(모델 핀 위치·줄 수), 깔때기, 유리 관과 나무 받침(모델 원기둥 치수), 공(모델 공 목록의 위치, 관 안 더미 포함). 칸 개수 표시·히스토그램(세기 보기)·재생 패널은 PhET 2D",
+    "1": "실험 (Lab): 3D = 나무 삼각 판, 강철 핀(모델 핀 위치·줄 수, 확률에 따라 PhET처럼 기운 평평한 면), 깔때기, 공(모델 공 목록의 위치). 히스토그램·확률/줄 수 슬라이더·통계·경로 보기 선은 PhET 2D"
+  },
+  "toggle": {
+    "corner": "top-left",
+    "dx": 0,
+    "dy": 0,
+    "portrait": {
+      "corner": "top-left",
+      "dx": 0,
+      "dy": 0
+    }
+  },
+  "screens": [
+    {
+      "index": 0,
+      "orbit": "none",
+      "readPaths": {
+        "balls": "balls._array",
+        "pegs": "galtonBoard.pegs",
+        "rows": "numberOfRowsProperty.value",
+        "probability": "probabilityProperty.value",
+        "hopperMode": "hopperModeProperty.value",
+        "ballCount": "balls._array.length",
+        "cylWidth": "cylinderInfo.cylinderWidth",
+        "cylHeight": "cylinderInfo.cylinderHeight",
+        "cylEllipse": "cylinderInfo.ellipseHeight",
+        "cylOffset": "cylinderInfo.verticalOffset",
+        "cylTop": "cylinderInfo.top"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 13
+          }
+        },
+        "cylBack": {
+          "path": [
+            0
+          ],
+          "sig": {}
+        },
+        "board": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "boardFace": {
+          "path": [
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "balls": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "eraser": {
+          "path": [
+            3
+          ],
+          "sig": {}
+        },
+        "sound": {
+          "path": [
+            4
+          ],
+          "sig": {}
+        },
+        "resetAll": {
+          "path": [
+            5
+          ],
+          "sig": {}
+        },
+        "histogram": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "hopper": {
+          "path": [
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "histogramMode": {
+          "path": [
+            8
+          ],
+          "sig": {}
+        },
+        "histogramModeCounter": {
+          "path": [
+            8,
+            0
+          ],
+          "sig": {}
+        },
+        "histogramModeCylinder": {
+          "path": [
+            8,
+            1
+          ],
+          "sig": {}
+        },
+        "playPanel": {
+          "path": [
+            9
+          ],
+          "sig": {}
+        },
+        "playButton": {
+          "path": [
+            9,
+            1,
+            1
+          ],
+          "sig": {}
+        },
+        "ballIcon": {
+          "path": [
+            9,
+            1,
+            3,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "numberDisplay": {
+          "path": [
+            10
+          ],
+          "sig": {}
+        },
+        "pegs": {
+          "path": [
+            11
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "cylFront": {
+          "path": [
+            12
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "cylSides": {
+          "path": [
+            12,
+            0
+          ],
+          "sig": {}
+        }
+      },
+      "hide": [
+        {
+          "node": "board",
+          "mode": "visible"
+        },
+        {
+          "node": "pegs",
+          "mode": "visible"
+        },
+        {
+          "node": "balls",
+          "mode": "visible"
+        },
+        {
+          "node": "hopper",
+          "mode": "visible"
+        },
+        {
+          "node": "cylBack",
+          "mode": "opacity"
+        },
+        {
+          "node": "cylFront",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [],
+      "objects": [
+        {
+          "id": "board",
+          "node": "boardFace",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "hopper",
+          "node": "hopper",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "hopperWidth",
+          "node": "hopper",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "pegs",
+          "node": "pegs",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "tubes",
+          "node": "cylSides",
+          "prop": "points",
+          "tol": 2
+        },
+        {
+          "id": "tubesOn",
+          "node": "cylFront",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "balls",
+          "node": "balls",
+          "prop": "visible",
+          "tol": 0
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "eraser": "eraser",
+        "sound": "sound",
+        "playButton": "playButton",
+        "histogramModeCounter": "histogramModeCounter"
+      }
+    },
+    {
+      "index": 1,
+      "orbit": "none",
+      "readPaths": {
+        "balls": "balls._array",
+        "pegs": "galtonBoard.pegs",
+        "rows": "numberOfRowsProperty.value",
+        "probability": "probabilityProperty.value",
+        "hopperMode": "hopperModeProperty.value",
+        "ballCount": "balls._array.length",
+        "playing": "isPlayingProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 14
+          }
+        },
+        "board": {
+          "path": [
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "boardFace": {
+          "path": [
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "balls": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "eraser": {
+          "path": [
+            2
+          ],
+          "sig": {}
+        },
+        "sound": {
+          "path": [
+            3
+          ],
+          "sig": {}
+        },
+        "resetAll": {
+          "path": [
+            4
+          ],
+          "sig": {}
+        },
+        "histogram": {
+          "path": [
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "hopper": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "histogramMode": {
+          "path": [
+            7
+          ],
+          "sig": {}
+        },
+        "hopperModeControl": {
+          "path": [
+            8
+          ],
+          "sig": {}
+        },
+        "hopperModeBall": {
+          "path": [
+            8,
+            0,
+            0
+          ],
+          "sig": {}
+        },
+        "hopperModePath": {
+          "path": [
+            8,
+            0,
+            1
+          ],
+          "sig": {}
+        },
+        "hopperModeNone": {
+          "path": [
+            8,
+            0,
+            2
+          ],
+          "sig": {}
+        },
+        "playPanel": {
+          "path": [
+            9
+          ],
+          "sig": {}
+        },
+        "playButton": {
+          "path": [
+            9,
+            1,
+            0,
+            0
+          ],
+          "sig": {}
+        },
+        "ballIcon": {
+          "path": [
+            9,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "pegControls": {
+          "path": [
+            10
+          ],
+          "sig": {}
+        },
+        "rowsThumb": {
+          "path": [
+            10,
+            1,
+            0,
+            0,
+            1,
+            1,
+            3
+          ],
+          "sig": {}
+        },
+        "probabilityThumb": {
+          "path": [
+            10,
+            1,
+            1,
+            0,
+            1,
+            1,
+            3
+          ],
+          "sig": {}
+        },
+        "statistics": {
+          "path": [
+            11
+          ],
+          "sig": {}
+        },
+        "pegs": {
+          "path": [
+            12
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "paths": {
+          "path": [
+            13
+          ],
+          "sig": {}
+        }
+      },
+      "hide": [
+        {
+          "node": "board",
+          "mode": "visible"
+        },
+        {
+          "node": "pegs",
+          "mode": "visible"
+        },
+        {
+          "node": "balls",
+          "mode": "visible"
+        },
+        {
+          "node": "hopper",
+          "mode": "visible"
+        }
+      ],
+      "orbitHide": [],
+      "objects": [
+        {
+          "id": "board",
+          "node": "boardFace",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "hopper",
+          "node": "hopper",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "hopperWidth",
+          "node": "hopper",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "pegs",
+          "node": "pegs",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "balls",
+          "node": "balls",
+          "prop": "visible",
+          "tol": 0
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "eraser": "eraser",
+        "sound": "sound",
+        "playButton": "playButton",
+        "hopperModeBall": "hopperModeBall",
+        "hopperModePath": "hopperModePath",
+        "hopperModeNone": "hopperModeNone",
+        "rowsThumb": "rowsThumb",
+        "probabilityThumb": "probabilityThumb"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "intro-one-ball",
+      "screen": 0,
+      "add": [
+        {
+          "factory": "updateBallsToCreateNumber"
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "intro-ten-balls",
+      "screen": 0,
+      "add": [
+        {
+          "factory": "ballModeProperty.set",
+          "args": [
+            "tenBalls"
+          ]
+        },
+        {
+          "factory": "updateBallsToCreateNumber"
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lab-p0.2",
+      "screen": 1,
+      "set": {
+        "probabilityProperty": 0.2
+      }
+    },
+    {
+      "name": "lab-p0.8-rows6",
+      "screen": 1,
+      "set": {
+        "probabilityProperty": 0.8,
+        "numberOfRowsProperty": 6
+      }
+    },
+    {
+      "name": "lab-rows26-p0.35",
+      "screen": 1,
+      "set": {
+        "probabilityProperty": 0.35,
+        "numberOfRowsProperty": 26
+      }
+    },
+    {
+      "name": "lab-rows1-p1",
+      "screen": 1,
+      "set": {
+        "probabilityProperty": 1,
+        "numberOfRowsProperty": 1
+      }
+    },
+    {
+      "name": "lab-path-mode",
+      "screen": 1,
+      "set": {
+        "numberOfRowsProperty": 12,
+        "probabilityProperty": 0.5,
+        "hopperModeProperty": "path"
+      }
+    },
+    {
+      "name": "lab-none-mode",
+      "screen": 1,
+      "set": {
+        "hopperModeProperty": "none"
+      }
+    },
+    {
+      "name": "lab-ball-mode-playing",
+      "screen": 1,
+      "add": [
+        {
+          "factory": "isPlayingProperty.set",
+          "args": [
+            true
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.1
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.1
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.1
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.1
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.1
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.1
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.1
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.1
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.1
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.1
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.1
+          ]
+        },
+        {
+          "factory": "step",
+          "args": [
+            0.1
+          ]
+        },
+        {
+          "factory": "isPlayingProperty.set",
+          "args": [
+            false
+          ]
+        }
+      ]
+    }
+  ],
+  "derived": [
+    {
+      "export": "pegFacetAngle",
+      "screen": 1,
+      "test": "tests/scenes/plinko-probability/derive.test.mjs",
+      "trend": {
+        "read": "probability",
+        "scene": "pegs",
+        "relation": "increasing"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "screen": 1,
+      "node": "probabilityThumb",
+      "dx": 40,
+      "dy": 0,
+      "read": [
+        "probability"
+      ]
+    },
+    {
+      "op": "drag",
+      "screen": 1,
+      "node": "rowsThumb",
+      "dx": -50,
+      "dy": 0,
+      "read": [
+        "rows"
+      ]
+    },
+    {
+      "op": "click",
+      "screen": 0,
+      "node": "playButton",
+      "read": [
+        "ballCount"
+      ]
+    },
+    {
+      "op": "touch",
+      "screen": 1,
+      "node": "probabilityThumb",
+      "dx": -40,
+      "dy": 0,
+      "read": [
+        "probability"
+      ]
+    },
+    {
+      "op": "pinch",
+      "na": "돌려 보기 없음(두 화면 모두 orbit none): 공 더미·히스토그램·통계는 판의 평면에서 읽는 양이라 회전을 끄고 고정 3D만 쓴다"
+    },
+    {
+      "op": "tab-order",
+      "na": "the pinned 2017 build (plinko-probability 1.1.35, RequireJS) has no keyboard navigation: no Tab stops on the 2D page, so there is no order to compare"
+    },
+    {
+      "op": "focus-highlight",
+      "na": "no Tab stops in the 2D sim (2017 build without keyboard navigation), so there is no focus highlight to place or cover"
+    },
+    {
+      "op": "home-back"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "na": "this sim has no zoom control"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover"
+    }
+  ]
+}

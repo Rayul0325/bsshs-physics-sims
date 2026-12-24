@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "simId": "blackbody-spectrum",
+  "orbitReason": "Rotation is off: the spectrum graph (curves, saved curves, axes, labels) fills most of the screen and is the lesson, and both 3D objects are readouts tied to 2D text that cannot turn with them: the thermometer liquid must sit on the 2D label marks (지구, 전구, 태양, 시리우스 A) and on the temperature slider thumb, and the glowing ball sits in the row of 2D 청/녹/적 indicators. Turning the camera would detach the column from its labels and thumb.",
+  "orbit": "none",
+  "genuine3d": false,
+  "toggle": {
+    "corner": "bottom-left",
+    "dx": 175,
+    "dy": 54,
+    "portrait": {
+      "corner": "bottom-left",
+      "dx": 0,
+      "dy": 64
+    },
+    "landscape": {
+      "corner": "bottom-left",
+      "dx": 0,
+      "dy": 30,
+      "concepts": {
+        "corner": "top-left",
+        "dx": 0,
+        "dy": 0,
+        "maxWidth": 86
+      }
+    }
+  },
+  "screenNotes": "One screen (the sim has no home screen). 3D: the glowing ball (PhET star) and the glass thermometer. Stays 2D on purpose: the spectrum graph with its curves, saved curves, axes, zoom buttons and labels (the lesson), the 청/녹/적 indicator circles (2D colour readouts with labels), the thermometer label marks and the temperature slider thumb, the temperature text, the control panel.",
+  "screens": [
+    {
+      "index": 0,
+      "toggle": {
+        "corner": "top-right",
+        "dx": 0,
+        "dy": 0,
+        "maxWidth": 250,
+        "anchor": { "node": "eraseButton", "place": "below", "gap": 14 },
+        "portrait": { "corner": "bottom-left", "dx": 0, "dy": 64 },
+        "landscape": {
+          "corner": "top-right",
+          "dx": -36,
+          "dy": 0,
+          "anchor": { "node": "eraseButton", "place": "below", "gap": 8 },
+          "concepts": {
+            "corner": "top-right",
+            "dy": 18,
+            "anchor": { "node": "labelsCheckbox", "place": "left", "gap": 16 },
+            "maxWidth": 125
+          }
+        }
+      },
+      "readPaths": {
+        "temperature": "mainBody.temperatureProperty.value",
+        "graphValuesOn": "graphValuesVisibleProperty.value",
+        "labelsOn": "labelsVisibleProperty.value",
+        "intensityOn": "intensityVisibleProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 8
+          }
+        },
+        "graph": {
+          "path": [
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "zoomOutH": {
+          "path": [
+            0,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "zoomInH": {
+          "path": [
+            0,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "zoomOutV": {
+          "path": [
+            0,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "zoomInV": {
+          "path": [
+            0,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "graphValuesCheckbox": {
+          "path": [
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "labelsCheckbox": {
+          "path": [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "intensityCheckbox": {
+          "path": [
+            1,
+            1,
+            0,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "saveButton": {
+          "path": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "eraseButton": {
+          "path": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "thermometer": {
+          "path": [
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "thermoFluid": {
+          "path": [
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "thermoBulb": {
+          "path": [
+            3,
+            1
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "thermoOutline": {
+          "path": [
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "thermoLabels": {
+          "path": [
+            3,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "thumb": {
+          "path": [
+            3,
+            4
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 2
+          }
+        },
+        "bgrStar": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 8
+          }
+        },
+        "star": {
+          "path": [
+            6,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "starHalo": {
+          "path": [
+            6,
+            1
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "resetAll": {
+          "path": [
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "thermoFluid",
+          "mode": "opacity"
+        },
+        {
+          "node": "thermoBulb",
+          "mode": "opacity"
+        },
+        {
+          "node": "thermoOutline",
+          "mode": "opacity"
+        },
+        {
+          "node": "star",
+          "mode": "opacity"
+        },
+        {
+          "node": "starHalo",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [],
+      "objects": [
+        {
+          "id": "ball",
+          "node": "star",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "ballHalo",
+          "node": "starHalo",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "thermometer",
+          "node": "thermoOutline",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "thermoColumn",
+          "node": "thermoFluid",
+          "prop": "height",
+          "tol": 1
+        },
+        {
+          "id": "thermoColumnTop",
+          "node": "thermoFluid",
+          "ref": "minY",
+          "tol": 1.5
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "zoomIn": "zoomInH",
+        "zoomOut": "zoomOutH",
+        "zoomInIntensity": "zoomInV",
+        "zoomOutIntensity": "zoomOutV",
+        "graphValues": "graphValuesCheckbox",
+        "labels": "labelsCheckbox",
+        "intensity": "intensityCheckbox",
+        "save": "saveButton",
+        "erase": "eraseButton",
+        "thumb": "thumb"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "sun-5800",
+      "case": "태양 온도 5800 K: 빈의 변위 법칙과 슈테판-볼츠만 법칙"
+    },
+    {
+      "name": "bulb-3000",
+      "case": "전구 온도 3000 K"
+    },
+    {
+      "name": "min-200",
+      "case": "가장 낮은 온도 200 K (경계)"
+    },
+    {
+      "name": "max-11000",
+      "case": "가장 높은 온도 11000 K (경계)"
+    },
+    {
+      "name": "below-draper-700",
+      "set": {
+        "mainBody.temperatureProperty": 700
+      }
+    },
+    {
+      "name": "red-heat-1500",
+      "set": {
+        "mainBody.temperatureProperty": 1500
+      }
+    },
+    {
+      "name": "hot-8000",
+      "set": {
+        "mainBody.temperatureProperty": 8000
+      }
+    },
+    {
+      "name": "panels-on",
+      "set": {
+        "labelsVisibleProperty": true,
+        "intensityVisibleProperty": true,
+        "mainBody.temperatureProperty": 4500
+      }
+    },
+    {
+      "name": "all-on-3000",
+      "set": {
+        "labelsVisibleProperty": true,
+        "intensityVisibleProperty": true,
+        "graphValuesVisibleProperty": true,
+        "mainBody.temperatureProperty": 3000
+      }
+    },
+    {
+      "name": "all-on-5800",
+      "set": {
+        "labelsVisibleProperty": true,
+        "intensityVisibleProperty": true,
+        "graphValuesVisibleProperty": true,
+        "mainBody.temperatureProperty": 5800
+      }
+    },
+    {
+      "name": "all-on-9000",
+      "set": {
+        "labelsVisibleProperty": true,
+        "intensityVisibleProperty": true,
+        "graphValuesVisibleProperty": true,
+        "mainBody.temperatureProperty": 9000
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "thermometerColumn",
+      "test": "tests/scenes/blackbody-spectrum/derive.test.mjs",
+      "trend": {
+        "read": "temperature",
+        "scene": "thermoColumn",
+        "relation": "increasing"
+      },
+      "concept": "공 크기·온도계 모양은 그림, 공의 색·빛무리와 액체 높이는 시뮬레이션 값"
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "node": "thumb",
+      "dx": 0,
+      "dy": -80,
+      "read": [
+        "temperature"
+      ]
+    },
+    {
+      "op": "touch",
+      "node": "thumb",
+      "dx": 0,
+      "dy": 50,
+      "read": [
+        "temperature"
+      ]
+    },
+    {
+      "op": "pinch",
+      "na": "orbit is none on the only screen (fixed experiment view), so there is no camera to pinch"
+    },
+    {
+      "op": "tab-order",
+      "na": "this PhET build (blackbody-spectrum 1.0, 2019 joist) has no keyboard focus targets: V15 measured 0 Tab stops on BOTH the 2D page and the 3D page (3D [] vs 2D []), so there is no order or highlight to compare"
+    },
+    {
+      "op": "focus-highlight",
+      "na": "this PhET build (blackbody-spectrum 1.0, 2019 joist) has no keyboard focus targets: V15 measured 0 Tab stops on BOTH the 2D page and the 3D page (3D [] vs 2D []), so there is no order or highlight to compare"
+    },
+    {
+      "op": "home-back",
+      "na": "single-screen sim, no home screen"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover",
+      "states": [
+        "panels-on",
+        "all-on-3000",
+        "all-on-5800",
+        "all-on-9000"
+      ]
+    }
+  ]
+}

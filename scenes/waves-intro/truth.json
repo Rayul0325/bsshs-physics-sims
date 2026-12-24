@@ -1,0 +1,1470 @@
+{
+ "schemaVersion": 1,
+ "simId": "waves-intro",
+ "orbit": "observe",
+ "genuine3d": false,
+ "orbitView": {
+  "yaw": -0.45,
+  "pitch": 0.55,
+  "zoom": 0.95,
+  "portraitZoom": 0.75,
+  "targetX": -110
+ },
+ "toggle": {
+  "corner": "top-left",
+  "dx": -12,
+  "dy": -12,
+  "landscape": {
+   "corner": "top-left",
+   "dx": -12,
+   "dy": -12,
+   "concepts": {
+    "corner": "top-right",
+    "dx": 0,
+    "dy": 140
+   },
+   "orbit": {
+    "corner": "top-left",
+    "dx": -12,
+    "dy": -12
+   }
+  }
+ },
+ "screens": [
+  {
+   "index": 0,
+   "toggle": {
+    "corner": "top-left",
+    "dx": -12,
+    "dy": -12,
+    "maxWidth": 118,
+    "portrait": {
+     "corner": "top-left",
+     "dx": -12,
+     "dy": -12
+    },
+    "landscape": {
+     "small": {
+      "corner": "bottom-right", "dx": -6, "dy": 50, "size": "small",
+      "concepts": { "corner": "top-right", "dx": 0, "dy": 140 },
+      "orbit": {
+       "corner": "bottom-right", "dx": -6, "dy": 50, "size": "small",
+       "concepts": { "corner": "top-right", "dx": 0, "dy": 140 },
+       "back": { "corner": "top-left", "dx": -6, "dy": -6 },
+       "caption": { "corner": "top-left", "dx": -6, "dy": 44, "maxWidth": 150 }
+      }
+     },
+     "corner": "top-left",
+     "dx": -200,
+     "dy": 0,
+     "size": "small",
+     "anchor": {
+      "node": "lenScale",
+      "place": "below",
+      "gap": 1
+     },
+     "concepts": {
+      "corner": "top-right",
+      "dx": 0,
+      "dy": 140
+     },
+     "orbit": {
+      "corner": "top-left",
+      "dx": -200,
+      "dy": 0,
+      "size": "small",
+      "anchor": {
+       "node": "lenScale",
+       "place": "below",
+       "gap": 1
+      },
+      "concepts": {
+       "corner": "top-right",
+       "dx": 0,
+       "dy": 140
+      },
+      "extras": "beside",
+      "maxWidth": 150
+     }
+    },
+    "orbit": {
+     "corner": "top-left",
+     "dx": -12,
+     "dy": -12
+    }
+   },
+   "readPaths": {
+    "rotation": "rotationAmountProperty.value",
+    "latM0": "waterScene.lattice.matrices[0].entries",
+    "latM1": "waterScene.lattice.matrices[1].entries",
+    "latM2": "waterScene.lattice.matrices[2].entries",
+    "latIdx": "waterScene.lattice.currentMatrixIndex",
+    "latRatio": "waterScene.lattice.interpolationRatio",
+    "latMask": "waterScene.lattice.allowedMask.entries",
+    "latVisited": "waterScene.lattice.visitedMatrix.entries",
+    "latW": "waterScene.lattice.width",
+    "latH": "waterScene.lattice.height",
+    "latDamp": "waterScene.lattice.dampX",
+    "time": "waterScene.timeProperty.value",
+    "area": "waterScene.waveAreaWidth",
+    "amplitude": "waterScene.amplitudeProperty.value",
+    "frequency": "waterScene.frequencyProperty.value",
+    "drops": "waterScene.waterDrops"
+   },
+   "nodes": {
+    "view": {
+     "path": [],
+     "sig": {
+      "kind": "node",
+      "children": 23
+     }
+    },
+    "waveArea": {
+     "path": [
+      1
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "lenScale": {
+     "path": [
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "timeScale": {
+     "path": [
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "latticeToggle": {
+     "path": [
+      4
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "lattice": {
+     "path": [
+      4,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "border": {
+     "path": [
+      5
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "toolbox": {
+     "path": [
+      6
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "controlPanel": {
+     "path": [
+      7
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "disturbance": {
+     "path": [
+      8
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "viewpoint": {
+     "path": [
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "viewpointTop": {
+     "path": [
+      9,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "viewpointSide": {
+     "path": [
+      9,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "perspective": {
+     "path": [
+      11
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "generators": {
+     "path": [
+      14
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "timeControls": {
+     "path": [
+      15
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "pauseButton": {
+     "path": [
+      15,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "stepButton": {
+     "path": [
+      15,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "resetAll": {
+     "path": [
+      16
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "dashedLine": {
+     "path": [
+      17
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "waveGraph": {
+     "path": [
+      19
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 32
+     }
+    },
+    "tape": {
+     "path": [
+      20
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 5
+     }
+    },
+    "timer": {
+     "path": [
+      21
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "waveMeter": {
+     "path": [
+      22
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 5
+     }
+    },
+    "grayBack": {
+     "path": [
+      10
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "dropLayer": {
+     "path": [
+      12
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 4
+     }
+    },
+    "sideView": {
+     "path": [
+      13
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "ampThumb": {
+     "path": [
+      7,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 2
+     }
+    },
+    "freqThumb": {
+     "path": [
+      7,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 2
+     }
+    }
+   },
+   "hide": [
+    {
+     "node": "waveArea",
+     "mode": "opacity"
+    },
+    {
+     "node": "latticeToggle",
+     "mode": "opacity"
+    },
+    {
+     "node": "border",
+     "mode": "opacity"
+    },
+    {
+     "node": "perspective",
+     "mode": "opacity"
+    },
+    {
+     "node": "grayBack",
+     "mode": "opacity"
+    },
+    {
+     "node": "dropLayer",
+     "mode": "opacity"
+    },
+    {
+     "node": "sideView",
+     "mode": "opacity"
+    }
+   ],
+   "orbitHide": [
+    "lenScale",
+    "timeScale",
+    "dashedLine",
+    "waveGraph",
+    "tape",
+    "timer",
+    "waveMeter",
+    "generators"
+   ],
+   "objects": [
+    {
+     "id": "plate",
+     "node": "waveArea",
+     "ref": "center",
+     "tol": 2
+    },
+    {
+     "id": "plateTL",
+     "node": "waveArea",
+     "ref": "leftTop",
+     "tol": 2
+    },
+    {
+     "id": "plateBR",
+     "node": "waveArea",
+     "ref": "rightBottom",
+     "tol": 2
+    },
+    {
+     "id": "emitters",
+     "node": "generators",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "drops",
+     "node": "dropLayer",
+     "prop": "visible",
+     "tol": 0
+    }
+   ],
+   "controls": {
+    "resetAll": "resetAll",
+    "pause": "pauseButton",
+    "viewpointTop": "viewpointTop",
+    "viewpointSide": "viewpointSide"
+   }
+  },
+  {
+   "index": 1,
+   "toggle": {
+    "corner": "top-left",
+    "dx": -12,
+    "dy": -12,
+    "maxWidth": 118,
+    "portrait": {
+     "corner": "top-left",
+     "dx": -12,
+     "dy": -12
+    },
+    "landscape": {
+     "small": {
+      "corner": "bottom-right", "dx": -6, "dy": 50, "size": "small",
+      "concepts": { "corner": "top-right", "dx": 0, "dy": 140 },
+      "orbit": {
+       "corner": "bottom-right", "dx": -6, "dy": 50, "size": "small",
+       "concepts": { "corner": "top-right", "dx": 0, "dy": 140 },
+       "back": { "corner": "top-left", "dx": -6, "dy": -6 },
+       "caption": { "corner": "top-left", "dx": -6, "dy": 44, "maxWidth": 150 }
+      }
+     },
+     "corner": "top-left",
+     "dx": -200,
+     "dy": 0,
+     "size": "small",
+     "anchor": {
+      "node": "lenScale",
+      "place": "below",
+      "gap": 1
+     },
+     "concepts": {
+      "corner": "top-right",
+      "dx": 0,
+      "dy": 140
+     },
+     "orbit": {
+      "corner": "top-left",
+      "dx": -200,
+      "dy": 0,
+      "size": "small",
+      "anchor": {
+       "node": "lenScale",
+       "place": "below",
+       "gap": 1
+      },
+      "concepts": {
+       "corner": "top-right",
+       "dx": 0,
+       "dy": 140
+      },
+      "extras": "beside",
+      "maxWidth": 150
+     }
+    },
+    "orbit": {
+     "corner": "top-left",
+     "dx": -12,
+     "dy": -12
+    }
+   },
+   "readPaths": {
+    "rotation": "rotationAmountProperty.value",
+    "latM0": "soundScene.lattice.matrices[0].entries",
+    "latM1": "soundScene.lattice.matrices[1].entries",
+    "latM2": "soundScene.lattice.matrices[2].entries",
+    "latIdx": "soundScene.lattice.currentMatrixIndex",
+    "latRatio": "soundScene.lattice.interpolationRatio",
+    "latMask": "soundScene.lattice.allowedMask.entries",
+    "latVisited": "soundScene.lattice.visitedMatrix.entries",
+    "latW": "soundScene.lattice.width",
+    "latH": "soundScene.lattice.height",
+    "latDamp": "soundScene.lattice.dampX",
+    "time": "soundScene.timeProperty.value",
+    "area": "soundScene.waveAreaWidth",
+    "amplitude": "soundScene.amplitudeProperty.value",
+    "frequency": "soundScene.frequencyProperty.value",
+    "particles": "soundScene.soundParticles"
+   },
+   "nodes": {
+    "view": {
+     "path": [],
+     "sig": {
+      "kind": "node",
+      "children": 21
+     }
+    },
+    "waveArea": {
+     "path": [
+      1
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "lenScale": {
+     "path": [
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "timeScale": {
+     "path": [
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "latticeToggle": {
+     "path": [
+      4
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "lattice": {
+     "path": [
+      4,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "border": {
+     "path": [
+      5
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "toolbox": {
+     "path": [
+      6
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "controlPanel": {
+     "path": [
+      7
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "disturbance": {
+     "path": [
+      8
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "viewpoint": {
+     "path": [
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "viewpointTop": {
+     "path": [
+      9,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "viewpointSide": {
+     "path": [
+      9,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "perspective": {
+     "path": [
+      10
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "generators": {
+     "path": [
+      11
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "timeControls": {
+     "path": [
+      12
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "pauseButton": {
+     "path": [
+      12,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "stepButton": {
+     "path": [
+      12,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "resetAll": {
+     "path": [
+      13
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "dashedLine": {
+     "path": [
+      15
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "waveGraph": {
+     "path": [
+      17
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 32
+     }
+    },
+    "tape": {
+     "path": [
+      18
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 5
+     }
+    },
+    "timer": {
+     "path": [
+      19
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "waveMeter": {
+     "path": [
+      20
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 5
+     }
+    },
+    "soundLayer": {
+     "path": [
+      14
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ampThumb": {
+     "path": [
+      7,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 2
+     }
+    },
+    "freqThumb": {
+     "path": [
+      7,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 2
+     }
+    },
+    "radioParticles": {
+     "path": [
+      7,
+      1,
+      0,
+      5,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "radioBoth": {
+     "path": [
+      7,
+      1,
+      0,
+      5,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    }
+   },
+   "hide": [
+    {
+     "node": "waveArea",
+     "mode": "opacity"
+    },
+    {
+     "node": "latticeToggle",
+     "mode": "opacity"
+    },
+    {
+     "node": "border",
+     "mode": "opacity"
+    },
+    {
+     "node": "perspective",
+     "mode": "opacity"
+    },
+    {
+     "node": "soundLayer",
+     "mode": "opacity"
+    }
+   ],
+   "orbitHide": [
+    "lenScale",
+    "timeScale",
+    "dashedLine",
+    "waveGraph",
+    "tape",
+    "timer",
+    "waveMeter",
+    "generators"
+   ],
+   "objects": [
+    {
+     "id": "plate",
+     "node": "waveArea",
+     "ref": "center",
+     "tol": 2
+    },
+    {
+     "id": "plateTL",
+     "node": "waveArea",
+     "ref": "leftTop",
+     "tol": 2
+    },
+    {
+     "id": "plateBR",
+     "node": "waveArea",
+     "ref": "rightBottom",
+     "tol": 2
+    },
+    {
+     "id": "emitters",
+     "node": "generators",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "soundParticles",
+     "node": "soundLayer",
+     "prop": "visible",
+     "tol": 0
+    }
+   ],
+   "controls": {
+    "resetAll": "resetAll",
+    "pause": "pauseButton",
+    "viewpointTop": "viewpointTop",
+    "viewpointSide": "viewpointSide",
+    "soundParticles": "radioParticles",
+    "soundBoth": "radioBoth"
+   }
+  },
+  {
+   "index": 2,
+   "toggle": {
+    "corner": "top-left",
+    "dx": -12,
+    "dy": -12,
+    "maxWidth": 118,
+    "portrait": {
+     "corner": "top-left",
+     "dx": -12,
+     "dy": -12
+    },
+    "landscape": {
+     "small": {
+      "corner": "bottom-right", "dx": -6, "dy": 50, "size": "small",
+      "concepts": { "corner": "top-right", "dx": 0, "dy": 140 },
+      "orbit": {
+       "corner": "bottom-right", "dx": -6, "dy": 50, "size": "small",
+       "concepts": { "corner": "top-right", "dx": 0, "dy": 140 },
+       "back": { "corner": "top-left", "dx": -6, "dy": -6 },
+       "caption": { "corner": "top-left", "dx": -6, "dy": 44, "maxWidth": 150 }
+      }
+     },
+     "corner": "top-left",
+     "dx": -200,
+     "dy": 0,
+     "size": "small",
+     "anchor": {
+      "node": "lenScale",
+      "place": "below",
+      "gap": 1
+     },
+     "concepts": {
+      "corner": "top-right",
+      "dx": 0,
+      "dy": 140
+     },
+     "orbit": {
+      "corner": "top-left",
+      "dx": -200,
+      "dy": 0,
+      "size": "small",
+      "anchor": {
+       "node": "lenScale",
+       "place": "below",
+       "gap": 1
+      },
+      "concepts": {
+       "corner": "top-right",
+       "dx": 0,
+       "dy": 140
+      },
+      "extras": "beside",
+      "maxWidth": 150
+     }
+    },
+    "orbit": {
+     "corner": "top-left",
+     "dx": -12,
+     "dy": -12
+    }
+   },
+   "readPaths": {
+    "rotation": "rotationAmountProperty.value",
+    "latM0": "lightScene.lattice.matrices[0].entries",
+    "latM1": "lightScene.lattice.matrices[1].entries",
+    "latM2": "lightScene.lattice.matrices[2].entries",
+    "latIdx": "lightScene.lattice.currentMatrixIndex",
+    "latRatio": "lightScene.lattice.interpolationRatio",
+    "latMask": "lightScene.lattice.allowedMask.entries",
+    "latVisited": "lightScene.lattice.visitedMatrix.entries",
+    "latW": "lightScene.lattice.width",
+    "latH": "lightScene.lattice.height",
+    "latDamp": "lightScene.lattice.dampX",
+    "time": "lightScene.timeProperty.value",
+    "area": "lightScene.waveAreaWidth",
+    "amplitude": "lightScene.amplitudeProperty.value",
+    "frequency": "lightScene.frequencyProperty.value",
+    "history": "lightScene.intensitySample.history",
+    "showScreen": "showScreenProperty.value"
+   },
+   "nodes": {
+    "view": {
+     "path": [],
+     "sig": {
+      "kind": "node",
+      "children": 22
+     }
+    },
+    "waveArea": {
+     "path": [
+      1
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "lenScale": {
+     "path": [
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "timeScale": {
+     "path": [
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "latticeToggle": {
+     "path": [
+      5
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "lattice": {
+     "path": [
+      5,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "border": {
+     "path": [
+      6
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "toolbox": {
+     "path": [
+      8
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "controlPanel": {
+     "path": [
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "disturbance": {
+     "path": [
+      10
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "viewpoint": {
+     "path": [
+      11
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "viewpointTop": {
+     "path": [
+      11,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "viewpointSide": {
+     "path": [
+      11,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "perspective": {
+     "path": [
+      12
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "generators": {
+     "path": [
+      13
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "timeControls": {
+     "path": [
+      14
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "pauseButton": {
+     "path": [
+      14,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "stepButton": {
+     "path": [
+      14,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "resetAll": {
+     "path": [
+      15
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "dashedLine": {
+     "path": [
+      16
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "waveGraph": {
+     "path": [
+      18
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 32
+     }
+    },
+    "tape": {
+     "path": [
+      19
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 5
+     }
+    },
+    "timer": {
+     "path": [
+      20
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "waveMeter": {
+     "path": [
+      21
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 5
+     }
+    },
+    "lightScreen2d": {
+     "path": [
+      4
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "intensityPanel": {
+     "path": [
+      7
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ampThumb": {
+     "path": [
+      9,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 2
+     }
+    },
+    "freqThumb": {
+     "path": [
+      9,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "screenCheck": {
+     "path": [
+      9,
+      1,
+      0,
+      4
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    }
+   },
+   "hide": [
+    {
+     "node": "waveArea",
+     "mode": "opacity"
+    },
+    {
+     "node": "latticeToggle",
+     "mode": "opacity"
+    },
+    {
+     "node": "border",
+     "mode": "opacity"
+    },
+    {
+     "node": "perspective",
+     "mode": "opacity"
+    },
+    {
+     "node": "lightScreen2d",
+     "mode": "opacity"
+    }
+   ],
+   "orbitHide": [
+    "lenScale",
+    "timeScale",
+    "dashedLine",
+    "waveGraph",
+    "tape",
+    "timer",
+    "waveMeter",
+    "generators",
+    "intensityPanel"
+   ],
+   "objects": [
+    {
+     "id": "plate",
+     "node": "waveArea",
+     "ref": "center",
+     "tol": 2
+    },
+    {
+     "id": "plateTL",
+     "node": "waveArea",
+     "ref": "leftTop",
+     "tol": 2
+    },
+    {
+     "id": "plateBR",
+     "node": "waveArea",
+     "ref": "rightBottom",
+     "tol": 2
+    },
+    {
+     "id": "emitters",
+     "node": "generators",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "lightScreen",
+     "node": "lightScreen2d",
+     "prop": "visible",
+     "tol": 0
+    }
+   ],
+   "controls": {
+    "resetAll": "resetAll",
+    "pause": "pauseButton",
+    "viewpointTop": "viewpointTop",
+    "viewpointSide": "viewpointSide",
+    "lightScreenCheck": "screenCheck"
+   }
+  }
+ ],
+ "states": [
+  {
+   "name": "water-amplitude-3",
+   "screen": 0,
+   "set": {
+    "waterScene.amplitudeProperty": 3
+   }
+  },
+  {
+   "name": "water-amplitude-10",
+   "screen": 0,
+   "set": {
+    "waterScene.amplitudeProperty": 10
+   }
+  },
+  {
+   "name": "water-frequency-max",
+   "screen": 0,
+   "set": {
+    "waterScene.frequencyProperty": 1
+   }
+  },
+  {
+   "name": "sound-amplitude-2",
+   "screen": 1,
+   "set": {
+    "soundScene.amplitudeProperty": 2
+   }
+  },
+  {
+   "name": "sound-frequency-max",
+   "screen": 1,
+   "set": {
+    "soundScene.frequencyProperty": 0.44
+   }
+  },
+  {
+   "name": "light-screen-on",
+   "screen": 2,
+   "set": {
+    "showScreenProperty": true
+   }
+  },
+  {
+   "name": "light-amplitude-4",
+   "screen": 2,
+   "set": {
+    "lightScene.amplitudeProperty": 4
+   }
+  },
+  {
+   "name": "light-screen-off",
+   "screen": 2,
+   "set": {
+    "showScreenProperty": false
+   }
+  }
+ ],
+ "derived": [
+  {
+   "export": "waterRelief",
+   "screen": 0,
+   "concept": "수면 높이는 보기 쉽게 키운 배율"
+  }
+ ],
+ "operations": [
+  {
+   "op": "drag",
+   "screen": 2,
+   "node": "ampThumb",
+   "dx": -60,
+   "dy": 0,
+   "read": [
+    "amplitude"
+   ]
+  },
+  {
+   "op": "touch",
+   "screen": 2,
+   "node": "freqThumb",
+   "dx": 40,
+   "dy": 0,
+   "read": [
+    "frequency"
+   ]
+  },
+  {
+   "op": "pinch"
+  },
+  {
+   "op": "tab-order",
+   "na": "the published build exposes no Tab stops without ?accessibility (0 tabindex elements in the 2D page and in this one; the only tabbable things are the kit view buttons)"
+  },
+  {
+   "op": "focus-highlight",
+   "na": "no focus highlight to compare in the default build (see tab-order)"
+  },
+  {
+   "op": "home-back"
+  },
+  {
+   "op": "screens"
+  },
+  {
+   "op": "reset-all"
+  },
+  {
+   "op": "pause"
+  },
+  {
+   "op": "zoom",
+   "na": "this sim has no zoom control"
+  },
+  {
+   "op": "resize"
+  },
+  {
+   "op": "view-switch"
+  },
+  {
+   "op": "no-cover",
+   "states": [ "light-screen-on" ]
+  }
+ ]
+}

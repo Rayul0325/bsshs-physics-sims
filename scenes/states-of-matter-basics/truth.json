@@ -1,0 +1,1400 @@
+{
+ "schemaVersion": 1,
+ "simId": "states-of-matter-basics",
+ "orbit": "none",
+ "orbitReason": "고정 3D만(두 화면 모두): 입자 모형은 평면(2차원) 계산이라 돌려 보면 입자들이 얇은 판 한 장 위에 있는 것이 드러나고, 온도계 눈금·압력계 바늘도 평면 읽기 값이다(소유자 결정).",
+ "genuine3d": false,
+ "projection": "ortho",
+ "toggle": {
+  "corner": "bottom-left",
+  "dx": 0,
+  "dy": 66
+ },
+ "screens": [
+  {
+   "index": 0,
+   "readPaths": {
+    "atoms": "scaledAtoms._array",
+    "atomCount": "scaledAtoms._array.length",
+    "atom0x": "scaledAtoms._array[0].position.x",
+    "temperature": "temperatureInKelvinProperty.value",
+    "containerHeight": "containerHeightProperty.value",
+    "heatCool": "heatingCoolingAmountProperty.value",
+    "exploded": "isExplodedProperty.value",
+    "playing": "isPlayingProperty.value"
+   },
+   "nodes": {
+    "view": {
+     "path": [],
+     "sig": {
+      "kind": "node",
+      "children": 7
+     }
+    },
+    "topEllipse": {
+     "path": [
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "particleContainer": {
+     "path": [
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "particles": {
+     "path": [
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "lid": {
+     "path": [
+      1,
+      2,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "lidEllipse": {
+     "path": [
+      1,
+      2,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "body": {
+     "path": [
+      1,
+      2,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "bevel": {
+     "path": [
+      1,
+      2,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 4
+     }
+    },
+    "thermo": {
+     "path": [
+      1,
+      2,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "thermoCombo": {
+     "path": [
+      1,
+      2,
+      3,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "thermometer": {
+     "path": [
+      1,
+      2,
+      3,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 4
+     }
+    },
+    "thermoFluid": {
+     "path": [
+      1,
+      2,
+      3,
+      0,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "heater": {
+     "path": [
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "heaterBack": {
+     "path": [
+      2,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "fire": {
+     "path": [
+      2,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "image",
+      "children": 0
+     }
+    },
+    "ice": {
+     "path": [
+      2,
+      0,
+      2
+     ],
+     "sig": {
+      "kind": "image",
+      "children": 0
+     }
+    },
+    "heaterFront": {
+     "path": [
+      2,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "bucket": {
+     "path": [
+      2,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "heaterSlider": {
+     "path": [
+      2,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "moleculesPanel": {
+     "path": [
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "moleculesTitle": {
+     "path": [
+      3,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "solid": {
+     "path": [
+      4,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "liquid": {
+     "path": [
+      4,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "gas": {
+     "path": [
+      4,
+      0,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "resetAll": {
+     "path": [
+      5
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "playPause": {
+     "path": [
+      6,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "step": {
+     "path": [
+      6,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    }
+   },
+   "hide": [
+    {
+     "node": "topEllipse",
+     "mode": "opacity"
+    },
+    {
+     "node": "particles",
+     "mode": "visible"
+    },
+    {
+     "node": "lidEllipse",
+     "mode": "opacity"
+    },
+    {
+     "node": "body",
+     "mode": "opacity"
+    },
+    {
+     "node": "bevel",
+     "mode": "opacity"
+    },
+    {
+     "node": "thermometer",
+     "mode": "opacity"
+    },
+    {
+     "node": "heaterBack",
+     "mode": "opacity"
+    },
+    {
+     "node": "bucket",
+     "mode": "opacity"
+    }
+   ],
+   "orbitHide": [],
+   "objects": [
+    {
+     "id": "chamber",
+     "node": "body",
+     "ref": "center",
+     "tol": 1
+    },
+    {
+     "id": "lid",
+     "node": "lidEllipse",
+     "ref": "center",
+     "tol": 1
+    },
+    {
+     "id": "thermometer",
+     "node": "thermometer",
+     "ref": "origin",
+     "tol": 1
+    },
+    {
+     "id": "thermoFluid",
+     "node": "thermoFluid",
+     "prop": "height",
+     "tol": 1
+    },
+    {
+     "id": "heater",
+     "node": "bucket",
+     "ref": "center",
+     "tol": 1.5
+    },
+    {
+     "id": "flame",
+     "node": "fire",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "frost",
+     "node": "ice",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "particles",
+     "node": "particles",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "atom0",
+     "node": "particles",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "atomSet",
+     "list": "atoms",
+     "at": "position",
+     "mvtNode": "particleContainer",
+     "prop": "points",
+     "tol": 2
+    }
+   ],
+   "controls": {
+    "resetAll": "resetAll",
+    "playPause": "playPause",
+    "step": "step",
+    "solid": "solid",
+    "liquid": "liquid",
+    "gas": "gas",
+    "heaterSlider": "heaterSlider",
+    "thermoCombo": "thermoCombo"
+   }
+  },
+  {
+   "index": 1,
+   "readPaths": {
+    "atoms": "scaledAtoms._array",
+    "atomCount": "scaledAtoms._array.length",
+    "atom0x": "scaledAtoms._array[0].position.x",
+    "temperature": "temperatureInKelvinProperty.value",
+    "containerHeight": "containerHeightProperty.value",
+    "heatCool": "heatingCoolingAmountProperty.value",
+    "exploded": "isExplodedProperty.value",
+    "playing": "isPlayingProperty.value"
+   },
+   "nodes": {
+    "view": {
+     "path": [],
+     "sig": {
+      "kind": "node",
+      "children": 10
+     }
+    },
+    "topEllipse": {
+     "path": [
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "particleContainer": {
+     "path": [
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "particles": {
+     "path": [
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "lid": {
+     "path": [
+      1,
+      2,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "lidEllipse": {
+     "path": [
+      1,
+      2,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 2
+     }
+    },
+    "lidHandleArea": {
+     "path": [
+      1,
+      2,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "lidHandle": {
+     "path": [
+      1,
+      2,
+      0,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "hand": {
+     "path": [
+      1,
+      2,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "gauge": {
+     "path": [
+      1,
+      2,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "connector": {
+     "path": [
+      1,
+      2,
+      1,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "connectorExt": {
+     "path": [
+      1,
+      2,
+      1,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "collar": {
+     "path": [
+      1,
+      2,
+      1,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "gaugeDial": {
+     "path": [
+      1,
+      2,
+      1,
+      0,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "gaugeReadout": {
+     "path": [
+      1,
+      2,
+      1,
+      0,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "body": {
+     "path": [
+      1,
+      2,
+      2
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "bevel": {
+     "path": [
+      1,
+      2,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 4
+     }
+    },
+    "thermo": {
+     "path": [
+      1,
+      2,
+      4
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "thermoCombo": {
+     "path": [
+      1,
+      2,
+      4,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "thermometer": {
+     "path": [
+      1,
+      2,
+      4,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 4
+     }
+    },
+    "thermoFluid": {
+     "path": [
+      1,
+      2,
+      4,
+      0,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "heater": {
+     "path": [
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "heaterBack": {
+     "path": [
+      2,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "fire": {
+     "path": [
+      2,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "image",
+      "children": 0
+     }
+    },
+    "ice": {
+     "path": [
+      2,
+      0,
+      2
+     ],
+     "sig": {
+      "kind": "image",
+      "children": 0
+     }
+    },
+    "heaterFront": {
+     "path": [
+      2,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "bucket": {
+     "path": [
+      2,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "heaterSlider": {
+     "path": [
+      2,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "resetAll": {
+     "path": [
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "playPause": {
+     "path": [
+      4,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "step": {
+     "path": [
+      4,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "pump": {
+     "path": [
+      5
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 12
+     }
+    },
+    "pumpHandle": {
+     "path": [
+      5,
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "hoseEnd": {
+     "path": [
+      5,
+      10
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "returnLid": {
+     "path": [
+      6
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "moleculesPanel": {
+     "path": [
+      7
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "moleculesTitle": {
+     "path": [
+      7,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "phaseExpand": {
+     "path": [
+      8,
+      0,
+      0,
+      4
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    }
+   },
+   "hide": [
+    {
+     "node": "topEllipse",
+     "mode": "opacity"
+    },
+    {
+     "node": "particles",
+     "mode": "visible"
+    },
+    {
+     "node": "lidEllipse",
+     "mode": "opacity"
+    },
+    {
+     "node": "body",
+     "mode": "opacity"
+    },
+    {
+     "node": "bevel",
+     "mode": "opacity"
+    },
+    {
+     "node": "thermometer",
+     "mode": "opacity"
+    },
+    {
+     "node": "heaterBack",
+     "mode": "opacity"
+    },
+    {
+     "node": "bucket",
+     "mode": "opacity"
+    },
+    {
+     "node": "connector",
+     "mode": "opacity"
+    },
+    {
+     "node": "collar",
+     "mode": "opacity"
+    }
+   ],
+   "orbitHide": [],
+   "objects": [
+    {
+     "id": "chamber",
+     "node": "body",
+     "ref": "center",
+     "tol": 1
+    },
+    {
+     "id": "lid",
+     "node": "lidEllipse",
+     "ref": "center",
+     "tol": 1
+    },
+    {
+     "id": "thermometer",
+     "node": "thermometer",
+     "ref": "origin",
+     "tol": 1
+    },
+    {
+     "id": "thermoFluid",
+     "node": "thermoFluid",
+     "prop": "height",
+     "tol": 1
+    },
+    {
+     "id": "heater",
+     "node": "bucket",
+     "ref": "center",
+     "tol": 1.5
+    },
+    {
+     "id": "flame",
+     "node": "fire",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "frost",
+     "node": "ice",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "particles",
+     "node": "particles",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "atom0",
+     "node": "particles",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "atomSet",
+     "list": "atoms",
+     "at": "position",
+     "mvtNode": "particleContainer",
+     "prop": "points",
+     "tol": 2
+    },
+    {
+     "id": "lidGrip",
+     "node": "lidHandleArea",
+     "ref": "center",
+     "tol": 1
+    },
+    {
+     "id": "gaugePipe",
+     "node": "connector",
+     "ref": "origin",
+     "tol": 1
+    },
+    {
+     "id": "gaugeCollar",
+     "node": "collar",
+     "ref": "center",
+     "tol": 1
+    },
+    {
+     "id": "gaugeBezel",
+     "node": "gaugeDial",
+     "ref": "center",
+     "tol": 1
+    }
+   ],
+   "controls": {
+    "resetAll": "resetAll",
+    "playPause": "playPause",
+    "step": "step",
+    "heaterSlider": "heaterSlider",
+    "thermoCombo": "thermoCombo",
+    "pumpHandle": "pumpHandle",
+    "phaseExpand": "phaseExpand",
+    "lidHandleArea": "lidHandleArea",
+    "hand": "hand"
+   }
+  }
+ ],
+ "states": [
+  {
+   "name": "heating",
+   "set": {
+    "heatingCoolingAmountProperty": 0.8
+   },
+   "call": [
+    {
+     "on": "isPlayingProperty",
+     "fn": "set",
+     "args": [
+      false
+     ]
+    },
+    {
+     "on": "scaledAtoms.0.position",
+     "fn": "setXY",
+     "args": [
+      1500,
+      1200
+     ]
+    }
+   ]
+  },
+  {
+   "name": "cooling",
+   "set": {
+    "heatingCoolingAmountProperty": -0.6
+   },
+   "call": [
+    {
+     "on": "isPlayingProperty",
+     "fn": "set",
+     "args": [
+      false
+     ]
+    },
+    {
+     "on": "scaledAtoms.0.position",
+     "fn": "setXY",
+     "args": [
+      6400,
+      1200
+     ]
+    }
+   ]
+  },
+  {
+   "name": "warm-a",
+   "reset": true,
+   "call": [
+    {
+     "on": "isPlayingProperty",
+     "fn": "set",
+     "args": [
+      false
+     ]
+    },
+    {
+     "fn": "setTemperature",
+     "args": [
+      0.5
+     ]
+    },
+    {
+     "fn": "stepInTime",
+     "args": [
+      0.02
+     ],
+     "times": 15
+    },
+    {
+     "on": "scaledAtoms.0.position",
+     "fn": "setXY",
+     "args": [
+      900,
+      1200
+     ]
+    }
+   ]
+  },
+  {
+   "name": "warm-b",
+   "reset": true,
+   "call": [
+    {
+     "on": "isPlayingProperty",
+     "fn": "set",
+     "args": [
+      false
+     ]
+    },
+    {
+     "fn": "setTemperature",
+     "args": [
+      0.9
+     ]
+    },
+    {
+     "fn": "stepInTime",
+     "args": [
+      0.02
+     ],
+     "times": 40
+    },
+    {
+     "on": "scaledAtoms.0.position",
+     "fn": "setXY",
+     "args": [
+      2000,
+      1200
+     ]
+    }
+   ]
+  },
+  {
+   "name": "warm-c",
+   "reset": true,
+   "call": [
+    {
+     "on": "isPlayingProperty",
+     "fn": "set",
+     "args": [
+      false
+     ]
+    },
+    {
+     "fn": "setTemperature",
+     "args": [
+      1.3
+     ]
+    },
+    {
+     "fn": "stepInTime",
+     "args": [
+      0.02
+     ],
+     "times": 80
+    },
+    {
+     "on": "scaledAtoms.0.position",
+     "fn": "setXY",
+     "args": [
+      4600,
+      1200
+     ]
+    }
+   ]
+  },
+  {
+   "name": "warm-d",
+   "reset": true,
+   "call": [
+    {
+     "on": "isPlayingProperty",
+     "fn": "set",
+     "args": [
+      false
+     ]
+    },
+    {
+     "fn": "setTemperature",
+     "args": [
+      0.3
+     ]
+    },
+    {
+     "fn": "stepInTime",
+     "args": [
+      0.02
+     ],
+     "times": 20
+    },
+    {
+     "on": "scaledAtoms.0.position",
+     "fn": "setXY",
+     "args": [
+      5800,
+      1200
+     ]
+    }
+   ]
+  },
+  {
+   "name": "warm-e",
+   "reset": true,
+   "call": [
+    {
+     "on": "isPlayingProperty",
+     "fn": "set",
+     "args": [
+      false
+     ]
+    },
+    {
+     "fn": "setTemperature",
+     "args": [
+      0.7
+     ]
+    },
+    {
+     "fn": "stepInTime",
+     "args": [
+      0.02
+     ],
+     "times": 50
+    },
+    {
+     "on": "scaledAtoms.0.position",
+     "fn": "setXY",
+     "args": [
+      7000,
+      1200
+     ]
+    }
+   ]
+  },
+  {
+   "name": "warm-f",
+   "reset": true,
+   "call": [
+    {
+     "on": "isPlayingProperty",
+     "fn": "set",
+     "args": [
+      false
+     ]
+    },
+    {
+     "fn": "setTemperature",
+     "args": [
+      1.1
+     ]
+    },
+    {
+     "fn": "stepInTime",
+     "args": [
+      0.02
+     ],
+     "times": 30
+    },
+    {
+     "on": "scaledAtoms.0.position",
+     "fn": "setXY",
+     "args": [
+      8300,
+      1200
+     ]
+    }
+   ]
+  },
+  {
+   "name": "lid-down",
+   "screen": 1,
+   "set": {
+    "isPlayingProperty": false,
+    "targetContainerHeightProperty": 6000,
+    "containerHeightProperty": 6000
+   }
+  },
+  {
+   "name": "lid-low",
+   "screen": 1,
+   "set": {
+    "isPlayingProperty": false,
+    "targetContainerHeightProperty": 3500,
+    "containerHeightProperty": 3500
+   }
+  }
+ ],
+ "derived": [
+  {
+   "export": "particleTransform",
+   "test": "tests/scenes/states-of-matter-basics/derive.test.mjs",
+   "trend": {
+    "read": "atom0x",
+    "scene": "atom0",
+    "relation": "increasing"
+   }
+  },
+  {
+   "export": "atomView",
+   "test": "tests/scenes/states-of-matter-basics/derive.test.mjs",
+   "trend": {
+    "read": "atom0x",
+    "scene": "atom0",
+    "relation": "increasing"
+   }
+  }
+ ],
+ "operations": [
+  {
+   "op": "drag",
+   "screen": 1,
+   "node": "lidHandleArea",
+   "dx": 0,
+   "dy": 50,
+   "read": [
+    "exploded"
+   ],
+   "readNote": "the piston's end height depends on how long the press lasts, not only on where it ends: PhET moves the container toward the drag target at most 1500 pm/s (MultipleParticleModel MAX_CONTAINER_EXPAND_RATE) and on release stops it where it is (PointingHandNode / lid DragListener end: setTargetContainerHeight(containerHeight)), so the 3D and 2D pages, run one after the other, end at different heights (measured: 3D 9350 vs 2D 9900 pm for the same drag). The drag is read where it is deterministic (the lid did not blow off); where a press grabs the piston is measured by the hitbox row."
+  },
+  {
+   "op": "drag",
+   "screen": 0,
+   "node": "heaterSlider",
+   "dx": 0,
+   "dy": -25,
+   "read": [
+    "heatCool"
+   ]
+  },
+  {
+   "op": "touch",
+   "screen": 1,
+   "node": "lidHandleArea",
+   "dx": 0,
+   "dy": 40,
+   "read": [
+    "exploded"
+   ],
+   "readNote": "the piston's end height depends on how long the press lasts, not only on where it ends: PhET moves the container toward the drag target at most 1500 pm/s (MultipleParticleModel MAX_CONTAINER_EXPAND_RATE) and on release stops it where it is (PointingHandNode / lid DragListener end: setTargetContainerHeight(containerHeight)), so the 3D and 2D pages, run one after the other, end at different heights (measured: 3D 9350 vs 2D 9900 pm for the same drag). The drag is read where it is deterministic (the lid did not blow off); where a press grabs the piston is measured by the hitbox row."
+  },
+  {
+   "op": "pinch",
+   "na": "orbit is none on both screens (fixed 3D only): no 돌려 보기, so nothing to pinch-zoom"
+  },
+  {
+   "op": "tab-order",
+   "na": "this sim build (states-of-matter-basics 1.2.22, joist without keyboard navigation) has no Tab stops at all: the 2D page lists 0 (measured by V15 tab-order: 3D [] vs 2D [])"
+  },
+  {
+   "op": "focus-highlight",
+   "na": "no Tab stops in this sim build, so no focus highlights (2D page lists 0)"
+  },
+  {
+   "op": "home-back"
+  },
+  {
+   "op": "screens"
+  },
+  {
+   "op": "reset-all"
+  },
+  {
+   "op": "pause"
+  },
+  {
+   "op": "zoom",
+   "na": "this sim has no zoom control"
+  },
+  {
+   "op": "resize"
+  },
+  {
+   "op": "view-switch"
+  },
+  {
+   "op": "no-cover"
+  },
+  {
+   "op": "hitbox",
+   "screen": 1,
+   "step": 4,
+   "tolPx": 4,
+   "maxShare": 0.04,
+   "views": [
+    {
+     "mode": "fixed"
+    }
+   ],
+   "poses": [
+    {
+     "name": "start"
+    },
+    {
+     "name": "lid-down",
+     "set": {
+      "isPlayingProperty": false,
+      "targetContainerHeightProperty": 6000,
+      "containerHeightProperty": 6000
+     }
+    },
+    {
+     "name": "lid-low",
+     "set": {
+      "isPlayingProperty": false,
+      "targetContainerHeightProperty": 2500,
+      "containerHeightProperty": 2500
+     }
+    }
+   ]
+  }
+ ]
+}

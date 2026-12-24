@@ -1,0 +1,589 @@
+{
+  "schemaVersion": 1,
+  "simId": "john-travoltage",
+  "orbit": "observe",
+  "genuine3d": false,
+  "orbitReason": "observe: turning the camera shows the room and the figure in depth; the arm and leg are dragged in the screen plane (the model turns them about the elbow and knee in that plane), so the sim is driven only in 「고정」. The green drag hints are 2D and hidden while turning.",
+  "orbitView": {
+    "yaw": -0.5,
+    "pitch": 0.22,
+    "zoom": 1,
+    "portraitZoom": 0.95
+  },
+  "toggle": {
+    "corner": "bottom-left",
+    "dx": 0,
+    "dy": 66,
+    "portrait": { "corner": "bottom-left", "dx": 0, "dy": 66, "concepts": { "corner": "top-left", "dx": 0, "dy": 0 } },
+    "landscape": { "corner": "bottom-left", "dx": 0, "dy": 66,
+      "small": { "corner": "bottom-left", "dx": 0, "dy": 66, "size": "small", "compact": true, "info": "toggle", "concepts": { "corner": "top-left", "dx": 0, "dy": 0, "fold": true }, "caption": { "corner": "top-right", "dx": 0, "dy": 0, "maxWidth": 220 } } }
+  },
+  "screens": [
+    {
+      "index": 0,
+      "readPaths": {
+        "armAngle": "arm.angleProperty.value",
+        "legAngle": "leg.angleProperty.value",
+        "legInitialAngle": "leg.initialAngle",
+        "armPivot": "arm.position",
+        "legPivot": "leg.position",
+        "fingerVector": "arm.fingerVector",
+        "knob": "doorknobPosition",
+        "spark": "sparkVisibleProperty.value",
+        "electronCount": "electronGroup.countProperty.value",
+        "e0": "electronGroup._array[0].positionProperty.value",
+        "e1": "electronGroup._array[1].positionProperty.value",
+        "e2": "electronGroup._array[2].positionProperty.value",
+        "e3": "electronGroup._array[3].positionProperty.value",
+        "e4": "electronGroup._array[4].positionProperty.value",
+        "e5": "electronGroup._array[5].positionProperty.value",
+        "e6": "electronGroup._array[6].positionProperty.value",
+        "e7": "electronGroup._array[7].positionProperty.value",
+        "e8": "electronGroup._array[8].positionProperty.value",
+        "e9": "electronGroup._array[9].positionProperty.value",
+        "e10": "electronGroup._array[10].positionProperty.value",
+        "e11": "electronGroup._array[11].positionProperty.value",
+        "e12": "electronGroup._array[12].positionProperty.value",
+        "e13": "electronGroup._array[13].positionProperty.value",
+        "e14": "electronGroup._array[14].positionProperty.value",
+        "e15": "electronGroup._array[15].positionProperty.value",
+        "e16": "electronGroup._array[16].positionProperty.value",
+        "e17": "electronGroup._array[17].positionProperty.value",
+        "e18": "electronGroup._array[18].positionProperty.value",
+        "e19": "electronGroup._array[19].positionProperty.value",
+        "e20": "electronGroup._array[20].positionProperty.value",
+        "e21": "electronGroup._array[21].positionProperty.value",
+        "e22": "electronGroup._array[22].positionProperty.value",
+        "e23": "electronGroup._array[23].positionProperty.value",
+        "e24": "electronGroup._array[24].positionProperty.value",
+        "e25": "electronGroup._array[25].positionProperty.value",
+        "e26": "electronGroup._array[26].positionProperty.value",
+        "e27": "electronGroup._array[27].positionProperty.value",
+        "e28": "electronGroup._array[28].positionProperty.value",
+        "e29": "electronGroup._array[29].positionProperty.value",
+        "e30": "electronGroup._array[30].positionProperty.value",
+        "e31": "electronGroup._array[31].positionProperty.value",
+        "e32": "electronGroup._array[32].positionProperty.value",
+        "e33": "electronGroup._array[33].positionProperty.value",
+        "e34": "electronGroup._array[34].positionProperty.value",
+        "e35": "electronGroup._array[35].positionProperty.value",
+        "e36": "electronGroup._array[36].positionProperty.value",
+        "e37": "electronGroup._array[37].positionProperty.value",
+        "e38": "electronGroup._array[38].positionProperty.value",
+        "e39": "electronGroup._array[39].positionProperty.value",
+        "e40": "electronGroup._array[40].positionProperty.value",
+        "e41": "electronGroup._array[41].positionProperty.value",
+        "e42": "electronGroup._array[42].positionProperty.value",
+        "e43": "electronGroup._array[43].positionProperty.value",
+        "e44": "electronGroup._array[44].positionProperty.value",
+        "e45": "electronGroup._array[45].positionProperty.value",
+        "e46": "electronGroup._array[46].positionProperty.value",
+        "e47": "electronGroup._array[47].positionProperty.value",
+        "e48": "electronGroup._array[48].positionProperty.value",
+        "e49": "electronGroup._array[49].positionProperty.value",
+        "e50": "electronGroup._array[50].positionProperty.value",
+        "e51": "electronGroup._array[51].positionProperty.value",
+        "e52": "electronGroup._array[52].positionProperty.value",
+        "e53": "electronGroup._array[53].positionProperty.value",
+        "e54": "electronGroup._array[54].positionProperty.value",
+        "e55": "electronGroup._array[55].positionProperty.value",
+        "e56": "electronGroup._array[56].positionProperty.value",
+        "e57": "electronGroup._array[57].positionProperty.value",
+        "e58": "electronGroup._array[58].positionProperty.value",
+        "e59": "electronGroup._array[59].positionProperty.value",
+        "e60": "electronGroup._array[60].positionProperty.value",
+        "e61": "electronGroup._array[61].positionProperty.value",
+        "e62": "electronGroup._array[62].positionProperty.value",
+        "e63": "electronGroup._array[63].positionProperty.value",
+        "e64": "electronGroup._array[64].positionProperty.value",
+        "e65": "electronGroup._array[65].positionProperty.value",
+        "e66": "electronGroup._array[66].positionProperty.value",
+        "e67": "electronGroup._array[67].positionProperty.value",
+        "e68": "electronGroup._array[68].positionProperty.value",
+        "e69": "electronGroup._array[69].positionProperty.value",
+        "e70": "electronGroup._array[70].positionProperty.value",
+        "e71": "electronGroup._array[71].positionProperty.value",
+        "e72": "electronGroup._array[72].positionProperty.value",
+        "e73": "electronGroup._array[73].positionProperty.value",
+        "e74": "electronGroup._array[74].positionProperty.value",
+        "e75": "electronGroup._array[75].positionProperty.value",
+        "e76": "electronGroup._array[76].positionProperty.value",
+        "e77": "electronGroup._array[77].positionProperty.value",
+        "e78": "electronGroup._array[78].positionProperty.value",
+        "e79": "electronGroup._array[79].positionProperty.value",
+        "e80": "electronGroup._array[80].positionProperty.value",
+        "e81": "electronGroup._array[81].positionProperty.value",
+        "e82": "electronGroup._array[82].positionProperty.value",
+        "e83": "electronGroup._array[83].positionProperty.value",
+        "e84": "electronGroup._array[84].positionProperty.value",
+        "e85": "electronGroup._array[85].positionProperty.value",
+        "e86": "electronGroup._array[86].positionProperty.value",
+        "e87": "electronGroup._array[87].positionProperty.value",
+        "e88": "electronGroup._array[88].positionProperty.value",
+        "e89": "electronGroup._array[89].positionProperty.value",
+        "e90": "electronGroup._array[90].positionProperty.value",
+        "e91": "electronGroup._array[91].positionProperty.value",
+        "e92": "electronGroup._array[92].positionProperty.value",
+        "e93": "electronGroup._array[93].positionProperty.value",
+        "e94": "electronGroup._array[94].positionProperty.value",
+        "e95": "electronGroup._array[95].positionProperty.value",
+        "e96": "electronGroup._array[96].positionProperty.value",
+        "e97": "electronGroup._array[97].positionProperty.value",
+        "e98": "electronGroup._array[98].positionProperty.value",
+        "e99": "electronGroup._array[99].positionProperty.value",
+        "h0": "electronGroup._array[0].history",
+        "h1": "electronGroup._array[1].history",
+        "h2": "electronGroup._array[2].history",
+        "h3": "electronGroup._array[3].history",
+        "h4": "electronGroup._array[4].history",
+        "h5": "electronGroup._array[5].history",
+        "h6": "electronGroup._array[6].history",
+        "h7": "electronGroup._array[7].history",
+        "h8": "electronGroup._array[8].history",
+        "h9": "electronGroup._array[9].history",
+        "h10": "electronGroup._array[10].history",
+        "h11": "electronGroup._array[11].history",
+        "h12": "electronGroup._array[12].history",
+        "h13": "electronGroup._array[13].history",
+        "h14": "electronGroup._array[14].history",
+        "h15": "electronGroup._array[15].history",
+        "h16": "electronGroup._array[16].history",
+        "h17": "electronGroup._array[17].history",
+        "h18": "electronGroup._array[18].history",
+        "h19": "electronGroup._array[19].history",
+        "h20": "electronGroup._array[20].history",
+        "h21": "electronGroup._array[21].history",
+        "h22": "electronGroup._array[22].history",
+        "h23": "electronGroup._array[23].history",
+        "h24": "electronGroup._array[24].history",
+        "h25": "electronGroup._array[25].history",
+        "h26": "electronGroup._array[26].history",
+        "h27": "electronGroup._array[27].history",
+        "h28": "electronGroup._array[28].history",
+        "h29": "electronGroup._array[29].history",
+        "h30": "electronGroup._array[30].history",
+        "h31": "electronGroup._array[31].history",
+        "h32": "electronGroup._array[32].history",
+        "h33": "electronGroup._array[33].history",
+        "h34": "electronGroup._array[34].history",
+        "h35": "electronGroup._array[35].history",
+        "h36": "electronGroup._array[36].history",
+        "h37": "electronGroup._array[37].history",
+        "h38": "electronGroup._array[38].history",
+        "h39": "electronGroup._array[39].history",
+        "h40": "electronGroup._array[40].history",
+        "h41": "electronGroup._array[41].history",
+        "h42": "electronGroup._array[42].history",
+        "h43": "electronGroup._array[43].history",
+        "h44": "electronGroup._array[44].history",
+        "h45": "electronGroup._array[45].history",
+        "h46": "electronGroup._array[46].history",
+        "h47": "electronGroup._array[47].history",
+        "h48": "electronGroup._array[48].history",
+        "h49": "electronGroup._array[49].history",
+        "h50": "electronGroup._array[50].history",
+        "h51": "electronGroup._array[51].history",
+        "h52": "electronGroup._array[52].history",
+        "h53": "electronGroup._array[53].history",
+        "h54": "electronGroup._array[54].history",
+        "h55": "electronGroup._array[55].history",
+        "h56": "electronGroup._array[56].history",
+        "h57": "electronGroup._array[57].history",
+        "h58": "electronGroup._array[58].history",
+        "h59": "electronGroup._array[59].history",
+        "h60": "electronGroup._array[60].history",
+        "h61": "electronGroup._array[61].history",
+        "h62": "electronGroup._array[62].history",
+        "h63": "electronGroup._array[63].history",
+        "h64": "electronGroup._array[64].history",
+        "h65": "electronGroup._array[65].history",
+        "h66": "electronGroup._array[66].history",
+        "h67": "electronGroup._array[67].history",
+        "h68": "electronGroup._array[68].history",
+        "h69": "electronGroup._array[69].history",
+        "h70": "electronGroup._array[70].history",
+        "h71": "electronGroup._array[71].history",
+        "h72": "electronGroup._array[72].history",
+        "h73": "electronGroup._array[73].history",
+        "h74": "electronGroup._array[74].history",
+        "h75": "electronGroup._array[75].history",
+        "h76": "electronGroup._array[76].history",
+        "h77": "electronGroup._array[77].history",
+        "h78": "electronGroup._array[78].history",
+        "h79": "electronGroup._array[79].history",
+        "h80": "electronGroup._array[80].history",
+        "h81": "electronGroup._array[81].history",
+        "h82": "electronGroup._array[82].history",
+        "h83": "electronGroup._array[83].history",
+        "h84": "electronGroup._array[84].history",
+        "h85": "electronGroup._array[85].history",
+        "h86": "electronGroup._array[86].history",
+        "h87": "electronGroup._array[87].history",
+        "h88": "electronGroup._array[88].history",
+        "h89": "electronGroup._array[89].history",
+        "h90": "electronGroup._array[90].history",
+        "h91": "electronGroup._array[91].history",
+        "h92": "electronGroup._array[92].history",
+        "h93": "electronGroup._array[93].history",
+        "h94": "electronGroup._array[94].history",
+        "h95": "electronGroup._array[95].history",
+        "h96": "electronGroup._array[96].history",
+        "h97": "electronGroup._array[97].history",
+        "h98": "electronGroup._array[98].history",
+        "h99": "electronGroup._array[99].history"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 8
+          }
+        },
+        "background": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "legNode": {
+          "path": [
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "legImage": {
+          "path": [
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "legBorder": {
+          "path": [
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "armNode": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "armImage": {
+          "path": [
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "armBorder": {
+          "path": [
+            4,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "sparkNode": {
+          "path": [
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "electronLayer": {
+          "path": [
+            7
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "background",
+          "mode": "opacity"
+        },
+        {
+          "node": "legImage",
+          "mode": "opacity"
+        },
+        {
+          "node": "armImage",
+          "mode": "opacity"
+        },
+        {
+          "node": "sparkNode",
+          "mode": "opacity"
+        },
+        {
+          "node": "electronLayer",
+          "mode": "layer"
+        }
+      ],
+      "orbitHide": [
+        "legBorder",
+        "armBorder"
+      ],
+      "objects": [
+        {
+          "id": "arm",
+          "node": "armImage",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "leg",
+          "node": "legImage",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "electrons",
+          "node": "electronLayer",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "spark",
+          "node": "sparkNode",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "nearThigh",
+          "node": "legImage",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "nearUpperArm",
+          "node": "armImage",
+          "prop": "visible",
+          "tol": 0
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "arm": "armImage"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "leg-rub-1",
+      "set": {
+        "leg.angleProperty": 2.3
+      }
+    },
+    {
+      "name": "leg-rub-2",
+      "set": {
+        "leg.angleProperty": 1.05
+      }
+    },
+    {
+      "name": "leg-rub-3",
+      "set": {
+        "leg.angleProperty": 2.35
+      }
+    },
+    {
+      "name": "arm-0",
+      "set": {
+        "arm.angleProperty": 0
+      }
+    },
+    {
+      "name": "arm-1.2",
+      "set": {
+        "arm.angleProperty": 1.2
+      }
+    },
+    {
+      "name": "leg-kick-back",
+      "set": {
+        "leg.angleProperty": 3.1
+      }
+    },
+    {
+      "name": "spark-at-knob",
+      "set": {
+        "arm.angleProperty": 0.425
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "electronDisplayPosition",
+      "test": "tests/scenes/john-travoltage/derive.test.mjs",
+      "trend": {
+        "read": "electronCount",
+        "scene": "electrons",
+        "relation": "increasing"
+      },
+      "concept": "전자 그림의 화면 위치와 개수는 모델 값이고, 몸 표면 위 깊이는 그림용입니다"
+    },
+    {
+      "export": "fingerPosition",
+      "test": "tests/scenes/john-travoltage/derive.test.mjs",
+      "trend": {
+        "read": "armAngle",
+        "scene": "arm",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "sparkPath",
+      "concept": "방전 경로의 지그재그는 그림입니다(시뮬레이션도 무작위). 방전 여부와 손끝·문손잡이 위치는 모델 값입니다"
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "node": "armImage",
+      "dx": 0,
+      "dy": 90,
+      "read": [
+        "armAngle"
+      ]
+    },
+    {
+      "op": "touch",
+      "node": "armImage",
+      "dx": -40,
+      "dy": 60,
+      "read": [
+        "armAngle"
+      ]
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order"
+    },
+    {
+      "op": "focus-highlight"
+    },
+    {
+      "op": "home-back",
+      "na": "single-screen sim, no home screen"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause",
+      "na": "this sim has no play/pause control (the model always runs)"
+    },
+    {
+      "op": "zoom",
+      "na": "this sim has no zoom"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover",
+      "states": [
+        "leg-rub-3",
+        "leg-kick-back"
+      ]
+    },
+    {
+      "op": "hitbox",
+      "step": 6,
+      "tolPx": 4,
+      "maxShare": 0.04,
+      "views": [
+        {
+          "mode": "fixed"
+        }
+      ],
+      "poses": [
+        {
+          "name": "start"
+        },
+        {
+          "name": "arm-up-over-head",
+          "set": {
+            "arm.angleProperty": -1.9
+          }
+        },
+        {
+          "name": "arm-down-over-knee",
+          "set": {
+            "arm.angleProperty": 1.9
+          }
+        },
+        {
+          "name": "arm-back-over-chest",
+          "set": {
+            "arm.angleProperty": 3
+          }
+        },
+        {
+          "name": "leg-forward",
+          "set": {
+            "leg.angleProperty": 0.2
+          }
+        },
+        {
+          "name": "leg-kicked-back",
+          "set": {
+            "leg.angleProperty": 3
+          }
+        },
+        {
+          "name": "both-folded",
+          "set": {
+            "arm.angleProperty": 2,
+            "leg.angleProperty": 0.6
+          }
+        }
+      ]
+    }
+  ]
+}

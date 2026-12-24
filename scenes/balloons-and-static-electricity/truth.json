@@ -1,0 +1,697 @@
+{
+  "schemaVersion": 1,
+  "simId": "balloons-and-static-electricity",
+  "orbit": "observe",
+  "genuine3d": false,
+  "projection": "ortho",
+  "orbitNote": "「고정」 is the experiment view (orthographic, every depth lands on the 2D layout); 「돌려 보기」 only observes: the balloons cannot be dragged there. Nothing is a measuring tool, so nothing is hidden while turning.",
+  "orbitView": {
+    "yaw": -0.5,
+    "pitch": 0.26,
+    "zoom": 1.1,
+    "portraitZoom": 1.0
+  },
+  "toggle": {
+    "corner": "top-left",
+    "dx": 0,
+    "dy": 0,
+    "portrait": { "corner": "top-left", "dx": 0, "dy": 0, "maxWidth": 176 },
+    "landscape": {
+      "corner": "top-left", "dx": 0, "dy": 0, "size": "small",
+      "orbit": { "corner": "top-left", "dx": 0, "dy": 0, "size": "small", "maxWidth": 106 }
+    }
+  },
+  "screens": [
+    {
+      "index": 0,
+      "readPaths": {
+        "showCharges": "showChargesProperty.value",
+        "yellowPos": "yellowBalloon.positionProperty.value",
+        "greenPos": "greenBalloon.positionProperty.value",
+        "yellowCharge": "yellowBalloon.chargeProperty.value",
+        "greenCharge": "greenBalloon.chargeProperty.value",
+        "greenVisible": "greenBalloon.isVisibleProperty.value",
+        "wallVisible": "wall.isVisibleProperty.value",
+        "yellowPlus": "yellowBalloon.plusCharges",
+        "yellowMinus": "yellowBalloon.minusCharges",
+        "greenPlus": "greenBalloon.plusCharges",
+        "greenMinus": "greenBalloon.minusCharges",
+        "sweaterPlus": "sweater.plusCharges",
+        "sweaterMinus": "sweater.minusCharges",
+        "sweaterCharge": "sweater.chargeProperty.value",
+        "wallPlus": "wall.plusCharges",
+        "wallMinus": "wall.minusCharges"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 8
+          }
+        },
+        "sweater": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "sweaterImage": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "sweaterPlus": {
+          "path": [
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 57
+          }
+        },
+        "sweaterMinus": {
+          "path": [
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 57
+          }
+        },
+        "sweaterPlus0": {
+          "path": [
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "sweaterMinus0": {
+          "path": [
+            1,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "wall": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "rightOfWall": {
+          "path": [
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "leftOfScreen": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "greenLayer": {
+          "path": [
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "greenTether": {
+          "path": [
+            5,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "greenBalloon": {
+          "path": [
+            5,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "greenImage": {
+          "path": [
+            5,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "greenOriginal": {
+          "path": [
+            5,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 8
+          }
+        },
+        "greenAdded": {
+          "path": [
+            5,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 58
+          }
+        },
+        "controlPanel": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "chargeRadio": {
+          "path": [
+            6,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "balloonCount": {
+          "path": [
+            6,
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "resetBalloons": {
+          "path": [
+            6,
+            0,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            6,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "wallButton": {
+          "path": [
+            6,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "yellowLayer": {
+          "path": [
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "yellowTether": {
+          "path": [
+            7,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "yellowBalloon": {
+          "path": [
+            7,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "yellowImage": {
+          "path": [
+            7,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "yellowOriginal": {
+          "path": [
+            7,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 8
+          }
+        },
+        "yellowAdded": {
+          "path": [
+            7,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 58
+          }
+        },
+        "yellowAdded0": {
+          "path": [
+            7,
+            1,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "sweaterImage",
+          "mode": "opacity"
+        },
+        {
+          "node": "sweaterPlus",
+          "mode": "opacity"
+        },
+        {
+          "node": "sweaterMinus",
+          "mode": "opacity"
+        },
+        {
+          "node": "wall",
+          "mode": "opacity"
+        },
+        {
+          "node": "rightOfWall",
+          "mode": "opacity"
+        },
+        {
+          "node": "leftOfScreen",
+          "mode": "opacity"
+        },
+        {
+          "node": "greenTether",
+          "mode": "opacity"
+        },
+        {
+          "node": "greenImage",
+          "mode": "opacity"
+        },
+        {
+          "node": "greenOriginal",
+          "mode": "opacity"
+        },
+        {
+          "node": "greenAdded",
+          "mode": "opacity"
+        },
+        {
+          "node": "yellowTether",
+          "mode": "opacity"
+        },
+        {
+          "node": "yellowImage",
+          "mode": "opacity"
+        },
+        {
+          "node": "yellowOriginal",
+          "mode": "opacity"
+        },
+        {
+          "node": "yellowAdded",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [],
+      "pickYield": [
+        {
+          "node": "yellowBalloon",
+          "yieldTo": [
+            "chargeRadio",
+            "balloonCount",
+            "resetBalloons",
+            "resetAll",
+            "wallButton"
+          ]
+        },
+        {
+          "node": "greenBalloon",
+          "yieldTo": [
+            "chargeRadio",
+            "balloonCount",
+            "resetBalloons",
+            "resetAll",
+            "wallButton"
+          ]
+        }
+      ],
+      "objects": [
+        {
+          "id": "yellowBalloon",
+          "node": "yellowBalloon",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "greenBalloon",
+          "node": "greenBalloon",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "greenBalloonOn",
+          "node": "greenBalloon",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "greenStringOn",
+          "node": "greenTether",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "wallOn",
+          "node": "wall",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "yellowAdded0",
+          "node": "yellowAdded0",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "yellowAdded0On",
+          "node": "yellowAdded0",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "sweaterMinus0",
+          "node": "sweaterMinus0",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "sweaterMinus0On",
+          "node": "sweaterMinus0",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "sweaterPlus0On",
+          "node": "sweaterPlus0",
+          "prop": "visible",
+          "tol": 0
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "yellowBalloon": "yellowBalloon",
+        "chargeRadio": "chargeRadio",
+        "balloonCount": "balloonCount",
+        "resetBalloons": "resetBalloons",
+        "wallButton": "wallButton"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "yellow-rubbed-12",
+      "set": {
+        "yellowBalloon.isDraggedProperty": true,
+        "yellowBalloon.chargeProperty": -12,
+        "sweater.minusCharges.0.movedProperty": true,
+        "sweater.chargeProperty": 12
+      }
+    },
+    {
+      "name": "yellow-over-sweater",
+      "set": {
+        "yellowBalloon.positionProperty": {
+          "x": 150,
+          "y": 120
+        }
+      }
+    },
+    {
+      "name": "show-difference",
+      "set": {
+        "showChargesProperty": "diff"
+      }
+    },
+    {
+      "name": "yellow-30",
+      "set": {
+        "yellowBalloon.chargeProperty": -30
+      }
+    },
+    {
+      "name": "two-balloons-overlapping",
+      "set": {
+        "greenBalloon.isVisibleProperty": true,
+        "greenBalloon.positionProperty": {
+          "x": 200,
+          "y": 160
+        }
+      }
+    },
+    {
+      "name": "wall-removed-all-charges",
+      "set": {
+        "wall.isVisibleProperty": false,
+        "showChargesProperty": "all"
+      }
+    },
+    {
+      "name": "yellow-45-at-wall",
+      "set": {
+        "wall.isVisibleProperty": true,
+        "yellowBalloon.positionProperty": {
+          "x": 554,
+          "y": 150
+        },
+        "yellowBalloon.chargeProperty": -45
+      }
+    },
+    {
+      "name": "no-charges-shown-neutral",
+      "set": {
+        "showChargesProperty": "none",
+        "yellowBalloon.chargeProperty": 0,
+        "greenBalloon.isVisibleProperty": false
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "shownCharges",
+      "test": "tests/scenes/balloons-and-static-electricity/derive.test.mjs",
+      "trend": {
+        "read": "yellowCharge",
+        "scene": "yellowBalloon",
+        "relation": "increasing"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "node": "yellowBalloon",
+      "dx": -150,
+      "dy": 40,
+      "read": [
+        "yellowPos",
+        "yellowCharge"
+      ]
+    },
+    {
+      "op": "touch",
+      "node": "yellowBalloon",
+      "dx": -60,
+      "dy": 30,
+      "read": [
+        "yellowPos"
+      ]
+    },
+    {
+      "op": "click",
+      "node": "wallButton",
+      "read": [
+        "wallVisible"
+      ]
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order"
+    },
+    {
+      "op": "focus-highlight"
+    },
+    {
+      "op": "home-back",
+      "na": "single-screen sim, no home screen"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause",
+      "na": "this sim has no play/pause control (the model always runs)"
+    },
+    {
+      "op": "zoom",
+      "na": "this sim has no zoom control"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover"
+    },
+    {
+      "op": "hitbox",
+      "step": 6,
+      "tolPx": 4,
+      "maxShare": 0.04,
+      "views": [
+        {
+          "mode": "fixed"
+        }
+      ],
+      "poses": [
+        {
+          "name": "start"
+        },
+        {
+          "name": "over-sweater",
+          "set": {
+            "yellowBalloon.positionProperty": {
+              "x": 120,
+              "y": 100
+            }
+          }
+        },
+        {
+          "name": "two-overlapping",
+          "set": {
+            "greenBalloon.isVisibleProperty": true,
+            "greenBalloon.positionProperty": {
+              "x": 180,
+              "y": 140
+            }
+          }
+        },
+        {
+          "name": "at-wall",
+          "set": {
+            "yellowBalloon.positionProperty": {
+              "x": 554,
+              "y": 200
+            }
+          }
+        },
+        {
+          "name": "over-controls",
+          "set": {
+            "yellowBalloon.positionProperty": {
+              "x": 250,
+              "y": 282
+            },
+            "greenBalloon.positionProperty": {
+              "x": 520,
+              "y": 282
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

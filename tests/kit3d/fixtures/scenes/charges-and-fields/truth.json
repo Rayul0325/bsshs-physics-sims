@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "simId": "charges-and-fields",
+  "orbit": "interactive",
+  "toggle": { "corner": "top-left", "dx": 0, "dy": 0 },
+  "screens": [
+    {
+      "index": 0,
+      "readPaths": {
+        "charges": "chargedParticles._array",
+        "sensorField": "electricFieldSensors._array[0].electricFieldProperty.value",
+        "firstCharge": "chargedParticles._array[0].positionProperty.value"
+      },
+      "nodes": {
+        "potentialMap": { "path": [ 0 ], "sig": { "kind": "node", "children": 0 } },
+        "fieldArrows": { "path": [ 2 ], "sig": { "kind": "node", "children": 0 } },
+        "toolbox": { "path": [ 4 ], "sig": { "kind": "node", "children": 2 } },
+        "controlPanel": { "path": [ 5 ], "sig": { "kind": "node", "children": 2 } },
+        "resetAll": { "path": [ 6 ], "sig": { "kind": "node", "children": 2 } },
+        "bin": { "path": [ 7 ], "sig": { "kind": "node", "children": 2 } },
+        "dragLayer": { "path": [ 8 ], "sig": { "kind": "node" } }
+      },
+      "hide": [
+        { "node": "potentialMap", "mode": "visible" },
+        { "node": "fieldArrows", "mode": "visible" },
+        { "node": "dragLayer", "mode": "art" }
+      ],
+      "orbitHide": [],
+      "pickYield": [ { "node": "dragLayer", "perChild": true, "yieldTo": [ "toolbox", "controlPanel", "bin", "resetAll" ] } ],
+      "pools": [
+        { "id": "charges", "list": "chargedParticles._array", "parent": "dragLayer", "match": "modelElement" },
+        { "id": "sensors", "list": "electricFieldSensors._array", "parent": "dragLayer", "match": "modelElement" }
+      ],
+      "objects": [
+        { "id": "charges", "pool": "charges", "ref": "origin", "tol": 2 },
+        { "id": "charge-set", "pool": "charges", "prop": "points", "tol": 2 },
+        { "id": "sensors", "pool": "sensors", "ref": "origin", "tol": 2 }
+      ],
+      "controls": { "resetAll": "resetAll" }
+    }
+  ],
+  "states": [
+    { "name": "pair", "add": [
+      { "factory": "addPositiveCharge", "tandem": "chargedParticleGroupTandem", "set": { "positionProperty": { "x": -1, "y": 0.5 }, "isActiveProperty": true } },
+      { "factory": "addNegativeCharge", "tandem": "chargedParticleGroupTandem", "set": { "positionProperty": { "x": 1.2, "y": -0.3 }, "isActiveProperty": true } },
+      { "factory": "addElectricFieldSensor", "tandem": "electricFieldSensorGroupTandem", "set": { "positionProperty": { "x": 0, "y": 1 }, "isActiveProperty": true } }
+    ] },
+    { "name": "interleaved", "add": [
+      { "factory": "addPositiveCharge", "tandem": "chargedParticleGroupTandem", "set": { "positionProperty": { "x": -1.5, "y": 0 }, "isActiveProperty": true } },
+      { "factory": "addElectricFieldSensor", "tandem": "electricFieldSensorGroupTandem", "set": { "positionProperty": { "x": 0, "y": 1 }, "isActiveProperty": true } },
+      { "factory": "addNegativeCharge", "tandem": "chargedParticleGroupTandem", "set": { "positionProperty": { "x": 1, "y": 0.8 }, "isActiveProperty": true } }
+    ] },
+    { "name": "far", "add": [
+      { "factory": "addElectricFieldSensor", "tandem": "electricFieldSensorGroupTandem", "set": { "positionProperty": { "x": 0, "y": 1 }, "isActiveProperty": true } },
+      { "factory": "addPositiveCharge", "tandem": "chargedParticleGroupTandem", "set": { "positionProperty": { "x": -1.6, "y": 1 }, "isActiveProperty": true } }
+    ] },
+    { "name": "middle", "add": [
+      { "factory": "addElectricFieldSensor", "tandem": "electricFieldSensorGroupTandem", "set": { "positionProperty": { "x": 0, "y": 1 }, "isActiveProperty": true } },
+      { "factory": "addPositiveCharge", "tandem": "chargedParticleGroupTandem", "set": { "positionProperty": { "x": -1.1, "y": 1 }, "isActiveProperty": true } }
+    ] },
+    { "name": "near", "add": [
+      { "factory": "addElectricFieldSensor", "tandem": "electricFieldSensorGroupTandem", "set": { "positionProperty": { "x": 0, "y": 1 }, "isActiveProperty": true } },
+      { "factory": "addPositiveCharge", "tandem": "chargedParticleGroupTandem", "set": { "positionProperty": { "x": -0.7, "y": 1 }, "isActiveProperty": true } }
+    ] }
+  ],
+  "derived": [
+    { "export": "fieldAt", "test": "tests/kit3d/dynamic-derive.test.mjs", "trend": { "read": "sensorField", "scene": "sensors[0]", "relation": "increasing" } }
+  ],
+  "operations": [
+    { "op": "drag", "na": "fixture: only V15 hitbox runs here" },
+    { "op": "touch", "na": "fixture: only V15 hitbox runs here" },
+    { "op": "pinch", "na": "fixture: only V15 hitbox runs here" },
+    { "op": "tab-order", "na": "fixture: only V15 hitbox runs here" },
+    { "op": "focus-highlight", "na": "fixture: only V15 hitbox runs here" },
+    { "op": "home-back", "na": "single-screen sim, no home screen" },
+    { "op": "screens", "na": "fixture: only V15 hitbox runs here" },
+    { "op": "reset-all", "na": "fixture: only V15 hitbox runs here" },
+    { "op": "pause", "na": "fixture: only V15 hitbox runs here" },
+    { "op": "zoom", "na": "this sim has no zoom" },
+    { "op": "resize", "na": "fixture: only V15 hitbox runs here" },
+    { "op": "view-switch", "na": "fixture: only V15 hitbox runs here" },
+    { "op": "no-cover", "na": "fixture: only V15 hitbox runs here" },
+    { "op": "hitbox", "step": 3, "views": [ { "mode": "fixed" } ], "poses": [ { "name": "pair", "add": [
+      { "factory": "addPositiveCharge", "tandem": "chargedParticleGroupTandem", "set": { "positionProperty": { "x": -1, "y": 0.5 }, "isActiveProperty": true } },
+      { "factory": "addNegativeCharge", "tandem": "chargedParticleGroupTandem", "set": { "positionProperty": { "x": 1.2, "y": -0.3 }, "isActiveProperty": true } }
+    ] } ] }
+  ]
+}

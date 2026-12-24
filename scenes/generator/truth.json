@@ -1,0 +1,942 @@
+{
+  "schemaVersion": 1,
+  "simId": "generator",
+  "orbit": "observe",
+  "genuine3d": false,
+  "orbitView": {
+    "yaw": -0.45,
+    "pitch": 0.3,
+    "zoom": 1,
+    "portraitZoom": 0.8,
+    "targetX": -60
+  },
+  "toggle": {
+    "corner": "bottom-left",
+    "dx": 0,
+    "dy": 66,
+    "landscape": {
+      "corner": "bottom-left",
+      "dx": -12,
+      "dy": 22,
+      "size": "small",
+      "maxWidth": 114
+    }
+  },
+  "screens": [
+    {
+      "index": 0,
+      "readPaths": {
+        "rotation": "generator.turbine.barMagnet.rotationProperty.value",
+        "magnetPos": "generator.turbine.barMagnet.positionProperty.value",
+        "rpm": "generator.turbine.rpmProperty.value",
+        "flow": "generator.turbine.waterFaucet.flowRatePercentProperty.value",
+        "indicator": "generator.pickupCoil.currentIndicatorProperty.value.tandem.name",
+        "brightness": "generator.pickupCoil.lightBulb.brightnessProperty.value",
+        "needleAngle": "generator.pickupCoil.voltmeter.needleAngleProperty.value",
+        "loops": "generator.pickupCoil.coil.numberOfLoopsProperty.value",
+        "loopRadius": "generator.pickupCoil.coil.loopRadiusProperty.value",
+        "coilPos": "generator.pickupCoil.positionProperty.value",
+        "currentVisible": "generator.pickupCoil.coil.currentVisibleProperty.value",
+        "currentFlow": "generator.pickupCoil.coil.currentFlowProperty.value",
+        "normalizedCurrent": "generator.pickupCoil.coil.normalizedCurrentProperty.value",
+        "isPlaying": "isPlayingProperty.value",
+        "fieldVisible": "generator.turbine.barMagnet.fieldVisibleProperty.value",
+        "strength": "generator.turbine.barMagnet.strengthProperty.value",
+        "fieldScale": "generator.turbine.barMagnet.fieldScaleProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "coilBackground": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "fieldGrid": {
+          "path": [
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "compass": {
+          "path": [
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "turbine": {
+          "path": [
+            1,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "pickupCoil": {
+          "path": [
+            1,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "fieldMeter": {
+          "path": [
+            1,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "wheel": {
+          "path": [
+            1,
+            3,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "bar": {
+          "path": [
+            1,
+            3,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "southHalf": {
+          "path": [
+            1,
+            3,
+            0,
+            1,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "rpm": {
+          "path": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "water": {
+          "path": [
+            1,
+            3,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "faucet": {
+          "path": [
+            1,
+            3,
+            0,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 7
+          }
+        },
+        "shooter": {
+          "path": [
+            1,
+            3,
+            0,
+            4,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "coil": {
+          "path": [
+            1,
+            3,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "lightBulbNode": {
+          "path": [
+            1,
+            3,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "rays": {
+          "path": [
+            1,
+            3,
+            1,
+            1,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "base": {
+          "path": [
+            1,
+            3,
+            1,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "voltmeter": {
+          "path": [
+            1,
+            3,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "voltmeterBody": {
+          "path": [
+            1,
+            3,
+            1,
+            2,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "voltmeterNeedle": {
+          "path": [
+            1,
+            3,
+            1,
+            2,
+            8
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "resetAll": {
+          "path": [
+            1,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "playPause": {
+          "path": [
+            1,
+            6,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "stepButton": {
+          "path": [
+            1,
+            6,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "fieldCheckbox": {
+          "path": [
+            1,
+            4,
+            0,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "electronCheckbox": {
+          "path": [
+            1,
+            4,
+            1,
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "compassCheckbox": {
+          "path": [
+            1,
+            4,
+            2,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "fieldMeterCheckbox": {
+          "path": [
+            1,
+            4,
+            2,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "currentFg": {
+          "path": [
+            1,
+            3,
+            1,
+            0,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "bulbOn": {
+          "path": [
+            1,
+            3,
+            1,
+            1,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "faucetSlot": {
+          "path": [
+            1,
+            3,
+            0,
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "faucetPipe": {
+          "path": [
+            1,
+            3,
+            0,
+            4,
+            1
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "faucetElbowDown": {
+          "path": [
+            1,
+            3,
+            0,
+            4,
+            2
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "faucetSpout": {
+          "path": [
+            1,
+            3,
+            0,
+            4,
+            3
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "faucetElbow": {
+          "path": [
+            1,
+            3,
+            0,
+            4,
+            4
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "shooterKnob": {
+          "path": [
+            1,
+            3,
+            0,
+            4,
+            5,
+            4
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "faucetHousing": {
+          "path": [
+            1,
+            3,
+            0,
+            4,
+            6
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "shooterTrack": {
+          "path": [
+            1,
+            3,
+            0,
+            4,
+            5,
+            0
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "coilBackground",
+          "mode": "opacity"
+        },
+        {
+          "node": "pickupCoil",
+          "mode": "opacity"
+        },
+        {
+          "node": "wheel",
+          "mode": "visible"
+        },
+        {
+          "node": "bar",
+          "mode": "visible"
+        },
+        {
+          "node": "water",
+          "mode": "visible"
+        },
+        {
+          "node": "faucetSlot",
+          "mode": "opacity"
+        },
+        {
+          "node": "faucetPipe",
+          "mode": "opacity"
+        },
+        {
+          "node": "faucetElbowDown",
+          "mode": "opacity"
+        },
+        {
+          "node": "faucetSpout",
+          "mode": "opacity"
+        },
+        {
+          "node": "faucetElbow",
+          "mode": "opacity"
+        },
+        {
+          "node": "faucetHousing",
+          "mode": "opacity"
+        },
+        {
+          "node": "shooter",
+          "mode": "opacity"
+        },
+        {
+          "node": "fieldGrid",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "compass",
+        "fieldGrid",
+        "fieldMeter",
+        "rpm",
+        "voltmeter"
+      ],
+      "pickYield": [],
+      "objects": [
+        {
+          "id": "turbine",
+          "node": "wheel",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "southPole",
+          "node": "southHalf",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "faucetKnob",
+          "node": "shooter",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "waterColumn",
+          "node": "water",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "bulbAssembly",
+          "node": "base",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "bulbGlow",
+          "node": "bulbOn",
+          "prop": "opacity",
+          "tol": 0.02
+        },
+        {
+          "id": "bulbGlowOn",
+          "node": "bulbOn",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "bulbRays",
+          "node": "rays",
+          "prop": "width",
+          "tol": 6
+        },
+        {
+          "id": "coilBottom",
+          "node": "coil",
+          "ref": "maxY",
+          "tol": 4
+        },
+        {
+          "id": "coilLeft",
+          "node": "coil",
+          "ref": "minX",
+          "tol": 5
+        },
+        {
+          "id": "coilRight",
+          "node": "coil",
+          "ref": "maxX",
+          "tol": 5
+        },
+        {
+          "id": "voltmeter",
+          "node": "voltmeterBody",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "voltmeterShown",
+          "node": "voltmeter",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "needle",
+          "node": "voltmeterNeedle",
+          "ref": "center",
+          "tol": 4
+        },
+        {
+          "id": "electrons",
+          "node": "currentFg",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "fieldNeedles",
+          "node": "fieldGrid",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "fieldNeedleSet",
+          "list": "needles",
+          "at": "matrix.translation",
+          "transform": {
+            "sx": 1,
+            "sy": 1
+          },
+          "frame": "fieldGrid",
+          "prop": "points",
+          "tol": 3
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "playPause": "playPause",
+        "stepButton": "stepButton",
+        "fieldCheckbox": "fieldCheckbox",
+        "electronCheckbox": "electronCheckbox",
+        "compassCheckbox": "compassCheckbox",
+        "fieldMeterCheckbox": "fieldMeterCheckbox",
+        "faucet": "shooterKnob"
+      },
+      "viewPaths": {
+        "needles": "fieldNode._spriteInstances",
+        "needleSprite": "fieldNode._sprites"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "pause",
+      "set": {
+        "isPlayingProperty": false
+      }
+    },
+    {
+      "name": "rotate-0.7",
+      "set": {
+        "generator.turbine.barMagnet.rotationProperty": 0.7
+      }
+    },
+    {
+      "name": "rotate-minus-2.3",
+      "set": {
+        "generator.turbine.barMagnet.rotationProperty": -2.3
+      }
+    },
+    {
+      "name": "flow-20",
+      "set": {
+        "generator.turbine.waterFaucet.flowRatePercentProperty": 20
+      }
+    },
+    {
+      "name": "flow-65",
+      "set": {
+        "generator.turbine.waterFaucet.flowRatePercentProperty": 65
+      }
+    },
+    {
+      "name": "flow-100",
+      "set": {
+        "generator.turbine.waterFaucet.flowRatePercentProperty": 100
+      }
+    },
+    {
+      "name": "emf-15000",
+      "set": {
+        "generator.pickupCoil._emfProperty": 15000
+      }
+    },
+    {
+      "name": "emf-30000",
+      "set": {
+        "generator.pickupCoil._emfProperty": 30000
+      }
+    },
+    {
+      "name": "emf-60000",
+      "set": {
+        "generator.pickupCoil._emfProperty": 60000
+      }
+    },
+    {
+      "name": "emf-120000",
+      "set": {
+        "generator.pickupCoil._emfProperty": 120000
+      }
+    },
+    {
+      "name": "needle-0.6",
+      "set": {
+        "generator.pickupCoil.voltmeter._needleAngleProperty": 0.6
+      }
+    },
+    {
+      "name": "needle-minus-1.1",
+      "set": {
+        "generator.pickupCoil.voltmeter._needleAngleProperty": -1.1
+      }
+    },
+    {
+      "name": "loops-3",
+      "set": {
+        "generator.pickupCoil.coil.numberOfLoopsProperty": 3
+      }
+    },
+    {
+      "name": "loops-4",
+      "set": {
+        "generator.pickupCoil.coil.numberOfLoopsProperty": 4
+      }
+    },
+    {
+      "name": "loop-area-100",
+      "set": {
+        "generator.pickupCoil.coil.loopAreaPercentProperty": 100
+      }
+    },
+    {
+      "name": "loops-1",
+      "set": {
+        "generator.pickupCoil.coil.numberOfLoopsProperty": 1
+      }
+    },
+    {
+      "name": "loop-area-20",
+      "set": {
+        "generator.pickupCoil.coil.loopAreaPercentProperty": 20
+      }
+    },
+    {
+      "name": "current-hidden",
+      "set": {
+        "generator.pickupCoil.coil.currentVisibleProperty": false
+      }
+    },
+    {
+      "name": "current-shown",
+      "set": {
+        "generator.pickupCoil.coil.currentVisibleProperty": true
+      }
+    },
+    {
+      "name": "field-off",
+      "set": {
+        "generator.turbine.barMagnet.fieldVisibleProperty": false
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "waterStreamWidth",
+      "test": "tests/scenes/generator/derive.test.mjs",
+      "trend": {
+        "read": "flow",
+        "scene": "waterColumn",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "bulbRays",
+      "test": "tests/scenes/generator/derive.test.mjs",
+      "trend": {
+        "read": "brightness",
+        "scene": "bulbRays",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "electronDrift",
+      "test": "tests/scenes/generator/derive.test.mjs",
+      "trend": {
+        "read": "normalizedCurrent",
+        "scene": "electrons",
+        "relation": "increasing"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "node": "shooterKnob",
+      "dx": 40,
+      "dy": 0,
+      "read": [
+        "flow"
+      ]
+    },
+    {
+      "op": "touch",
+      "node": "shooterKnob",
+      "dx": 30,
+      "dy": 0,
+      "read": [
+        "flow"
+      ]
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order"
+    },
+    {
+      "op": "focus-highlight"
+    },
+    {
+      "op": "home-back",
+      "na": "single-screen sim, no home screen"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "na": "this sim has no zoom"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover",
+      "states": [
+        "rotate-0.7",
+        "rotate-minus-2.3",
+        "flow-100",
+        "loop-area-100"
+      ]
+    },
+    {
+      "op": "hitbox",
+      "step": 6,
+      "tolPx": 4,
+      "maxShare": 0.04,
+      "views": [
+        {
+          "mode": "fixed"
+        }
+      ],
+      "poses": [
+        {
+          "name": "start"
+        },
+        {
+          "name": "flow-60",
+          "set": {
+            "generator.turbine.waterFaucet.flowRatePercentProperty": 60
+          }
+        },
+        {
+          "name": "flow-100",
+          "set": {
+            "generator.turbine.waterFaucet.flowRatePercentProperty": 100
+          }
+        }
+      ]
+    }
+  ]
+}

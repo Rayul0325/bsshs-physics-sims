@@ -1,0 +1,833 @@
+{
+  "schemaVersion": 1,
+  "simId": "gravity-force-lab-basics",
+  "orbitReason": "none. The experiment is one-dimensional: two spheres on one straight track, and the readings are the centre-to-centre distance (PhET's 2D distance arrow in km, drawn between the two centre lines in the plane of the spheres) and the two force readouts tied to the dashed marker lines above each centre. A turned camera would foreshorten the distance and detach the distance arrow, the force arrows and the readouts from the spheres they belong to, and depth carries no physics here (the force acts along the line of centres), so the 3D bench is shown from the fixed experiment view only.",
+  "orbit": "none",
+  "genuine3d": false,
+  "toggle": {
+    "corner": "top-left",
+    "dx": 0,
+    "dy": 0
+  },
+  "screenNotes": {
+    "0": "3D = two painted spheres (PhET radius from the model mass and density 1.5 kg/m^3, x 0.05 px/m; PhET colour read from its sphere gradient, which darkens with mass in 「일정 규모」), each held by a pull gauge on a steel cable where PhET draws the puller figure (the gauge housing fills the figure's grab rectangle; needle = PhET effort image, 31 steps), posts and carriages on an aluminium track that runs behind the control panels, force arrows from Newton's law on the model readouts (equal to PhET's arrows). 2D on top: force readouts, 질량 1/질량 2 labels, centre dots, dashed marker lines, distance arrow, mass controls, checkbox panel. Puller figures replaced by gauges (owner option for this sim) because the figure covers only 15.7 % of its grab rectangle (59.3 x 70 px, the mass node's mouse area is that rectangle xor the circle) and 40.8 % of the grab cells lie more than 4 px from any figure pixel: a mannequin silhouette in PhET's pose cannot meet the 4 % hitbox limit."
+  },
+  "screens": [
+    {
+      "index": 0,
+      "readPaths": {
+        "force": "forceProperty.value",
+        "m1": "object1.valueProperty.value",
+        "m2": "object2.valueProperty.value",
+        "x1": "object1.positionProperty.value",
+        "x2": "object2.positionProperty.value",
+        "G": "forceConstant",
+        "mMin": "object1.valueRange.min",
+        "mMax": "object1.valueRange.max",
+        "left": "leftObjectBoundary",
+        "right": "rightObjectBoundary",
+        "constantRadius": "object1.constantRadius",
+        "minSep": "minSeparationBetweenObjects",
+        "snap": "snapObjectsToNearest",
+        "constantSize": "constantRadiusProperty.value",
+        "showForce": "showForceValuesProperty.value",
+        "showDistance": "showDistanceProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "spherePositions": {
+          "path": [
+            0,
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "mass1": {
+          "path": [
+            0,
+            3,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "drag1": {
+          "path": [
+            0,
+            3,
+            2,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "puller1": {
+          "path": [
+            0,
+            3,
+            2,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "circle1": {
+          "path": [
+            0,
+            3,
+            2,
+            0,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "dot1": {
+          "path": [
+            0,
+            3,
+            2,
+            0,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "label1": {
+          "path": [
+            0,
+            3,
+            2,
+            0,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "marker1": {
+          "path": [
+            0,
+            3,
+            2,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "mass2": {
+          "path": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "drag2": {
+          "path": [
+            0,
+            3,
+            2,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "puller2": {
+          "path": [
+            0,
+            3,
+            2,
+            1,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "circle2": {
+          "path": [
+            0,
+            3,
+            2,
+            1,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "dot2": {
+          "path": [
+            0,
+            3,
+            2,
+            1,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "label2": {
+          "path": [
+            0,
+            3,
+            2,
+            1,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "marker2": {
+          "path": [
+            0,
+            3,
+            2,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "arrowGroup1": {
+          "path": [
+            0,
+            3,
+            2,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "arrowBg1": {
+          "path": [
+            0,
+            3,
+            2,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "arrowText1": {
+          "path": [
+            0,
+            3,
+            2,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "arrow1": {
+          "path": [
+            0,
+            3,
+            2,
+            2,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "arrowGroup2": {
+          "path": [
+            0,
+            3,
+            2,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "arrowBg2": {
+          "path": [
+            0,
+            3,
+            2,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "arrowText2": {
+          "path": [
+            0,
+            3,
+            2,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "arrow2": {
+          "path": [
+            0,
+            3,
+            2,
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "distance": {
+          "path": [
+            0,
+            3,
+            2,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "massControls": {
+          "path": [
+            0,
+            3,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "massControl1": {
+          "path": [
+            0,
+            3,
+            3,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "massControl2": {
+          "path": [
+            0,
+            3,
+            3,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "checkboxPanel": {
+          "path": [
+            0,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            0,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "puller1",
+          "mode": "opacity"
+        },
+        {
+          "node": "circle1",
+          "mode": "opacity"
+        },
+        {
+          "node": "arrow1",
+          "mode": "opacity"
+        },
+        {
+          "node": "puller2",
+          "mode": "opacity"
+        },
+        {
+          "node": "circle2",
+          "mode": "opacity"
+        },
+        {
+          "node": "arrow2",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "distance",
+        "arrowText1",
+        "arrowBg1",
+        "label1",
+        "dot1",
+        "marker1",
+        "arrowText2",
+        "arrowBg2",
+        "label2",
+        "dot2",
+        "marker2"
+      ],
+      "objects": [
+        {
+          "id": "mass1",
+          "node": "mass1",
+          "ref": "origin",
+          "tol": 2
+        },
+        {
+          "id": "sphere1",
+          "node": "circle1",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "sphere1Size",
+          "node": "circle1",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "gauge1",
+          "node": "puller1",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "stand1",
+          "node": "circle1",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "arrow1",
+          "node": "arrow1",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "arrow1Len",
+          "node": "arrow1",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "mass2",
+          "node": "mass2",
+          "ref": "origin",
+          "tol": 2
+        },
+        {
+          "id": "sphere2",
+          "node": "circle2",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "sphere2Size",
+          "node": "circle2",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "gauge2",
+          "node": "puller2",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "stand2",
+          "node": "circle2",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "arrow2",
+          "node": "arrow2",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "arrow2Len",
+          "node": "arrow2",
+          "prop": "width",
+          "tol": 1.5
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "mass1": "circle1",
+        "mass2": "circle2",
+        "massControl1": "massControl1",
+        "massControl2": "massControl2",
+        "checkboxPanel": "checkboxPanel"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "m1-light",
+      "reset": true,
+      "set": {
+        "object1.valueProperty": 1000000000
+      }
+    },
+    {
+      "name": "far",
+      "reset": true,
+      "set": {
+        "object1.positionProperty": -4500,
+        "object2.positionProperty": 4500
+      }
+    },
+    {
+      "name": "heavy-6km",
+      "reset": true,
+      "set": {
+        "object1.valueProperty": 10000000000,
+        "object2.valueProperty": 10000000000,
+        "object1.positionProperty": -3000,
+        "object2.positionProperty": 3000
+      }
+    },
+    {
+      "name": "heavy-4km",
+      "reset": true,
+      "set": {
+        "object1.valueProperty": 10000000000,
+        "object2.valueProperty": 10000000000,
+        "object1.positionProperty": -2000,
+        "object2.positionProperty": 2000
+      }
+    },
+    {
+      "name": "heavy-close",
+      "reset": true,
+      "set": {
+        "object1.valueProperty": 10000000000,
+        "object2.valueProperty": 10000000000,
+        "object2.positionProperty": 1400,
+        "object1.positionProperty": -1100
+      }
+    },
+    {
+      "name": "mid-close",
+      "reset": true,
+      "set": {
+        "object1.valueProperty": 6000000000,
+        "object2.valueProperty": 9000000000,
+        "object2.positionProperty": 1500,
+        "object1.positionProperty": -900
+      }
+    },
+    {
+      "name": "left-end",
+      "reset": true,
+      "set": {
+        "object1.positionProperty": -5000,
+        "object2.positionProperty": -2500
+      }
+    },
+    {
+      "name": "right-end",
+      "reset": true,
+      "set": {
+        "object1.valueProperty": 5000000000,
+        "object2.positionProperty": 5000,
+        "object1.positionProperty": 2500
+      }
+    },
+    {
+      "name": "constant-size",
+      "reset": true,
+      "set": {
+        "constantRadiusProperty": true,
+        "object1.valueProperty": 3000000000,
+        "object2.valueProperty": 7000000000,
+        "object1.positionProperty": -1000,
+        "object2.positionProperty": 1000
+      }
+    },
+    {
+      "name": "constant-closest",
+      "reset": true,
+      "set": {
+        "constantRadiusProperty": true,
+        "object1.valueProperty": 10000000000,
+        "object2.valueProperty": 10000000000,
+        "object2.positionProperty": 500,
+        "object1.positionProperty": -800
+      }
+    },
+    {
+      "name": "no-readouts",
+      "reset": true,
+      "set": {
+        "showForceValuesProperty": false,
+        "showDistanceProperty": false,
+        "object1.valueProperty": 8000000000
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "gravityForce",
+      "test": "tests/scenes/gravity-force-lab-basics/derive.test.mjs",
+      "trend": {
+        "read": "force",
+        "scene": "arrow1Len",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "forceArrowTip",
+      "test": "tests/scenes/gravity-force-lab-basics/derive.test.mjs",
+      "trend": {
+        "read": "force",
+        "scene": "arrow2Len",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "gaugeReading",
+      "test": "tests/scenes/gravity-force-lab-basics/derive.test.mjs",
+      "trend": {
+        "read": "force",
+        "scene": "gauge1",
+        "relation": "increasing"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "node": "circle1",
+      "dx": -60,
+      "dy": 0,
+      "read": [
+        "x1",
+        "x2",
+        "force"
+      ]
+    },
+    {
+      "op": "drag",
+      "node": "circle2",
+      "dx": 80,
+      "dy": 0,
+      "read": [
+        "x1",
+        "x2",
+        "force"
+      ]
+    },
+    {
+      "op": "touch",
+      "node": "circle2",
+      "dx": 40,
+      "dy": 0,
+      "read": [
+        "x1",
+        "x2",
+        "force"
+      ]
+    },
+    {
+      "op": "pinch",
+      "na": "orbit is none (fixed experiment view only), so there is no camera to pinch"
+    },
+    {
+      "op": "tab-order"
+    },
+    {
+      "op": "focus-highlight"
+    },
+    {
+      "op": "home-back",
+      "na": "single-screen sim, no home screen"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause",
+      "na": "gravity-force-lab-basics has no time controls (static forces)"
+    },
+    {
+      "op": "zoom",
+      "na": "this sim has no zoom control"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover"
+    },
+    {
+      "op": "hitbox",
+      "step": 6,
+      "tolPx": 4,
+      "maxShare": 0.04,
+      "views": [
+        {
+          "mode": "fixed"
+        }
+      ],
+      "poses": [
+        {
+          "name": "start"
+        },
+        {
+          "name": "heavy-close",
+          "reset": true,
+          "set": {
+            "object1.valueProperty": 10000000000,
+            "object2.valueProperty": 10000000000,
+            "object2.positionProperty": 1400,
+            "object1.positionProperty": -1100
+          }
+        },
+        {
+          "name": "light-ends",
+          "reset": true,
+          "set": {
+            "object1.valueProperty": 1000000000,
+            "object2.valueProperty": 1000000000,
+            "object1.positionProperty": -5000,
+            "object2.positionProperty": 5000
+          }
+        },
+        {
+          "name": "light-closest",
+          "reset": true,
+          "set": {
+            "object1.valueProperty": 1000000000,
+            "object2.valueProperty": 1000000000,
+            "object2.positionProperty": 700,
+            "object1.positionProperty": -600
+          }
+        },
+        {
+          "name": "left-end",
+          "reset": true,
+          "set": {
+            "object1.valueProperty": 10000000000,
+            "object1.positionProperty": -5000,
+            "object2.positionProperty": -2700
+          }
+        },
+        {
+          "name": "right-end",
+          "reset": true,
+          "set": {
+            "object2.valueProperty": 10000000000,
+            "object2.positionProperty": 5000,
+            "object1.positionProperty": 2700
+          }
+        },
+        {
+          "name": "constant-closest",
+          "reset": true,
+          "set": {
+            "constantRadiusProperty": true,
+            "object1.valueProperty": 10000000000,
+            "object2.valueProperty": 10000000000,
+            "object2.positionProperty": 500,
+            "object1.positionProperty": -800
+          }
+        }
+      ]
+    }
+  ]
+}

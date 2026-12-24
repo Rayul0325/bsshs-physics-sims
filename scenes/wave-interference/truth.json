@@ -1,0 +1,1491 @@
+{
+ "schemaVersion": 1,
+ "simId": "wave-interference",
+ "orbit": "observe",
+ "genuine3d": false,
+ "orbitView": {
+  "yaw": -0.45,
+  "pitch": 0.55,
+  "zoom": 0.95,
+  "portraitZoom": 0.75,
+  "targetX": -110
+ },
+ "toggle": {
+  "corner": "top-left",
+  "dx": -10,
+  "dy": 50,
+  "portrait": {
+   "corner": "top-left",
+   "dx": -10,
+   "dy": 50
+  },
+  "landscape": {
+   "corner": "top-left",
+   "dx": -10,
+   "dy": 4,
+   "size": "small",
+   "orbit": {
+    "corner": "top-left",
+    "dx": -10,
+    "dy": 4,
+    "size": "small",
+    "compact": true,
+    "maxWidth": 120
+   }
+  }
+ },
+ "screens": [
+  {
+   "index": 2,
+   "toggle": {
+    "corner": "bottom-right",
+    "dx": 0,
+    "dy": 0,
+    "size": "small",
+    "anchor": {
+     "node": "resetAll",
+     "place": "left",
+     "gap": 8
+    },
+    "orbit": {
+     "corner": "bottom-right",
+     "dx": 0,
+     "dy": 0,
+     "size": "small",
+     "extras": "beside",
+     "maxWidth": 124,
+     "anchor": {
+      "node": "resetAll",
+      "place": "left",
+      "gap": 8
+     }
+    },
+    "portrait": {
+     "corner": "top-left",
+     "dx": -10,
+     "dy": 50,
+     "orbit": { "corner": "top-left", "dx": -10, "dy": 50, "extras": "beside" }
+    },
+    "landscape": {
+     "corner": "bottom-left",
+     "dx": -12,
+     "dy": 22,
+     "size": "small",
+     "orbit": {
+      "corner": "bottom-left",
+      "dx": -12,
+      "dy": 22,
+      "size": "small",
+      "maxWidth": 120
+     }
+    }
+   },
+   "readPaths": {
+    "rotation": "rotationAmountProperty.value",
+    "showWaves": "showWavesProperty.value",
+    "showScreen": "showScreenProperty.value",
+    "waterAmplitude": "waterScene.amplitudeProperty.value",
+    "soundAmplitude": "soundScene.amplitudeProperty.value",
+    "lightAmplitude": "lightScene.amplitudeProperty.value",
+    "waterBarrierType": "waterScene.barrierTypeProperty.value.name",
+    "waterBarrierX": "waterScene.barrierLatticeCoordinateProperty.value",
+    "waterSlitWidth": "waterScene.slitWidthProperty.value",
+    "waterSlitSep": "waterScene.slitSeparationProperty.value",
+    "waterArea": "waterScene.waveAreaWidth",
+    "soundBarrierType": "soundScene.barrierTypeProperty.value.name",
+    "soundBarrierX": "soundScene.barrierLatticeCoordinateProperty.value",
+    "soundSlitWidth": "soundScene.slitWidthProperty.value",
+    "soundSlitSep": "soundScene.slitSeparationProperty.value",
+    "soundArea": "soundScene.waveAreaWidth",
+    "lightBarrierType": "lightScene.barrierTypeProperty.value.name",
+    "lightBarrierX": "lightScene.barrierLatticeCoordinateProperty.value",
+    "lightSlitWidth": "lightScene.slitWidthProperty.value",
+    "lightSlitSep": "lightScene.slitSeparationProperty.value",
+    "lightArea": "lightScene.waveAreaWidth"
+   },
+   "nodes": {
+    "view": {
+     "path": [],
+     "sig": {
+      "kind": "node",
+      "children": 28
+     }
+    },
+    "waveArea": {
+     "path": [
+      4
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "lenScale": {
+     "path": [
+      5
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "timeScale": {
+     "path": [
+      6
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "lightScreen2d": {
+     "path": [
+      7
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "latticeToggle": {
+     "path": [
+      8
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "latticeLight": {
+     "path": [
+      8,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "border": {
+     "path": [
+      9
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "intensityPanel": {
+     "path": [
+      10
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "toolbox": {
+     "path": [
+      11
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "controlPanel": {
+     "path": [
+      12
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "grayBack": {
+     "path": [
+      13
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "perspective": {
+     "path": [
+      15
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "dropLayer": {
+     "path": [
+      16
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 4
+     }
+    },
+    "sideView": {
+     "path": [
+      17
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "timeControls": {
+     "path": [
+      19
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "pauseButton": {
+     "path": [
+      19,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "stepButton": {
+     "path": [
+      19,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "dashedLine": {
+     "path": [
+      21
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "waveGraph": {
+     "path": [
+      23
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 31
+     }
+    },
+    "tape": {
+     "path": [
+      24
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 5
+     }
+    },
+    "timer": {
+     "path": [
+      25
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "waveMeter": {
+     "path": [
+      26
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 5
+     }
+    },
+    "resetAll": {
+     "path": [
+      14
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "slitsPanel": {
+     "path": [
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "barrierWater2d": {
+     "path": [
+      22,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 4
+     }
+    },
+    "barrierSound2d": {
+     "path": [
+      22,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 4
+     }
+    },
+    "barrierLight2d": {
+     "path": [
+      22,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 4
+     }
+    },
+    "barrierWaterArrow": {
+     "path": [
+      22,
+      0,
+      3
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "barrierSoundArrow": {
+     "path": [
+      22,
+      1,
+      3
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "barrierLightArrow": {
+     "path": [
+      22,
+      2,
+      3
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "generators": {
+     "path": [
+      18
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    }
+   },
+   "hide": [
+    {
+     "node": "waveArea",
+     "mode": "opacity"
+    },
+    {
+     "node": "latticeToggle",
+     "mode": "opacity"
+    },
+    {
+     "node": "border",
+     "mode": "opacity"
+    },
+    {
+     "node": "lightScreen2d",
+     "mode": "opacity"
+    },
+    {
+     "node": "grayBack",
+     "mode": "opacity"
+    },
+    {
+     "node": "perspective",
+     "mode": "opacity"
+    },
+    {
+     "node": "dropLayer",
+     "mode": "opacity"
+    },
+    {
+     "node": "sideView",
+     "mode": "opacity"
+    },
+    {
+     "node": "barrierWater2d",
+     "mode": "opacity"
+    },
+    {
+     "node": "barrierSound2d",
+     "mode": "opacity"
+    },
+    {
+     "node": "barrierLight2d",
+     "mode": "opacity"
+    }
+   ],
+   "orbitHide": [
+    "lenScale",
+    "timeScale",
+    "intensityPanel",
+    "dashedLine",
+    "waveGraph",
+    "tape",
+    "timer",
+    "waveMeter",
+    "generators"
+   ],
+   "objects": [
+    {
+     "id": "plate",
+     "node": "waveArea",
+     "ref": "center",
+     "tol": 2
+    },
+    {
+     "id": "plateTL",
+     "node": "waveArea",
+     "ref": "leftTop",
+     "tol": 2
+    },
+    {
+     "id": "plateBR",
+     "node": "waveArea",
+     "ref": "rightBottom",
+     "tol": 2
+    },
+    {
+     "id": "drops",
+     "node": "dropLayer",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "lightScreen",
+     "node": "lightScreen2d",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "barrierWater",
+     "node": "barrierWater2d",
+     "ref": "rightBottom",
+     "tol": 2
+    },
+    {
+     "id": "barrierWaterShown",
+     "node": "barrierWater2d",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "barrierSound",
+     "node": "barrierSound2d",
+     "ref": "rightBottom",
+     "tol": 2
+    },
+    {
+     "id": "barrierSoundShown",
+     "node": "barrierSound2d",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "barrierLight",
+     "node": "barrierLight2d",
+     "ref": "rightBottom",
+     "tol": 2
+    },
+    {
+     "id": "barrierLightShown",
+     "node": "barrierLight2d",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "emitters",
+     "node": "generators",
+     "prop": "visible",
+     "tol": 0
+    }
+   ],
+   "controls": {
+    "resetAll": "resetAll",
+    "pause": "pauseButton",
+    "step": "stepButton",
+    "slitsPanel": "slitsPanel"
+   }
+  },
+  {
+   "index": 0,
+   "readPaths": {
+    "rotation": "rotationAmountProperty.value",
+    "showWaves": "showWavesProperty.value",
+    "showScreen": "showScreenProperty.value",
+    "waterAmplitude": "waterScene.amplitudeProperty.value",
+    "soundAmplitude": "soundScene.amplitudeProperty.value",
+    "lightAmplitude": "lightScene.amplitudeProperty.value",
+    "waterSep": "waterScene.sourceSeparationProperty.value",
+    "waterArea": "waterScene.waveAreaWidth",
+    "soundSep": "soundScene.sourceSeparationProperty.value",
+    "soundArea": "soundScene.waveAreaWidth",
+    "lightSep": "lightScene.sourceSeparationProperty.value",
+    "lightArea": "lightScene.waveAreaWidth"
+   },
+   "nodes": {
+    "view": {
+     "path": [],
+     "sig": {
+      "kind": "node",
+      "children": 28
+     }
+    },
+    "waveArea": {
+     "path": [
+      3
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "lenScale": {
+     "path": [
+      4
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "timeScale": {
+     "path": [
+      5
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "lightScreen2d": {
+     "path": [
+      6
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "latticeToggle": {
+     "path": [
+      7
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "latticeLight": {
+     "path": [
+      7,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "border": {
+     "path": [
+      8
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "intensityPanel": {
+     "path": [
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "toolbox": {
+     "path": [
+      10
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "controlPanel": {
+     "path": [
+      11
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "grayBack": {
+     "path": [
+      14
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "perspective": {
+     "path": [
+      16
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "dropLayer": {
+     "path": [
+      17
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 4
+     }
+    },
+    "sideView": {
+     "path": [
+      18
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "timeControls": {
+     "path": [
+      20
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "pauseButton": {
+     "path": [
+      20,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "stepButton": {
+     "path": [
+      20,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "viewpointTop": {
+     "path": [
+      13,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "viewpointSide": {
+     "path": [
+      13,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "dashedLine": {
+     "path": [
+      22
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "waveGraph": {
+     "path": [
+      24
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 31
+     }
+    },
+    "tape": {
+     "path": [
+      25
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 5
+     }
+    },
+    "timer": {
+     "path": [
+      26
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "waveMeter": {
+     "path": [
+      27
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 5
+     }
+    },
+    "resetAll": {
+     "path": [
+      15
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "soundLayer": {
+     "path": [
+      21
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "generators": {
+     "path": [
+      19
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    }
+   },
+   "hide": [
+    {
+     "node": "waveArea",
+     "mode": "opacity"
+    },
+    {
+     "node": "latticeToggle",
+     "mode": "opacity"
+    },
+    {
+     "node": "border",
+     "mode": "opacity"
+    },
+    {
+     "node": "lightScreen2d",
+     "mode": "opacity"
+    },
+    {
+     "node": "grayBack",
+     "mode": "opacity"
+    },
+    {
+     "node": "perspective",
+     "mode": "opacity"
+    },
+    {
+     "node": "dropLayer",
+     "mode": "opacity"
+    },
+    {
+     "node": "sideView",
+     "mode": "opacity"
+    },
+    {
+     "node": "soundLayer",
+     "mode": "opacity"
+    }
+   ],
+   "orbitHide": [
+    "lenScale",
+    "timeScale",
+    "intensityPanel",
+    "dashedLine",
+    "waveGraph",
+    "tape",
+    "timer",
+    "waveMeter",
+    "generators"
+   ],
+   "objects": [
+    {
+     "id": "plate",
+     "node": "waveArea",
+     "ref": "center",
+     "tol": 2
+    },
+    {
+     "id": "plateTL",
+     "node": "waveArea",
+     "ref": "leftTop",
+     "tol": 2
+    },
+    {
+     "id": "plateBR",
+     "node": "waveArea",
+     "ref": "rightBottom",
+     "tol": 2
+    },
+    {
+     "id": "drops",
+     "node": "dropLayer",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "lightScreen",
+     "node": "lightScreen2d",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "soundParticles",
+     "node": "soundLayer",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "emitters",
+     "node": "generators",
+     "prop": "visible",
+     "tol": 0
+    }
+   ],
+   "controls": {
+    "resetAll": "resetAll",
+    "pause": "pauseButton",
+    "step": "stepButton",
+    "viewpointTop": "viewpointTop",
+    "viewpointSide": "viewpointSide"
+   }
+  },
+  {
+   "index": 1,
+   "toggle": {
+    "corner": "bottom-right",
+    "dx": 0,
+    "dy": 0,
+    "size": "small",
+    "anchor": {
+     "node": "resetAll",
+     "place": "left",
+     "gap": 8
+    },
+    "orbit": {
+     "corner": "bottom-right",
+     "dx": 0,
+     "dy": 0,
+     "size": "small",
+     "extras": "beside",
+     "maxWidth": 124,
+     "anchor": {
+      "node": "resetAll",
+      "place": "left",
+      "gap": 8
+     }
+    },
+    "portrait": {
+     "corner": "top-left",
+     "dx": -10,
+     "dy": 50
+    },
+    "landscape": {
+     "corner": "bottom-left",
+     "dx": -12,
+     "dy": 22,
+     "size": "small",
+     "orbit": {
+      "corner": "bottom-left",
+      "dx": -12,
+      "dy": 22,
+      "size": "small",
+      "maxWidth": 120
+     }
+    }
+   },
+   "readPaths": {
+    "rotation": "rotationAmountProperty.value",
+    "showWaves": "showWavesProperty.value",
+    "showScreen": "showScreenProperty.value",
+    "waterAmplitude": "waterScene.amplitudeProperty.value",
+    "soundAmplitude": "soundScene.amplitudeProperty.value",
+    "lightAmplitude": "lightScene.amplitudeProperty.value",
+    "waterSep": "waterScene.sourceSeparationProperty.value",
+    "waterArea": "waterScene.waveAreaWidth",
+    "soundSep": "soundScene.sourceSeparationProperty.value",
+    "soundArea": "soundScene.waveAreaWidth",
+    "lightSep": "lightScene.sourceSeparationProperty.value",
+    "lightArea": "lightScene.waveAreaWidth"
+   },
+   "nodes": {
+    "view": {
+     "path": [],
+     "sig": {
+      "kind": "node",
+      "children": 27
+     }
+    },
+    "waveArea": {
+     "path": [
+      3
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "lenScale": {
+     "path": [
+      4
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "timeScale": {
+     "path": [
+      5
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "lightScreen2d": {
+     "path": [
+      6
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "latticeToggle": {
+     "path": [
+      7
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "latticeLight": {
+     "path": [
+      7,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "border": {
+     "path": [
+      8
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "intensityPanel": {
+     "path": [
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "toolbox": {
+     "path": [
+      10
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "controlPanel": {
+     "path": [
+      11
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "grayBack": {
+     "path": [
+      12
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "perspective": {
+     "path": [
+      14
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "dropLayer": {
+     "path": [
+      15
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 4
+     }
+    },
+    "sideView": {
+     "path": [
+      16
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "timeControls": {
+     "path": [
+      19
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "pauseButton": {
+     "path": [
+      19,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "stepButton": {
+     "path": [
+      19,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "dashedLine": {
+     "path": [
+      21
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "waveGraph": {
+     "path": [
+      23
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 31
+     }
+    },
+    "tape": {
+     "path": [
+      24
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 5
+     }
+    },
+    "timer": {
+     "path": [
+      25
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "waveMeter": {
+     "path": [
+      26
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 5
+     }
+    },
+    "resetAll": {
+     "path": [
+      13
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "soundLayer": {
+     "path": [
+      20
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "generatorA": {
+     "path": [
+      17
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "generatorB": {
+     "path": [
+      18
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    }
+   },
+   "hide": [
+    {
+     "node": "waveArea",
+     "mode": "opacity"
+    },
+    {
+     "node": "latticeToggle",
+     "mode": "opacity"
+    },
+    {
+     "node": "border",
+     "mode": "opacity"
+    },
+    {
+     "node": "lightScreen2d",
+     "mode": "opacity"
+    },
+    {
+     "node": "grayBack",
+     "mode": "opacity"
+    },
+    {
+     "node": "perspective",
+     "mode": "opacity"
+    },
+    {
+     "node": "dropLayer",
+     "mode": "opacity"
+    },
+    {
+     "node": "sideView",
+     "mode": "opacity"
+    },
+    {
+     "node": "soundLayer",
+     "mode": "opacity"
+    }
+   ],
+   "orbitHide": [
+    "lenScale",
+    "timeScale",
+    "intensityPanel",
+    "dashedLine",
+    "waveGraph",
+    "tape",
+    "timer",
+    "waveMeter",
+    "generatorA",
+    "generatorB"
+   ],
+   "objects": [
+    {
+     "id": "plate",
+     "node": "waveArea",
+     "ref": "center",
+     "tol": 2
+    },
+    {
+     "id": "plateTL",
+     "node": "waveArea",
+     "ref": "leftTop",
+     "tol": 2
+    },
+    {
+     "id": "plateBR",
+     "node": "waveArea",
+     "ref": "rightBottom",
+     "tol": 2
+    },
+    {
+     "id": "drops",
+     "node": "dropLayer",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "lightScreen",
+     "node": "lightScreen2d",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "soundParticles",
+     "node": "soundLayer",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "emitters",
+     "node": "generatorA",
+     "prop": "visible",
+     "tol": 0
+    }
+   ],
+   "controls": {
+    "resetAll": "resetAll",
+    "pause": "pauseButton",
+    "step": "stepButton"
+   }
+  }
+ ],
+ "states": [
+  {
+   "name": "water-slit-0.5",
+   "screen": 2,
+   "set": {
+    "waterScene.slitWidthProperty": 0.5
+   }
+  },
+  {
+   "name": "water-slit-1",
+   "screen": 2,
+   "set": {
+    "waterScene.slitWidthProperty": 1
+   }
+  },
+  {
+   "name": "water-slit-2.5",
+   "screen": 2,
+   "set": {
+    "waterScene.slitWidthProperty": 2.5
+   }
+  },
+  {
+   "name": "sound-barrier-left",
+   "screen": 2,
+   "set": {
+    "soundScene.barrierLocationProperty": {
+     "x": 40,
+     "y": 0
+    }
+   }
+  },
+  {
+   "name": "light-barrier-right",
+   "screen": 2,
+   "set": {
+    "lightScene.barrierLocationProperty": {
+     "x": 110,
+     "y": 0
+    }
+   }
+  },
+  {
+   "name": "light-slit-1200",
+   "screen": 2,
+   "set": {
+    "lightScene.slitWidthProperty": 1200
+   }
+  },
+  {
+   "name": "waves-amplitude-3",
+   "screen": 0,
+   "set": {
+    "waterScene.amplitudeProperty": 3
+   }
+  },
+  {
+   "name": "waves-amplitude-9",
+   "screen": 0,
+   "set": {
+    "waterScene.amplitudeProperty": 9
+   }
+  },
+  {
+   "name": "interference-amplitude-4",
+   "screen": 1,
+   "set": {
+    "waterScene.amplitudeProperty": 4
+   }
+  },
+  {
+   "name": "interference-source-separation",
+   "screen": 1,
+   "set": {
+    "waterScene.sourceSeparationProperty": 4.5
+   }
+  }
+ ],
+ "derived": [
+  {
+   "export": "barrierGeometry",
+   "screen": 2,
+   "test": "tests/scenes/wave-interference/derive.test.mjs",
+   "trend": {
+    "read": "waterSlitWidth",
+    "scene": "barrierWater",
+    "relation": "increasing"
+   }
+  }
+ ],
+ "operations": [
+  {
+   "op": "drag",
+   "screen": 2,
+   "node": "barrierWaterArrow",
+   "dx": 60,
+   "dy": 0,
+   "read": [
+    "waterBarrierX",
+    "waterSlitWidth"
+   ]
+  },
+  {
+   "op": "touch",
+   "screen": 2,
+   "node": "barrierWaterArrow",
+   "dx": -40,
+   "dy": 0,
+   "read": [
+    "waterBarrierX"
+   ]
+  },
+  {
+   "op": "pinch"
+  },
+  {
+   "op": "tab-order",
+   "na": "the published build exposes no Tab stops without ?accessibility (0 tabindex elements in the 2D page and in this one; the only tabbable things are the kit view buttons). Checked by hand with ?accessibility: the first 36 stops of the Slits screen are identical, element for element and position for position, in the 2D and the 3D page"
+  },
+  {
+   "op": "focus-highlight",
+   "na": "no focus highlight to compare in the default build (see tab-order); with ?accessibility the highlights are the same elements at the same positions in 2D and 3D"
+  },
+  {
+   "op": "home-back"
+  },
+  {
+   "op": "screens"
+  },
+  {
+   "op": "reset-all"
+  },
+  {
+   "op": "pause"
+  },
+  {
+   "op": "zoom",
+   "na": "this sim has no zoom control"
+  },
+  {
+   "op": "resize"
+  },
+  {
+   "op": "view-switch"
+  },
+  {
+   "op": "no-cover"
+  },
+  {
+   "op": "hitbox",
+   "step": 6,
+   "tolPx": 4,
+   "maxShare": 0.04,
+   "views": [
+    {
+     "mode": "fixed"
+    }
+   ],
+   "poses": [
+    {
+     "name": "start"
+    },
+    {
+     "name": "wide-slit",
+     "set": {
+      "waterScene.slitWidthProperty": 2.5
+     }
+    },
+    {
+     "name": "barrier-left",
+     "set": {
+      "waterScene.barrierLocationProperty": {
+       "x": 40,
+       "y": 0
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

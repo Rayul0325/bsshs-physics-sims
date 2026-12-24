@@ -1,0 +1,4522 @@
+{
+  "schemaVersion": 1,
+  "simId": "masses-and-springs-basics",
+  "orbit": "observe",
+  "orbitReason": "돌려 보기는 관찰만 합니다(observe). 용수철, 추, 걸이대, 선반을 여러 방향에서 볼 수 있고, 자·스톱워치·기준선·이동 가능 선·주기 추적(측정 도구)과 추에 붙은 2D 화살표는 평면 그림이라 도는 동안 숨깁니다. 추를 걸고 떼는 일은 「고정」에서 PhET 그대로 합니다.",
+  "genuine3d": false,
+  "projection": "ortho",
+  "orbitView": {
+    "yaw": -0.5,
+    "pitch": 0.26,
+    "zoom": 1.4,
+    "portraitZoom": 1.2,
+    "targetX": -110,
+    "targetY": 10
+  },
+  "toggle": {
+    "corner": "top-left",
+    "dx": 0,
+    "dy": 0,
+    "maxWidth": 140,
+    "portrait": {
+      "corner": "top-left",
+      "dx": 0,
+      "dy": 0
+    },
+    "landscape": {
+      "corner": "top-left",
+      "dx": 0,
+      "dy": 52
+    }
+  },
+  "screenNotes": {
+    "0": "늘어남: 3D = 걸이대(강철 막대, 스탠드), 코일 용수철 2개(길이·굵기 = 모델, 매 프레임), 고리 달린 추 9개(크기·색 = PhET, 끌 때는 앞 칸), 나무 선반 2개. 2D 그대로: 조절판, 멈춤 단추, 자, 기준선, 시간 조절, 모두 초기화.",
+    "1": "튀어오름: 늘어남과 같은 3D. 2D 그대로: 도구 상자(자, 스톱워치), 감쇠 조절, 기준선.",
+    "2": "실험하기: 3D = 걸이대, 용수철 1개, 추 4개(조절 추의 크기는 질량에 따라 바뀜). 2D 그대로: 질량 조절판, 중력 상자, 주기 추적, 속도·가속도 화살표, 도구 상자."
+  },
+  "screens": [
+    {
+      "index": 0,
+      "orbit": "observe",
+      "readPaths": {
+        "playing": "playingProperty.value",
+        "len1": "firstSpring.lengthProperty.value",
+        "nat1": "firstSpring.naturalRestingLengthProperty.value",
+        "th1": "firstSpring.thicknessProperty.value",
+        "len2": "secondSpring.lengthProperty.value",
+        "nat2": "secondSpring.naturalRestingLengthProperty.value",
+        "th2": "secondSpring.thicknessProperty.value",
+        "m0pos": "masses[0].positionProperty.value",
+        "m0att": "masses[0].springProperty.value.positionProperty.value.x",
+        "m0uc": "masses[0].userControlledProperty.value",
+        "m0anim": "masses[0].isAnimatingProperty.value",
+        "m0shelf": "masses[0].onShelfProperty.value",
+        "m1pos": "masses[1].positionProperty.value",
+        "m1att": "masses[1].springProperty.value.positionProperty.value.x",
+        "m1uc": "masses[1].userControlledProperty.value",
+        "m1anim": "masses[1].isAnimatingProperty.value",
+        "m1shelf": "masses[1].onShelfProperty.value",
+        "m2pos": "masses[2].positionProperty.value",
+        "m2att": "masses[2].springProperty.value.positionProperty.value.x",
+        "m2uc": "masses[2].userControlledProperty.value",
+        "m2anim": "masses[2].isAnimatingProperty.value",
+        "m2shelf": "masses[2].onShelfProperty.value",
+        "m3pos": "masses[3].positionProperty.value",
+        "m3att": "masses[3].springProperty.value.positionProperty.value.x",
+        "m3uc": "masses[3].userControlledProperty.value",
+        "m3anim": "masses[3].isAnimatingProperty.value",
+        "m3shelf": "masses[3].onShelfProperty.value",
+        "m4pos": "masses[4].positionProperty.value",
+        "m4att": "masses[4].springProperty.value.positionProperty.value.x",
+        "m4uc": "masses[4].userControlledProperty.value",
+        "m4anim": "masses[4].isAnimatingProperty.value",
+        "m4shelf": "masses[4].onShelfProperty.value",
+        "m5pos": "masses[5].positionProperty.value",
+        "m5att": "masses[5].springProperty.value.positionProperty.value.x",
+        "m5uc": "masses[5].userControlledProperty.value",
+        "m5anim": "masses[5].isAnimatingProperty.value",
+        "m5shelf": "masses[5].onShelfProperty.value",
+        "m6pos": "masses[6].positionProperty.value",
+        "m6att": "masses[6].springProperty.value.positionProperty.value.x",
+        "m6uc": "masses[6].userControlledProperty.value",
+        "m6anim": "masses[6].isAnimatingProperty.value",
+        "m6shelf": "masses[6].onShelfProperty.value",
+        "m7pos": "masses[7].positionProperty.value",
+        "m7att": "masses[7].springProperty.value.positionProperty.value.x",
+        "m7uc": "masses[7].userControlledProperty.value",
+        "m7anim": "masses[7].isAnimatingProperty.value",
+        "m7shelf": "masses[7].onShelfProperty.value",
+        "m8pos": "masses[8].positionProperty.value",
+        "m8att": "masses[8].springProperty.value.positionProperty.value.x",
+        "m8uc": "masses[8].userControlledProperty.value",
+        "m8anim": "masses[8].isAnimatingProperty.value",
+        "m8shelf": "masses[8].onShelfProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 14
+          }
+        },
+        "bgPlane": {
+          "path": [
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "lineOptions": {
+          "path": [
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "shelf1": {
+          "path": [
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "shelf2": {
+          "path": [
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "spring1": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "spring2": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "timeControls": {
+          "path": [
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            4,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "springPanel1": {
+          "path": [
+            5,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "stopper1": {
+          "path": [
+            5,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "hanger": {
+          "path": [
+            5,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 1
+          }
+        },
+        "hangerLabels": {
+          "path": [
+            5,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "stopper2": {
+          "path": [
+            5,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "springPanel2": {
+          "path": [
+            5,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "refA": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "refB": {
+          "path": [
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "refC": {
+          "path": [
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "refD": {
+          "path": [
+            9
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "movableLine": {
+          "path": [
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "massLayer": {
+          "path": [
+            11
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 9
+          }
+        },
+        "tools": {
+          "path": [
+            12
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ruler": {
+          "path": [
+            13
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 13
+          }
+        },
+        "chk0": {
+          "path": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "chk1": {
+          "path": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "chk2": {
+          "path": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "playPause": {
+          "path": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "stepBtn": {
+          "path": [
+            4,
+            0,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "speedNormal": {
+          "path": [
+            4,
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "speedSlow": {
+          "path": [
+            4,
+            0,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "mass0": {
+          "path": [
+            11,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "m0body": {
+          "path": [
+            11,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m0hook": {
+          "path": [
+            11,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m0label": {
+          "path": [
+            11,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "mass1": {
+          "path": [
+            11,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "m1body": {
+          "path": [
+            11,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m1hook": {
+          "path": [
+            11,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m1label": {
+          "path": [
+            11,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "mass2": {
+          "path": [
+            11,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "m2body": {
+          "path": [
+            11,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m2hook": {
+          "path": [
+            11,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m2label": {
+          "path": [
+            11,
+            2,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "mass3": {
+          "path": [
+            11,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "m3body": {
+          "path": [
+            11,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m3hook": {
+          "path": [
+            11,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m3label": {
+          "path": [
+            11,
+            3,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "mass4": {
+          "path": [
+            11,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "m4body": {
+          "path": [
+            11,
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m4hook": {
+          "path": [
+            11,
+            4,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m4label": {
+          "path": [
+            11,
+            4,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "mass5": {
+          "path": [
+            11,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "m5body": {
+          "path": [
+            11,
+            5,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m5hook": {
+          "path": [
+            11,
+            5,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m5label": {
+          "path": [
+            11,
+            5,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "mass6": {
+          "path": [
+            11,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "m6body": {
+          "path": [
+            11,
+            6,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m6hook": {
+          "path": [
+            11,
+            6,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m6label": {
+          "path": [
+            11,
+            6,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "mass7": {
+          "path": [
+            11,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "m7body": {
+          "path": [
+            11,
+            7,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m7hook": {
+          "path": [
+            11,
+            7,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m7label": {
+          "path": [
+            11,
+            7,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "mass8": {
+          "path": [
+            11,
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "m8body": {
+          "path": [
+            11,
+            8,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m8hook": {
+          "path": [
+            11,
+            8,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m8label": {
+          "path": [
+            11,
+            8,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "bgPlane",
+          "mode": "opacity"
+        },
+        {
+          "node": "spring1",
+          "mode": "opacity"
+        },
+        {
+          "node": "spring2",
+          "mode": "opacity"
+        },
+        {
+          "node": "hanger",
+          "mode": "opacity"
+        },
+        {
+          "node": "shelf1",
+          "mode": "opacity"
+        },
+        {
+          "node": "shelf2",
+          "mode": "opacity"
+        },
+        {
+          "node": "m0body",
+          "mode": "opacity"
+        },
+        {
+          "node": "m0hook",
+          "mode": "opacity"
+        },
+        {
+          "node": "m0label",
+          "mode": "opacity"
+        },
+        {
+          "node": "m1body",
+          "mode": "opacity"
+        },
+        {
+          "node": "m1hook",
+          "mode": "opacity"
+        },
+        {
+          "node": "m1label",
+          "mode": "opacity"
+        },
+        {
+          "node": "m2body",
+          "mode": "opacity"
+        },
+        {
+          "node": "m2hook",
+          "mode": "opacity"
+        },
+        {
+          "node": "m2label",
+          "mode": "opacity"
+        },
+        {
+          "node": "m3body",
+          "mode": "opacity"
+        },
+        {
+          "node": "m3hook",
+          "mode": "opacity"
+        },
+        {
+          "node": "m3label",
+          "mode": "opacity"
+        },
+        {
+          "node": "m4body",
+          "mode": "opacity"
+        },
+        {
+          "node": "m4hook",
+          "mode": "opacity"
+        },
+        {
+          "node": "m4label",
+          "mode": "opacity"
+        },
+        {
+          "node": "m5body",
+          "mode": "opacity"
+        },
+        {
+          "node": "m5hook",
+          "mode": "opacity"
+        },
+        {
+          "node": "m5label",
+          "mode": "opacity"
+        },
+        {
+          "node": "m6body",
+          "mode": "opacity"
+        },
+        {
+          "node": "m6hook",
+          "mode": "opacity"
+        },
+        {
+          "node": "m6label",
+          "mode": "opacity"
+        },
+        {
+          "node": "m7body",
+          "mode": "opacity"
+        },
+        {
+          "node": "m7hook",
+          "mode": "opacity"
+        },
+        {
+          "node": "m7label",
+          "mode": "opacity"
+        },
+        {
+          "node": "m8body",
+          "mode": "opacity"
+        },
+        {
+          "node": "m8hook",
+          "mode": "opacity"
+        },
+        {
+          "node": "m8label",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "refA",
+        "refB",
+        "refC",
+        "refD",
+        "movableLine",
+        "massLayer",
+        "tools",
+        "ruler"
+      ],
+      "pickYield": [
+        {
+          "node": "massLayer",
+          "perChild": true,
+          "yieldTo": [
+            "chk0",
+            "chk1",
+            "chk2",
+            "playPause",
+            "stepBtn",
+            "speedNormal",
+            "speedSlow",
+            "resetAll",
+            "stopper1",
+            "stopper2"
+          ]
+        }
+      ],
+      "objects": [
+        {
+          "id": "mass0",
+          "node": "m0body",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "mass1",
+          "node": "m1body",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "mass2",
+          "node": "m2body",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "mass3",
+          "node": "m3body",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "mass4",
+          "node": "m4body",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "mass5",
+          "node": "m5body",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "mass6",
+          "node": "m6body",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "mass7",
+          "node": "m7body",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "mass8",
+          "node": "m8body",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "spring1",
+          "node": "spring1",
+          "prop": "height",
+          "tol": 2
+        },
+        {
+          "id": "spring1Top",
+          "node": "spring1",
+          "ref": "minY",
+          "tol": 2
+        },
+        {
+          "id": "spring1Width",
+          "node": "spring1",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "spring2",
+          "node": "spring2",
+          "prop": "height",
+          "tol": 2
+        },
+        {
+          "id": "spring2Top",
+          "node": "spring2",
+          "ref": "minY",
+          "tol": 2
+        },
+        {
+          "id": "spring2Width",
+          "node": "spring2",
+          "prop": "width",
+          "tol": 2
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "stopper1": "stopper1",
+        "stopper2": "stopper2",
+        "springPanel1": "springPanel1",
+        "timeControls": "timeControls"
+      }
+    },
+    {
+      "index": 1,
+      "orbit": "observe",
+      "readPaths": {
+        "playing": "playingProperty.value",
+        "len1": "firstSpring.lengthProperty.value",
+        "nat1": "firstSpring.naturalRestingLengthProperty.value",
+        "th1": "firstSpring.thicknessProperty.value",
+        "len2": "secondSpring.lengthProperty.value",
+        "nat2": "secondSpring.naturalRestingLengthProperty.value",
+        "th2": "secondSpring.thicknessProperty.value",
+        "m0pos": "masses[0].positionProperty.value",
+        "m0att": "masses[0].springProperty.value.positionProperty.value.x",
+        "m0uc": "masses[0].userControlledProperty.value",
+        "m0anim": "masses[0].isAnimatingProperty.value",
+        "m0shelf": "masses[0].onShelfProperty.value",
+        "m1pos": "masses[1].positionProperty.value",
+        "m1att": "masses[1].springProperty.value.positionProperty.value.x",
+        "m1uc": "masses[1].userControlledProperty.value",
+        "m1anim": "masses[1].isAnimatingProperty.value",
+        "m1shelf": "masses[1].onShelfProperty.value",
+        "m2pos": "masses[2].positionProperty.value",
+        "m2att": "masses[2].springProperty.value.positionProperty.value.x",
+        "m2uc": "masses[2].userControlledProperty.value",
+        "m2anim": "masses[2].isAnimatingProperty.value",
+        "m2shelf": "masses[2].onShelfProperty.value",
+        "m3pos": "masses[3].positionProperty.value",
+        "m3att": "masses[3].springProperty.value.positionProperty.value.x",
+        "m3uc": "masses[3].userControlledProperty.value",
+        "m3anim": "masses[3].isAnimatingProperty.value",
+        "m3shelf": "masses[3].onShelfProperty.value",
+        "m4pos": "masses[4].positionProperty.value",
+        "m4att": "masses[4].springProperty.value.positionProperty.value.x",
+        "m4uc": "masses[4].userControlledProperty.value",
+        "m4anim": "masses[4].isAnimatingProperty.value",
+        "m4shelf": "masses[4].onShelfProperty.value",
+        "m5pos": "masses[5].positionProperty.value",
+        "m5att": "masses[5].springProperty.value.positionProperty.value.x",
+        "m5uc": "masses[5].userControlledProperty.value",
+        "m5anim": "masses[5].isAnimatingProperty.value",
+        "m5shelf": "masses[5].onShelfProperty.value",
+        "m6pos": "masses[6].positionProperty.value",
+        "m6att": "masses[6].springProperty.value.positionProperty.value.x",
+        "m6uc": "masses[6].userControlledProperty.value",
+        "m6anim": "masses[6].isAnimatingProperty.value",
+        "m6shelf": "masses[6].onShelfProperty.value",
+        "m7pos": "masses[7].positionProperty.value",
+        "m7att": "masses[7].springProperty.value.positionProperty.value.x",
+        "m7uc": "masses[7].userControlledProperty.value",
+        "m7anim": "masses[7].isAnimatingProperty.value",
+        "m7shelf": "masses[7].onShelfProperty.value",
+        "m8pos": "masses[8].positionProperty.value",
+        "m8att": "masses[8].springProperty.value.positionProperty.value.x",
+        "m8uc": "masses[8].userControlledProperty.value",
+        "m8anim": "masses[8].isAnimatingProperty.value",
+        "m8shelf": "masses[8].onShelfProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 13
+          }
+        },
+        "bgPlane": {
+          "path": [
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "lineOptions": {
+          "path": [
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "shelf1": {
+          "path": [
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "shelf2": {
+          "path": [
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "spring1": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "spring2": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "timeControls": {
+          "path": [
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            4,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "springPanel1": {
+          "path": [
+            5,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "stopper1": {
+          "path": [
+            5,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "hanger": {
+          "path": [
+            5,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 1
+          }
+        },
+        "hangerLabels": {
+          "path": [
+            5,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "stopper2": {
+          "path": [
+            5,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "springPanel2": {
+          "path": [
+            5,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "refA": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "refB": {
+          "path": [
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "refC": {
+          "path": [
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "refD": {
+          "path": [
+            9
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "movableLine": {
+          "path": [
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "massLayer": {
+          "path": [
+            11
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 9
+          }
+        },
+        "tools": {
+          "path": [
+            12
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "toolbox": {
+          "path": [
+            0,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "chk0": {
+          "path": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "chk1": {
+          "path": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "chk2": {
+          "path": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "tbRuler": {
+          "path": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "tbTimer": {
+          "path": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "playPause": {
+          "path": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "stepBtn": {
+          "path": [
+            4,
+            0,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "speedNormal": {
+          "path": [
+            4,
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "speedSlow": {
+          "path": [
+            4,
+            0,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "mass0": {
+          "path": [
+            11,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "m0body": {
+          "path": [
+            11,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m0hook": {
+          "path": [
+            11,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m0label": {
+          "path": [
+            11,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "mass1": {
+          "path": [
+            11,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "m1body": {
+          "path": [
+            11,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m1hook": {
+          "path": [
+            11,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m1label": {
+          "path": [
+            11,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "mass2": {
+          "path": [
+            11,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "m2body": {
+          "path": [
+            11,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m2hook": {
+          "path": [
+            11,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m2label": {
+          "path": [
+            11,
+            2,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "mass3": {
+          "path": [
+            11,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "m3body": {
+          "path": [
+            11,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m3hook": {
+          "path": [
+            11,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m3label": {
+          "path": [
+            11,
+            3,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "mass4": {
+          "path": [
+            11,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "m4body": {
+          "path": [
+            11,
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m4hook": {
+          "path": [
+            11,
+            4,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m4label": {
+          "path": [
+            11,
+            4,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "mass5": {
+          "path": [
+            11,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "m5body": {
+          "path": [
+            11,
+            5,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m5hook": {
+          "path": [
+            11,
+            5,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m5label": {
+          "path": [
+            11,
+            5,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "mass6": {
+          "path": [
+            11,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "m6body": {
+          "path": [
+            11,
+            6,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m6hook": {
+          "path": [
+            11,
+            6,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m6label": {
+          "path": [
+            11,
+            6,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "mass7": {
+          "path": [
+            11,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "m7body": {
+          "path": [
+            11,
+            7,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m7hook": {
+          "path": [
+            11,
+            7,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m7label": {
+          "path": [
+            11,
+            7,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "mass8": {
+          "path": [
+            11,
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "m8body": {
+          "path": [
+            11,
+            8,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m8hook": {
+          "path": [
+            11,
+            8,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m8label": {
+          "path": [
+            11,
+            8,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "bgPlane",
+          "mode": "opacity"
+        },
+        {
+          "node": "spring1",
+          "mode": "opacity"
+        },
+        {
+          "node": "spring2",
+          "mode": "opacity"
+        },
+        {
+          "node": "hanger",
+          "mode": "opacity"
+        },
+        {
+          "node": "shelf1",
+          "mode": "opacity"
+        },
+        {
+          "node": "shelf2",
+          "mode": "opacity"
+        },
+        {
+          "node": "m0body",
+          "mode": "opacity"
+        },
+        {
+          "node": "m0hook",
+          "mode": "opacity"
+        },
+        {
+          "node": "m0label",
+          "mode": "opacity"
+        },
+        {
+          "node": "m1body",
+          "mode": "opacity"
+        },
+        {
+          "node": "m1hook",
+          "mode": "opacity"
+        },
+        {
+          "node": "m1label",
+          "mode": "opacity"
+        },
+        {
+          "node": "m2body",
+          "mode": "opacity"
+        },
+        {
+          "node": "m2hook",
+          "mode": "opacity"
+        },
+        {
+          "node": "m2label",
+          "mode": "opacity"
+        },
+        {
+          "node": "m3body",
+          "mode": "opacity"
+        },
+        {
+          "node": "m3hook",
+          "mode": "opacity"
+        },
+        {
+          "node": "m3label",
+          "mode": "opacity"
+        },
+        {
+          "node": "m4body",
+          "mode": "opacity"
+        },
+        {
+          "node": "m4hook",
+          "mode": "opacity"
+        },
+        {
+          "node": "m4label",
+          "mode": "opacity"
+        },
+        {
+          "node": "m5body",
+          "mode": "opacity"
+        },
+        {
+          "node": "m5hook",
+          "mode": "opacity"
+        },
+        {
+          "node": "m5label",
+          "mode": "opacity"
+        },
+        {
+          "node": "m6body",
+          "mode": "opacity"
+        },
+        {
+          "node": "m6hook",
+          "mode": "opacity"
+        },
+        {
+          "node": "m6label",
+          "mode": "opacity"
+        },
+        {
+          "node": "m7body",
+          "mode": "opacity"
+        },
+        {
+          "node": "m7hook",
+          "mode": "opacity"
+        },
+        {
+          "node": "m7label",
+          "mode": "opacity"
+        },
+        {
+          "node": "m8body",
+          "mode": "opacity"
+        },
+        {
+          "node": "m8hook",
+          "mode": "opacity"
+        },
+        {
+          "node": "m8label",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "refA",
+        "refB",
+        "refC",
+        "refD",
+        "movableLine",
+        "massLayer",
+        "tools"
+      ],
+      "pickYield": [
+        {
+          "node": "massLayer",
+          "perChild": true,
+          "yieldTo": [
+            "chk0",
+            "chk1",
+            "chk2",
+            "tbRuler",
+            "tbTimer",
+            "playPause",
+            "stepBtn",
+            "speedNormal",
+            "speedSlow",
+            "resetAll",
+            "stopper1",
+            "stopper2"
+          ]
+        }
+      ],
+      "objects": [
+        {
+          "id": "mass0",
+          "node": "m0body",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "mass1",
+          "node": "m1body",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "mass2",
+          "node": "m2body",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "mass3",
+          "node": "m3body",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "mass4",
+          "node": "m4body",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "mass5",
+          "node": "m5body",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "mass6",
+          "node": "m6body",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "mass7",
+          "node": "m7body",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "mass8",
+          "node": "m8body",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "spring1",
+          "node": "spring1",
+          "prop": "height",
+          "tol": 2
+        },
+        {
+          "id": "spring1Top",
+          "node": "spring1",
+          "ref": "minY",
+          "tol": 2
+        },
+        {
+          "id": "spring1Width",
+          "node": "spring1",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "spring2",
+          "node": "spring2",
+          "prop": "height",
+          "tol": 2
+        },
+        {
+          "id": "spring2Top",
+          "node": "spring2",
+          "ref": "minY",
+          "tol": 2
+        },
+        {
+          "id": "spring2Width",
+          "node": "spring2",
+          "prop": "width",
+          "tol": 2
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "stopper1": "stopper1",
+        "stopper2": "stopper2",
+        "springPanel1": "springPanel1",
+        "timeControls": "timeControls"
+      }
+    },
+    {
+      "index": 2,
+      "orbit": "observe",
+      "readPaths": {
+        "playing": "playingProperty.value",
+        "len1": "firstSpring.lengthProperty.value",
+        "nat1": "firstSpring.naturalRestingLengthProperty.value",
+        "th1": "firstSpring.thicknessProperty.value",
+        "m0pos": "masses[0].positionProperty.value",
+        "m0att": "masses[0].springProperty.value.positionProperty.value.x",
+        "m0uc": "masses[0].userControlledProperty.value",
+        "m0anim": "masses[0].isAnimatingProperty.value",
+        "m0shelf": "masses[0].onShelfProperty.value",
+        "m1pos": "masses[1].positionProperty.value",
+        "m1att": "masses[1].springProperty.value.positionProperty.value.x",
+        "m1uc": "masses[1].userControlledProperty.value",
+        "m1anim": "masses[1].isAnimatingProperty.value",
+        "m1shelf": "masses[1].onShelfProperty.value",
+        "m2pos": "masses[2].positionProperty.value",
+        "m2att": "masses[2].springProperty.value.positionProperty.value.x",
+        "m2uc": "masses[2].userControlledProperty.value",
+        "m2anim": "masses[2].isAnimatingProperty.value",
+        "m2shelf": "masses[2].onShelfProperty.value",
+        "m3pos": "masses[3].positionProperty.value",
+        "m3att": "masses[3].springProperty.value.positionProperty.value.x",
+        "m3uc": "masses[3].userControlledProperty.value",
+        "m3anim": "masses[3].isAnimatingProperty.value",
+        "m3shelf": "masses[3].onShelfProperty.value",
+        "m0mass": "masses[0].massProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 13
+          }
+        },
+        "bgPlane": {
+          "path": [
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "panels": {
+          "path": [
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "optionsPanel": {
+          "path": [
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "gravityBox": {
+          "path": [
+            0,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "toolbox": {
+          "path": [
+            0,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "shelf1": {
+          "path": [
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "periodTrace": {
+          "path": [
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "spring1": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "timeControls": {
+          "path": [
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "massPanel": {
+          "path": [
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "hanger": {
+          "path": [
+            4,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "stopper1": {
+          "path": [
+            4,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "springPanel1": {
+          "path": [
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "refA": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "refB": {
+          "path": [
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "refC": {
+          "path": [
+            9
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "movableLine": {
+          "path": [
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "massLayer": {
+          "path": [
+            11
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "tools": {
+          "path": [
+            12
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "chk0": {
+          "path": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "chk1": {
+          "path": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "chk2": {
+          "path": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "chk3": {
+          "path": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "chk4": {
+          "path": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "chk5": {
+          "path": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "gravTitle": {
+          "path": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "gravExpand": {
+          "path": [
+            0,
+            1,
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "tbRuler": {
+          "path": [
+            0,
+            1,
+            2,
+            1,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "tbTimer": {
+          "path": [
+            0,
+            1,
+            2,
+            1,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "playPause": {
+          "path": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "stepBtn": {
+          "path": [
+            3,
+            0,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "speedNormal": {
+          "path": [
+            3,
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "speedSlow": {
+          "path": [
+            3,
+            0,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "mass0": {
+          "path": [
+            11,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "m0body": {
+          "path": [
+            11,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m0hook": {
+          "path": [
+            11,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m0label": {
+          "path": [
+            11,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "mass1": {
+          "path": [
+            11,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "m1body": {
+          "path": [
+            11,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m1hook": {
+          "path": [
+            11,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m1label": {
+          "path": [
+            11,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "mass2": {
+          "path": [
+            11,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "m2body": {
+          "path": [
+            11,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m2hook": {
+          "path": [
+            11,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m2label": {
+          "path": [
+            11,
+            2,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "mass3": {
+          "path": [
+            11,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "m3body": {
+          "path": [
+            11,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m3hook": {
+          "path": [
+            11,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "m3label": {
+          "path": [
+            11,
+            3,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "bgPlane",
+          "mode": "opacity"
+        },
+        {
+          "node": "spring1",
+          "mode": "opacity"
+        },
+        {
+          "node": "hanger",
+          "mode": "opacity"
+        },
+        {
+          "node": "shelf1",
+          "mode": "opacity"
+        },
+        {
+          "node": "m0body",
+          "mode": "opacity"
+        },
+        {
+          "node": "m0hook",
+          "mode": "opacity"
+        },
+        {
+          "node": "m0label",
+          "mode": "opacity"
+        },
+        {
+          "node": "m1body",
+          "mode": "opacity"
+        },
+        {
+          "node": "m1hook",
+          "mode": "opacity"
+        },
+        {
+          "node": "m1label",
+          "mode": "opacity"
+        },
+        {
+          "node": "m2body",
+          "mode": "opacity"
+        },
+        {
+          "node": "m2hook",
+          "mode": "opacity"
+        },
+        {
+          "node": "m2label",
+          "mode": "opacity"
+        },
+        {
+          "node": "m3body",
+          "mode": "opacity"
+        },
+        {
+          "node": "m3hook",
+          "mode": "opacity"
+        },
+        {
+          "node": "m3label",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "refA",
+        "refB",
+        "refC",
+        "movableLine",
+        "massLayer",
+        "tools",
+        "periodTrace"
+      ],
+      "pickYield": [
+        {
+          "node": "massLayer",
+          "perChild": true,
+          "yieldTo": [
+            "chk0",
+            "chk1",
+            "chk2",
+            "chk3",
+            "chk4",
+            "chk5",
+            "gravTitle",
+            "gravExpand",
+            "tbRuler",
+            "tbTimer",
+            "playPause",
+            "stepBtn",
+            "speedNormal",
+            "speedSlow",
+            "resetAll",
+            "stopper1"
+          ]
+        }
+      ],
+      "objects": [
+        {
+          "id": "mass0",
+          "node": "m0body",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "mass1",
+          "node": "m1body",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "mass2",
+          "node": "m2body",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "mass3",
+          "node": "m3body",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "spring1",
+          "node": "spring1",
+          "prop": "height",
+          "tol": 2
+        },
+        {
+          "id": "spring1Top",
+          "node": "spring1",
+          "ref": "minY",
+          "tol": 2
+        },
+        {
+          "id": "spring1Width",
+          "node": "spring1",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "mass0Width",
+          "node": "m0body",
+          "prop": "width",
+          "tol": 2
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "stopper1": "stopper1",
+        "springPanel1": "springPanel1",
+        "massPanel": "massPanel",
+        "timeControls": "timeControls"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "hang-250g-on-1-s0",
+      "screen": 0,
+      "add": [
+        {
+          "factory": "playingProperty.set",
+          "args": [
+            false
+          ]
+        },
+        {
+          "factory": "masses.at",
+          "args": [
+            0
+          ],
+          "as": "m",
+          "set": {
+            "positionProperty": {
+              "x": 1,
+              "y": 0.9884999999999999
+            }
+          }
+        },
+        {
+          "factory": "firstSpring.setMass",
+          "args": [
+            {
+              "$ref": "m"
+            }
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hang-green-on-stiff-2-s0",
+      "screen": 0,
+      "add": [
+        {
+          "factory": "playingProperty.set",
+          "args": [
+            false
+          ]
+        },
+        {
+          "factory": "secondSpring.springConstantProperty.set",
+          "args": [
+            30
+          ]
+        },
+        {
+          "factory": "masses.at",
+          "args": [
+            6
+          ],
+          "as": "m",
+          "set": {
+            "positionProperty": {
+              "x": 1.3,
+              "y": 0.9884999999999999
+            }
+          }
+        },
+        {
+          "factory": "secondSpring.setMass",
+          "args": [
+            {
+              "$ref": "m"
+            }
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        }
+      ]
+    },
+    {
+      "name": "soft-spring-shelf-stretch-s0",
+      "screen": 0,
+      "add": [
+        {
+          "factory": "playingProperty.set",
+          "args": [
+            false
+          ]
+        },
+        {
+          "factory": "firstSpring.springConstantProperty.set",
+          "args": [
+            3
+          ]
+        },
+        {
+          "factory": "masses.at",
+          "args": [
+            1
+          ],
+          "as": "m"
+        },
+        {
+          "factory": "firstSpring.setMass",
+          "args": [
+            {
+              "$ref": "m"
+            }
+          ]
+        },
+        {
+          "factory": "masses.at",
+          "args": [
+            8
+          ],
+          "as": "n",
+          "set": {
+            "positionProperty": {
+              "x": 1.3,
+              "y": 0.9884999999999999
+            }
+          }
+        },
+        {
+          "factory": "secondSpring.setMass",
+          "args": [
+            {
+              "$ref": "n"
+            }
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mass-in-air-s0",
+      "screen": 0,
+      "set": {
+        "masses.3.positionProperty": {
+          "x": 0.8,
+          "y": 0.9
+        }
+      }
+    },
+    {
+      "name": "spring-stretched-empty-s0",
+      "screen": 0,
+      "reset": true,
+      "set": {
+        "playingProperty": false,
+        "firstSpring.displacementProperty": -0.3,
+        "secondSpring.springConstantProperty": 45
+      }
+    },
+    {
+      "name": "hang-250g-on-1-s1",
+      "screen": 1,
+      "add": [
+        {
+          "factory": "playingProperty.set",
+          "args": [
+            false
+          ]
+        },
+        {
+          "factory": "masses.at",
+          "args": [
+            0
+          ],
+          "as": "m",
+          "set": {
+            "positionProperty": {
+              "x": 1,
+              "y": 0.9884999999999999
+            }
+          }
+        },
+        {
+          "factory": "firstSpring.setMass",
+          "args": [
+            {
+              "$ref": "m"
+            }
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hang-green-on-stiff-2-s1",
+      "screen": 1,
+      "add": [
+        {
+          "factory": "playingProperty.set",
+          "args": [
+            false
+          ]
+        },
+        {
+          "factory": "secondSpring.springConstantProperty.set",
+          "args": [
+            30
+          ]
+        },
+        {
+          "factory": "masses.at",
+          "args": [
+            6
+          ],
+          "as": "m",
+          "set": {
+            "positionProperty": {
+              "x": 1.3,
+              "y": 0.9884999999999999
+            }
+          }
+        },
+        {
+          "factory": "secondSpring.setMass",
+          "args": [
+            {
+              "$ref": "m"
+            }
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        }
+      ]
+    },
+    {
+      "name": "soft-spring-shelf-stretch-s1",
+      "screen": 1,
+      "add": [
+        {
+          "factory": "playingProperty.set",
+          "args": [
+            false
+          ]
+        },
+        {
+          "factory": "firstSpring.springConstantProperty.set",
+          "args": [
+            3
+          ]
+        },
+        {
+          "factory": "masses.at",
+          "args": [
+            1
+          ],
+          "as": "m"
+        },
+        {
+          "factory": "firstSpring.setMass",
+          "args": [
+            {
+              "$ref": "m"
+            }
+          ]
+        },
+        {
+          "factory": "masses.at",
+          "args": [
+            8
+          ],
+          "as": "n",
+          "set": {
+            "positionProperty": {
+              "x": 1.3,
+              "y": 0.9884999999999999
+            }
+          }
+        },
+        {
+          "factory": "secondSpring.setMass",
+          "args": [
+            {
+              "$ref": "n"
+            }
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mass-in-air-s1",
+      "screen": 1,
+      "set": {
+        "masses.3.positionProperty": {
+          "x": 0.8,
+          "y": 0.9
+        }
+      }
+    },
+    {
+      "name": "spring-stretched-empty-s1",
+      "screen": 1,
+      "reset": true,
+      "set": {
+        "playingProperty": false,
+        "firstSpring.displacementProperty": -0.3,
+        "secondSpring.springConstantProperty": 45
+      }
+    },
+    {
+      "name": "lab-hang-100g",
+      "screen": 2,
+      "add": [
+        {
+          "factory": "playingProperty.set",
+          "args": [
+            false
+          ]
+        },
+        {
+          "factory": "masses.at",
+          "args": [
+            0
+          ],
+          "as": "m",
+          "set": {
+            "positionProperty": {
+              "x": 1.2,
+              "y": 0.9884999999999999
+            }
+          }
+        },
+        {
+          "factory": "firstSpring.setMass",
+          "args": [
+            {
+              "$ref": "m"
+            }
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lab-heavy-adjustable",
+      "screen": 2,
+      "add": [
+        {
+          "factory": "playingProperty.set",
+          "args": [
+            false
+          ]
+        },
+        {
+          "factory": "masses.at",
+          "args": [
+            0
+          ],
+          "as": "m",
+          "set": {
+            "massProperty": 0.3
+          }
+        },
+        {
+          "factory": "firstSpring.springConstantProperty.set",
+          "args": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lab-mystery-hung",
+      "screen": 2,
+      "add": [
+        {
+          "factory": "playingProperty.set",
+          "args": [
+            false
+          ]
+        },
+        {
+          "factory": "masses.at",
+          "args": [
+            1
+          ],
+          "as": "m",
+          "set": {
+            "positionProperty": {
+              "x": 1.2,
+              "y": 0.9884999999999999
+            }
+          }
+        },
+        {
+          "factory": "firstSpring.setMass",
+          "args": [
+            {
+              "$ref": "m"
+            }
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        },
+        {
+          "factory": "stepForward",
+          "args": [
+            0.05
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lab-stretched-empty",
+      "screen": 2,
+      "reset": true,
+      "set": {
+        "playingProperty": false,
+        "firstSpring.displacementProperty": -0.25
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "springCoil",
+      "screen": 0,
+      "test": "tests/scenes/masses-and-springs-basics/derive.test.mjs",
+      "trend": {
+        "read": "len1",
+        "scene": "spring1",
+        "relation": "increasing"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "node": "mass1",
+      "dx": 417,
+      "dy": -363,
+      "read": [
+        "m1att"
+      ]
+    },
+    {
+      "op": "touch",
+      "node": "mass6",
+      "dx": 82,
+      "dy": -114,
+      "read": [
+        "m6att"
+      ]
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order",
+      "na": "this PhET build (masses-and-springs-basics, joist without keyboard navigation) has no Tab stops: V15 measured 3D [] and 2D [] on the first screen"
+    },
+    {
+      "op": "focus-highlight",
+      "na": "no Tab stops in this sim build, so no focus highlights (the 2D page lists 0)"
+    },
+    {
+      "op": "home-back"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "na": "masses-and-springs-basics has no zoom control on any screen"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover"
+    },
+    {
+      "op": "hitbox",
+      "step": 6,
+      "tolPx": 4,
+      "maxShare": 0.04,
+      "views": [
+        {
+          "mode": "fixed"
+        }
+      ],
+      "poses": [
+        {
+          "name": "start"
+        },
+        {
+          "name": "hung",
+          "screen": 0,
+          "add": [
+            {
+              "factory": "playingProperty.set",
+              "args": [
+                false
+              ]
+            },
+            {
+              "factory": "masses.at",
+              "args": [
+                0
+              ],
+              "as": "m",
+              "set": {
+                "positionProperty": {
+                  "x": 1,
+                  "y": 0.9884999999999999
+                }
+              }
+            },
+            {
+              "factory": "firstSpring.setMass",
+              "args": [
+                {
+                  "$ref": "m"
+                }
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "masses.at",
+              "args": [
+                6
+              ],
+              "as": "n",
+              "set": {
+                "positionProperty": {
+                  "x": 1.3,
+                  "y": 0.9884999999999999
+                }
+              }
+            },
+            {
+              "factory": "secondSpring.setMass",
+              "args": [
+                {
+                  "$ref": "n"
+                }
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            }
+          ]
+        },
+        {
+          "name": "carried-over-springs",
+          "screen": 0,
+          "set": {
+            "playingProperty": false,
+            "masses.8.positionProperty": {
+              "x": 1.15,
+              "y": 1.2
+            }
+          }
+        },
+        {
+          "name": "carried-over-reset",
+          "screen": 0,
+          "set": {
+            "playingProperty": false,
+            "masses.2.positionProperty": {
+              "x": 2.55,
+              "y": 0.3
+            }
+          }
+        },
+        {
+          "name": "carried-over-slider",
+          "screen": 0,
+          "set": {
+            "playingProperty": false,
+            "masses.4.positionProperty": {
+              "x": 0.62,
+              "y": 1.45
+            }
+          }
+        },
+        {
+          "name": "hung",
+          "screen": 1,
+          "add": [
+            {
+              "factory": "playingProperty.set",
+              "args": [
+                false
+              ]
+            },
+            {
+              "factory": "masses.at",
+              "args": [
+                0
+              ],
+              "as": "m",
+              "set": {
+                "positionProperty": {
+                  "x": 1,
+                  "y": 0.9884999999999999
+                }
+              }
+            },
+            {
+              "factory": "firstSpring.setMass",
+              "args": [
+                {
+                  "$ref": "m"
+                }
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "masses.at",
+              "args": [
+                6
+              ],
+              "as": "n",
+              "set": {
+                "positionProperty": {
+                  "x": 1.3,
+                  "y": 0.9884999999999999
+                }
+              }
+            },
+            {
+              "factory": "secondSpring.setMass",
+              "args": [
+                {
+                  "$ref": "n"
+                }
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            }
+          ]
+        },
+        {
+          "name": "carried-over-springs",
+          "screen": 1,
+          "set": {
+            "playingProperty": false,
+            "masses.8.positionProperty": {
+              "x": 1.15,
+              "y": 1.2
+            }
+          }
+        },
+        {
+          "name": "carried-over-reset",
+          "screen": 1,
+          "set": {
+            "playingProperty": false,
+            "masses.2.positionProperty": {
+              "x": 2.55,
+              "y": 0.3
+            }
+          }
+        },
+        {
+          "name": "carried-over-slider",
+          "screen": 1,
+          "set": {
+            "playingProperty": false,
+            "masses.4.positionProperty": {
+              "x": 0.62,
+              "y": 1.45
+            }
+          }
+        },
+        {
+          "name": "hung",
+          "screen": 2,
+          "add": [
+            {
+              "factory": "playingProperty.set",
+              "args": [
+                false
+              ]
+            },
+            {
+              "factory": "masses.at",
+              "args": [
+                0
+              ],
+              "as": "m",
+              "set": {
+                "massProperty": 0.25,
+                "positionProperty": {
+                  "x": 1.2,
+                  "y": 0.9884999999999999
+                }
+              }
+            },
+            {
+              "factory": "firstSpring.setMass",
+              "args": [
+                {
+                  "$ref": "m"
+                }
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            },
+            {
+              "factory": "stepForward",
+              "args": [
+                0.05
+              ]
+            }
+          ]
+        },
+        {
+          "name": "carried-over-panel",
+          "screen": 2,
+          "set": {
+            "playingProperty": false,
+            "masses.1.positionProperty": {
+              "x": 2.3,
+              "y": 0.95
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

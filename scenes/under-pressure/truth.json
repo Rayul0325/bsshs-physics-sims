@@ -1,0 +1,1654 @@
+{
+  "schemaVersion": 1,
+  "simId": "under-pressure",
+  "orbit": "observe",
+  "genuine3d": false,
+  "projection": "ortho",
+  "orbitView": {
+    "yaw": -0.5,
+    "pitch": 0.34,
+    "zoom": 1.15,
+    "portraitZoom": 1.05,
+    "targetX": -40,
+    "targetY": -40
+  },
+  "toggle": {
+    "corner": "top-left",
+    "dx": 0,
+    "dy": 0,
+    "landscape": { "corner": "top-left", "dx": 0, "dy": 0, "size": "small", "orbit": { "corner": "top-left", "dx": 0, "dy": -4, "size": "small", "compact": true, "maxWidth": 170, "back": { "corner": "top-left", "dx": 0, "dy": 8, "fraction": { "x": 0.42, "y": 0 } } }, "small": { "corner": "top-left", "dx": 0, "dy": -8, "size": "small", "orbit": { "corner": "top-left", "dx": 0, "dy": -8, "size": "small", "compact": true, "maxWidth": 252, "back": { "corner": "top-left", "dx": 0, "dy": 8, "fraction": { "x": 0.42, "y": 0 } } } } }
+  },
+  "screens": [
+    {
+      "index": 0,
+      "readPaths": {
+        "scene": "currentSceneProperty.value",
+        "atmosphere": "isAtmosphereProperty.value",
+        "gravity": "gravityProperty.value",
+        "density": "fluidDensityProperty.value",
+        "colorR": "fluidColorModel.colorProperty.value.r",
+        "colorG": "fluidColorModel.colorProperty.value.g",
+        "colorB": "fluidColorModel.colorProperty.value.b",
+        "b0Pos": "barometers[0].positionProperty.value",
+        "b0Val": "barometers[0].valueProperty.value",
+        "b1Pos": "barometers[1].positionProperty.value",
+        "b1Val": "barometers[1].valueProperty.value",
+        "b2Pos": "barometers[2].positionProperty.value",
+        "b2Val": "barometers[2].valueProperty.value",
+        "b3Pos": "barometers[3].positionProperty.value",
+        "b3Val": "barometers[3].valueProperty.value",
+        "baro0": "barometers[0].valueProperty.value",
+        "baroInit": "barometers[0].positionProperty._initialValue",
+        "sqX1": "sceneModels.square.poolDimensions.x1",
+        "sqY1": "sceneModels.square.poolDimensions.y1",
+        "sqX2": "sceneModels.square.poolDimensions.x2",
+        "sqY2": "sceneModels.square.poolDimensions.y2",
+        "sqVolume": "sceneModels.square.volumeProperty.value",
+        "sqMaxHeight": "sceneModels.square.maxHeight",
+        "sqMaxVolume": "sceneModels.square.maxVolume",
+        "myX1": "sceneModels.mystery.poolDimensions.x1",
+        "myY1": "sceneModels.mystery.poolDimensions.y1",
+        "myX2": "sceneModels.mystery.poolDimensions.x2",
+        "myY2": "sceneModels.mystery.poolDimensions.y2",
+        "myVolume": "sceneModels.mystery.volumeProperty.value",
+        "myMaxHeight": "sceneModels.mystery.maxHeight",
+        "myMaxVolume": "sceneModels.mystery.maxVolume",
+        "tr_x1top": "sceneModels.trapezoid.verticles.x1top",
+        "tr_x2top": "sceneModels.trapezoid.verticles.x2top",
+        "tr_x3top": "sceneModels.trapezoid.verticles.x3top",
+        "tr_x4top": "sceneModels.trapezoid.verticles.x4top",
+        "tr_x1middle": "sceneModels.trapezoid.verticles.x1middle",
+        "tr_x2middle": "sceneModels.trapezoid.verticles.x2middle",
+        "tr_x1bottom": "sceneModels.trapezoid.verticles.x1bottom",
+        "tr_x2bottom": "sceneModels.trapezoid.verticles.x2bottom",
+        "tr_x3bottom": "sceneModels.trapezoid.verticles.x3bottom",
+        "tr_x4bottom": "sceneModels.trapezoid.verticles.x4bottom",
+        "tr_ymiddle": "sceneModels.trapezoid.verticles.ymiddle",
+        "trTop": "sceneModels.trapezoid.poolDimensions.leftChamber.y",
+        "trHeight": "sceneModels.trapezoid.poolDimensions.leftChamber.height",
+        "trPX1": "sceneModels.trapezoid.poolDimensions.bottomChamber.x1",
+        "trPY1": "sceneModels.trapezoid.poolDimensions.bottomChamber.y1",
+        "trPX2": "sceneModels.trapezoid.poolDimensions.bottomChamber.x2",
+        "trPY2": "sceneModels.trapezoid.poolDimensions.bottomChamber.y2",
+        "trVolume": "sceneModels.trapezoid.volumeProperty.value",
+        "trMaxHeight": "sceneModels.trapezoid.maxHeight",
+        "trMaxVolume": "sceneModels.trapezoid.maxVolume",
+        "chLCX1": "sceneModels.chamber.poolDimensions.leftChamber.x1",
+        "chLCY1": "sceneModels.chamber.poolDimensions.leftChamber.y1",
+        "chLCX2": "sceneModels.chamber.poolDimensions.leftChamber.x2",
+        "chLCY2": "sceneModels.chamber.poolDimensions.leftChamber.y2",
+        "chRCX1": "sceneModels.chamber.poolDimensions.rightChamber.x1",
+        "chRCY1": "sceneModels.chamber.poolDimensions.rightChamber.y1",
+        "chRCX2": "sceneModels.chamber.poolDimensions.rightChamber.x2",
+        "chRCY2": "sceneModels.chamber.poolDimensions.rightChamber.y2",
+        "chHPX1": "sceneModels.chamber.poolDimensions.horizontalPassage.x1",
+        "chHPY1": "sceneModels.chamber.poolDimensions.horizontalPassage.y1",
+        "chHPX2": "sceneModels.chamber.poolDimensions.horizontalPassage.x2",
+        "chHPY2": "sceneModels.chamber.poolDimensions.horizontalPassage.y2",
+        "chLOX1": "sceneModels.chamber.poolDimensions.leftOpening.x1",
+        "chLOY1": "sceneModels.chamber.poolDimensions.leftOpening.y1",
+        "chLOX2": "sceneModels.chamber.poolDimensions.leftOpening.x2",
+        "chLOY2": "sceneModels.chamber.poolDimensions.leftOpening.y2",
+        "chROX1": "sceneModels.chamber.poolDimensions.rightOpening.x1",
+        "chROY1": "sceneModels.chamber.poolDimensions.rightOpening.y1",
+        "chROX2": "sceneModels.chamber.poolDimensions.rightOpening.x2",
+        "chROY2": "sceneModels.chamber.poolDimensions.rightOpening.y2",
+        "chDisp": "sceneModels.chamber.leftDisplacementProperty.value",
+        "chLeftWaterHeight": "sceneModels.chamber.leftWaterHeight",
+        "chRatio": "sceneModels.chamber.lengthRatio",
+        "m0Drag": "sceneModels.chamber.masses[0].isDraggingProperty.value",
+        "m1Drag": "sceneModels.chamber.masses[1].isDraggingProperty.value",
+        "m2Drag": "sceneModels.chamber.masses[2].isDraggingProperty.value",
+        "sqInFlow": "sceneModels.square.inputFaucet.flowRateProperty.value",
+        "sqInMax": "sceneModels.square.inputFaucet.maxFlowRate",
+        "sqInSpout": "sceneModels.square.inputFaucet.spoutWidth",
+        "sqInLoc": "sceneModels.square.inputFaucet.location",
+        "sqOutFlow": "sceneModels.square.outputFaucet.flowRateProperty.value",
+        "sqOutMax": "sceneModels.square.outputFaucet.maxFlowRate",
+        "sqOutSpout": "sceneModels.square.outputFaucet.spoutWidth",
+        "sqOutLoc": "sceneModels.square.outputFaucet.location",
+        "trInFlow": "sceneModels.trapezoid.inputFaucet.flowRateProperty.value",
+        "trInMax": "sceneModels.trapezoid.inputFaucet.maxFlowRate",
+        "trInSpout": "sceneModels.trapezoid.inputFaucet.spoutWidth",
+        "trInLoc": "sceneModels.trapezoid.inputFaucet.location",
+        "trOutFlow": "sceneModels.trapezoid.outputFaucet.flowRateProperty.value",
+        "trOutMax": "sceneModels.trapezoid.outputFaucet.maxFlowRate",
+        "trOutSpout": "sceneModels.trapezoid.outputFaucet.spoutWidth",
+        "trOutLoc": "sceneModels.trapezoid.outputFaucet.location",
+        "myInFlow": "sceneModels.mystery.inputFaucet.flowRateProperty.value",
+        "myInMax": "sceneModels.mystery.inputFaucet.maxFlowRate",
+        "myInSpout": "sceneModels.mystery.inputFaucet.spoutWidth",
+        "myInLoc": "sceneModels.mystery.inputFaucet.location",
+        "myOutFlow": "sceneModels.mystery.outputFaucet.flowRateProperty.value",
+        "myOutMax": "sceneModels.mystery.outputFaucet.maxFlowRate",
+        "myOutSpout": "sceneModels.mystery.outputFaucet.spoutWidth",
+        "myOutLoc": "sceneModels.mystery.outputFaucet.location"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 13
+          }
+        },
+        "background": {
+          "path": [
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "skyOff": {
+          "path": [
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "resetAll": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "controlPanel": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "rulerCheck": {
+          "path": [
+            2,
+            1,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "gridCheck": {
+          "path": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "atmosphereControl": {
+          "path": [
+            2,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "unitsPanel": {
+          "path": [
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "gravitySlider": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "densitySlider": {
+          "path": [
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "toolbox": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "squareView": {
+          "path": [
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "squareBack": {
+          "path": [
+            7,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "squareOut": {
+          "path": [
+            7,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 7
+          }
+        },
+        "squareOutShooter": {
+          "path": [
+            7,
+            0,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "squareIn": {
+          "path": [
+            7,
+            0,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 7
+          }
+        },
+        "squareInShooter": {
+          "path": [
+            7,
+            0,
+            4,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "squareInStream": {
+          "path": [
+            7,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "squareOutStream": {
+          "path": [
+            7,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "squareWater": {
+          "path": [
+            7,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "squareGrid": {
+          "path": [
+            7,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "trapView": {
+          "path": [
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "trapBack": {
+          "path": [
+            8,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 7
+          }
+        },
+        "trapOut": {
+          "path": [
+            8,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 7
+          }
+        },
+        "trapOutShooter": {
+          "path": [
+            8,
+            0,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "trapIn": {
+          "path": [
+            8,
+            0,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 7
+          }
+        },
+        "trapInShooter": {
+          "path": [
+            8,
+            0,
+            6,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "trapInStream": {
+          "path": [
+            8,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "trapOutStream": {
+          "path": [
+            8,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "trapWater": {
+          "path": [
+            8,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "trapGrid": {
+          "path": [
+            8,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "chamberView": {
+          "path": [
+            9
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 7
+          }
+        },
+        "chamberBack": {
+          "path": [
+            9,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "chamberWater": {
+          "path": [
+            9,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "mass0": {
+          "path": [
+            9,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "mass1": {
+          "path": [
+            9,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "mass2": {
+          "path": [
+            9,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "massStack": {
+          "path": [
+            9,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "chamberGrid": {
+          "path": [
+            9,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "mysteryView": {
+          "path": [
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "mysteryBack": {
+          "path": [
+            10,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "mysteryOut": {
+          "path": [
+            10,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 7
+          }
+        },
+        "mysteryOutShooter": {
+          "path": [
+            10,
+            0,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "mysteryIn": {
+          "path": [
+            10,
+            0,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 7
+          }
+        },
+        "mysteryInShooter": {
+          "path": [
+            10,
+            0,
+            4,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "mysteryInStream": {
+          "path": [
+            10,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "mysteryOutStream": {
+          "path": [
+            10,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "mysteryWater": {
+          "path": [
+            10,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "mysteryGrid": {
+          "path": [
+            10,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "mysteryPanel": {
+          "path": [
+            10,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "mysteryCombo1": {
+          "path": [
+            10,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "mysteryCombo2": {
+          "path": [
+            10,
+            9
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "sceneChoice": {
+          "path": [
+            11
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "sceneSquare": {
+          "path": [
+            11,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "sceneTrapezoid": {
+          "path": [
+            11,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "sceneChamber": {
+          "path": [
+            11,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "sceneMystery": {
+          "path": [
+            11,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "tools": {
+          "path": [
+            12
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "gauge0": {
+          "path": [
+            12,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "gauge1": {
+          "path": [
+            12,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "gauge2": {
+          "path": [
+            12,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "gauge3": {
+          "path": [
+            12,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "needle0": {
+          "path": [
+            12,
+            0,
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "needle1": {
+          "path": [
+            12,
+            1,
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "needle2": {
+          "path": [
+            12,
+            2,
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "needle3": {
+          "path": [
+            12,
+            3,
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "ruler": {
+          "path": [
+            12,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "background",
+          "mode": "opacity"
+        },
+        {
+          "node": "toolbox",
+          "mode": "opacity"
+        },
+        {
+          "node": "squareBack",
+          "mode": "opacity"
+        },
+        {
+          "node": "squareInStream",
+          "mode": "opacity"
+        },
+        {
+          "node": "squareOutStream",
+          "mode": "opacity"
+        },
+        {
+          "node": "squareWater",
+          "mode": "opacity"
+        },
+        {
+          "node": "trapBack",
+          "mode": "opacity"
+        },
+        {
+          "node": "trapInStream",
+          "mode": "opacity"
+        },
+        {
+          "node": "trapOutStream",
+          "mode": "opacity"
+        },
+        {
+          "node": "trapWater",
+          "mode": "opacity"
+        },
+        {
+          "node": "chamberBack",
+          "mode": "opacity"
+        },
+        {
+          "node": "chamberWater",
+          "mode": "opacity"
+        },
+        {
+          "node": "mysteryBack",
+          "mode": "opacity"
+        },
+        {
+          "node": "mysteryInStream",
+          "mode": "opacity"
+        },
+        {
+          "node": "mysteryOutStream",
+          "mode": "opacity"
+        },
+        {
+          "node": "mysteryWater",
+          "mode": "opacity"
+        },
+        {
+          "node": "gauge0",
+          "mode": "art"
+        },
+        {
+          "node": "gauge1",
+          "mode": "art"
+        },
+        {
+          "node": "gauge2",
+          "mode": "art"
+        },
+        {
+          "node": "gauge3",
+          "mode": "art"
+        },
+        {
+          "node": "mass0",
+          "mode": "art"
+        },
+        {
+          "node": "mass1",
+          "mode": "art"
+        },
+        {
+          "node": "mass2",
+          "mode": "art"
+        }
+      ],
+      "orbitHide": [
+        "gauge0",
+        "gauge1",
+        "gauge2",
+        "gauge3",
+        "ruler",
+        "squareGrid",
+        "trapGrid",
+        "chamberGrid",
+        "mysteryGrid",
+        "mass0",
+        "mass1",
+        "mass2",
+        "massStack"
+      ],
+      "pickYield": [
+        {
+          "node": "mass0",
+          "yieldTo": [
+            "resetAll",
+            "controlPanel",
+            "unitsPanel",
+            "gravitySlider",
+            "densitySlider"
+          ]
+        },
+        {
+          "node": "mass1",
+          "yieldTo": [
+            "resetAll",
+            "controlPanel",
+            "unitsPanel",
+            "gravitySlider",
+            "densitySlider"
+          ]
+        },
+        {
+          "node": "mass2",
+          "yieldTo": [
+            "resetAll",
+            "controlPanel",
+            "unitsPanel",
+            "gravitySlider",
+            "densitySlider"
+          ]
+        }
+      ],
+      "objects": [
+        {
+          "id": "skySpace",
+          "node": "skyOff",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "pool-square",
+          "node": "squareView",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "pool-trapezoid",
+          "node": "trapView",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "pool-chamber",
+          "node": "chamberView",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "pool-mystery",
+          "node": "mysteryView",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "water-square",
+          "node": "squareWater",
+          "prop": "height",
+          "tol": 2
+        },
+        {
+          "id": "water-trapezoid",
+          "node": "trapWater",
+          "prop": "height",
+          "tol": 2
+        },
+        {
+          "id": "water-chamber",
+          "node": "chamberWater",
+          "prop": "height",
+          "tol": 2
+        },
+        {
+          "id": "water-mystery",
+          "node": "mysteryWater",
+          "prop": "height",
+          "tol": 2
+        },
+        {
+          "id": "squareInKnob",
+          "node": "squareInShooter",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "squareInStream",
+          "node": "squareInStream",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "squareOutKnob",
+          "node": "squareOutShooter",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "squareOutStream",
+          "node": "squareOutStream",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "trapInKnob",
+          "node": "trapInShooter",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "trapInStream",
+          "node": "trapInStream",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "trapOutKnob",
+          "node": "trapOutShooter",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "trapOutStream",
+          "node": "trapOutStream",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "mysteryInKnob",
+          "node": "mysteryInShooter",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "mysteryInStream",
+          "node": "mysteryInStream",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "mysteryOutKnob",
+          "node": "mysteryOutShooter",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "mysteryOutStream",
+          "node": "mysteryOutStream",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "gauge0",
+          "node": "gauge0",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "needle0",
+          "node": "needle0",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "needle0On",
+          "node": "needle0",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "gauge1",
+          "node": "gauge1",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "needle1",
+          "node": "needle1",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "needle1On",
+          "node": "needle1",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "gauge2",
+          "node": "gauge2",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "needle2",
+          "node": "needle2",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "needle2On",
+          "node": "needle2",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "gauge3",
+          "node": "gauge3",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "needle3",
+          "node": "needle3",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "needle3On",
+          "node": "needle3",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "mass0",
+          "node": "mass0",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "mass1",
+          "node": "mass1",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "mass2",
+          "node": "mass2",
+          "ref": "center",
+          "tol": 2
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "rulerCheck": "rulerCheck",
+        "gridCheck": "gridCheck",
+        "sceneTrapezoid": "sceneTrapezoid",
+        "sceneChamber": "sceneChamber",
+        "sceneMystery": "sceneMystery",
+        "gauge": "gauge3"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "gauges-square",
+      "set": {
+        "barometers.0.positionProperty": {
+          "x": 3.5,
+          "y": -1
+        },
+        "barometers.1.positionProperty": {
+          "x": 5.2,
+          "y": -2
+        },
+        "barometers.2.positionProperty": {
+          "x": 2,
+          "y": 1.4
+        },
+        "barometers.3.positionProperty": {
+          "x": 8.5,
+          "y": -1.8
+        }
+      }
+    },
+    {
+      "name": "square-high-no-air",
+      "set": {
+        "sceneModels.square.volumeProperty": 2.7,
+        "isAtmosphereProperty": false,
+        "barometers.0.positionProperty": {
+          "x": 3.5,
+          "y": -0.4
+        }
+      }
+    },
+    {
+      "name": "square-low",
+      "set": {
+        "isAtmosphereProperty": true,
+        "sceneModels.square.volumeProperty": 1.2,
+        "barometers.0.positionProperty": {
+          "x": 4.2,
+          "y": -1.6
+        }
+      }
+    },
+    {
+      "name": "heavy-fluid",
+      "set": {
+        "sceneModels.square.volumeProperty": 2,
+        "fluidDensityProperty": 1400,
+        "gravityProperty": 20,
+        "barometers.0.positionProperty": {
+          "x": 3,
+          "y": -1.9
+        }
+      }
+    },
+    {
+      "name": "trapezoid",
+      "set": {
+        "currentSceneProperty": "trapezoid",
+        "fluidDensityProperty": 1000,
+        "gravityProperty": 9.8,
+        "sceneModels.trapezoid.volumeProperty": 0.6,
+        "barometers.0.positionProperty": {
+          "x": 2.6,
+          "y": -2
+        },
+        "barometers.1.positionProperty": {
+          "x": 6.5,
+          "y": -1.8
+        }
+      }
+    },
+    {
+      "name": "trapezoid-high",
+      "set": {
+        "sceneModels.trapezoid.volumeProperty": 2.6,
+        "barometers.0.positionProperty": {
+          "x": 2.6,
+          "y": -1.6
+        }
+      }
+    },
+    {
+      "name": "chamber",
+      "set": {
+        "currentSceneProperty": "chamber",
+        "sceneModels.chamber.masses.1.positionProperty": {
+          "x": 2.95,
+          "y": -0.575
+        },
+        "sceneModels.chamber.masses.2.positionProperty": {
+          "x": 4.4,
+          "y": 0.175
+        },
+        "barometers.0.positionProperty": {
+          "x": 3,
+          "y": -2.5
+        },
+        "barometers.1.positionProperty": {
+          "x": 7,
+          "y": -0.4
+        }
+      }
+    },
+    {
+      "name": "chamber-displaced",
+      "set": {
+        "currentSceneProperty": "square",
+        "sceneModels.chamber.leftDisplacementProperty": 0.3,
+        "barometers.0.positionProperty": {
+          "x": 3.5,
+          "y": -1.2
+        }
+      }
+    },
+    {
+      "name": "chamber-displaced-more",
+      "set": {
+        "sceneModels.chamber.leftDisplacementProperty": 0.6,
+        "barometers.0.positionProperty": {
+          "x": 3.5,
+          "y": -1.5
+        }
+      }
+    },
+    {
+      "name": "mystery",
+      "set": {
+        "currentSceneProperty": "mystery",
+        "sceneModels.mystery.customFluidDensityProperty": 2,
+        "sceneModels.mystery.volumeProperty": 2.2,
+        "barometers.0.positionProperty": {
+          "x": 3.5,
+          "y": -1.7
+        }
+      }
+    },
+    {
+      "name": "mystery-gravity",
+      "set": {
+        "mysteryChoiceProperty": "gravity",
+        "sceneModels.mystery.customGravityProperty": 1,
+        "barometers.0.positionProperty": {
+          "x": 3.5,
+          "y": -2
+        }
+      }
+    },
+    {
+      "name": "gauges-over-panels",
+      "set": {
+        "barometers.0.positionProperty": {
+          "x": 0.65,
+          "y": -2.6
+        },
+        "barometers.1.positionProperty": {
+          "x": 10.3,
+          "y": 0.05
+        },
+        "barometers.2.positionProperty": {
+          "x": 9.8,
+          "y": 1.45
+        },
+        "barometers.3.positionProperty": {
+          "x": 8.5,
+          "y": -1.8
+        }
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "poolOutline",
+      "test": "tests/scenes/under-pressure/derive.test.mjs",
+      "trend": {
+        "read": "trVolume",
+        "scene": "water-trapezoid",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "waterLevels",
+      "test": "tests/scenes/under-pressure/derive.test.mjs",
+      "trend": {
+        "read": "sqVolume",
+        "scene": "water-square",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "waterOutline",
+      "test": "tests/scenes/under-pressure/derive.test.mjs",
+      "trend": {
+        "read": "chDisp",
+        "scene": "water-chamber",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "pressureAt",
+      "test": "tests/scenes/under-pressure/derive.test.mjs",
+      "trend": {
+        "read": "baro0",
+        "scene": "gauge0",
+        "relation": "increasing"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "node": "gauge3",
+      "dx": -360,
+      "dy": 260,
+      "read": [
+        "b0Pos",
+        "b1Pos",
+        "b2Pos",
+        "b3Pos",
+        "b3Val"
+      ]
+    },
+    {
+      "op": "touch",
+      "node": "gauge3",
+      "dx": -150,
+      "dy": 120,
+      "read": [
+        "b0Pos",
+        "b1Pos",
+        "b2Pos",
+        "b3Pos"
+      ]
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order",
+      "na": "the pinned 2015-2016 RequireJS build (under-pressure 1.1.35) has no keyboard navigation: the 2D sim has no Tab stops either (V15 run 2026-11-08: 3D [] vs 2D [])"
+    },
+    {
+      "op": "focus-highlight",
+      "na": "no Tab stops in the 2D sim (build without keyboard navigation), so there is no focus highlight to place or cover"
+    },
+    {
+      "op": "home-back",
+      "na": "single-screen sim, no home screen"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "na": "this sim has no zoom control"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover"
+    },
+    {
+      "op": "hitbox",
+      "step": 6,
+      "tolPx": 4,
+      "maxShare": 0.04,
+      "views": [
+        {
+          "mode": "fixed"
+        }
+      ],
+      "poses": [
+        {
+          "name": "gauges-spread",
+          "set": {
+            "barometers.0.positionProperty": {
+              "x": 3.2,
+              "y": -1
+            },
+            "barometers.1.positionProperty": {
+              "x": 5,
+              "y": -2.2
+            },
+            "barometers.2.positionProperty": {
+              "x": 2,
+              "y": 1.2
+            },
+            "barometers.3.positionProperty": {
+              "x": 7.3,
+              "y": -1.6
+            }
+          }
+        },
+        {
+          "name": "gauges-deep-and-high",
+          "set": {
+            "barometers.0.positionProperty": {
+              "x": 2.9,
+              "y": -2.1
+            },
+            "barometers.1.positionProperty": {
+              "x": 5.6,
+              "y": -0.6
+            },
+            "barometers.2.positionProperty": {
+              "x": 3,
+              "y": 2.6
+            },
+            "barometers.3.positionProperty": {
+              "x": 6.6,
+              "y": -2.6
+            }
+          }
+        },
+        {
+          "name": "gauges-over-faucets",
+          "set": {
+            "barometers.0.positionProperty": {
+              "x": 2.6,
+              "y": 1
+            },
+            "barometers.1.positionProperty": {
+              "x": 6.4,
+              "y": -3
+            },
+            "barometers.2.positionProperty": {
+              "x": 4,
+              "y": 2.4
+            },
+            "barometers.3.positionProperty": {
+              "x": 6,
+              "y": 0.5
+            }
+          }
+        },
+        {
+          "name": "chamber-masses",
+          "set": {
+            "currentSceneProperty": "chamber",
+            "sceneModels.chamber.masses.0.positionProperty": {
+              "x": 4.2,
+              "y": 0.3
+            },
+            "sceneModels.chamber.masses.1.positionProperty": {
+              "x": 2.95,
+              "y": -0.575
+            },
+            "barometers.0.positionProperty": {
+              "x": 1,
+              "y": 2.6
+            },
+            "barometers.1.positionProperty": {
+              "x": 2.5,
+              "y": 2.6
+            },
+            "barometers.2.positionProperty": {
+              "x": 4,
+              "y": 2.6
+            },
+            "barometers.3.positionProperty": {
+              "x": 5.5,
+              "y": 2.6
+            }
+          }
+        },
+        {
+          "name": "chamber-mass-over-gauge",
+          "set": {
+            "currentSceneProperty": "chamber",
+            "sceneModels.chamber.masses.2.positionProperty": {
+              "x": 5,
+              "y": 1.2
+            },
+            "barometers.0.positionProperty": {
+              "x": 5,
+              "y": 1.2
+            },
+            "barometers.1.positionProperty": {
+              "x": 7,
+              "y": -2.4
+            },
+            "barometers.2.positionProperty": {
+              "x": 1,
+              "y": 2.6
+            },
+            "barometers.3.positionProperty": {
+              "x": 2.5,
+              "y": 2.6
+            }
+          }
+        },
+        {
+          "name": "chamber-mass-over-panel",
+          "set": {
+            "currentSceneProperty": "chamber",
+            "sceneModels.chamber.masses.0.positionProperty": {
+              "x": 9.3,
+              "y": -2
+            },
+            "barometers.0.positionProperty": {
+              "x": 2,
+              "y": 2.4
+            },
+            "barometers.1.positionProperty": {
+              "x": 4.5,
+              "y": 2.4
+            },
+            "barometers.2.positionProperty": {
+              "x": 6,
+              "y": 2.4
+            },
+            "barometers.3.positionProperty": {
+              "x": 4,
+              "y": -2.6
+            }
+          }
+        },
+        {
+          "name": "gauges-over-panels",
+          "set": {
+            "barometers.0.positionProperty": {
+              "x": 0.65,
+              "y": -2.6
+            },
+            "barometers.1.positionProperty": {
+              "x": 10.3,
+              "y": 0.05
+            },
+            "barometers.2.positionProperty": {
+              "x": 9.8,
+              "y": 1.45
+            },
+            "barometers.3.positionProperty": {
+              "x": 8.5,
+              "y": -1.8
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "orbitReason": "돌려 보기는 관찰만 합니다(observe). 수영장(콘크리트 벽을 두른 땅속 구덩이), 물, 수도꼭지, 추는 실제 입체라서 여러 방향에서 볼 수 있습니다. 압력계·자·격자·추의 무게 글자는 2D라서 도는 동안 숨깁니다(돌리면 재는 깊이와 어긋남). 압력계는 깊이만 재므로 도는 동안에는 아무것도 재지 않습니다. 끌기는 「고정」에서 PhET 그대로 합니다.",
+  "screenNotes": {
+    "0": "가압(유일한 화면, 수영장 네 장면 모두 3D): 땅의 앞면(z = 0)이 2D 그림의 단면이고, 수영장은 그 뒤로 2 m 깊이의 각기둥 구덩이(콘크리트 안벽, PhET 시멘트·잔디 그림을 그대로 무늬로)입니다. 물은 모델 부피(사다리꼴·정사각형·미스터리) 또는 변위(챔버)로 정한 수면까지 반투명 물덩어리이고 색은 모델 유체 색입니다. 수도꼭지는 PhET 수도꼭지 노드의 부품 자리 그대로 크롬 관·밸브·꼭지(손잡이는 PhET 슈터 노드를 따라감), 물줄기 굵기는 모델 유량. 추는 땅 위(잔디)나 왼쪽 입구 안에서는 단면 뒤 자기 깊이 칸에, 끄는 동안은 앞 칸에 있습니다. 압력계는 맨 앞 네 칸에 PhET 쌓임 순서대로 걸리고 바늘은 모델 압력값(PhET GaugeNode 눈금 그대로), 읽기 글자는 PhET 2D. 2D 위: 조절판, 자, 격자, 장면 버튼, 모두 초기화."
+  }
+}

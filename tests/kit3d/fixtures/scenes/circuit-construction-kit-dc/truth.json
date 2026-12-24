@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "simId": "circuit-construction-kit-dc",
+  "orbit": "observe",
+  "toggle": {
+    "corner": "bottom-left",
+    "dx": 0,
+    "dy": 0
+  },
+  "screens": [
+    {
+      "index": 0,
+      "readPaths": {},
+      "nodes": {},
+      "hide": [],
+      "orbitHide": [],
+      "objects": []
+    },
+    {
+      "index": 1,
+      "readPaths": {},
+      "nodes": {},
+      "hide": [],
+      "orbitHide": [],
+      "objects": []
+    }
+  ],
+  "derived": [
+    {
+      "export": "nothing",
+      "concept": "fixture"
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "na": "fixture"
+    },
+    {
+      "op": "tab-order",
+      "na": "fixture"
+    },
+    {
+      "op": "focus-highlight",
+      "na": "fixture"
+    },
+    {
+      "op": "home-back",
+      "na": "fixture"
+    },
+    {
+      "op": "screens",
+      "na": "fixture"
+    },
+    {
+      "op": "reset-all",
+      "na": "fixture"
+    },
+    {
+      "op": "pause",
+      "na": "fixture"
+    },
+    {
+      "op": "zoom",
+      "na": "fixture"
+    },
+    {
+      "op": "resize",
+      "na": "fixture"
+    },
+    {
+      "op": "touch",
+      "na": "fixture"
+    },
+    {
+      "op": "pinch",
+      "na": "fixture"
+    },
+    {
+      "op": "view-switch",
+      "na": "fixture"
+    },
+    {
+      "op": "no-cover",
+      "na": "fixture"
+    }
+  ]
+}

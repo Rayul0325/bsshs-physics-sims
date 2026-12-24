@@ -1,0 +1,2201 @@
+{
+  "schemaVersion": 1,
+  "simId": "balancing-act",
+  "orbit": "observe",
+  "orbitReason": "돌려 보기는 관찰만 합니다(observe, 안내·균형 실험 두 화면). 받침대(A자 받침 둘과 축), 나무 판, 받침 기둥, 벽돌, 선물 상자(질량을 모르는 물체), 소화기·쓰레기통, 사람(관절 마네킹)을 여러 방향에서 볼 수 있습니다. 높이 표시, 자, 위치 표시, 물체의 힘 화살표, 질량 글자는 평면 기준의 읽는 값이라 도는 동안 숨깁니다. 끌기와 조작은 「고정」에서 PhET 그대로 합니다.",
+  "genuine3d": false,
+  "projection": "ortho",
+  "orbitView": {
+    "yaw": -0.55,
+    "pitch": 0.3,
+    "zoom": 1,
+    "portraitZoom": 0.9,
+    "targetX": 0,
+    "targetY": 20
+  },
+  "toggle": {
+    "corner": "top-left",
+    "dx": 0,
+    "dy": 0
+  },
+  "screenNotes": {
+    "0": "안내: 3D = 들판(풀밭, 흙 단면), A자 받침 둘과 축(판은 축에 매달린 띠쇠로 돈다), 나무 판(눈금 17개, 놓일 자리 빛), 받침 기둥 둘(기둥 상태일 때만), 소화기 둘과 쓰레기통(모델 위치·기울기 그대로, 판 위에서는 겹치지 않게 앞뒤 세 줄 중 한 줄에 놓임). 2D 위: 질량 글자, 힘 화살표, 높이 표시, 자, 위치 표시, 조작판.",
+    "1": "균형 실험: 안내와 같은 받침과 판에 벽돌 묶음(PhET 벽돌 0.2 m × 0.067 m, 색은 PhET 벽돌 그림), 선물 상자 A~H(크기는 PhET 그림 비, 색은 PhET 그림에서 읽음, 글자 꼬리표), 사람 넷(관절 마네킹, 모델 키: 남자 1.8 m, 여자 1.65 m, 남자아이 1.1 m, 여자아이 1.3 m, 판 위에서는 앉은 키, 판 가운데를 보고 앉음). 운반판(캐러셀)·조작판은 2D.",
+    "2": "게임: 2D 그대로입니다. 게임 문제는 이 화면에만 나오는 물체 20여 종(바위, 양동이, 텔레비전, 통, 상자, 소화전, 강아지, 화분 등)을 문제마다 바꿔 내고, 문제를 푸는 동안 점수판·숫자 입력판·기울기 예측 단추가 판 위를 덮습니다. 이 물체들의 3D 모양과 잡히는 모양을 PhET 그림 비율에 맞춰 만드는 일은 이번 범위 밖이고, 반쯤만 3D로 바꾸면(판은 3D, 물체는 그림) 학생이 보는 크기·위치 비교가 오히려 흐려집니다."
+  },
+  "massesChoice": "PhET는 물체 노드에 모델 원소를 필드로 두지 않습니다(ImageMassNode·BrickStackNode는 닫힘 함수로만 연결, 짝은 화면 뷰의 massesToNodesMap에만 있음). 그래서 키트 풀(pools)로 짝지을 수 없어, 장면이 모델 목록(massList)을 읽어 물체를 만들고 지우며 모델 위치·기울기·높이로 놓습니다. 물체 전체를 끌 수 있는 등록 하나(masses, PhET 물체 층 노드)로 올려 V13은 점 집합, V15 잡히는 곳은 물체 층 전체로 잽니다. PhET가 잡는 영역은 그림 사각형(벽돌은 위아래 10 px 더)이라 보이는 3D 물체와 다르므로, 「고정」에서만 각 물체 노드의 마우스 영역을 3D 윤곽(같은 기본 도형에서 만든 다각형)으로 바꾸고 조작판과 겹친 곳은 비웁니다. 터치 영역은 PhET 그대로 둡니다. 2D·돌려 보기로 가면 PhET 영역으로 되돌립니다(키트 요청: 원소 짝 지도와 윤곽 잡기 영역).",
+  "screens": [
+    {
+      "index": 0,
+      "orbit": "observe",
+      "readPaths": {
+        "tilt": "plank.tiltAngleProperty.value",
+        "columns": "columnStateProperty.value.name",
+        "pivot": "plank.pivotPoint",
+        "plankMinX": "plank.unrotatedShape.bounds.minX",
+        "plankMaxX": "plank.unrotatedShape.bounds.maxX",
+        "plankMinY": "plank.unrotatedShape.bounds.minY",
+        "plankMaxY": "plank.unrotatedShape.bounds.maxY",
+        "masses": "massList",
+        "drops": "plank.activeDropPositions",
+        "m0": "massList[0].positionProperty.value",
+        "m1": "massList[1].positionProperty.value",
+        "m2": "massList[2].positionProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "background": {
+          "path": [
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "sky": {
+          "path": [
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "ground": {
+          "path": [
+            0,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "nonMass": {
+          "path": [
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 11
+          }
+        },
+        "fulcrum": {
+          "path": [
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "fulcrumPath": {
+          "path": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "plank": {
+          "path": [
+            0,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "plankRect": {
+          "path": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 1
+          }
+        },
+        "attachBar": {
+          "path": [
+            0,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "columnL": {
+          "path": [
+            0,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "columnR": {
+          "path": [
+            0,
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ruler": {
+          "path": [
+            0,
+            1,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "markers": {
+          "path": [
+            0,
+            1,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 16
+          }
+        },
+        "level": {
+          "path": [
+            0,
+            1,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "columnControl": {
+          "path": [
+            0,
+            1,
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "showPanel": {
+          "path": [
+            0,
+            1,
+            9,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "positionPanel": {
+          "path": [
+            0,
+            1,
+            9,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            0,
+            1,
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "masses": {
+          "path": [
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "trashCan": {
+          "path": [
+            0,
+            2,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "extinguisher": {
+          "path": [
+            0,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "background",
+          "mode": "opacity"
+        },
+        {
+          "node": "fulcrum",
+          "mode": "opacity"
+        },
+        {
+          "node": "plank",
+          "mode": "opacity"
+        },
+        {
+          "node": "attachBar",
+          "mode": "opacity"
+        },
+        {
+          "node": "columnL",
+          "mode": "opacity"
+        },
+        {
+          "node": "columnR",
+          "mode": "opacity"
+        },
+        {
+          "node": "masses",
+          "mode": "art"
+        }
+      ],
+      "orbitHide": [
+        "ruler",
+        "markers",
+        "level",
+        "masses",
+        {
+          "node": "nonMass",
+          "fromChild": 11
+        }
+      ],
+      "objects": [
+        {
+          "id": "plank",
+          "node": "plankRect",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "plankTilt",
+          "node": "plankRect",
+          "prop": "height",
+          "tol": 1
+        },
+        {
+          "id": "fulcrum",
+          "node": "fulcrumPath",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "columnL",
+          "node": "columnL",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "columnR",
+          "node": "columnR",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "columnLPos",
+          "node": "columnL",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "columnRPos",
+          "node": "columnR",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "masses",
+          "node": "masses",
+          "prop": "points",
+          "tol": 2
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "columnControl": "columnControl",
+        "showPanel": "showPanel",
+        "positionPanel": "positionPanel"
+      }
+    },
+    {
+      "index": 1,
+      "orbit": "observe",
+      "readPaths": {
+        "tilt": "plank.tiltAngleProperty.value",
+        "columns": "columnStateProperty.value.name",
+        "pivot": "plank.pivotPoint",
+        "plankMinX": "plank.unrotatedShape.bounds.minX",
+        "plankMaxX": "plank.unrotatedShape.bounds.maxX",
+        "plankMinY": "plank.unrotatedShape.bounds.minY",
+        "plankMaxY": "plank.unrotatedShape.bounds.maxY",
+        "masses": "massList",
+        "drops": "plank.activeDropPositions",
+        "m0": "massList[0].positionProperty.value",
+        "count": "massList.length"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "background": {
+          "path": [
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "sky": {
+          "path": [
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "ground": {
+          "path": [
+            0,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "nonMass": {
+          "path": [
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 11
+          }
+        },
+        "fulcrum": {
+          "path": [
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "fulcrumPath": {
+          "path": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "plank": {
+          "path": [
+            0,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "plankRect": {
+          "path": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 1
+          }
+        },
+        "attachBar": {
+          "path": [
+            0,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "columnL": {
+          "path": [
+            0,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "columnR": {
+          "path": [
+            0,
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ruler": {
+          "path": [
+            0,
+            1,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "markers": {
+          "path": [
+            0,
+            1,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 16
+          }
+        },
+        "level": {
+          "path": [
+            0,
+            1,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "columnControl": {
+          "path": [
+            0,
+            1,
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "showPanel": {
+          "path": [
+            0,
+            1,
+            9,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "positionPanel": {
+          "path": [
+            0,
+            1,
+            9,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            0,
+            1,
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "masses": {
+          "path": [
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "carousel": {
+          "path": [
+            0,
+            1,
+            9,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "carouselNext": {
+          "path": [
+            0,
+            1,
+            9,
+            2,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "background",
+          "mode": "opacity"
+        },
+        {
+          "node": "fulcrum",
+          "mode": "opacity"
+        },
+        {
+          "node": "plank",
+          "mode": "opacity"
+        },
+        {
+          "node": "attachBar",
+          "mode": "opacity"
+        },
+        {
+          "node": "columnL",
+          "mode": "opacity"
+        },
+        {
+          "node": "columnR",
+          "mode": "opacity"
+        },
+        {
+          "node": "masses",
+          "mode": "art"
+        }
+      ],
+      "orbitHide": [
+        "ruler",
+        "markers",
+        "level",
+        "masses",
+        {
+          "node": "nonMass",
+          "fromChild": 11
+        }
+      ],
+      "objects": [
+        {
+          "id": "plank",
+          "node": "plankRect",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "plankTilt",
+          "node": "plankRect",
+          "prop": "height",
+          "tol": 1
+        },
+        {
+          "id": "fulcrum",
+          "node": "fulcrumPath",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "columnL",
+          "node": "columnL",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "columnR",
+          "node": "columnR",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "columnLPos",
+          "node": "columnL",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "columnRPos",
+          "node": "columnR",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "masses",
+          "node": "masses",
+          "prop": "points",
+          "tol": 2
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "columnControl": "columnControl",
+        "showPanel": "showPanel",
+        "positionPanel": "positionPanel",
+        "carousel": "carouselNext"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "intro-on-plank",
+      "screen": 0,
+      "add": [
+        {
+          "factory": "massList.get",
+          "args": [
+            0
+          ],
+          "as": "a"
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "a"
+            },
+            -1.5
+          ]
+        },
+        {
+          "factory": "massList.get",
+          "args": [
+            1
+          ],
+          "as": "b"
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "b"
+            },
+            -0.75
+          ]
+        },
+        {
+          "factory": "massList.get",
+          "args": [
+            2
+          ],
+          "as": "c"
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "c"
+            },
+            1.25
+          ]
+        }
+      ]
+    },
+    {
+      "name": "intro-tilted",
+      "screen": 0,
+      "add": [
+        {
+          "factory": "massList.get",
+          "args": [
+            0
+          ],
+          "as": "a"
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "a"
+            },
+            -1.5
+          ]
+        },
+        {
+          "factory": "massList.get",
+          "args": [
+            1
+          ],
+          "as": "b"
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "b"
+            },
+            -0.75
+          ]
+        },
+        {
+          "factory": "massList.get",
+          "args": [
+            2
+          ],
+          "as": "c"
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "c"
+            },
+            1.25
+          ]
+        },
+        {
+          "factory": "plank.forceAngle",
+          "args": [
+            -0.146
+          ]
+        }
+      ],
+      "set": {
+        "columnStateProperty": {
+          "$enum": "NO_COLUMNS"
+        }
+      }
+    },
+    {
+      "name": "intro-max",
+      "screen": 0,
+      "add": [
+        {
+          "factory": "massList.get",
+          "args": [
+            0
+          ],
+          "as": "a"
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "a"
+            },
+            -1.5
+          ]
+        },
+        {
+          "factory": "massList.get",
+          "args": [
+            1
+          ],
+          "as": "b"
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "b"
+            },
+            -0.75
+          ]
+        },
+        {
+          "factory": "massList.get",
+          "args": [
+            2
+          ],
+          "as": "c"
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "c"
+            },
+            -1.25
+          ]
+        },
+        {
+          "factory": "plank.forceToMaxAndStill"
+        }
+      ],
+      "set": {
+        "columnStateProperty": {
+          "$enum": "NO_COLUMNS"
+        }
+      }
+    },
+    {
+      "name": "intro-ground",
+      "screen": 0,
+      "reset": true,
+      "set": {
+        "massList.1.positionProperty": {
+          "x": -2.65,
+          "y": 0
+        },
+        "massList.2.positionProperty": {
+          "x": 1.9,
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "lab-bricks",
+      "screen": 1,
+      "add": [
+        {
+          "factory": "brickStackGroup.createNextElement",
+          "args": [
+            1,
+            {
+              "$vector": [
+                0,
+                0
+              ]
+            }
+          ],
+          "as": "b1",
+          "set": {
+            "userControlledProperty": false
+          }
+        },
+        {
+          "factory": "addMass",
+          "args": [
+            {
+              "$ref": "b1"
+            }
+          ]
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "b1"
+            },
+            -2
+          ]
+        },
+        {
+          "factory": "brickStackGroup.createNextElement",
+          "args": [
+            2,
+            {
+              "$vector": [
+                0,
+                0
+              ]
+            }
+          ],
+          "as": "b2",
+          "set": {
+            "userControlledProperty": false
+          }
+        },
+        {
+          "factory": "addMass",
+          "args": [
+            {
+              "$ref": "b2"
+            }
+          ]
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "b2"
+            },
+            -1.25
+          ]
+        },
+        {
+          "factory": "brickStackGroup.createNextElement",
+          "args": [
+            3,
+            {
+              "$vector": [
+                0,
+                0
+              ]
+            }
+          ],
+          "as": "b3",
+          "set": {
+            "userControlledProperty": false
+          }
+        },
+        {
+          "factory": "addMass",
+          "args": [
+            {
+              "$ref": "b3"
+            }
+          ]
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "b3"
+            },
+            0.75
+          ]
+        },
+        {
+          "factory": "brickStackGroup.createNextElement",
+          "args": [
+            4,
+            {
+              "$vector": [
+                0,
+                0
+              ]
+            }
+          ],
+          "as": "b4",
+          "set": {
+            "userControlledProperty": false
+          }
+        },
+        {
+          "factory": "addMass",
+          "args": [
+            {
+              "$ref": "b4"
+            }
+          ]
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "b4"
+            },
+            1.75
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lab-bricks-tilt",
+      "screen": 1,
+      "add": [
+        {
+          "factory": "brickStackGroup.createNextElement",
+          "args": [
+            1,
+            {
+              "$vector": [
+                0,
+                0
+              ]
+            }
+          ],
+          "as": "b1",
+          "set": {
+            "userControlledProperty": false
+          }
+        },
+        {
+          "factory": "addMass",
+          "args": [
+            {
+              "$ref": "b1"
+            }
+          ]
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "b1"
+            },
+            -2
+          ]
+        },
+        {
+          "factory": "brickStackGroup.createNextElement",
+          "args": [
+            2,
+            {
+              "$vector": [
+                0,
+                0
+              ]
+            }
+          ],
+          "as": "b2",
+          "set": {
+            "userControlledProperty": false
+          }
+        },
+        {
+          "factory": "addMass",
+          "args": [
+            {
+              "$ref": "b2"
+            }
+          ]
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "b2"
+            },
+            -1.25
+          ]
+        },
+        {
+          "factory": "brickStackGroup.createNextElement",
+          "args": [
+            3,
+            {
+              "$vector": [
+                0,
+                0
+              ]
+            }
+          ],
+          "as": "b3",
+          "set": {
+            "userControlledProperty": false
+          }
+        },
+        {
+          "factory": "addMass",
+          "args": [
+            {
+              "$ref": "b3"
+            }
+          ]
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "b3"
+            },
+            0.75
+          ]
+        },
+        {
+          "factory": "brickStackGroup.createNextElement",
+          "args": [
+            4,
+            {
+              "$vector": [
+                0,
+                0
+              ]
+            }
+          ],
+          "as": "b4",
+          "set": {
+            "userControlledProperty": false
+          }
+        },
+        {
+          "factory": "addMass",
+          "args": [
+            {
+              "$ref": "b4"
+            }
+          ]
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "b4"
+            },
+            1.75
+          ]
+        },
+        {
+          "factory": "plank.forceAngle",
+          "args": [
+            -0.3398
+          ]
+        }
+      ],
+      "set": {
+        "columnStateProperty": {
+          "$enum": "NO_COLUMNS"
+        }
+      }
+    },
+    {
+      "name": "lab-mystery",
+      "screen": 1,
+      "add": [
+        {
+          "factory": "mysteryMassGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                0,
+                0
+              ]
+            },
+            0
+          ],
+          "as": "q0",
+          "set": {
+            "userControlledProperty": false
+          }
+        },
+        {
+          "factory": "addMass",
+          "args": [
+            {
+              "$ref": "q0"
+            }
+          ]
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "q0"
+            },
+            -0.5
+          ]
+        },
+        {
+          "factory": "mysteryMassGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                0,
+                0
+              ]
+            },
+            3
+          ],
+          "as": "q3",
+          "set": {
+            "userControlledProperty": false
+          }
+        },
+        {
+          "factory": "addMass",
+          "args": [
+            {
+              "$ref": "q3"
+            }
+          ]
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "q3"
+            },
+            0.5
+          ]
+        },
+        {
+          "factory": "mysteryMassGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                0,
+                0
+              ]
+            },
+            5
+          ],
+          "as": "q5",
+          "set": {
+            "userControlledProperty": false
+          }
+        },
+        {
+          "factory": "addMass",
+          "args": [
+            {
+              "$ref": "q5"
+            }
+          ]
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "q5"
+            },
+            1.5
+          ]
+        },
+        {
+          "factory": "mysteryMassGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                0,
+                0
+              ]
+            },
+            7
+          ],
+          "as": "q7",
+          "set": {
+            "userControlledProperty": false
+          }
+        },
+        {
+          "factory": "addMass",
+          "args": [
+            {
+              "$ref": "q7"
+            }
+          ]
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "q7"
+            },
+            -1.75
+          ]
+        },
+        {
+          "factory": "mysteryMassGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                0,
+                0
+              ]
+            },
+            1
+          ],
+          "as": "q1",
+          "set": {
+            "userControlledProperty": false
+          }
+        },
+        {
+          "factory": "addMass",
+          "args": [
+            {
+              "$ref": "q1"
+            }
+          ]
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "q1"
+            },
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lab-mixed-max",
+      "screen": 1,
+      "add": [
+        {
+          "factory": "brickStackGroup.createNextElement",
+          "args": [
+            2,
+            {
+              "$vector": [
+                0,
+                0
+              ]
+            }
+          ],
+          "as": "b2",
+          "set": {
+            "userControlledProperty": false
+          }
+        },
+        {
+          "factory": "addMass",
+          "args": [
+            {
+              "$ref": "b2"
+            }
+          ]
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "b2"
+            },
+            1.25
+          ]
+        },
+        {
+          "factory": "mysteryMassGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                0,
+                0
+              ]
+            },
+            6
+          ],
+          "as": "q6",
+          "set": {
+            "userControlledProperty": false
+          }
+        },
+        {
+          "factory": "addMass",
+          "args": [
+            {
+              "$ref": "q6"
+            }
+          ]
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "q6"
+            },
+            -1.25
+          ]
+        },
+        {
+          "factory": "mysteryMassGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                0,
+                0
+              ]
+            },
+            2
+          ],
+          "as": "q2",
+          "set": {
+            "userControlledProperty": false
+          }
+        },
+        {
+          "factory": "addMass",
+          "args": [
+            {
+              "$ref": "q2"
+            }
+          ]
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "q2"
+            },
+            -0.25
+          ]
+        },
+        {
+          "factory": "plank.forceToMaxAndStill"
+        }
+      ],
+      "set": {
+        "columnStateProperty": {
+          "$enum": "NO_COLUMNS"
+        }
+      }
+    },
+    {
+      "name": "lab-mixed-neg",
+      "screen": 1,
+      "add": [
+        {
+          "factory": "brickStackGroup.createNextElement",
+          "args": [
+            4,
+            {
+              "$vector": [
+                0,
+                0
+              ]
+            }
+          ],
+          "as": "b4",
+          "set": {
+            "userControlledProperty": false
+          }
+        },
+        {
+          "factory": "addMass",
+          "args": [
+            {
+              "$ref": "b4"
+            }
+          ]
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "b4"
+            },
+            2.0
+          ]
+        },
+        {
+          "factory": "mysteryMassGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                0,
+                0
+              ]
+            },
+            4
+          ],
+          "as": "q4",
+          "set": {
+            "userControlledProperty": false
+          }
+        },
+        {
+          "factory": "addMass",
+          "args": [
+            {
+              "$ref": "q4"
+            }
+          ]
+        },
+        {
+          "factory": "plank.addMassToSurfaceAt",
+          "args": [
+            {
+              "$ref": "q4"
+            },
+            -1.0
+          ]
+        },
+        {
+          "factory": "plank.forceAngle",
+          "args": [
+            -0.3398
+          ]
+        }
+      ],
+      "set": {
+        "columnStateProperty": {
+          "$enum": "NO_COLUMNS"
+        }
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "plankPose",
+      "screen": 1,
+      "test": "tests/scenes/balancing-act/derive.test.mjs",
+      "trend": {
+        "read": "tilt",
+        "scene": "plank",
+        "relation": "increasing"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "screen": 0,
+      "node": "trashCan",
+      "dx": -300,
+      "dy": -100,
+      "read": [
+        "m2",
+        "tilt"
+      ]
+    },
+    {
+      "op": "touch",
+      "screen": 0,
+      "node": "trashCan",
+      "dx": -120,
+      "dy": -60,
+      "read": [
+        "m2",
+        "tilt"
+      ]
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order",
+      "na": "이 버전(1.3.6)의 화면에는 Tab으로 가는 곳이 없습니다(2D 페이지에서도 Tab 정지 0개, V15 측정)"
+    },
+    {
+      "op": "focus-highlight",
+      "na": "Tab 정지가 2D에서도 없어 초점 강조를 비교할 곳이 없습니다"
+    },
+    {
+      "op": "home-back"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "na": "이 시뮬레이션에는 확대 조작이 없습니다"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover"
+    },
+    {
+      "op": "hitbox",
+      "step": 6,
+      "tolPx": 4,
+      "maxShare": 0.04,
+      "views": [
+        {
+          "mode": "fixed"
+        }
+      ],
+      "poses": [
+        {
+          "name": "intro-start",
+          "screen": 0
+        },
+        {
+          "name": "intro-on-plank",
+          "screen": 0,
+          "add": [
+            {
+              "factory": "massList.get",
+              "args": [
+                0
+              ],
+              "as": "a"
+            },
+            {
+              "factory": "plank.addMassToSurfaceAt",
+              "args": [
+                {
+                  "$ref": "a"
+                },
+                -1.5
+              ]
+            },
+            {
+              "factory": "massList.get",
+              "args": [
+                1
+              ],
+              "as": "b"
+            },
+            {
+              "factory": "plank.addMassToSurfaceAt",
+              "args": [
+                {
+                  "$ref": "b"
+                },
+                -0.75
+              ]
+            },
+            {
+              "factory": "massList.get",
+              "args": [
+                2
+              ],
+              "as": "c"
+            },
+            {
+              "factory": "plank.addMassToSurfaceAt",
+              "args": [
+                {
+                  "$ref": "c"
+                },
+                1.25
+              ]
+            }
+          ]
+        },
+        {
+          "name": "intro-tilted",
+          "screen": 0,
+          "add": [
+            {
+              "factory": "massList.get",
+              "args": [
+                0
+              ],
+              "as": "a"
+            },
+            {
+              "factory": "plank.addMassToSurfaceAt",
+              "args": [
+                {
+                  "$ref": "a"
+                },
+                -1.5
+              ]
+            },
+            {
+              "factory": "massList.get",
+              "args": [
+                1
+              ],
+              "as": "b"
+            },
+            {
+              "factory": "plank.addMassToSurfaceAt",
+              "args": [
+                {
+                  "$ref": "b"
+                },
+                -0.75
+              ]
+            },
+            {
+              "factory": "massList.get",
+              "args": [
+                2
+              ],
+              "as": "c"
+            },
+            {
+              "factory": "plank.addMassToSurfaceAt",
+              "args": [
+                {
+                  "$ref": "c"
+                },
+                1.25
+              ]
+            },
+            {
+              "factory": "plank.forceAngle",
+              "args": [
+                -0.146
+              ]
+            }
+          ],
+          "set": {
+            "columnStateProperty": {
+              "$enum": "NO_COLUMNS"
+            }
+          }
+        },
+        {
+          "name": "intro-over-panel",
+          "screen": 0,
+          "reset": true,
+          "set": {
+            "massList.2.positionProperty": {
+              "x": 3.7,
+              "y": 1.6
+            },
+            "massList.0.positionProperty": {
+              "x": -0.6,
+              "y": -0.5
+            }
+          }
+        },
+        {
+          "name": "lab-bricks",
+          "screen": 1,
+          "add": [
+            {
+              "factory": "brickStackGroup.createNextElement",
+              "args": [
+                1,
+                {
+                  "$vector": [
+                    0,
+                    0
+                  ]
+                }
+              ],
+              "as": "b1",
+              "set": {
+                "userControlledProperty": false
+              }
+            },
+            {
+              "factory": "addMass",
+              "args": [
+                {
+                  "$ref": "b1"
+                }
+              ]
+            },
+            {
+              "factory": "plank.addMassToSurfaceAt",
+              "args": [
+                {
+                  "$ref": "b1"
+                },
+                -2
+              ]
+            },
+            {
+              "factory": "brickStackGroup.createNextElement",
+              "args": [
+                2,
+                {
+                  "$vector": [
+                    0,
+                    0
+                  ]
+                }
+              ],
+              "as": "b2",
+              "set": {
+                "userControlledProperty": false
+              }
+            },
+            {
+              "factory": "addMass",
+              "args": [
+                {
+                  "$ref": "b2"
+                }
+              ]
+            },
+            {
+              "factory": "plank.addMassToSurfaceAt",
+              "args": [
+                {
+                  "$ref": "b2"
+                },
+                -1.25
+              ]
+            },
+            {
+              "factory": "brickStackGroup.createNextElement",
+              "args": [
+                3,
+                {
+                  "$vector": [
+                    0,
+                    0
+                  ]
+                }
+              ],
+              "as": "b3",
+              "set": {
+                "userControlledProperty": false
+              }
+            },
+            {
+              "factory": "addMass",
+              "args": [
+                {
+                  "$ref": "b3"
+                }
+              ]
+            },
+            {
+              "factory": "plank.addMassToSurfaceAt",
+              "args": [
+                {
+                  "$ref": "b3"
+                },
+                0.75
+              ]
+            },
+            {
+              "factory": "brickStackGroup.createNextElement",
+              "args": [
+                4,
+                {
+                  "$vector": [
+                    0,
+                    0
+                  ]
+                }
+              ],
+              "as": "b4",
+              "set": {
+                "userControlledProperty": false
+              }
+            },
+            {
+              "factory": "addMass",
+              "args": [
+                {
+                  "$ref": "b4"
+                }
+              ]
+            },
+            {
+              "factory": "plank.addMassToSurfaceAt",
+              "args": [
+                {
+                  "$ref": "b4"
+                },
+                1.75
+              ]
+            }
+          ]
+        },
+        {
+          "name": "lab-mystery-tilt",
+          "screen": 1,
+          "add": [
+            {
+              "factory": "mysteryMassGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    0,
+                    0
+                  ]
+                },
+                0
+              ],
+              "as": "q0",
+              "set": {
+                "userControlledProperty": false
+              }
+            },
+            {
+              "factory": "addMass",
+              "args": [
+                {
+                  "$ref": "q0"
+                }
+              ]
+            },
+            {
+              "factory": "plank.addMassToSurfaceAt",
+              "args": [
+                {
+                  "$ref": "q0"
+                },
+                -0.5
+              ]
+            },
+            {
+              "factory": "mysteryMassGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    0,
+                    0
+                  ]
+                },
+                3
+              ],
+              "as": "q3",
+              "set": {
+                "userControlledProperty": false
+              }
+            },
+            {
+              "factory": "addMass",
+              "args": [
+                {
+                  "$ref": "q3"
+                }
+              ]
+            },
+            {
+              "factory": "plank.addMassToSurfaceAt",
+              "args": [
+                {
+                  "$ref": "q3"
+                },
+                0.5
+              ]
+            },
+            {
+              "factory": "mysteryMassGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    0,
+                    0
+                  ]
+                },
+                5
+              ],
+              "as": "q5",
+              "set": {
+                "userControlledProperty": false
+              }
+            },
+            {
+              "factory": "addMass",
+              "args": [
+                {
+                  "$ref": "q5"
+                }
+              ]
+            },
+            {
+              "factory": "plank.addMassToSurfaceAt",
+              "args": [
+                {
+                  "$ref": "q5"
+                },
+                1.5
+              ]
+            },
+            {
+              "factory": "mysteryMassGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    0,
+                    0
+                  ]
+                },
+                7
+              ],
+              "as": "q7",
+              "set": {
+                "userControlledProperty": false
+              }
+            },
+            {
+              "factory": "addMass",
+              "args": [
+                {
+                  "$ref": "q7"
+                }
+              ]
+            },
+            {
+              "factory": "plank.addMassToSurfaceAt",
+              "args": [
+                {
+                  "$ref": "q7"
+                },
+                -1.75
+              ]
+            },
+            {
+              "factory": "mysteryMassGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    0,
+                    0
+                  ]
+                },
+                1
+              ],
+              "as": "q1",
+              "set": {
+                "userControlledProperty": false
+              }
+            },
+            {
+              "factory": "addMass",
+              "args": [
+                {
+                  "$ref": "q1"
+                }
+              ]
+            },
+            {
+              "factory": "plank.addMassToSurfaceAt",
+              "args": [
+                {
+                  "$ref": "q1"
+                },
+                1.0
+              ]
+            },
+            {
+              "factory": "plank.forceAngle",
+              "args": [
+                -0.3398
+              ]
+            }
+          ],
+          "set": {
+            "columnStateProperty": {
+              "$enum": "NO_COLUMNS"
+            }
+          }
+        },
+        {
+          "name": "lab-over-carousel",
+          "screen": 1,
+          "add": [
+            {
+              "factory": "brickStackGroup.createNextElement",
+              "args": [
+                3,
+                {
+                  "$vector": [
+                    0,
+                    0
+                  ]
+                }
+              ],
+              "as": "b3",
+              "set": {
+                "userControlledProperty": false
+              }
+            },
+            {
+              "factory": "addMass",
+              "args": [
+                {
+                  "$ref": "b3"
+                }
+              ]
+            },
+            {
+              "factory": "mysteryMassGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    0,
+                    0
+                  ]
+                },
+                2
+              ],
+              "as": "q2",
+              "set": {
+                "userControlledProperty": false
+              }
+            },
+            {
+              "factory": "addMass",
+              "args": [
+                {
+                  "$ref": "q2"
+                }
+              ]
+            }
+          ],
+          "set": {
+            "massList.0.positionProperty": {
+              "x": 4.0,
+              "y": 0.9
+            },
+            "massList.1.positionProperty": {
+              "x": 2.6,
+              "y": 1.2
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

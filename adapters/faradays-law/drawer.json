@@ -1,0 +1,28 @@
+{
+  "simId": "faradays-law",
+  "schemaVersion": 1,
+  "groups": [
+    { "id": "coil", "name": "코일" },
+    { "id": "motion", "name": "자석의 움직임" },
+    { "id": "result", "name": "유도 결과" },
+    { "id": "basic", "name": "기본" }
+  ],
+  "measurements": [
+    { "key": "time", "name": "시간", "unit": "s", "group": "basic" },
+    { "key": "coilCount", "name": "연결한 코일 수", "short": "연결한 코일 수", "unit": "", "primary": true, "order": 4, "hint": "전압계에 연결한 코일의 개수", "group": "coil" },
+    { "key": "coilTurns", "name": "아래 코일의 감은 수 N (모델 값)", "unit": "", "group": "coil", "kind": "model" },
+    { "key": "magnetSpeed", "name": "자석의 속력 (화면 좌표)", "unit": "px/s", "group": "motion", "kind": "screen" },
+    { "key": "magneticFlux", "name": "아래 코일 중심의 자기장 (모델 값, 한 바퀴 선속 대신 씀)", "short": "코일 중심 자기장", "unit": "", "primary": true, "order": 3, "precision": 3, "hint": "상대값. 모델은 코일 중심 한 점의 자기장으로 선속을 대신함", "group": "result", "kind": "model" },
+    { "key": "fluxChangeRate", "name": "아래 코일 선속 변화율 ΔΦ/Δt (모델 값, 코일 중심 자기장의 변화율로 대신함)", "short": "선속 변화율", "unit": "1/s", "primary": true, "order": 2, "precision": 3, "hint": "상대값. 자석이 빨리 움직일수록 큼", "group": "result", "kind": "model" },
+    { "key": "emf", "name": "아래 코일의 유도 기전력 (모델 값)", "unit": "", "group": "result", "kind": "model" },
+    { "key": "topEmf", "name": "위 코일의 유도 기전력 (모델 값)", "unit": "", "group": "result", "kind": "model" },
+    { "key": "totalEmf", "name": "전압계에 걸린 기전력 합 (모델 값, 바늘은 이 값의 0.2배를 늦게 따라감)", "short": "전압계 기전력", "unit": "", "primary": true, "order": 1, "precision": 3, "hint": "상대값. 크기는 세기, 부호는 전류 방향", "group": "result", "kind": "model" },
+    { "key": "peakSpeed", "name": "최근 움직임의 최대 속력 (화면 좌표)", "unit": "px/s", "group": "motion", "kind": "screen" },
+    { "key": "peakEmf", "name": "최근 움직임의 최대 기전력 크기 (모델 값)", "unit": "", "group": "result", "kind": "model" }
+  ],
+  "graphs": [
+    { "id": "emf-vs-flux-rate", "title": "자기 선속의 변화율과 유도 기전력", "x": "fluxChangeRate", "y": "emf", "fit": "linear" },
+    { "id": "peak-emf-vs-peak-speed", "title": "같은 길로 지날 때 자석의 최대 속력과 최대 기전력", "x": "peakSpeed", "y": "peakEmf", "fit": "linear" },
+    { "id": "flux-and-emf-vs-time", "title": "시간에 따른 코일 중심 자기장(선속 대신)과 기전력", "x": "time", "y": [ "magneticFlux", "emf" ], "fit": null }
+  ]
+}

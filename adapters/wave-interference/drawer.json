@@ -1,0 +1,16 @@
+{
+  "simId": "wave-interference",
+  "schemaVersion": 1,
+  "measurements": [
+    { "key": "wavelength", "name": "파장", "short": "파장", "unit": "nm", "classUnit": { "unit": "m", "factor": 1e-9 }, "displayUnits": [ { "unit": "cm", "factor": 1e-7 } ], "primary": true, "order": 1, "precision": 3, "hint": "마루와 마루 사이의 거리" },
+    { "key": "slitSeparation", "name": "두 슬릿(파원) 사이 간격", "short": "슬릿 간격 d", "unit": "nm", "classUnit": { "unit": "m", "factor": 1e-9 }, "displayUnits": [ { "unit": "cm", "factor": 1e-7 } ], "primary": true, "order": 2, "precision": 3, "hint": "두 슬릿(파원) 사이의 거리" },
+    { "key": "slitWidth", "name": "슬릿의 폭", "short": "슬릿 폭 a", "unit": "nm", "classUnit": { "unit": "m", "factor": 1e-9 }, "displayUnits": [ { "unit": "cm", "factor": 1e-7 } ], "primary": true, "order": 3, "precision": 3, "hint": "슬릿 한 개의 폭" },
+    { "key": "screenDistance", "name": "슬릿(파원)과 스크린 사이 거리", "short": "스크린 거리 L", "unit": "nm", "classUnit": { "unit": "m", "factor": 1e-9 }, "displayUnits": [ { "unit": "cm", "factor": 1e-7 } ], "primary": true, "order": 4, "precision": 3, "hint": "슬릿에서 스크린까지의 거리" },
+    { "key": "fringeSpacing", "name": "가운데 밝은 무늬에서 첫째 밝은 무늬까지 거리 (스크린에서 잰 값)", "short": "무늬 간격", "unit": "nm", "classUnit": { "unit": "m", "factor": 1e-9 }, "displayUnits": [ { "unit": "cm", "factor": 1e-7 } ], "primary": true, "order": 5, "precision": 3, "hint": "가운데 밝은 무늬에서 첫째 밝은 무늬까지 (스크린에서 잰 값)" }
+  ],
+  "graphs": [
+    { "id": "fringe-vs-wavelength", "title": "파장과 무늬 간격", "x": "wavelength", "y": "fringeSpacing", "fit": "linear" },
+    { "id": "fringe-vs-screen-distance", "title": "스크린 거리와 무늬 간격", "x": "screenDistance", "y": "fringeSpacing", "fit": "linear" },
+    { "id": "fringe-vs-slit-separation", "title": "슬릿 간격과 무늬 간격", "x": "slitSeparation", "y": "fringeSpacing", "fit": null }
+  ]
+}

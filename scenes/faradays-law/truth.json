@@ -1,0 +1,730 @@
+{
+  "schemaVersion": 1,
+  "simId": "faradays-law",
+  "orbit": "interactive",
+  "genuine3d": false,
+  "orbitView": {
+    "portraitZoom": 0.9,
+    "targetX": -70,
+    "portrait": {
+      "zoom": 1.0,
+      "targetX": -14,
+      "targetY": -20
+    }
+  },
+  "toggle": {
+    "corner": "bottom-left",
+    "dx": 0,
+    "dy": 66,
+    "maxWidth": 150,
+    "concepts": { "corner": "top-right", "dx": 0, "dy": 0, "maxWidth": 360 },
+    "landscape": {
+      "corner": "bottom-left",
+      "dx": 0,
+      "dy": 66,
+      "size": "small",
+      "maxWidth": 150,
+      "concepts": { "corner": "top-left", "fraction": { "x": 0.385, "y": 0 }, "dx": 0, "dy": 8, "maxWidth": 170 },
+      "orbit": {
+        "corner": "bottom-left",
+        "dx": 0,
+        "dy": 66,
+        "size": "small",
+        "maxWidth": 150,
+        "concepts": { "corner": "top-left", "fraction": { "x": 0.46, "y": 0 }, "dx": 0, "dy": 8, "maxWidth": 140 }
+      },
+      "small": {
+        "corner": "bottom-left",
+        "dx": 0,
+        "dy": 70,
+        "size": "small",
+        "maxWidth": 150,
+        "compact": true,
+        "info": "toggle",
+        "concepts": { "corner": "top-left", "fraction": { "x": 0.47, "y": 0 }, "dx": 0, "dy": 8, "maxWidth": 110, "fold": true },
+        "orbit": {
+          "corner": "bottom-left",
+          "dx": 0,
+          "dy": 70,
+          "size": "small",
+          "maxWidth": 150,
+          "compact": true,
+          "info": "toggle",
+          "concepts": { "corner": "top-left", "fraction": { "x": 0.5, "y": 0 }, "dx": 0, "dy": 8, "maxWidth": 110, "fold": true }
+        }
+      }
+    },
+    "portrait": {
+      "corner": "bottom-left",
+      "dx": 0,
+      "dy": 66,
+      "orbit": { "corner": "bottom-left", "dx": 0, "dy": 66, "back": { "corner": "top-left", "dx": 0, "dy": 0 }, "caption": { "corner": "top-left", "dx": 0, "dy": 56 } }
+    }
+  },
+  "screens": [
+    {
+      "index": 0,
+      "readPaths": {
+        "magnetPos": "magnet.positionProperty.value",
+        "magnetOrientation": "magnet.orientationProperty.value.name",
+        "voltage": "voltageProperty.value",
+        "voltmeterOn": "voltmeterVisibleProperty.value",
+        "twoCoils": "topCoilVisibleProperty.value",
+        "fieldLinesOn": "magnet.fieldLinesVisibleProperty.value",
+        "coilFlux": "bottomCoil.magneticFieldProperty.value",
+        "bottomCoilPos": "bottomCoil.position",
+        "topCoilPos": "topCoil.position",
+        "bottomLoops": "bottomCoil.numberOfSpirals",
+        "topLoops": "topCoil.numberOfSpirals",
+        "arrowsOn": "magnetArrowsVisibleProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "wires": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "topWiresA": {
+          "path": [
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "bulb": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "halo": {
+          "path": [
+            2,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "coilBack": {
+          "path": [
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "topCoilBack": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "controls": {
+          "path": [
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "flipButton": {
+          "path": [
+            5,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "voltmeterCheckbox": {
+          "path": [
+            5,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "fieldCheckbox": {
+          "path": [
+            5,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "coilButtons": {
+          "path": [
+            5,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            5,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "voltmeterAll": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "meter": {
+          "path": [
+            6,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "meterBody": {
+          "path": [
+            6,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "gauge": {
+          "path": [
+            6,
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "needle2d": {
+          "path": [
+            6,
+            0,
+            1,
+            0,
+            4
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "meterPlus": {
+          "path": [
+            6,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "meterMinus": {
+          "path": [
+            6,
+            0,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "voltmeterWires": {
+          "path": [
+            6,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "magnetGroup": {
+          "path": [
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 8
+          }
+        },
+        "fieldLines2d": {
+          "path": [
+            7,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "magnetBody": {
+          "path": [
+            7,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "magnetArrows": {
+          "path": [
+            7,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "magnetHintLeft": {
+          "path": [
+            7,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "magnetHintRight": {
+          "path": [
+            7,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "coilFront": {
+          "path": [
+            8
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "topCoilFront": {
+          "path": [
+            9
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "coilButtonOne": {
+          "path": [
+            5,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "coilButtonTwo": {
+          "path": [
+            5,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "wires",
+          "mode": "opacity"
+        },
+        {
+          "node": "bulb",
+          "mode": "opacity"
+        },
+        {
+          "node": "coilBack",
+          "mode": "opacity"
+        },
+        {
+          "node": "coilFront",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCoilBack",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCoilFront",
+          "mode": "opacity"
+        },
+        {
+          "node": "voltmeterAll",
+          "mode": "opacity"
+        },
+        {
+          "node": "fieldLines2d",
+          "mode": "opacity"
+        },
+        {
+          "node": "magnetBody",
+          "mode": "opacity"
+        },
+        {
+          "node": "magnetArrows",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "magnetHintLeft",
+        "magnetHintRight"
+      ],
+      "objects": [
+        {
+          "id": "magnet",
+          "node": "magnetBody",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "needle",
+          "node": "needle2d",
+          "ref": "center",
+          "tol": 4
+        },
+        {
+          "id": "bulbGlow",
+          "node": "halo",
+          "prop": "width",
+          "tol": 4
+        },
+        {
+          "id": "bulbGlowOn",
+          "node": "halo",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "fieldLines",
+          "node": "fieldLines2d",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "topCoil",
+          "node": "topCoilBack",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "voltmeter",
+          "node": "voltmeterAll",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "twoCoilLeads",
+          "node": "topWiresA",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "magnetArrows",
+          "node": "magnetArrows",
+          "prop": "visible",
+          "tol": 0
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "magnet": "magnetBody",
+        "flip": "flipButton",
+        "voltmeterCheckbox": "voltmeterCheckbox",
+        "fieldCheckbox": "fieldCheckbox",
+        "singleCoil": "coilButtonOne",
+        "doubleCoil": "coilButtonTwo"
+      },
+      "pickYield": [
+        {
+          "node": "magnetBody",
+          "yieldTo": [
+            "flipButton",
+            "voltmeterCheckbox",
+            "fieldCheckbox",
+            "coilButtonOne",
+            "coilButtonTwo",
+            "resetAll"
+          ]
+        }
+      ]
+    }
+  ],
+  "states": [
+    {
+      "name": "flip-at-coil-centre",
+      "case": "코일 한가운데에서 자석 뒤집기, Δt = 0.1 s: ε = N·ΔΦ/Δt = 2 × (2 − (−2)) / 0.1 = 80"
+    },
+    {
+      "name": "move-inside-coil",
+      "case": "경계: 코일 안에서 자석을 20 px 움직여도 선속이 그대로면 ε = 0, 속력은 20 / 0.1 = 200 px/s"
+    },
+    {
+      "name": "two-coils-top",
+      "case": "코일 2개, 위 코일(N = 1) 한가운데에서 뒤집기, Δt = 0.1 s: ε = 1 × 4 / 0.1 = 40 (아래 코일 N = 2의 절반)"
+    },
+    {
+      "name": "magnet-at-rest",
+      "case": "경계: 자석이 멈춰 있으면 선속 변화도 기전력도 0"
+    },
+    {
+      "name": "field-lines-on",
+      "set": {
+        "magnet.fieldLinesVisibleProperty": true
+      }
+    },
+    {
+      "name": "voltmeter-on",
+      "set": {
+        "voltmeterVisibleProperty": true
+      }
+    },
+    {
+      "name": "volt-0.12",
+      "set": {
+        "voltageProperty": 0.12
+      }
+    },
+    {
+      "name": "volt-0.5",
+      "set": {
+        "voltageProperty": 0.5
+      }
+    },
+    {
+      "name": "volt-minus-0.7",
+      "set": {
+        "voltageProperty": -0.7
+      }
+    },
+    {
+      "name": "arrows-off",
+      "set": {
+        "magnetArrowsVisibleProperty": false
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "barMagnetField",
+      "test": "tests/scenes/faradays-law/derive.test.mjs",
+      "trend": {
+        "read": "coilFlux",
+        "scene": "fieldLines",
+        "relation": "monotone"
+      },
+      "concept": "자기력선은 실제 막대자석의 모양이고, 전압계와 전구는 시뮬레이션의 모델 값(코일 중심 한 점의 자기장)을 따릅니다"
+    },
+    {
+      "export": "fieldLineMeridians",
+      "test": "tests/scenes/faradays-law/derive.test.mjs",
+      "trend": {
+        "read": "coilFlux",
+        "scene": "fieldLines",
+        "relation": "monotone"
+      }
+    },
+    {
+      "export": "fluxThroughCoil",
+      "test": "tests/scenes/faradays-law/derive.test.mjs",
+      "trend": {
+        "read": "coilFlux",
+        "scene": "fieldLines",
+        "relation": "monotone"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "node": "magnetBody",
+      "dx": -150,
+      "dy": 60,
+      "read": [
+        "magnetPos"
+      ]
+    },
+    {
+      "op": "touch",
+      "node": "magnetBody",
+      "dx": -60,
+      "dy": 30,
+      "read": [
+        "magnetPos"
+      ]
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order"
+    },
+    {
+      "op": "focus-highlight"
+    },
+    {
+      "op": "home-back",
+      "na": "single-screen sim, no home screen"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "na": "this sim has no zoom"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover",
+      "poses": [ { "name": "magnet-up-field-lines", "set": { "magnet.fieldLinesVisibleProperty": true, "magnet.positionProperty": { "x": 647, "y": 100 } } } ],
+      "states": [ "voltmeter-on", "field-lines-on" ]
+    },
+    {
+      "op": "hitbox",
+      "step": 6,
+      "tolPx": 4,
+      "maxShare": 0.04,
+      "views": [
+        {
+          "mode": "fixed"
+        },
+        {
+          "mode": "orbit"
+        },
+        {
+          "mode": "orbit",
+          "yaw": 0.7,
+          "pitch": 0.55,
+          "zoom": 0.8
+        }
+      ],
+      "poses": [
+        {
+          "name": "start"
+        },
+        {
+          "name": "in-coil",
+          "set": {
+            "magnet.positionProperty": {
+              "x": 456,
+              "y": 320
+            }
+          }
+        },
+        {
+          "name": "over-bulb",
+          "set": {
+            "magnet.positionProperty": {
+              "x": 200,
+              "y": 215
+            }
+          }
+        },
+        {
+          "name": "over-controls",
+          "set": {
+            "magnet.positionProperty": {
+              "x": 660,
+              "y": 440
+            }
+          }
+        },
+        {
+          "name": "over-voltmeter",
+          "set": {
+            "voltmeterVisibleProperty": true,
+            "magnet.positionProperty": {
+              "x": 140,
+              "y": 120
+            }
+          }
+        },
+        {
+          "name": "two-coils",
+          "set": {
+            "topCoilVisibleProperty": true,
+            "magnet.positionProperty": {
+              "x": 520,
+              "y": 330
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

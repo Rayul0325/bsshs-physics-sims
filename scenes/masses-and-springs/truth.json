@@ -1,0 +1,6708 @@
+{
+ "schemaVersion": 1,
+ "simId": "masses-and-springs",
+ "orbit": "observe",
+ "genuine3d": false,
+ "projection": "ortho",
+ "orbitView": {
+  "yaw": -0.45,
+  "pitch": 0.2,
+  "zoom": 1.3,
+  "portraitZoom": 1.05,
+  "targetY": 10
+ },
+ "toggle": {
+  "corner": "top-left",
+  "dx": 0,
+  "dy": 0
+ },
+ "rotationNote": "돌려 보기는 관찰용입니다. 자, 스톱워치, 기준선, 이동 가능 선, 벡터 화살표, 에너지 그래프, 주기 추적은 평면 측정 도구라 돌려 보는 동안 숨깁니다.",
+ "screens": [
+  {
+   "index": 0,
+   "orbit": "observe",
+   "toggle": {
+    "corner": "top-left",
+    "dx": 0,
+    "dy": 0,
+    "maxWidth": 140,
+    "portrait": {
+     "corner": "top-left",
+     "dx": 0,
+     "dy": 0
+    },
+    "landscape": {
+     "corner": "top-right",
+     "dx": 0,
+     "dy": 0,
+     "anchor": {
+      "node": "panel1",
+      "place": "below",
+      "gap": 6
+     }
+    }
+   },
+   "readPaths": {
+    "top0": "springs[0].positionProperty.value",
+    "len0": "springs[0].lengthProperty.value",
+    "nat0": "springs[0].naturalRestingLengthProperty.value",
+    "thick0": "springs[0].thicknessProperty.value",
+    "top1": "springs[1].positionProperty.value",
+    "len1": "springs[1].lengthProperty.value",
+    "nat1": "springs[1].naturalRestingLengthProperty.value",
+    "thick1": "springs[1].thicknessProperty.value",
+    "att0": "masses[0].springProperty.value.positionProperty.value.x",
+    "user0": "masses[0].userControlledProperty.value",
+    "massX0": "masses[0].positionProperty.value.x",
+    "att1": "masses[1].springProperty.value.positionProperty.value.x",
+    "user1": "masses[1].userControlledProperty.value",
+    "massX1": "masses[1].positionProperty.value.x",
+    "att2": "masses[2].springProperty.value.positionProperty.value.x",
+    "user2": "masses[2].userControlledProperty.value",
+    "massX2": "masses[2].positionProperty.value.x",
+    "att3": "masses[3].springProperty.value.positionProperty.value.x",
+    "user3": "masses[3].userControlledProperty.value",
+    "massX3": "masses[3].positionProperty.value.x",
+    "att4": "masses[4].springProperty.value.positionProperty.value.x",
+    "user4": "masses[4].userControlledProperty.value",
+    "massX4": "masses[4].positionProperty.value.x",
+    "att5": "masses[5].springProperty.value.positionProperty.value.x",
+    "user5": "masses[5].userControlledProperty.value",
+    "massX5": "masses[5].positionProperty.value.x",
+    "att6": "masses[6].springProperty.value.positionProperty.value.x",
+    "user6": "masses[6].userControlledProperty.value",
+    "massX6": "masses[6].positionProperty.value.x",
+    "playing": "playingProperty.value"
+   },
+   "optional": [
+    "att0",
+    "att1",
+    "att2",
+    "att3",
+    "att4",
+    "att5",
+    "att6"
+   ],
+   "nodes": {
+    "view": {
+     "path": [],
+     "sig": {
+      "kind": "node",
+      "children": 16
+     }
+    },
+    "plane": {
+     "path": [
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "shelf": {
+     "path": [
+      7
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "combo": {
+     "path": [
+      8
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 5
+     }
+    },
+    "timeBox": {
+     "path": [
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "resetAll": {
+     "path": [
+      9,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "rightPanel": {
+     "path": [
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "movableLine": {
+     "path": [
+      13
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "massLayer": {
+     "path": [
+      14
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 7
+     }
+    },
+    "adjPanel": {
+     "path": [
+      4
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "panel1": {
+     "path": [
+      10,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "stopper1": {
+     "path": [
+      10,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "hanger": {
+     "path": [
+      10,
+      2
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "stopper2": {
+     "path": [
+      10,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "panel2": {
+     "path": [
+      10,
+      4
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "timer": {
+     "path": [
+      15,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ruler": {
+     "path": [
+      15,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 13
+     }
+    },
+    "spring1": {
+     "path": [
+      5
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "spring2": {
+     "path": [
+      6
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "refLine1": {
+     "path": [
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "refLine2": {
+     "path": [
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "refLine3": {
+     "path": [
+      11
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "refLine4": {
+     "path": [
+      12
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "mass0": {
+     "path": [
+      14,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 10
+     }
+    },
+    "massRect0": {
+     "path": [
+      14,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massHook0": {
+     "path": [
+      14,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massLabel0": {
+     "path": [
+      14,
+      0,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "massVec0_4": {
+     "path": [
+      14,
+      0,
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec0_5": {
+     "path": [
+      14,
+      0,
+      5
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec0_6": {
+     "path": [
+      14,
+      0,
+      6
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec0_7": {
+     "path": [
+      14,
+      0,
+      7
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec0_8": {
+     "path": [
+      14,
+      0,
+      8
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec0_9": {
+     "path": [
+      14,
+      0,
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "mass1": {
+     "path": [
+      14,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 10
+     }
+    },
+    "massRect1": {
+     "path": [
+      14,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massHook1": {
+     "path": [
+      14,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massLabel1": {
+     "path": [
+      14,
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "massVec1_4": {
+     "path": [
+      14,
+      1,
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec1_5": {
+     "path": [
+      14,
+      1,
+      5
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec1_6": {
+     "path": [
+      14,
+      1,
+      6
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec1_7": {
+     "path": [
+      14,
+      1,
+      7
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec1_8": {
+     "path": [
+      14,
+      1,
+      8
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec1_9": {
+     "path": [
+      14,
+      1,
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "mass2": {
+     "path": [
+      14,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 10
+     }
+    },
+    "massRect2": {
+     "path": [
+      14,
+      2,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massHook2": {
+     "path": [
+      14,
+      2,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massLabel2": {
+     "path": [
+      14,
+      2,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "massVec2_4": {
+     "path": [
+      14,
+      2,
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec2_5": {
+     "path": [
+      14,
+      2,
+      5
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec2_6": {
+     "path": [
+      14,
+      2,
+      6
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec2_7": {
+     "path": [
+      14,
+      2,
+      7
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec2_8": {
+     "path": [
+      14,
+      2,
+      8
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec2_9": {
+     "path": [
+      14,
+      2,
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "mass3": {
+     "path": [
+      14,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 10
+     }
+    },
+    "massRect3": {
+     "path": [
+      14,
+      3,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massHook3": {
+     "path": [
+      14,
+      3,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massLabel3": {
+     "path": [
+      14,
+      3,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "massVec3_4": {
+     "path": [
+      14,
+      3,
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec3_5": {
+     "path": [
+      14,
+      3,
+      5
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec3_6": {
+     "path": [
+      14,
+      3,
+      6
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec3_7": {
+     "path": [
+      14,
+      3,
+      7
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec3_8": {
+     "path": [
+      14,
+      3,
+      8
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec3_9": {
+     "path": [
+      14,
+      3,
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "mass4": {
+     "path": [
+      14,
+      4
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 10
+     }
+    },
+    "massRect4": {
+     "path": [
+      14,
+      4,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massHook4": {
+     "path": [
+      14,
+      4,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massLabel4": {
+     "path": [
+      14,
+      4,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "massVec4_4": {
+     "path": [
+      14,
+      4,
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec4_5": {
+     "path": [
+      14,
+      4,
+      5
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec4_6": {
+     "path": [
+      14,
+      4,
+      6
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec4_7": {
+     "path": [
+      14,
+      4,
+      7
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec4_8": {
+     "path": [
+      14,
+      4,
+      8
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec4_9": {
+     "path": [
+      14,
+      4,
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "mass5": {
+     "path": [
+      14,
+      5
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 10
+     }
+    },
+    "massRect5": {
+     "path": [
+      14,
+      5,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massHook5": {
+     "path": [
+      14,
+      5,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massLabel5": {
+     "path": [
+      14,
+      5,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "massVec5_4": {
+     "path": [
+      14,
+      5,
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec5_5": {
+     "path": [
+      14,
+      5,
+      5
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec5_6": {
+     "path": [
+      14,
+      5,
+      6
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec5_7": {
+     "path": [
+      14,
+      5,
+      7
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec5_8": {
+     "path": [
+      14,
+      5,
+      8
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec5_9": {
+     "path": [
+      14,
+      5,
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "mass6": {
+     "path": [
+      14,
+      6
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 10
+     }
+    },
+    "massRect6": {
+     "path": [
+      14,
+      6,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massHook6": {
+     "path": [
+      14,
+      6,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massLabel6": {
+     "path": [
+      14,
+      6,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "massVec6_4": {
+     "path": [
+      14,
+      6,
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec6_5": {
+     "path": [
+      14,
+      6,
+      5
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec6_6": {
+     "path": [
+      14,
+      6,
+      6
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec6_7": {
+     "path": [
+      14,
+      6,
+      7
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec6_8": {
+     "path": [
+      14,
+      6,
+      8
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec6_9": {
+     "path": [
+      14,
+      6,
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl0": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl1": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl2": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl3": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl4": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl5": {
+     "path": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "ctl6": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 4
+     }
+    },
+    "ctl7": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "ctl8": {
+     "path": [
+      1,
+      2,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl9": {
+     "path": [
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "ctl10": {
+     "path": [
+      9,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl11": {
+     "path": [
+      9,
+      0,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl12": {
+     "path": [
+      9,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl13": {
+     "path": [
+      9,
+      0,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl14": {
+     "path": [
+      9,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl15": {
+     "path": [
+      8
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 5
+     }
+    },
+    "ctl16": {
+     "path": [
+      8,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "ctl17": {
+     "path": [
+      8,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "ctl18": {
+     "path": [
+      8,
+      2
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "ctl19": {
+     "path": [
+      8,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "ctl20": {
+     "path": [
+      8,
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "ctl21": {
+     "path": [
+      13
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl22": {
+     "path": [
+      4,
+      1,
+      2,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl23": {
+     "path": [
+      4,
+      1,
+      2,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl24": {
+     "path": [
+      4,
+      1,
+      2,
+      0,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl25": {
+     "path": [
+      10,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl26": {
+     "path": [
+      10,
+      0,
+      1,
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "ctl27": {
+     "path": [
+      10,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl28": {
+     "path": [
+      10,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl29": {
+     "path": [
+      10,
+      4,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl30": {
+     "path": [
+      10,
+      4,
+      1,
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    }
+   },
+   "hide": [
+    {
+     "node": "plane",
+     "mode": "opacity"
+    },
+    {
+     "node": "spring1",
+     "mode": "opacity"
+    },
+    {
+     "node": "spring2",
+     "mode": "opacity"
+    },
+    {
+     "node": "hanger",
+     "mode": "self"
+    },
+    {
+     "node": "shelf",
+     "mode": "opacity"
+    },
+    {
+     "node": "massRect0",
+     "mode": "opacity"
+    },
+    {
+     "node": "massHook0",
+     "mode": "opacity"
+    },
+    {
+     "node": "massRect1",
+     "mode": "opacity"
+    },
+    {
+     "node": "massHook1",
+     "mode": "opacity"
+    },
+    {
+     "node": "massRect2",
+     "mode": "opacity"
+    },
+    {
+     "node": "massHook2",
+     "mode": "opacity"
+    },
+    {
+     "node": "massRect3",
+     "mode": "opacity"
+    },
+    {
+     "node": "massHook3",
+     "mode": "opacity"
+    },
+    {
+     "node": "massRect4",
+     "mode": "opacity"
+    },
+    {
+     "node": "massHook4",
+     "mode": "opacity"
+    },
+    {
+     "node": "massRect5",
+     "mode": "opacity"
+    },
+    {
+     "node": "massHook5",
+     "mode": "opacity"
+    },
+    {
+     "node": "massRect6",
+     "mode": "opacity"
+    },
+    {
+     "node": "massHook6",
+     "mode": "opacity"
+    },
+    {
+     "node": "massLabel0",
+     "mode": "opacity"
+    },
+    {
+     "node": "massLabel1",
+     "mode": "opacity"
+    },
+    {
+     "node": "massLabel2",
+     "mode": "opacity"
+    },
+    {
+     "node": "massLabel3",
+     "mode": "opacity"
+    },
+    {
+     "node": "massLabel4",
+     "mode": "opacity"
+    },
+    {
+     "node": "massLabel5",
+     "mode": "opacity"
+    },
+    {
+     "node": "massLabel6",
+     "mode": "opacity"
+    }
+   ],
+   "orbitHide": [
+    {
+     "node": "hanger",
+     "fromChild": 0
+    },
+    "refLine1",
+    "refLine2",
+    "refLine3",
+    "refLine4",
+    "movableLine",
+    "timer",
+    "ruler",
+    "massVec0_4",
+    "massVec0_5",
+    "massVec0_6",
+    "massVec0_7",
+    "massVec0_8",
+    "massVec0_9",
+    "massVec1_4",
+    "massVec1_5",
+    "massVec1_6",
+    "massVec1_7",
+    "massVec1_8",
+    "massVec1_9",
+    "massVec2_4",
+    "massVec2_5",
+    "massVec2_6",
+    "massVec2_7",
+    "massVec2_8",
+    "massVec2_9",
+    "massVec3_4",
+    "massVec3_5",
+    "massVec3_6",
+    "massVec3_7",
+    "massVec3_8",
+    "massVec3_9",
+    "massVec4_4",
+    "massVec4_5",
+    "massVec4_6",
+    "massVec4_7",
+    "massVec4_8",
+    "massVec4_9",
+    "massVec5_4",
+    "massVec5_5",
+    "massVec5_6",
+    "massVec5_7",
+    "massVec5_8",
+    "massVec5_9",
+    "massVec6_4",
+    "massVec6_5",
+    "massVec6_6",
+    "massVec6_7",
+    "massVec6_8",
+    "massVec6_9"
+   ],
+   "pickYield": [
+    {
+     "node": "massLayer",
+     "perChild": true,
+     "yieldTo": [
+      "ctl0",
+      "ctl1",
+      "ctl2",
+      "ctl3",
+      "ctl4",
+      "ctl5",
+      "ctl6",
+      "ctl7",
+      "ctl8",
+      "ctl9",
+      "ctl10",
+      "ctl11",
+      "ctl12",
+      "ctl13",
+      "ctl14",
+      "ctl15",
+      "ctl16",
+      "ctl17",
+      "ctl18",
+      "ctl19",
+      "ctl20",
+      "ctl21",
+      "ctl22",
+      "ctl23",
+      "ctl24",
+      "ctl25",
+      "ctl26",
+      "ctl27",
+      "ctl28",
+      "ctl29",
+      "ctl30"
+     ]
+    }
+   ],
+   "pools": [
+    {
+     "id": "masses",
+     "list": "masses",
+     "parent": "massLayer",
+     "match": "mass"
+    }
+   ],
+   "objects": [
+    {
+     "id": "spring1",
+     "node": "spring1",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "spring1Length",
+     "node": "spring1",
+     "prop": "height",
+     "tol": 1
+    },
+    {
+     "id": "spring1Coil",
+     "node": "spring1",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "spring2",
+     "node": "spring2",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "spring2Length",
+     "node": "spring2",
+     "prop": "height",
+     "tol": 1
+    },
+    {
+     "id": "spring2Coil",
+     "node": "spring2",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "masses",
+     "pool": "masses",
+     "ref": "origin",
+     "tol": 2
+    }
+   ],
+   "controls": {
+    "resetAll": "resetAll",
+    "stopper1": "stopper1",
+    "stopper2": "stopper2"
+   }
+  },
+  {
+   "index": 1,
+   "orbit": "observe",
+   "toggle": {
+    "corner": "top-left",
+    "dx": 0,
+    "dy": 0,
+    "maxWidth": 140,
+    "portrait": {
+     "corner": "top-left",
+     "dx": 0,
+     "dy": 0
+    },
+    "landscape": {
+     "corner": "top-right",
+     "dx": 0,
+     "dy": 0,
+     "anchor": {
+      "node": "panel1",
+      "place": "below",
+      "gap": 6
+     }
+    }
+   },
+   "readPaths": {
+    "top0": "springs[0].positionProperty.value",
+    "len0": "springs[0].lengthProperty.value",
+    "nat0": "springs[0].naturalRestingLengthProperty.value",
+    "thick0": "springs[0].thicknessProperty.value",
+    "top1": "springs[1].positionProperty.value",
+    "len1": "springs[1].lengthProperty.value",
+    "nat1": "springs[1].naturalRestingLengthProperty.value",
+    "thick1": "springs[1].thicknessProperty.value",
+    "att0": "masses[0].springProperty.value.positionProperty.value.x",
+    "user0": "masses[0].userControlledProperty.value",
+    "massX0": "masses[0].positionProperty.value.x",
+    "att1": "masses[1].springProperty.value.positionProperty.value.x",
+    "user1": "masses[1].userControlledProperty.value",
+    "massX1": "masses[1].positionProperty.value.x",
+    "att2": "masses[2].springProperty.value.positionProperty.value.x",
+    "user2": "masses[2].userControlledProperty.value",
+    "massX2": "masses[2].positionProperty.value.x",
+    "att3": "masses[3].springProperty.value.positionProperty.value.x",
+    "user3": "masses[3].userControlledProperty.value",
+    "massX3": "masses[3].positionProperty.value.x",
+    "att4": "masses[4].springProperty.value.positionProperty.value.x",
+    "user4": "masses[4].userControlledProperty.value",
+    "massX4": "masses[4].positionProperty.value.x",
+    "att5": "masses[5].springProperty.value.positionProperty.value.x",
+    "user5": "masses[5].userControlledProperty.value",
+    "massX5": "masses[5].positionProperty.value.x",
+    "att6": "masses[6].springProperty.value.positionProperty.value.x",
+    "user6": "masses[6].userControlledProperty.value",
+    "massX6": "masses[6].positionProperty.value.x",
+    "playing": "playingProperty.value"
+   },
+   "optional": [
+    "att0",
+    "att1",
+    "att2",
+    "att3",
+    "att4",
+    "att5",
+    "att6"
+   ],
+   "nodes": {
+    "view": {
+     "path": [],
+     "sig": {
+      "kind": "node",
+      "children": 17
+     }
+    },
+    "plane": {
+     "path": [
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "shelf": {
+     "path": [
+      6
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "combo": {
+     "path": [
+      7
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 5
+     }
+    },
+    "timeBox": {
+     "path": [
+      8
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "resetAll": {
+     "path": [
+      8,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "rightPanel": {
+     "path": [
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "movableLine": {
+     "path": [
+      12
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "massLayer": {
+     "path": [
+      13
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 7
+     }
+    },
+    "panel1": {
+     "path": [
+      9,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "stopper1": {
+     "path": [
+      9,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "hanger": {
+     "path": [
+      9,
+      2
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "stopper2": {
+     "path": [
+      9,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "panel2": {
+     "path": [
+      9,
+      4
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "timer": {
+     "path": [
+      14,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ruler": {
+     "path": [
+      14,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 13
+     }
+    },
+    "dispArrow1": {
+     "path": [
+      15
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "dispArrow2": {
+     "path": [
+      16
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "spring1": {
+     "path": [
+      4
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "spring2": {
+     "path": [
+      5
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "refLine1": {
+     "path": [
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "refLine2": {
+     "path": [
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "refLine3": {
+     "path": [
+      10
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "refLine4": {
+     "path": [
+      11
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "mass0": {
+     "path": [
+      13,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 10
+     }
+    },
+    "massRect0": {
+     "path": [
+      13,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massHook0": {
+     "path": [
+      13,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massLabel0": {
+     "path": [
+      13,
+      0,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "massVec0_4": {
+     "path": [
+      13,
+      0,
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec0_5": {
+     "path": [
+      13,
+      0,
+      5
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec0_6": {
+     "path": [
+      13,
+      0,
+      6
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec0_7": {
+     "path": [
+      13,
+      0,
+      7
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec0_8": {
+     "path": [
+      13,
+      0,
+      8
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec0_9": {
+     "path": [
+      13,
+      0,
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "mass1": {
+     "path": [
+      13,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 10
+     }
+    },
+    "massRect1": {
+     "path": [
+      13,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massHook1": {
+     "path": [
+      13,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massLabel1": {
+     "path": [
+      13,
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "massVec1_4": {
+     "path": [
+      13,
+      1,
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec1_5": {
+     "path": [
+      13,
+      1,
+      5
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec1_6": {
+     "path": [
+      13,
+      1,
+      6
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec1_7": {
+     "path": [
+      13,
+      1,
+      7
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec1_8": {
+     "path": [
+      13,
+      1,
+      8
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec1_9": {
+     "path": [
+      13,
+      1,
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "mass2": {
+     "path": [
+      13,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 10
+     }
+    },
+    "massRect2": {
+     "path": [
+      13,
+      2,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massHook2": {
+     "path": [
+      13,
+      2,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massLabel2": {
+     "path": [
+      13,
+      2,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "massVec2_4": {
+     "path": [
+      13,
+      2,
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec2_5": {
+     "path": [
+      13,
+      2,
+      5
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec2_6": {
+     "path": [
+      13,
+      2,
+      6
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec2_7": {
+     "path": [
+      13,
+      2,
+      7
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec2_8": {
+     "path": [
+      13,
+      2,
+      8
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec2_9": {
+     "path": [
+      13,
+      2,
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "mass3": {
+     "path": [
+      13,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 10
+     }
+    },
+    "massRect3": {
+     "path": [
+      13,
+      3,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massHook3": {
+     "path": [
+      13,
+      3,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massLabel3": {
+     "path": [
+      13,
+      3,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "massVec3_4": {
+     "path": [
+      13,
+      3,
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec3_5": {
+     "path": [
+      13,
+      3,
+      5
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec3_6": {
+     "path": [
+      13,
+      3,
+      6
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec3_7": {
+     "path": [
+      13,
+      3,
+      7
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec3_8": {
+     "path": [
+      13,
+      3,
+      8
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec3_9": {
+     "path": [
+      13,
+      3,
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "mass4": {
+     "path": [
+      13,
+      4
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 10
+     }
+    },
+    "massRect4": {
+     "path": [
+      13,
+      4,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massHook4": {
+     "path": [
+      13,
+      4,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massLabel4": {
+     "path": [
+      13,
+      4,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "massVec4_4": {
+     "path": [
+      13,
+      4,
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec4_5": {
+     "path": [
+      13,
+      4,
+      5
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec4_6": {
+     "path": [
+      13,
+      4,
+      6
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec4_7": {
+     "path": [
+      13,
+      4,
+      7
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec4_8": {
+     "path": [
+      13,
+      4,
+      8
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec4_9": {
+     "path": [
+      13,
+      4,
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "mass5": {
+     "path": [
+      13,
+      5
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 10
+     }
+    },
+    "massRect5": {
+     "path": [
+      13,
+      5,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massHook5": {
+     "path": [
+      13,
+      5,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massLabel5": {
+     "path": [
+      13,
+      5,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "massVec5_4": {
+     "path": [
+      13,
+      5,
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec5_5": {
+     "path": [
+      13,
+      5,
+      5
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec5_6": {
+     "path": [
+      13,
+      5,
+      6
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec5_7": {
+     "path": [
+      13,
+      5,
+      7
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec5_8": {
+     "path": [
+      13,
+      5,
+      8
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec5_9": {
+     "path": [
+      13,
+      5,
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "mass6": {
+     "path": [
+      13,
+      6
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 10
+     }
+    },
+    "massRect6": {
+     "path": [
+      13,
+      6,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massHook6": {
+     "path": [
+      13,
+      6,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massLabel6": {
+     "path": [
+      13,
+      6,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "massVec6_4": {
+     "path": [
+      13,
+      6,
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec6_5": {
+     "path": [
+      13,
+      6,
+      5
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec6_6": {
+     "path": [
+      13,
+      6,
+      6
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec6_7": {
+     "path": [
+      13,
+      6,
+      7
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec6_8": {
+     "path": [
+      13,
+      6,
+      8
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec6_9": {
+     "path": [
+      13,
+      6,
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl0": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl1": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      4,
+      0,
+      0,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl2": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl3": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl4": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      4,
+      0,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl5": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      4,
+      0,
+      0,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl6": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl7": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl8": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl9": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      4,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl10": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      4,
+      0,
+      0,
+      2,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl11": {
+     "path": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "ctl12": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 4
+     }
+    },
+    "ctl13": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "ctl14": {
+     "path": [
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "ctl15": {
+     "path": [
+      8,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl16": {
+     "path": [
+      8,
+      0,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl17": {
+     "path": [
+      8,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl18": {
+     "path": [
+      8,
+      0,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl19": {
+     "path": [
+      8,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl20": {
+     "path": [
+      7
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 5
+     }
+    },
+    "ctl21": {
+     "path": [
+      7,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "ctl22": {
+     "path": [
+      7,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "ctl23": {
+     "path": [
+      7,
+      2
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "ctl24": {
+     "path": [
+      7,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "ctl25": {
+     "path": [
+      7,
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "ctl26": {
+     "path": [
+      12
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl27": {
+     "path": [
+      9,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl28": {
+     "path": [
+      9,
+      0,
+      1,
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "ctl29": {
+     "path": [
+      9,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl30": {
+     "path": [
+      9,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl31": {
+     "path": [
+      9,
+      4,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl32": {
+     "path": [
+      9,
+      4,
+      1,
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    }
+   },
+   "hide": [
+    {
+     "node": "plane",
+     "mode": "opacity"
+    },
+    {
+     "node": "spring1",
+     "mode": "opacity"
+    },
+    {
+     "node": "spring2",
+     "mode": "opacity"
+    },
+    {
+     "node": "hanger",
+     "mode": "self"
+    },
+    {
+     "node": "shelf",
+     "mode": "opacity"
+    },
+    {
+     "node": "massRect0",
+     "mode": "opacity"
+    },
+    {
+     "node": "massHook0",
+     "mode": "opacity"
+    },
+    {
+     "node": "massRect1",
+     "mode": "opacity"
+    },
+    {
+     "node": "massHook1",
+     "mode": "opacity"
+    },
+    {
+     "node": "massRect2",
+     "mode": "opacity"
+    },
+    {
+     "node": "massHook2",
+     "mode": "opacity"
+    },
+    {
+     "node": "massRect3",
+     "mode": "opacity"
+    },
+    {
+     "node": "massHook3",
+     "mode": "opacity"
+    },
+    {
+     "node": "massRect4",
+     "mode": "opacity"
+    },
+    {
+     "node": "massHook4",
+     "mode": "opacity"
+    },
+    {
+     "node": "massRect5",
+     "mode": "opacity"
+    },
+    {
+     "node": "massHook5",
+     "mode": "opacity"
+    },
+    {
+     "node": "massRect6",
+     "mode": "opacity"
+    },
+    {
+     "node": "massHook6",
+     "mode": "opacity"
+    },
+    {
+     "node": "massLabel0",
+     "mode": "opacity"
+    },
+    {
+     "node": "massLabel1",
+     "mode": "opacity"
+    },
+    {
+     "node": "massLabel2",
+     "mode": "opacity"
+    },
+    {
+     "node": "massLabel3",
+     "mode": "opacity"
+    },
+    {
+     "node": "massLabel4",
+     "mode": "opacity"
+    },
+    {
+     "node": "massLabel5",
+     "mode": "opacity"
+    },
+    {
+     "node": "massLabel6",
+     "mode": "opacity"
+    }
+   ],
+   "orbitHide": [
+    {
+     "node": "hanger",
+     "fromChild": 0
+    },
+    "refLine1",
+    "refLine2",
+    "refLine3",
+    "refLine4",
+    "movableLine",
+    "timer",
+    "ruler",
+    "dispArrow1",
+    "dispArrow2",
+    "massVec0_4",
+    "massVec0_5",
+    "massVec0_6",
+    "massVec0_7",
+    "massVec0_8",
+    "massVec0_9",
+    "massVec1_4",
+    "massVec1_5",
+    "massVec1_6",
+    "massVec1_7",
+    "massVec1_8",
+    "massVec1_9",
+    "massVec2_4",
+    "massVec2_5",
+    "massVec2_6",
+    "massVec2_7",
+    "massVec2_8",
+    "massVec2_9",
+    "massVec3_4",
+    "massVec3_5",
+    "massVec3_6",
+    "massVec3_7",
+    "massVec3_8",
+    "massVec3_9",
+    "massVec4_4",
+    "massVec4_5",
+    "massVec4_6",
+    "massVec4_7",
+    "massVec4_8",
+    "massVec4_9",
+    "massVec5_4",
+    "massVec5_5",
+    "massVec5_6",
+    "massVec5_7",
+    "massVec5_8",
+    "massVec5_9",
+    "massVec6_4",
+    "massVec6_5",
+    "massVec6_6",
+    "massVec6_7",
+    "massVec6_8",
+    "massVec6_9"
+   ],
+   "pickYield": [
+    {
+     "node": "massLayer",
+     "perChild": true,
+     "yieldTo": [
+      "ctl0",
+      "ctl1",
+      "ctl2",
+      "ctl3",
+      "ctl4",
+      "ctl5",
+      "ctl6",
+      "ctl7",
+      "ctl8",
+      "ctl9",
+      "ctl10",
+      "ctl11",
+      "ctl12",
+      "ctl13",
+      "ctl14",
+      "ctl15",
+      "ctl16",
+      "ctl17",
+      "ctl18",
+      "ctl19",
+      "ctl20",
+      "ctl21",
+      "ctl22",
+      "ctl23",
+      "ctl24",
+      "ctl25",
+      "ctl26",
+      "ctl27",
+      "ctl28",
+      "ctl29",
+      "ctl30",
+      "ctl31",
+      "ctl32"
+     ]
+    }
+   ],
+   "pools": [
+    {
+     "id": "masses",
+     "list": "masses",
+     "parent": "massLayer",
+     "match": "mass"
+    }
+   ],
+   "objects": [
+    {
+     "id": "spring1",
+     "node": "spring1",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "spring1Length",
+     "node": "spring1",
+     "prop": "height",
+     "tol": 1
+    },
+    {
+     "id": "spring1Coil",
+     "node": "spring1",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "spring2",
+     "node": "spring2",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "spring2Length",
+     "node": "spring2",
+     "prop": "height",
+     "tol": 1
+    },
+    {
+     "id": "spring2Coil",
+     "node": "spring2",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "masses",
+     "pool": "masses",
+     "ref": "origin",
+     "tol": 2
+    }
+   ],
+   "controls": {
+    "resetAll": "resetAll",
+    "stopper1": "stopper1",
+    "stopper2": "stopper2"
+   }
+  },
+  {
+   "index": 2,
+   "orbit": "observe",
+   "toggle": {
+    "corner": "top-right",
+    "dx": 0,
+    "dy": 0,
+    "anchor": {
+     "node": "massPanel",
+     "place": "below",
+     "gap": 12
+    },
+    "portrait": {
+     "corner": "top-left",
+     "dx": 0,
+     "dy": 0
+    },
+    "landscape": {
+     "corner": "top-right",
+     "dx": 0,
+     "dy": 0,
+     "size": "small",
+     "maxWidth": 150,
+     "anchor": {
+      "node": "massPanel",
+      "place": "below",
+      "gap": 6
+     }
+    }
+   },
+   "readPaths": {
+    "top0": "springs[0].positionProperty.value",
+    "len0": "springs[0].lengthProperty.value",
+    "nat0": "springs[0].naturalRestingLengthProperty.value",
+    "thick0": "springs[0].thicknessProperty.value",
+    "att0": "masses[0].springProperty.value.positionProperty.value.x",
+    "user0": "masses[0].userControlledProperty.value",
+    "massX0": "masses[0].positionProperty.value.x",
+    "playing": "playingProperty.value"
+   },
+   "optional": [
+    "att0"
+   ],
+   "nodes": {
+    "view": {
+     "path": [],
+     "sig": {
+      "kind": "node",
+      "children": 17
+     }
+    },
+    "plane": {
+     "path": [
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "shelf": {
+     "path": [
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "combo": {
+     "path": [
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 5
+     }
+    },
+    "timeBox": {
+     "path": [
+      5
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "resetAll": {
+     "path": [
+      5,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "rightPanel": {
+     "path": [
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "movableLine": {
+     "path": [
+      14
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "massLayer": {
+     "path": [
+      15
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "springPanel": {
+     "path": [
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "energyGraph": {
+     "path": [
+      10
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 4
+     }
+    },
+    "massPanel": {
+     "path": [
+      8,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "hanger": {
+     "path": [
+      8,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "stopper1": {
+     "path": [
+      8,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "timer": {
+     "path": [
+      16,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ruler": {
+     "path": [
+      16,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 13
+     }
+    },
+    "heightLine": {
+     "path": [
+      6
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "heightText": {
+     "path": [
+      7
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "dispArrow1": {
+     "path": [
+      13
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "spring1": {
+     "path": [
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "refLine1": {
+     "path": [
+      11
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "refLine2": {
+     "path": [
+      12
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "mass0": {
+     "path": [
+      15,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 10
+     }
+    },
+    "massRect0": {
+     "path": [
+      15,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massHook0": {
+     "path": [
+      15,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massLabel0": {
+     "path": [
+      15,
+      0,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "massVec0_4": {
+     "path": [
+      15,
+      0,
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec0_5": {
+     "path": [
+      15,
+      0,
+      5
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec0_6": {
+     "path": [
+      15,
+      0,
+      6
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec0_7": {
+     "path": [
+      15,
+      0,
+      7
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec0_8": {
+     "path": [
+      15,
+      0,
+      8
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec0_9": {
+     "path": [
+      15,
+      0,
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl0": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl1": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl2": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl3": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl4": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl5": {
+     "path": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "ctl6": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      3,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "ctl7": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 4
+     }
+    },
+    "ctl8": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "ctl9": {
+     "path": [
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "ctl10": {
+     "path": [
+      5,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl11": {
+     "path": [
+      5,
+      0,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl12": {
+     "path": [
+      5,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl13": {
+     "path": [
+      5,
+      0,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl14": {
+     "path": [
+      5,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl15": {
+     "path": [
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 5
+     }
+    },
+    "ctl16": {
+     "path": [
+      4,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "ctl17": {
+     "path": [
+      14
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl18": {
+     "path": [
+      9,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl19": {
+     "path": [
+      9,
+      1,
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "ctl20": {
+     "path": [
+      10,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "ctl21": {
+     "path": [
+      10,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl22": {
+     "path": [
+      10,
+      0,
+      2,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "ctl23": {
+     "path": [
+      10,
+      0,
+      2,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl24": {
+     "path": [
+      10,
+      0,
+      2,
+      0,
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "ctl25": {
+     "path": [
+      10,
+      0,
+      2,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl26": {
+     "path": [
+      10,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl27": {
+     "path": [
+      10,
+      0,
+      2,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl28": {
+     "path": [
+      10,
+      0,
+      2,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl29": {
+     "path": [
+      10,
+      0,
+      2,
+      0,
+      1,
+      1,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl30": {
+     "path": [
+      10,
+      0,
+      2,
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl31": {
+     "path": [
+      10,
+      0,
+      2,
+      0,
+      1,
+      1,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl32": {
+     "path": [
+      10,
+      0,
+      2,
+      0,
+      1,
+      1,
+      3,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl33": {
+     "path": [
+      10,
+      0,
+      2,
+      0,
+      1,
+      1,
+      3,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl34": {
+     "path": [
+      10,
+      0,
+      2,
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl35": {
+     "path": [
+      10,
+      0,
+      2,
+      0,
+      1,
+      1,
+      4,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl36": {
+     "path": [
+      10,
+      0,
+      2,
+      0,
+      1,
+      1,
+      4,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl37": {
+     "path": [
+      8,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl38": {
+     "path": [
+      8,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl39": {
+     "path": [
+      8,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "ctl40": {
+     "path": [
+      8,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "ctl41": {
+     "path": [
+      8,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl42": {
+     "path": [
+      8,
+      0,
+      1,
+      0,
+      0,
+      0,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl43": {
+     "path": [
+      8,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    }
+   },
+   "hide": [
+    {
+     "node": "plane",
+     "mode": "opacity"
+    },
+    {
+     "node": "spring1",
+     "mode": "opacity"
+    },
+    {
+     "node": "hanger",
+     "mode": "opacity"
+    },
+    {
+     "node": "shelf",
+     "mode": "opacity"
+    },
+    {
+     "node": "massRect0",
+     "mode": "opacity"
+    },
+    {
+     "node": "massHook0",
+     "mode": "opacity"
+    },
+    {
+     "node": "massLabel0",
+     "mode": "opacity"
+    }
+   ],
+   "orbitHide": [
+    "refLine1",
+    "refLine2",
+    "movableLine",
+    "timer",
+    "ruler",
+    "heightLine",
+    "heightText",
+    "dispArrow1",
+    "energyGraph",
+    "massVec0_4",
+    "massVec0_5",
+    "massVec0_6",
+    "massVec0_7",
+    "massVec0_8",
+    "massVec0_9"
+   ],
+   "pickYield": [
+    {
+     "node": "massLayer",
+     "perChild": true,
+     "yieldTo": [
+      "ctl0",
+      "ctl1",
+      "ctl2",
+      "ctl3",
+      "ctl4",
+      "ctl5",
+      "ctl6",
+      "ctl7",
+      "ctl8",
+      "ctl9",
+      "ctl10",
+      "ctl11",
+      "ctl12",
+      "ctl13",
+      "ctl14",
+      "ctl15",
+      "ctl16",
+      "ctl17",
+      "ctl18",
+      "ctl19",
+      "ctl20",
+      "ctl21",
+      "ctl22",
+      "ctl23",
+      "ctl24",
+      "ctl25",
+      "ctl26",
+      "ctl27",
+      "ctl28",
+      "ctl29",
+      "ctl30",
+      "ctl31",
+      "ctl32",
+      "ctl33",
+      "ctl34",
+      "ctl35",
+      "ctl36",
+      "ctl37",
+      "ctl38",
+      "ctl39",
+      "ctl40",
+      "ctl41",
+      "ctl42",
+      "ctl43"
+     ]
+    }
+   ],
+   "pools": [
+    {
+     "id": "masses",
+     "list": "masses",
+     "parent": "massLayer",
+     "match": "mass"
+    }
+   ],
+   "objects": [
+    {
+     "id": "spring1",
+     "node": "spring1",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "spring1Length",
+     "node": "spring1",
+     "prop": "height",
+     "tol": 1
+    },
+    {
+     "id": "spring1Coil",
+     "node": "spring1",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "masses",
+     "pool": "masses",
+     "ref": "origin",
+     "tol": 2
+    }
+   ],
+   "controls": {
+    "resetAll": "resetAll",
+    "stopper1": "stopper1"
+   }
+  },
+  {
+   "index": 3,
+   "orbit": "observe",
+   "toggle": {
+    "corner": "top-right",
+    "dx": 0,
+    "dy": 0,
+    "anchor": {
+     "node": "massPanel",
+     "place": "below",
+     "gap": 12
+    },
+    "portrait": {
+     "corner": "top-left",
+     "dx": 0,
+     "dy": 0
+    },
+    "landscape": {
+     "corner": "top-right",
+     "dx": 0,
+     "dy": 0,
+     "size": "small",
+     "maxWidth": 150,
+     "anchor": {
+      "node": "massPanel",
+      "place": "below",
+      "gap": 6
+     }
+    }
+   },
+   "readPaths": {
+    "top0": "springs[0].positionProperty.value",
+    "len0": "springs[0].lengthProperty.value",
+    "nat0": "springs[0].naturalRestingLengthProperty.value",
+    "thick0": "springs[0].thicknessProperty.value",
+    "att0": "masses[0].springProperty.value.positionProperty.value.x",
+    "user0": "masses[0].userControlledProperty.value",
+    "massX0": "masses[0].positionProperty.value.x",
+    "att1": "masses[1].springProperty.value.positionProperty.value.x",
+    "user1": "masses[1].userControlledProperty.value",
+    "massX1": "masses[1].positionProperty.value.x",
+    "att2": "masses[2].springProperty.value.positionProperty.value.x",
+    "user2": "masses[2].userControlledProperty.value",
+    "massX2": "masses[2].positionProperty.value.x",
+    "playing": "playingProperty.value"
+   },
+   "optional": [
+    "att0",
+    "att1",
+    "att2"
+   ],
+   "nodes": {
+    "view": {
+     "path": [],
+     "sig": {
+      "kind": "node",
+      "children": 18
+     }
+    },
+    "plane": {
+     "path": [
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "shelf": {
+     "path": [
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "combo": {
+     "path": [
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 5
+     }
+    },
+    "timeBox": {
+     "path": [
+      5
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "resetAll": {
+     "path": [
+      5,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "rightPanel": {
+     "path": [
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "movableLine": {
+     "path": [
+      14
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "massLayer": {
+     "path": [
+      15
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "springPanel": {
+     "path": [
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "energyGraph": {
+     "path": [
+      10
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 4
+     }
+    },
+    "massPanel": {
+     "path": [
+      8,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "hanger": {
+     "path": [
+      8,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "stopper1": {
+     "path": [
+      8,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "timer": {
+     "path": [
+      17,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ruler": {
+     "path": [
+      17,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 13
+     }
+    },
+    "heightLine": {
+     "path": [
+      6
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "heightText": {
+     "path": [
+      7
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "dispArrow1": {
+     "path": [
+      13
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "periodTrace": {
+     "path": [
+      16
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "spring1": {
+     "path": [
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "refLine1": {
+     "path": [
+      11
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "refLine2": {
+     "path": [
+      12
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "mass0": {
+     "path": [
+      15,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 10
+     }
+    },
+    "massRect0": {
+     "path": [
+      15,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massHook0": {
+     "path": [
+      15,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massLabel0": {
+     "path": [
+      15,
+      0,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "massVec0_4": {
+     "path": [
+      15,
+      0,
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec0_5": {
+     "path": [
+      15,
+      0,
+      5
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec0_6": {
+     "path": [
+      15,
+      0,
+      6
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec0_7": {
+     "path": [
+      15,
+      0,
+      7
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec0_8": {
+     "path": [
+      15,
+      0,
+      8
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec0_9": {
+     "path": [
+      15,
+      0,
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "mass1": {
+     "path": [
+      15,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 10
+     }
+    },
+    "massRect1": {
+     "path": [
+      15,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massHook1": {
+     "path": [
+      15,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massLabel1": {
+     "path": [
+      15,
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "massVec1_4": {
+     "path": [
+      15,
+      1,
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec1_5": {
+     "path": [
+      15,
+      1,
+      5
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec1_6": {
+     "path": [
+      15,
+      1,
+      6
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec1_7": {
+     "path": [
+      15,
+      1,
+      7
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec1_8": {
+     "path": [
+      15,
+      1,
+      8
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec1_9": {
+     "path": [
+      15,
+      1,
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "mass2": {
+     "path": [
+      15,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 10
+     }
+    },
+    "massRect2": {
+     "path": [
+      15,
+      2,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massHook2": {
+     "path": [
+      15,
+      2,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massLabel2": {
+     "path": [
+      15,
+      2,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "massVec2_4": {
+     "path": [
+      15,
+      2,
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec2_5": {
+     "path": [
+      15,
+      2,
+      5
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec2_6": {
+     "path": [
+      15,
+      2,
+      6
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec2_7": {
+     "path": [
+      15,
+      2,
+      7
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec2_8": {
+     "path": [
+      15,
+      2,
+      8
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "massVec2_9": {
+     "path": [
+      15,
+      2,
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl0": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl1": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl2": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl3": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl4": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl5": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl6": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl7": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl8": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      4,
+      0,
+      0,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl9": {
+     "path": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "ctl10": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      3,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "ctl11": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 4
+     }
+    },
+    "ctl12": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "ctl13": {
+     "path": [
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "ctl14": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "ctl15": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl16": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl17": {
+     "path": [
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl18": {
+     "path": [
+      5,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl19": {
+     "path": [
+      5,
+      0,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl20": {
+     "path": [
+      5,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl21": {
+     "path": [
+      5,
+      0,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl22": {
+     "path": [
+      5,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl23": {
+     "path": [
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 5
+     }
+    },
+    "ctl24": {
+     "path": [
+      4,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "ctl25": {
+     "path": [
+      14
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "ctl26": {
+     "path": [
+      9,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl27": {
+     "path": [
+      9,
+      1,
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "ctl28": {
+     "path": [
+      10,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "ctl29": {
+     "path": [
+      10,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl30": {
+     "path": [
+      10,
+      0,
+      2,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "ctl31": {
+     "path": [
+      10,
+      0,
+      2,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl32": {
+     "path": [
+      10,
+      0,
+      2,
+      0,
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "ctl33": {
+     "path": [
+      10,
+      0,
+      2,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl34": {
+     "path": [
+      10,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl35": {
+     "path": [
+      10,
+      0,
+      2,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl36": {
+     "path": [
+      10,
+      0,
+      2,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl37": {
+     "path": [
+      10,
+      0,
+      2,
+      0,
+      1,
+      1,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl38": {
+     "path": [
+      10,
+      0,
+      2,
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl39": {
+     "path": [
+      10,
+      0,
+      2,
+      0,
+      1,
+      1,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl40": {
+     "path": [
+      10,
+      0,
+      2,
+      0,
+      1,
+      1,
+      3,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl41": {
+     "path": [
+      10,
+      0,
+      2,
+      0,
+      1,
+      1,
+      3,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl42": {
+     "path": [
+      10,
+      0,
+      2,
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl43": {
+     "path": [
+      10,
+      0,
+      2,
+      0,
+      1,
+      1,
+      4,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl44": {
+     "path": [
+      10,
+      0,
+      2,
+      0,
+      1,
+      1,
+      4,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl45": {
+     "path": [
+      8,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl46": {
+     "path": [
+      8,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl47": {
+     "path": [
+      8,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 1
+     }
+    },
+    "ctl48": {
+     "path": [
+      8,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "ctl49": {
+     "path": [
+      8,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "ctl50": {
+     "path": [
+      8,
+      0,
+      1,
+      0,
+      0,
+      0,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "ctl51": {
+     "path": [
+      8,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    }
+   },
+   "hide": [
+    {
+     "node": "plane",
+     "mode": "opacity"
+    },
+    {
+     "node": "spring1",
+     "mode": "opacity"
+    },
+    {
+     "node": "hanger",
+     "mode": "opacity"
+    },
+    {
+     "node": "shelf",
+     "mode": "opacity"
+    },
+    {
+     "node": "massRect0",
+     "mode": "opacity"
+    },
+    {
+     "node": "massHook0",
+     "mode": "opacity"
+    },
+    {
+     "node": "massRect1",
+     "mode": "opacity"
+    },
+    {
+     "node": "massHook1",
+     "mode": "opacity"
+    },
+    {
+     "node": "massRect2",
+     "mode": "opacity"
+    },
+    {
+     "node": "massHook2",
+     "mode": "opacity"
+    },
+    {
+     "node": "massLabel0",
+     "mode": "opacity"
+    },
+    {
+     "node": "massLabel1",
+     "mode": "opacity"
+    },
+    {
+     "node": "massLabel2",
+     "mode": "opacity"
+    }
+   ],
+   "orbitHide": [
+    "refLine1",
+    "refLine2",
+    "movableLine",
+    "timer",
+    "ruler",
+    "heightLine",
+    "heightText",
+    "dispArrow1",
+    "periodTrace",
+    "energyGraph",
+    "massVec0_4",
+    "massVec0_5",
+    "massVec0_6",
+    "massVec0_7",
+    "massVec0_8",
+    "massVec0_9",
+    "massVec1_4",
+    "massVec1_5",
+    "massVec1_6",
+    "massVec1_7",
+    "massVec1_8",
+    "massVec1_9",
+    "massVec2_4",
+    "massVec2_5",
+    "massVec2_6",
+    "massVec2_7",
+    "massVec2_8",
+    "massVec2_9"
+   ],
+   "pickYield": [
+    {
+     "node": "massLayer",
+     "perChild": true,
+     "yieldTo": [
+      "ctl0",
+      "ctl1",
+      "ctl2",
+      "ctl3",
+      "ctl4",
+      "ctl5",
+      "ctl6",
+      "ctl7",
+      "ctl8",
+      "ctl9",
+      "ctl10",
+      "ctl11",
+      "ctl12",
+      "ctl13",
+      "ctl14",
+      "ctl15",
+      "ctl16",
+      "ctl17",
+      "ctl18",
+      "ctl19",
+      "ctl20",
+      "ctl21",
+      "ctl22",
+      "ctl23",
+      "ctl24",
+      "ctl25",
+      "ctl26",
+      "ctl27",
+      "ctl28",
+      "ctl29",
+      "ctl30",
+      "ctl31",
+      "ctl32",
+      "ctl33",
+      "ctl34",
+      "ctl35",
+      "ctl36",
+      "ctl37",
+      "ctl38",
+      "ctl39",
+      "ctl40",
+      "ctl41",
+      "ctl42",
+      "ctl43",
+      "ctl44",
+      "ctl45",
+      "ctl46",
+      "ctl47",
+      "ctl48",
+      "ctl49",
+      "ctl50",
+      "ctl51"
+     ]
+    }
+   ],
+   "pools": [
+    {
+     "id": "masses",
+     "list": "masses",
+     "parent": "massLayer",
+     "match": "mass"
+    }
+   ],
+   "objects": [
+    {
+     "id": "spring1",
+     "node": "spring1",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "spring1Length",
+     "node": "spring1",
+     "prop": "height",
+     "tol": 1
+    },
+    {
+     "id": "spring1Coil",
+     "node": "spring1",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "masses",
+     "pool": "masses",
+     "ref": "origin",
+     "tol": 2
+    }
+   ],
+   "controls": {
+    "resetAll": "resetAll",
+    "stopper1": "stopper1"
+   }
+  }
+ ],
+ "states": [
+  {
+   "name": "s0-shelf",
+   "screen": 0,
+   "reset": true,
+   "set": {
+    "playingProperty": false
+   }
+  },
+  {
+   "name": "s0-hang-250g-and-orange",
+   "screen": 0,
+   "add": [
+    {
+     "factory": "masses.at",
+     "args": [
+      0
+     ],
+     "as": "m0",
+     "set": {
+      "positionProperty": {
+       "x": 1,
+       "y": 0.85
+      }
+     }
+    },
+    {
+     "factory": "firstSpring.setMass",
+     "args": [
+      {
+       "$ref": "m0"
+      }
+     ]
+    },
+    {
+     "factory": "masses.at",
+     "args": [
+      4
+     ],
+     "as": "m4",
+     "set": {
+      "positionProperty": {
+       "x": 1.3,
+       "y": 0.92
+      }
+     }
+    },
+    {
+     "factory": "secondSpring.setMass",
+     "args": [
+      {
+       "$ref": "m4"
+      }
+     ]
+    }
+   ],
+   "set": {
+    "playingProperty": false
+   }
+  },
+  {
+   "name": "s0-hang-50g-stiff",
+   "screen": 0,
+   "add": [
+    {
+     "factory": "masses.at",
+     "args": [
+      3
+     ],
+     "as": "m3",
+     "set": {
+      "positionProperty": {
+       "x": 1,
+       "y": 0.95
+      }
+     }
+    },
+    {
+     "factory": "firstSpring.setMass",
+     "args": [
+      {
+       "$ref": "m3"
+      }
+     ]
+    }
+   ],
+   "set": {
+    "playingProperty": false,
+    "springs.0.springConstantProperty": 12
+   }
+  },
+  {
+   "name": "s0-natural-0.1m",
+   "screen": 0,
+   "reset": true,
+   "set": {
+    "playingProperty": false,
+    "springs.0.naturalRestingLengthProperty": 0.1
+   }
+  },
+  {
+   "name": "s0-natural-0.3m",
+   "screen": 0,
+   "reset": true,
+   "set": {
+    "playingProperty": false,
+    "springs.0.naturalRestingLengthProperty": 0.3
+   }
+  },
+  {
+   "name": "s0-drag-over-spring",
+   "screen": 0,
+   "reset": true,
+   "set": {
+    "playingProperty": false,
+    "masses.1.userControlledProperty": true,
+    "masses.1.positionProperty": {
+     "x": 1,
+     "y": 1.25
+    }
+   }
+  },
+  {
+   "name": "s1-hang-and-vectors",
+   "screen": 1,
+   "add": [
+    {
+     "factory": "masses.at",
+     "args": [
+      1
+     ],
+     "as": "m1",
+     "set": {
+      "positionProperty": {
+       "x": 1,
+       "y": 0.9
+      }
+     }
+    },
+    {
+     "factory": "firstSpring.setMass",
+     "args": [
+      {
+       "$ref": "m1"
+      }
+     ]
+    },
+    {
+     "factory": "masses.at",
+     "args": [
+      5
+     ],
+     "as": "m5",
+     "set": {
+      "positionProperty": {
+       "x": 1.3,
+       "y": 0.8
+      }
+     }
+    },
+    {
+     "factory": "secondSpring.setMass",
+     "args": [
+      {
+       "$ref": "m5"
+      }
+     ]
+    }
+   ],
+   "set": {
+    "playingProperty": false,
+    "velocityVectorVisibilityProperty": true,
+    "gravityVectorVisibilityProperty": true,
+    "springVectorVisibilityProperty": true
+   }
+  },
+  {
+   "name": "s2-hang",
+   "screen": 2,
+   "add": [
+    {
+     "factory": "masses.at",
+     "args": [
+      0
+     ],
+     "as": "m0",
+     "set": {
+      "positionProperty": {
+       "x": 1.2,
+       "y": 0.85
+      }
+     }
+    },
+    {
+     "factory": "firstSpring.setMass",
+     "args": [
+      {
+       "$ref": "m0"
+      }
+     ]
+    }
+   ],
+   "set": {
+    "playingProperty": false
+   }
+  },
+  {
+   "name": "s2-heavier",
+   "screen": 2,
+   "add": [
+    {
+     "factory": "masses.at",
+     "args": [
+      0
+     ],
+     "as": "m0",
+     "set": {
+      "positionProperty": {
+       "x": 1.2,
+       "y": 0.7
+      }
+     }
+    },
+    {
+     "factory": "firstSpring.setMass",
+     "args": [
+      {
+       "$ref": "m0"
+      }
+     ]
+    }
+   ],
+   "set": {
+    "playingProperty": false,
+    "masses.0.massProperty": 0.3
+   }
+  },
+  {
+   "name": "s3-hang-mystery",
+   "screen": 3,
+   "add": [
+    {
+     "factory": "masses.at",
+     "args": [
+      1
+     ],
+     "as": "m1",
+     "set": {
+      "positionProperty": {
+       "x": 1.2,
+       "y": 0.8
+      }
+     }
+    },
+    {
+     "factory": "firstSpring.setMass",
+     "args": [
+      {
+       "$ref": "m1"
+      }
+     ]
+    }
+   ],
+   "set": {
+    "playingProperty": false
+   }
+  },
+  {
+   "name": "s3-shelf-light-adjustable",
+   "screen": 3,
+   "reset": true,
+   "set": {
+    "playingProperty": false,
+    "masses.0.massProperty": 0.05
+   }
+  }
+ ],
+ "derived": [
+  {
+   "export": "coilLoops",
+   "screen": 0,
+   "test": "tests/scenes/masses-and-springs/derive.test.mjs",
+   "trend": {
+    "read": "nat0",
+    "scene": "spring1Coil",
+    "relation": "increasing"
+   }
+  },
+  {
+   "export": "coilPoint",
+   "screen": 0,
+   "test": "tests/scenes/masses-and-springs/derive.test.mjs",
+   "trend": {
+    "read": "len0",
+    "scene": "spring1Length",
+    "relation": "increasing"
+   }
+  }
+ ],
+ "operations": [
+  {
+   "op": "drag",
+   "screen": 0,
+   "node": "massRect3",
+   "dx": 317,
+   "dy": -386,
+   "read": [
+    "massX3",
+    "att3"
+   ]
+  },
+  {
+   "op": "touch",
+   "screen": 0,
+   "node": "massRect6",
+   "dx": 122,
+   "dy": -120,
+   "read": [
+    "massX6",
+    "att6"
+   ]
+  },
+  {
+   "op": "pinch"
+  },
+  {
+   "op": "tab-order",
+   "na": "this sim version (masses-and-springs 1.0, RequireJS generation) has no keyboard navigation: Tab reaches no PhET control in the 2D page either"
+  },
+  {
+   "op": "focus-highlight",
+   "na": "no keyboard navigation in this sim version, so there is no focus highlight in 2D either"
+  },
+  {
+   "op": "home-back"
+  },
+  {
+   "op": "screens"
+  },
+  {
+   "op": "reset-all"
+  },
+  {
+   "op": "pause"
+  },
+  {
+   "op": "zoom",
+   "na": "this sim has no zoom control for the play area (the energy graph zoom only rescales the 2D bar graph)"
+  },
+  {
+   "op": "resize"
+  },
+  {
+   "op": "view-switch"
+  },
+  {
+   "op": "no-cover"
+  },
+  {
+   "op": "hitbox",
+   "step": 6,
+   "tolPx": 4,
+   "maxShare": 0.04,
+   "views": [
+    {
+     "mode": "fixed"
+    }
+   ],
+   "poses": [
+    {
+     "name": "s0-start",
+     "screen": 0
+    },
+    {
+     "name": "s0-hang-and-over-spring",
+     "screen": 0,
+     "add": [
+      {
+       "factory": "masses.at",
+       "args": [
+        0
+       ],
+       "as": "m0",
+       "set": {
+        "positionProperty": {
+         "x": 1,
+         "y": 0.85
+        }
+       }
+      },
+      {
+       "factory": "firstSpring.setMass",
+       "args": [
+        {
+         "$ref": "m0"
+        }
+       ]
+      },
+      {
+       "factory": "masses.at",
+       "args": [
+        4
+       ],
+       "as": "m4",
+       "set": {
+        "positionProperty": {
+         "x": 1.3,
+         "y": 0.92
+        }
+       }
+      },
+      {
+       "factory": "secondSpring.setMass",
+       "args": [
+        {
+         "$ref": "m4"
+        }
+       ]
+      }
+     ],
+     "set": {
+      "playingProperty": false,
+      "masses.1.userControlledProperty": true,
+      "masses.1.positionProperty": {
+       "x": 1,
+       "y": 1.2
+      }
+     }
+    },
+    {
+     "name": "s0-over-controls",
+     "screen": 0,
+     "reset": true,
+     "set": {
+      "playingProperty": false,
+      "masses.5.positionProperty": {
+       "x": 2.3,
+       "y": 1.05
+      },
+      "masses.2.positionProperty": {
+       "x": 0.75,
+       "y": 1.5
+      }
+     }
+    },
+    {
+     "name": "s1-start",
+     "screen": 1
+    },
+    {
+     "name": "s2-hang",
+     "screen": 2,
+     "add": [
+      {
+       "factory": "masses.at",
+       "args": [
+        0
+       ],
+       "as": "m0",
+       "set": {
+        "positionProperty": {
+         "x": 1.2,
+         "y": 0.85
+        }
+       }
+      },
+      {
+       "factory": "firstSpring.setMass",
+       "args": [
+        {
+         "$ref": "m0"
+        }
+       ]
+      }
+     ],
+     "set": {
+      "playingProperty": false
+     }
+    },
+    {
+     "name": "s3-start",
+     "screen": 3
+    }
+   ]
+  }
+ ]
+}

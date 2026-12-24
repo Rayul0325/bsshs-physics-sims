@@ -1,0 +1,1869 @@
+{
+  "schemaVersion": 1,
+  "simId": "models-of-the-hydrogen-atom",
+  "orbit": "observe",
+  "genuine3d": false,
+  "projection": "ortho",
+  "orbitView": {
+    "zoom": 1.4,
+    "portraitZoom": 1.2,
+    "targetX": -120
+  },
+  "toggle": {
+    "corner": "bottom-right",
+    "dx": 0,
+    "dy": 128,
+    "portrait": {
+      "corner": "bottom-right",
+      "dx": 0,
+      "dy": 24
+    },
+    "landscape": {
+      "corner": "bottom-left",
+      "fraction": { "x": 0.325, "y": 1 },
+      "dy": 43,
+      "orbit": {
+        "corner": "top-left",
+        "dx": 0,
+        "dy": 44
+      }
+    }
+  },
+  "screens": [
+    {
+      "index": 0,
+      "toggle": {
+        "corner": "top-right",
+        "dx": 0,
+        "dy": 0,
+        "orbit": {
+          "corner": "top-right",
+          "dx": 0,
+          "dy": 0,
+          "back": { "corner": "bottom-right", "anchor": { "node": "resetAll", "place": "above", "gap": 8 } },
+          "caption": { "corner": "bottom-right", "anchor": { "node": "resetAll", "place": "left", "gap": 8 }, "maxWidth": 320 }
+        },
+        "portrait": { "corner": "bottom-right", "dx": 0, "dy": 24 },
+        "landscape": {
+          "corner": "top-right",
+          "dx": 0,
+          "dy": 0,
+          "size": "small",
+          "compact": true,
+          "concepts": { "corner": "bottom-left", "dy": 14, "maxWidth": 190, "fold": true },
+          "orbit": {
+            "corner": "top-right",
+            "dx": 0,
+            "dy": 0,
+            "size": "small",
+            "maxWidth": 190,
+            "back": { "corner": "top-left", "dy": 44 },
+            "caption": { "corner": "top-left", "dy": 100 },
+            "concepts": { "corner": "top-left", "dy": 156, "maxWidth": 190 }
+          },
+          "small": {
+            "corner": "top-right",
+            "dx": 0,
+            "dy": 0,
+            "size": "small",
+            "compact": true,
+            "collapse": true,
+            "concepts": { "corner": "bottom-left", "dy": 35, "maxWidth": 190, "fold": true },
+            "orbit": {
+              "corner": "top-right",
+              "dx": 0,
+              "dy": 0,
+              "size": "small",
+              "maxWidth": 190,
+              "collapse": true,
+              "back": { "corner": "top-left", "dy": 101 },
+              "caption": { "corner": "top-left", "dy": 151, "maxWidth": 190 },
+              "concepts": { "corner": "top-left", "dy": 207, "maxWidth": 190 }
+            }
+          }
+        }
+      },
+      "readPaths": {
+        "modelOrExperiment": "modelOrExperimentProperty.value",
+        "isPlaying": "isPlayingProperty.value",
+        "lightOn": "lightSource.isOnProperty.value",
+        "lightMode": "lightSource.lightModeProperty.value",
+        "lightWavelength": "lightSource.wavelengthProperty.value",
+        "lightR": "lightSource.colorProperty.value.r",
+        "lightG": "lightSource.colorProperty.value.g",
+        "lightB": "lightSource.colorProperty.value.b",
+        "bohrN": "bohrModel.electron.nProperty.value",
+        "bohrPos": "bohrModel.electron.positionProperty.value",
+        "dbN": "deBroglieModel.electron.nProperty.value",
+        "dbAngle": "deBroglieModel.electron.angleProperty.value",
+        "dbRep": "deBroglieModel.deBroglieRepresentationProperty.value",
+        "schN": "schrodingerModel.nlmProperty.value.n",
+        "schL": "schrodingerModel.nlmProperty.value.l",
+        "schM": "schrodingerModel.nlmProperty.value.m",
+        "plumPos": "plumPuddingModel.electron.positionProperty.value",
+        "classicalPos": "classicalSolarSystemModel.electron.positionProperty.value",
+        "classicalDestroyed": "classicalSolarSystemModel.isDestroyedProperty.value"
+      },
+      "viewPaths": {
+        "schrodingerNodeVisible": "zoomedInBoxNode.hydrogenAtomNodes[5].visibleProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "bg": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "timeControl": {
+          "path": [
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "lightSource": {
+          "path": [
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "beam": {
+          "path": [
+            1,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "lamp": {
+          "path": [
+            1,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "lampNozzle": {
+          "path": [
+            1,
+            3,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "lampBody": {
+          "path": [
+            1,
+            3,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "lampButton": {
+          "path": [
+            1,
+            3,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "boxH": {
+          "path": [
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "boxHText": {
+          "path": [
+            1,
+            4,
+            2
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "tinyBox": {
+          "path": [
+            1,
+            5
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "dashed": {
+          "path": [
+            1,
+            6
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "zoomBox": {
+          "path": [
+            1,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "zoomBg": {
+          "path": [
+            1,
+            7,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "zoomContents": {
+          "path": [
+            1,
+            7,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 12
+          }
+        },
+        "zoomOutline": {
+          "path": [
+            1,
+            7,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "modelPanel": {
+          "path": [
+            1,
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "modelSwitch": {
+          "path": [
+            1,
+            8,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "lightControls": {
+          "path": [
+            1,
+            9,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "spectrometer": {
+          "path": [
+            1,
+            9,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "specBox": {
+          "path": [
+            1,
+            9,
+            1,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 3
+          }
+        },
+        "specHeader": {
+          "path": [
+            1,
+            9,
+            1,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            1,
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "billiard": {
+          "path": [
+            1,
+            7,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "billiardBall": {
+          "path": [
+            1,
+            7,
+            1,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "pudding": {
+          "path": [
+            1,
+            7,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "puddingImage": {
+          "path": [
+            1,
+            7,
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "puddingElectron": {
+          "path": [
+            1,
+            7,
+            1,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "classical": {
+          "path": [
+            1,
+            7,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "classicalProton": {
+          "path": [
+            1,
+            7,
+            1,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "classicalElectron": {
+          "path": [
+            1,
+            7,
+            1,
+            2,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "bohr": {
+          "path": [
+            1,
+            7,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "bohrOrbits": {
+          "path": [
+            1,
+            7,
+            1,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "bohrProton": {
+          "path": [
+            1,
+            7,
+            1,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "bohrElectron": {
+          "path": [
+            1,
+            7,
+            1,
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "deBroglie": {
+          "path": [
+            1,
+            7,
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "dbProton": {
+          "path": [
+            1,
+            7,
+            1,
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "db3d": {
+          "path": [
+            1,
+            7,
+            1,
+            4,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "schrodinger": {
+          "path": [
+            1,
+            7,
+            1,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "schProton": {
+          "path": [
+            1,
+            7,
+            1,
+            5,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "photons": {
+          "path": [
+            1,
+            7,
+            1,
+            6
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "schrAxes": {
+          "path": [
+            1,
+            7,
+            1,
+            10,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "schrAxesX": {
+          "path": [
+            1,
+            7,
+            1,
+            10,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "schrAxesZ": {
+          "path": [
+            1,
+            7,
+            1,
+            10,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "schrAxesXText": {
+          "path": [
+            1,
+            7,
+            1,
+            10,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 1
+          }
+        },
+        "schrAxesZText": {
+          "path": [
+            1,
+            7,
+            1,
+            10,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 1
+          }
+        },
+        "experiment": {
+          "path": [
+            1,
+            7,
+            1,
+            11
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "experimentText": {
+          "path": [
+            1,
+            7,
+            1,
+            11,
+            1
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "bg",
+          "mode": "opacity"
+        },
+        {
+          "node": "lightSource",
+          "mode": "opacity"
+        },
+        {
+          "node": "boxH",
+          "mode": "opacity"
+        },
+        {
+          "node": "tinyBox",
+          "mode": "opacity"
+        },
+        {
+          "node": "dashed",
+          "mode": "opacity"
+        },
+        {
+          "node": "zoomBg",
+          "mode": "opacity"
+        },
+        {
+          "node": "zoomOutline",
+          "mode": "opacity"
+        },
+        {
+          "node": "schrAxes",
+          "mode": "opacity"
+        },
+        {
+          "node": "experiment",
+          "mode": "opacity"
+        },
+        {
+          "node": "billiard",
+          "mode": "opacity"
+        },
+        {
+          "node": "pudding",
+          "mode": "opacity"
+        },
+        {
+          "node": "classical",
+          "mode": "opacity"
+        },
+        {
+          "node": "bohr",
+          "mode": "opacity"
+        },
+        {
+          "node": "deBroglie",
+          "mode": "opacity"
+        },
+        {
+          "node": "schrodinger",
+          "mode": "opacity"
+        },
+        {
+          "node": "photons",
+          "mode": "layer"
+        }
+      ],
+      "orbitHide": [
+        "spectrometer"
+      ],
+      "objects": [
+        {
+          "id": "chamber",
+          "node": "zoomBg",
+          "tol": 2,
+          "ref": "center"
+        },
+        {
+          "id": "lamp",
+          "node": "lampBody",
+          "tol": 3,
+          "ref": "center"
+        },
+        {
+          "id": "lampButton",
+          "node": "lampButton",
+          "tol": 3,
+          "ref": "center"
+        },
+        {
+          "id": "beam",
+          "node": "beam",
+          "tol": 0,
+          "prop": "visible"
+        },
+        {
+          "id": "boxOfHydrogen",
+          "node": "boxH",
+          "tol": 4,
+          "ref": "center"
+        },
+        {
+          "id": "spectrometerCase",
+          "node": "specHeader",
+          "tol": 3,
+          "ref": "center"
+        },
+        {
+          "id": "billiardShown",
+          "node": "billiard",
+          "tol": 0,
+          "prop": "visible"
+        },
+        {
+          "id": "billiardBall",
+          "node": "billiardBall",
+          "tol": 2,
+          "ref": "center"
+        },
+        {
+          "id": "puddingShown",
+          "node": "pudding",
+          "tol": 0,
+          "prop": "visible"
+        },
+        {
+          "id": "puddingElectron",
+          "node": "puddingElectron",
+          "tol": 2,
+          "ref": "center"
+        },
+        {
+          "id": "classicalShown",
+          "node": "classical",
+          "tol": 0,
+          "prop": "visible"
+        },
+        {
+          "id": "classicalElectron",
+          "node": "classicalElectron",
+          "tol": 2,
+          "ref": "center"
+        },
+        {
+          "id": "bohrShown",
+          "node": "bohr",
+          "tol": 0,
+          "prop": "visible"
+        },
+        {
+          "id": "bohrElectron",
+          "node": "bohrElectron",
+          "tol": 2,
+          "ref": "center"
+        },
+        {
+          "id": "deBroglieShown",
+          "node": "deBroglie",
+          "tol": 0,
+          "prop": "visible"
+        },
+        {
+          "id": "deBroglieWave",
+          "node": "dbProton",
+          "tol": 2,
+          "ref": "center"
+        },
+        {
+          "id": "schrodingerShown",
+          "node": "schrodinger",
+          "tol": 0,
+          "prop": "visible"
+        },
+        {
+          "id": "schrodingerCloud",
+          "node": "schProton",
+          "tol": 2,
+          "ref": "center"
+        },
+        {
+          "id": "photons",
+          "node": "photons",
+          "tol": 0,
+          "prop": "visible"
+        },
+        {
+          "id": "experimentCard",
+          "node": "experiment",
+          "tol": 3,
+          "ref": "center"
+        },
+        {
+          "id": "experimentCardShown",
+          "node": "experiment",
+          "tol": 0,
+          "prop": "visible"
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "lamp": "lampButton",
+        "modelSwitch": "modelSwitch"
+      }
+    },
+    {
+      "index": 1,
+      "toggle": {
+        "corner": "top-left",
+        "dx": 0,
+        "dy": 0,
+        "anchor": { "node": "modelPanel", "place": "below", "gap": 10 },
+        "orbit": {
+          "corner": "top-left",
+          "dx": 0,
+          "dy": 0,
+          "anchor": { "node": "modelPanel", "place": "below", "gap": 10 },
+          "back": { "corner": "bottom-right", "anchor": { "node": "resetAll", "place": "above", "gap": 8 } },
+          "caption": { "corner": "bottom-right", "anchor": { "node": "resetAll", "place": "left", "gap": 8 }, "maxWidth": 320 }
+        },
+        "portrait": { "corner": "bottom-right", "dx": 0, "dy": 24 },
+        "landscape": {
+          "corner": "top-right",
+          "dx": 0,
+          "dy": 0,
+          "size": "small",
+          "compact": true,
+          "concepts": { "corner": "bottom-left", "dy": 14, "maxWidth": 190, "fold": true },
+          "orbit": {
+            "corner": "top-right",
+            "dx": 0,
+            "dy": 0,
+            "size": "small",
+            "maxWidth": 190,
+            "back": { "corner": "top-left", "dy": 44 },
+            "caption": { "corner": "top-left", "dy": 100 },
+            "concepts": { "corner": "top-left", "dy": 156, "maxWidth": 190 }
+          },
+          "small": {
+            "corner": "top-right",
+            "dx": 0,
+            "dy": 0,
+            "size": "small",
+            "compact": true,
+            "collapse": true,
+            "concepts": { "corner": "bottom-left", "dy": 35, "maxWidth": 190, "fold": true },
+            "orbit": {
+              "corner": "top-right",
+              "dx": 0,
+              "dy": 0,
+              "size": "small",
+              "maxWidth": 190,
+              "collapse": true,
+              "back": { "corner": "top-left", "dy": 101 },
+              "caption": { "corner": "top-left", "dy": 151, "maxWidth": 190 },
+              "concepts": { "corner": "top-left", "dy": 207, "maxWidth": 190 }
+            }
+          }
+        }
+      },
+      "readPaths": {
+        "modelOrExperiment": "modelOrExperimentProperty.value",
+        "isPlaying": "isPlayingProperty.value",
+        "lightOn": "lightSource.isOnProperty.value",
+        "lightMode": "lightSource.lightModeProperty.value",
+        "lightWavelength": "lightSource.wavelengthProperty.value",
+        "lightR": "lightSource.colorProperty.value.r",
+        "lightG": "lightSource.colorProperty.value.g",
+        "lightB": "lightSource.colorProperty.value.b",
+        "bohrN": "bohrModel.electron.nProperty.value",
+        "bohrPos": "bohrModel.electron.positionProperty.value",
+        "dbN": "deBroglieModel.electron.nProperty.value",
+        "dbAngle": "deBroglieModel.electron.angleProperty.value",
+        "dbRep": "deBroglieModel.deBroglieRepresentationProperty.value",
+        "schN": "schrodingerModel.nlmProperty.value.n",
+        "schL": "schrodingerModel.nlmProperty.value.l",
+        "schM": "schrodingerModel.nlmProperty.value.m"
+      },
+      "viewPaths": {
+        "schrodingerNodeVisible": "zoomedInBoxNode.hydrogenAtomNodes[2].visibleProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "bg": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "timeControl": {
+          "path": [
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "lightSource": {
+          "path": [
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "beam": {
+          "path": [
+            1,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "lamp": {
+          "path": [
+            1,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "lampNozzle": {
+          "path": [
+            1,
+            3,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "lampBody": {
+          "path": [
+            1,
+            3,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "lampButton": {
+          "path": [
+            1,
+            3,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "boxH": {
+          "path": [
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "boxHText": {
+          "path": [
+            1,
+            4,
+            2
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "tinyBox": {
+          "path": [
+            1,
+            5
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "dashed": {
+          "path": [
+            1,
+            6
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "zoomBox": {
+          "path": [
+            1,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "zoomBg": {
+          "path": [
+            1,
+            7,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "zoomContents": {
+          "path": [
+            1,
+            7,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 8
+          }
+        },
+        "zoomOutline": {
+          "path": [
+            1,
+            7,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "modelPanel": {
+          "path": [
+            1,
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "modelSwitch": {
+          "path": [
+            1,
+            8,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "lightControls": {
+          "path": [
+            1,
+            9,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "spectrometer": {
+          "path": [
+            1,
+            9,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "specBox": {
+          "path": [
+            1,
+            9,
+            1,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 3
+          }
+        },
+        "specHeader": {
+          "path": [
+            1,
+            9,
+            1,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            1,
+            11
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "energyDiagram": {
+          "path": [
+            1,
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "bohr": {
+          "path": [
+            1,
+            7,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "bohrOrbits": {
+          "path": [
+            1,
+            7,
+            1,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "bohrProton": {
+          "path": [
+            1,
+            7,
+            1,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "bohrElectron": {
+          "path": [
+            1,
+            7,
+            1,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "deBroglie": {
+          "path": [
+            1,
+            7,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "dbProton": {
+          "path": [
+            1,
+            7,
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "db3d": {
+          "path": [
+            1,
+            7,
+            1,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "schrodinger": {
+          "path": [
+            1,
+            7,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "schProton": {
+          "path": [
+            1,
+            7,
+            1,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "photons": {
+          "path": [
+            1,
+            7,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "schrAxes": {
+          "path": [
+            1,
+            7,
+            1,
+            6,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "schrAxesX": {
+          "path": [
+            1,
+            7,
+            1,
+            6,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "schrAxesZ": {
+          "path": [
+            1,
+            7,
+            1,
+            6,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "schrAxesXText": {
+          "path": [
+            1,
+            7,
+            1,
+            6,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 1
+          }
+        },
+        "schrAxesZText": {
+          "path": [
+            1,
+            7,
+            1,
+            6,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 1
+          }
+        },
+        "experiment": {
+          "path": [
+            1,
+            7,
+            1,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "experimentText": {
+          "path": [
+            1,
+            7,
+            1,
+            7,
+            1
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "bg",
+          "mode": "opacity"
+        },
+        {
+          "node": "lightSource",
+          "mode": "opacity"
+        },
+        {
+          "node": "boxH",
+          "mode": "opacity"
+        },
+        {
+          "node": "tinyBox",
+          "mode": "opacity"
+        },
+        {
+          "node": "dashed",
+          "mode": "opacity"
+        },
+        {
+          "node": "zoomBg",
+          "mode": "opacity"
+        },
+        {
+          "node": "zoomOutline",
+          "mode": "opacity"
+        },
+        {
+          "node": "schrAxes",
+          "mode": "opacity"
+        },
+        {
+          "node": "experiment",
+          "mode": "opacity"
+        },
+        {
+          "node": "bohr",
+          "mode": "opacity"
+        },
+        {
+          "node": "deBroglie",
+          "mode": "opacity"
+        },
+        {
+          "node": "schrodinger",
+          "mode": "opacity"
+        },
+        {
+          "node": "photons",
+          "mode": "layer"
+        }
+      ],
+      "orbitHide": [
+        "spectrometer",
+        "energyDiagram"
+      ],
+      "objects": [
+        {
+          "id": "chamber",
+          "node": "zoomBg",
+          "tol": 2,
+          "ref": "center"
+        },
+        {
+          "id": "lamp",
+          "node": "lampBody",
+          "tol": 3,
+          "ref": "center"
+        },
+        {
+          "id": "lampButton",
+          "node": "lampButton",
+          "tol": 3,
+          "ref": "center"
+        },
+        {
+          "id": "beam",
+          "node": "beam",
+          "tol": 0,
+          "prop": "visible"
+        },
+        {
+          "id": "boxOfHydrogen",
+          "node": "boxH",
+          "tol": 4,
+          "ref": "center"
+        },
+        {
+          "id": "spectrometerCase",
+          "node": "specHeader",
+          "tol": 3,
+          "ref": "center"
+        },
+        {
+          "id": "bohrShown",
+          "node": "bohr",
+          "tol": 0,
+          "prop": "visible"
+        },
+        {
+          "id": "bohrElectron",
+          "node": "bohr",
+          "tol": 0,
+          "prop": "visible"
+        },
+        {
+          "id": "deBroglieShown",
+          "node": "deBroglie",
+          "tol": 0,
+          "prop": "visible"
+        },
+        {
+          "id": "deBroglieWave",
+          "node": "dbProton",
+          "tol": 2,
+          "ref": "center"
+        },
+        {
+          "id": "schrodingerShown",
+          "node": "schrodinger",
+          "tol": 0,
+          "prop": "visible"
+        },
+        {
+          "id": "schrodingerCloud",
+          "node": "schProton",
+          "tol": 2,
+          "ref": "center"
+        },
+        {
+          "id": "photons",
+          "node": "photons",
+          "tol": 0,
+          "prop": "visible"
+        },
+        {
+          "id": "experimentCard",
+          "node": "experiment",
+          "tol": 3,
+          "ref": "center"
+        },
+        {
+          "id": "experimentCardShown",
+          "node": "experiment",
+          "tol": 0,
+          "prop": "visible"
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "lamp": "lampButton",
+        "modelSwitch": "modelSwitch"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "light-on",
+      "set": {
+        "lightSource.isOnProperty": true
+      }
+    },
+    {
+      "name": "light-monochromatic-656",
+      "set": {
+        "lightSource.lightModeProperty": "monochromatic",
+        "lightSource.monochromaticWavelengthProperty": 656
+      }
+    },
+    {
+      "name": "light-white",
+      "set": {
+        "lightSource.lightModeProperty": "white"
+      }
+    },
+    {
+      "name": "bohr-n2",
+      "set": {
+        "bohrModel.electron._nProperty": 2
+      }
+    },
+    {
+      "name": "bohr-n4",
+      "set": {
+        "bohrModel.electron._nProperty": 4
+      }
+    },
+    {
+      "name": "bohr-n6",
+      "set": {
+        "bohrModel.electron._nProperty": 6
+      }
+    },
+    {
+      "name": "deBroglie-n2",
+      "set": {
+        "deBroglieModel.electron._nProperty": 2
+      }
+    },
+    {
+      "name": "deBroglie-n3-height",
+      "set": {
+        "deBroglieModel.electron._nProperty": 3,
+        "deBroglieModel.deBroglieRepresentationProperty": "3DHeight"
+      }
+    },
+    {
+      "name": "deBroglie-n5-brightness",
+      "set": {
+        "deBroglieModel.electron._nProperty": 5,
+        "deBroglieModel.deBroglieRepresentationProperty": "brightness"
+      }
+    },
+    {
+      "name": "deBroglie-n6-radial",
+      "set": {
+        "deBroglieModel.electron._nProperty": 6,
+        "deBroglieModel.deBroglieRepresentationProperty": "radialDistance"
+      }
+    },
+    {
+      "name": "plum-electron-off-centre",
+      "screen": 0,
+      "set": {
+        "plumPuddingModel.electron.positionProperty": {
+          "x": 20,
+          "y": -15
+        }
+      }
+    },
+    {
+      "name": "classical-electron-moved",
+      "screen": 0,
+      "set": {
+        "classicalSolarSystemModel.electron.positionProperty": {
+          "x": 60,
+          "y": 40
+        }
+      }
+    },
+    {
+      "name": "spectra-deBroglie-paschen",
+      "screen": 0,
+      "case": "파셴 계열 4 → 3 (스펙트럼 화면, 드브로이 모형)"
+    },
+    {
+      "name": "energy-balmer-bohr",
+      "screen": 1,
+      "case": "발머 계열 3 → 2 (에너지 준위 화면, 보어 모형)"
+    },
+    {
+      "name": "energy-lyman-spontaneous",
+      "screen": 1,
+      "case": "라이먼 계열 2 → 1: 저절로 내는 광자 (보어 모형)"
+    },
+    {
+      "name": "energy-absorb-1-6",
+      "screen": 1,
+      "case": "흡수 1 → 6: 가장 높은 준위 (경계)"
+    },
+    {
+      "name": "energy-schrodinger-ground",
+      "screen": 1,
+      "case": "바닥상태 n = 1 (슈뢰딩거 모형)"
+    },
+    {
+      "name": "schrodinger-model",
+      "set": {
+        "atomicModelProperty": {
+          "$ref": "schrodingerModel"
+        }
+      }
+    },
+    {
+      "name": "experiment-on",
+      "set": {
+        "modelOrExperimentProperty": "experiment"
+      }
+    },
+    {
+      "name": "model-again",
+      "set": {
+        "modelOrExperimentProperty": "model"
+      }
+    },
+    {
+      "name": "bohr-light-on",
+      "set": { "atomicModelProperty": { "$ref": "bohrModel" }, "lightSource.isOnProperty": true }
+    }
+  ],
+  "derived": [
+    {
+      "export": "sampleOrbital",
+      "screen": 0,
+      "test": "tests/scenes/models-of-the-hydrogen-atom/derive.test.mjs",
+      "concept": "전자구름의 점은 |ψ|²에서 뽑은 확률 표본이며 점 하나가 전자 한 개의 자리가 아닙니다",
+      "when": {
+        "viewPath": "schrodingerNodeVisible",
+        "equals": true
+      }
+    },
+    {
+      "export": "sampleOrbital",
+      "screen": 1,
+      "concept": "전자구름의 점은 |ψ|²에서 뽑은 확률 표본이며 점 하나가 전자 한 개의 자리가 아닙니다",
+      "when": {
+        "viewPath": "schrodingerNodeVisible",
+        "equals": true
+      }
+    },
+    {
+      "export": "standingWaveAmplitude",
+      "screen": 0,
+      "test": "tests/scenes/models-of-the-hydrogen-atom/derive.test.mjs",
+      "trend": {
+        "read": "dbN",
+        "scene": "deBroglieWave",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "standingWaveWavelengths",
+      "screen": 0,
+      "test": "tests/scenes/models-of-the-hydrogen-atom/derive.test.mjs",
+      "trend": {
+        "read": "dbN",
+        "scene": "deBroglieWave",
+        "relation": "increasing"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "node": "lampButton",
+      "dx": 0,
+      "dy": 0,
+      "read": [
+        "lightOn"
+      ]
+    },
+    {
+      "op": "click",
+      "node": "modelSwitch",
+      "dx": 0,
+      "dy": 0,
+      "read": [
+        "modelOrExperiment"
+      ]
+    },
+    {
+      "op": "touch",
+      "node": "lampButton",
+      "dx": 0,
+      "dy": 0,
+      "read": [
+        "lightOn"
+      ]
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order"
+    },
+    {
+      "op": "focus-highlight"
+    },
+    {
+      "op": "home-back"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "na": "this sim has no zoom control"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover",
+      "poses": [
+        {
+          "name": "spectrometer-open",
+          "viewSet": {
+            "children[1].children[9].children[1].expandedProperty": true
+          }
+        }
+      ],
+      "states": [ "bohr-light-on" ]
+    },
+    {
+      "op": "hitbox",
+      "na": "no grabbable scene object: every press goes to a PhET control (lamp button, switch, radio buttons) that stays 2D"
+    }
+  ]
+}

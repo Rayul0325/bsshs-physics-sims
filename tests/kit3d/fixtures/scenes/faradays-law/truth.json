@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "simId": "faradays-law",
+  "orbit": "observe",
+  "toggle": {
+    "corner": "top-left",
+    "dx": 0,
+    "dy": 0
+  },
+  "screens": [
+    {
+      "index": 0,
+      "readPaths": {
+        "magnetX": "magnet.positionProperty.value.x",
+        "magnetPos": "magnet.positionProperty.value"
+      },
+      "nodes": {
+        "magnetGroup": {
+          "path": [
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 8
+          }
+        },
+        "magnetBody": {
+          "path": [
+            7,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "resetAll": {
+          "path": [
+            5,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "flipButton": {
+          "path": [
+            5,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "magnetBody",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [],
+      "objects": [
+        {
+          "id": "magnet",
+          "node": "magnetBody",
+          "ref": "center",
+          "tol": 2
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "magnet": "magnetBody",
+        "flip": "flipButton"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "magnet-left",
+      "set": {
+        "magnet.positionProperty": {
+          "x": 250,
+          "y": 200
+        }
+      }
+    },
+    {
+      "name": "magnet-right",
+      "set": {
+        "magnet.positionProperty": {
+          "x": 700,
+          "y": 330
+        }
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "fluxScale",
+      "concept": "fixture"
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "node": "magnetBody",
+      "dx": -150,
+      "dy": 60,
+      "read": [
+        "magnetPos"
+      ]
+    },
+    {
+      "op": "touch",
+      "node": "magnetBody",
+      "dx": -60,
+      "dy": 30,
+      "read": [
+        "magnetPos"
+      ]
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order"
+    },
+    {
+      "op": "focus-highlight"
+    },
+    {
+      "op": "home-back",
+      "na": "single-screen sim, no home screen"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "na": "this sim has no zoom"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover"
+    }
+  ]
+}

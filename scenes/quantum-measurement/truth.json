@@ -1,0 +1,3494 @@
+{
+  "schemaVersion": 1,
+  "simId": "quantum-measurement",
+  "orbit": "observe",
+  "genuine3d": true,
+  "projection": "ortho",
+  "orbitView": {
+    "yaw": -0.4,
+    "pitch": 0.25,
+    "zoom": 1.2,
+    "portraitZoom": 0.9
+  },
+  "toggle": {
+    "corner": "top-right",
+    "dx": 116,
+    "dy": -6,
+    "landscape": { "corner": "top-right", "dx": 0, "dy": -8, "size": "small" }
+  },
+  "twoDScreens": [
+    {
+      "index": 0,
+      "part": "multi-coin views",
+      "reason": "the 10, 100 and 10000 coin views stay 2D (owner decision: 10000 coins cannot be drawn in 3D at a usable frame rate)"
+    }
+  ],
+  "screens": [
+    {
+      "index": 3,
+      "orbit": "interactive",
+      "orbitWhy": "owner policy: the Bloch spheres are genuinely 3D, the user may turn them and keep using the sliders and buttons while turned",
+      "readPaths": {
+        "prepPolar": "preparationBlochSphere.polarAngleProperty.value",
+        "prepAz": "preparationBlochSphere.azimuthalAngleProperty.value",
+        "singlePolar": "singleMeasurementBlochSphere.polarAngleProperty.value",
+        "singleAz": "singleMeasurementBlochSphere.azimuthalAngleProperty.value",
+        "singleMode": "isSingleMeasurementModeProperty.value",
+        "axisPolar": "measurementAxisProperty.value.polarAngle",
+        "axisAz": "measurementAxisProperty.value.azimuthalAngle",
+        "magneticField": "magneticFieldEnabledProperty.value",
+        "multiPolar0": "multipleMeasurementBlochSpheres[0].polarAngleProperty.value",
+        "multiAz0": "multipleMeasurementBlochSpheres[0].azimuthalAngleProperty.value",
+        "multiPolar1": "multipleMeasurementBlochSpheres[1].polarAngleProperty.value",
+        "multiAz1": "multipleMeasurementBlochSpheres[1].azimuthalAngleProperty.value",
+        "multiPolar2": "multipleMeasurementBlochSpheres[2].polarAngleProperty.value",
+        "multiAz2": "multipleMeasurementBlochSpheres[2].azimuthalAngleProperty.value",
+        "multiPolar3": "multipleMeasurementBlochSpheres[3].polarAngleProperty.value",
+        "multiAz3": "multipleMeasurementBlochSpheres[3].azimuthalAngleProperty.value",
+        "multiPolar4": "multipleMeasurementBlochSpheres[4].polarAngleProperty.value",
+        "multiAz4": "multipleMeasurementBlochSpheres[4].azimuthalAngleProperty.value",
+        "multiPolar5": "multipleMeasurementBlochSpheres[5].polarAngleProperty.value",
+        "multiAz5": "multipleMeasurementBlochSpheres[5].azimuthalAngleProperty.value",
+        "multiPolar6": "multipleMeasurementBlochSpheres[6].polarAngleProperty.value",
+        "multiAz6": "multipleMeasurementBlochSpheres[6].azimuthalAngleProperty.value",
+        "multiPolar7": "multipleMeasurementBlochSpheres[7].polarAngleProperty.value",
+        "multiAz7": "multipleMeasurementBlochSpheres[7].azimuthalAngleProperty.value",
+        "multiPolar8": "multipleMeasurementBlochSpheres[8].polarAngleProperty.value",
+        "multiAz8": "multipleMeasurementBlochSpheres[8].azimuthalAngleProperty.value",
+        "multiPolar9": "multipleMeasurementBlochSpheres[9].polarAngleProperty.value",
+        "multiAz9": "multipleMeasurementBlochSpheres[9].azimuthalAngleProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "resetAll": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "observe": {
+          "path": [
+            5,
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "prepSphere": {
+          "path": [
+            3,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 16
+          }
+        },
+        "prepBall": {
+          "path": [
+            3,
+            3,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "prepArrow": {
+          "path": [
+            3,
+            3,
+            15
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "prepTitle": {
+          "path": [
+            3,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "prepKetUp": {
+          "path": [
+            3,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 1
+          }
+        },
+        "prepKetDown": {
+          "path": [
+            3,
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 1
+          }
+        },
+        "prepX": {
+          "path": [
+            3,
+            3,
+            8
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "prepY": {
+          "path": [
+            3,
+            3,
+            9
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "prepZ": {
+          "path": [
+            3,
+            3,
+            10
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "singleSphere": {
+          "path": [
+            5,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 16
+          }
+        },
+        "singleBall": {
+          "path": [
+            5,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "singleArrow": {
+          "path": [
+            5,
+            1,
+            15
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "singleX": {
+          "path": [
+            5,
+            1,
+            8
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "singleY": {
+          "path": [
+            5,
+            1,
+            9
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "singleZ": {
+          "path": [
+            5,
+            1,
+            10
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "multiSet": {
+          "path": [
+            5,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "axisTitle": {
+          "path": [
+            5,
+            3,
+            1,
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "multiSphere0": {
+          "path": [
+            5,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 16
+          }
+        },
+        "multiBall0": {
+          "path": [
+            5,
+            2,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "multiArrow0": {
+          "path": [
+            5,
+            2,
+            0,
+            15
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "multiSphere1": {
+          "path": [
+            5,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 16
+          }
+        },
+        "multiBall1": {
+          "path": [
+            5,
+            2,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "multiArrow1": {
+          "path": [
+            5,
+            2,
+            1,
+            15
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "multiSphere2": {
+          "path": [
+            5,
+            2,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 16
+          }
+        },
+        "multiBall2": {
+          "path": [
+            5,
+            2,
+            2,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "multiArrow2": {
+          "path": [
+            5,
+            2,
+            2,
+            15
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "multiSphere3": {
+          "path": [
+            5,
+            2,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 16
+          }
+        },
+        "multiBall3": {
+          "path": [
+            5,
+            2,
+            3,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "multiArrow3": {
+          "path": [
+            5,
+            2,
+            3,
+            15
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "multiSphere4": {
+          "path": [
+            5,
+            2,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 16
+          }
+        },
+        "multiBall4": {
+          "path": [
+            5,
+            2,
+            4,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "multiArrow4": {
+          "path": [
+            5,
+            2,
+            4,
+            15
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "multiSphere5": {
+          "path": [
+            5,
+            2,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 16
+          }
+        },
+        "multiBall5": {
+          "path": [
+            5,
+            2,
+            5,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "multiArrow5": {
+          "path": [
+            5,
+            2,
+            5,
+            15
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "multiSphere6": {
+          "path": [
+            5,
+            2,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 16
+          }
+        },
+        "multiBall6": {
+          "path": [
+            5,
+            2,
+            6,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "multiArrow6": {
+          "path": [
+            5,
+            2,
+            6,
+            15
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "multiSphere7": {
+          "path": [
+            5,
+            2,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 16
+          }
+        },
+        "multiBall7": {
+          "path": [
+            5,
+            2,
+            7,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "multiArrow7": {
+          "path": [
+            5,
+            2,
+            7,
+            15
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "multiSphere8": {
+          "path": [
+            5,
+            2,
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 16
+          }
+        },
+        "multiBall8": {
+          "path": [
+            5,
+            2,
+            8,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "multiArrow8": {
+          "path": [
+            5,
+            2,
+            8,
+            15
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "multiSphere9": {
+          "path": [
+            5,
+            2,
+            9
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 16
+          }
+        },
+        "multiBall9": {
+          "path": [
+            5,
+            2,
+            9,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "multiArrow9": {
+          "path": [
+            5,
+            2,
+            9,
+            15
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "prepSphere",
+          "mode": "opacity"
+        },
+        {
+          "node": "singleSphere",
+          "mode": "opacity"
+        },
+        {
+          "node": "multiSphere0",
+          "mode": "opacity"
+        },
+        {
+          "node": "multiSphere1",
+          "mode": "opacity"
+        },
+        {
+          "node": "multiSphere2",
+          "mode": "opacity"
+        },
+        {
+          "node": "multiSphere3",
+          "mode": "opacity"
+        },
+        {
+          "node": "multiSphere4",
+          "mode": "opacity"
+        },
+        {
+          "node": "multiSphere5",
+          "mode": "opacity"
+        },
+        {
+          "node": "multiSphere6",
+          "mode": "opacity"
+        },
+        {
+          "node": "multiSphere7",
+          "mode": "opacity"
+        },
+        {
+          "node": "multiSphere8",
+          "mode": "opacity"
+        },
+        {
+          "node": "multiSphere9",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [],
+      "objects": [
+        {
+          "id": "blochPrep",
+          "node": "prepBall",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "blochPrepVector",
+          "node": "prepArrow",
+          "ref": "center",
+          "tol": 8
+        },
+        {
+          "id": "blochSingle",
+          "node": "singleBall",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "blochSingleVector",
+          "node": "singleArrow",
+          "ref": "center",
+          "tol": 8
+        },
+        {
+          "id": "multiSet",
+          "node": "multiSet",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "blochMulti0",
+          "node": "multiBall0",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "blochMulti0Vector",
+          "node": "multiArrow0",
+          "ref": "center",
+          "tol": 8
+        },
+        {
+          "id": "blochMulti1",
+          "node": "multiBall1",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "blochMulti1Vector",
+          "node": "multiArrow1",
+          "ref": "center",
+          "tol": 8
+        },
+        {
+          "id": "blochMulti2",
+          "node": "multiBall2",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "blochMulti2Vector",
+          "node": "multiArrow2",
+          "ref": "center",
+          "tol": 8
+        },
+        {
+          "id": "blochMulti3",
+          "node": "multiBall3",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "blochMulti3Vector",
+          "node": "multiArrow3",
+          "ref": "center",
+          "tol": 8
+        },
+        {
+          "id": "blochMulti4",
+          "node": "multiBall4",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "blochMulti4Vector",
+          "node": "multiArrow4",
+          "ref": "center",
+          "tol": 8
+        },
+        {
+          "id": "blochMulti5",
+          "node": "multiBall5",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "blochMulti5Vector",
+          "node": "multiArrow5",
+          "ref": "center",
+          "tol": 8
+        },
+        {
+          "id": "blochMulti6",
+          "node": "multiBall6",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "blochMulti6Vector",
+          "node": "multiArrow6",
+          "ref": "center",
+          "tol": 8
+        },
+        {
+          "id": "blochMulti7",
+          "node": "multiBall7",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "blochMulti7Vector",
+          "node": "multiArrow7",
+          "ref": "center",
+          "tol": 8
+        },
+        {
+          "id": "blochMulti8",
+          "node": "multiBall8",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "blochMulti8Vector",
+          "node": "multiArrow8",
+          "ref": "center",
+          "tol": 8
+        },
+        {
+          "id": "blochMulti9",
+          "node": "multiBall9",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "blochMulti9Vector",
+          "node": "multiArrow9",
+          "ref": "center",
+          "tol": 8
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "observe": "observe"
+      }
+    },
+    {
+      "index": 2,
+      "orbit": "observe",
+      "orbitView": {
+        "portrait": {
+          "yaw": -0.4,
+          "pitch": 0.15,
+          "zoom": 1.2
+        }
+      },
+      "orbitWhy": "owner policy: turning is for looking only; the histograms, the beam blocker and the measuring-device icons are flat 2D tools that do not turn, so they are put away while turning",
+      "readPaths": {
+        "prepPolar": "blochSphere.polarAngleProperty.value",
+        "prepAz": "blochSphere.azimuthalAngleProperty.value",
+        "xProj": "blochSphere.xProjectionVisibleProperty.value",
+        "zProj": "blochSphere.zProjectionVisibleProperty.value",
+        "custom": "isCustomExperimentProperty.value",
+        "continuous": "particleSourceModel.isContinuousModeProperty.value",
+        "sourcePos": "particleSourceModel.positionProperty.value",
+        "singleParticles": "singleParticlesCollection.particles",
+        "manyParticles": "multipleParticlesCollection.particles",
+        "sg0Pos": "sternGerlachs[0].positionProperty.value",
+        "sg0Z": "sternGerlachs[0].isZOrientedProperty.value",
+        "devPolar0": "measurementDevices[0].simpleBlochSphere.polarAngleProperty.value",
+        "devAz0": "measurementDevices[0].simpleBlochSphere.azimuthalAngleProperty.value",
+        "sg1Pos": "sternGerlachs[1].positionProperty.value",
+        "sg1Z": "sternGerlachs[1].isZOrientedProperty.value",
+        "devPolar1": "measurementDevices[1].simpleBlochSphere.polarAngleProperty.value",
+        "devAz1": "measurementDevices[1].simpleBlochSphere.azimuthalAngleProperty.value",
+        "sg2Pos": "sternGerlachs[2].positionProperty.value",
+        "sg2Z": "sternGerlachs[2].isZOrientedProperty.value",
+        "devPolar2": "measurementDevices[2].simpleBlochSphere.polarAngleProperty.value",
+        "devAz2": "measurementDevices[2].simpleBlochSphere.azimuthalAngleProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "resetAll": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "experimentBox": {
+          "path": [
+            5,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "prepSphere": {
+          "path": [
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 18
+          }
+        },
+        "prepBall": {
+          "path": [
+            2,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "prepArrow": {
+          "path": [
+            2,
+            0,
+            15
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "prepTitle": {
+          "path": [
+            2,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "prepKetUp": {
+          "path": [
+            2,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 1
+          }
+        },
+        "prepKetDown": {
+          "path": [
+            2,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 1
+          }
+        },
+        "prepX": {
+          "path": [
+            2,
+            0,
+            8
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "prepY": {
+          "path": [
+            2,
+            0,
+            9
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "prepZ": {
+          "path": [
+            2,
+            0,
+            10
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "expArea": {
+          "path": [
+            5,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 14
+          }
+        },
+        "particleSprites": {
+          "path": [
+            5,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "manyCanvas": {
+          "path": [
+            5,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "sourceNode": {
+          "path": [
+            5,
+            2,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "sourceBarrel": {
+          "path": [
+            5,
+            2,
+            2,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "sourceBody": {
+          "path": [
+            5,
+            2,
+            2,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "shoot": {
+          "path": [
+            5,
+            2,
+            2,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "exitBlocker": {
+          "path": [
+            5,
+            2,
+            13
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "hist0": {
+          "path": [
+            5,
+            2,
+            9
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "hist1": {
+          "path": [
+            5,
+            2,
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "hist2": {
+          "path": [
+            5,
+            2,
+            11
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "deviceSphere0": {
+          "path": [
+            5,
+            2,
+            6,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 16
+          }
+        },
+        "deviceBall0": {
+          "path": [
+            5,
+            2,
+            6,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "deviceArrow0": {
+          "path": [
+            5,
+            2,
+            6,
+            0,
+            15
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "deviceX0": {
+          "path": [
+            5,
+            2,
+            6,
+            0,
+            8
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "deviceY0": {
+          "path": [
+            5,
+            2,
+            6,
+            0,
+            9
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "deviceZ0": {
+          "path": [
+            5,
+            2,
+            6,
+            0,
+            10
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "deviceIcon0": {
+          "path": [
+            5,
+            2,
+            6,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "sgNode0": {
+          "path": [
+            5,
+            2,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "sgBody0": {
+          "path": [
+            5,
+            2,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 7
+          }
+        },
+        "sgLabel0": {
+          "path": [
+            5,
+            2,
+            3,
+            0,
+            6
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 1
+          }
+        },
+        "deviceSphere1": {
+          "path": [
+            5,
+            2,
+            7,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 16
+          }
+        },
+        "deviceBall1": {
+          "path": [
+            5,
+            2,
+            7,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "deviceArrow1": {
+          "path": [
+            5,
+            2,
+            7,
+            0,
+            15
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "deviceX1": {
+          "path": [
+            5,
+            2,
+            7,
+            0,
+            8
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "deviceY1": {
+          "path": [
+            5,
+            2,
+            7,
+            0,
+            9
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "deviceZ1": {
+          "path": [
+            5,
+            2,
+            7,
+            0,
+            10
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "deviceIcon1": {
+          "path": [
+            5,
+            2,
+            7,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "sgNode1": {
+          "path": [
+            5,
+            2,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "sgBody1": {
+          "path": [
+            5,
+            2,
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 7
+          }
+        },
+        "sgLabel1": {
+          "path": [
+            5,
+            2,
+            4,
+            0,
+            6
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 1
+          }
+        },
+        "deviceSphere2": {
+          "path": [
+            5,
+            2,
+            8,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 16
+          }
+        },
+        "deviceBall2": {
+          "path": [
+            5,
+            2,
+            8,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "deviceArrow2": {
+          "path": [
+            5,
+            2,
+            8,
+            0,
+            15
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "deviceX2": {
+          "path": [
+            5,
+            2,
+            8,
+            0,
+            8
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "deviceY2": {
+          "path": [
+            5,
+            2,
+            8,
+            0,
+            9
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "deviceZ2": {
+          "path": [
+            5,
+            2,
+            8,
+            0,
+            10
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "deviceIcon2": {
+          "path": [
+            5,
+            2,
+            8,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "sgNode2": {
+          "path": [
+            5,
+            2,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "sgBody2": {
+          "path": [
+            5,
+            2,
+            5,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 7
+          }
+        },
+        "sgLabel2": {
+          "path": [
+            5,
+            2,
+            5,
+            0,
+            6
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 1
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "prepSphere",
+          "mode": "opacity"
+        },
+        {
+          "node": "sourceBarrel",
+          "mode": "opacity"
+        },
+        {
+          "node": "sourceBody",
+          "mode": "opacity"
+        },
+        {
+          "node": "particleSprites",
+          "mode": "opacity"
+        },
+        {
+          "node": "manyCanvas",
+          "mode": "opacity"
+        },
+        {
+          "node": "deviceSphere0",
+          "mode": "opacity"
+        },
+        {
+          "node": "sgBody0",
+          "mode": "opacity"
+        },
+        {
+          "node": "deviceSphere1",
+          "mode": "opacity"
+        },
+        {
+          "node": "sgBody1",
+          "mode": "opacity"
+        },
+        {
+          "node": "deviceSphere2",
+          "mode": "opacity"
+        },
+        {
+          "node": "sgBody2",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "hist0",
+        "hist1",
+        "hist2",
+        "exitBlocker",
+        "deviceIcon0",
+        "deviceIcon1",
+        "deviceIcon2"
+      ],
+      "objects": [
+        {
+          "id": "spinPrep",
+          "node": "prepBall",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "spinPrepVector",
+          "node": "prepArrow",
+          "ref": "center",
+          "tol": 8
+        },
+        {
+          "id": "sourceHousing",
+          "node": "sourceBody",
+          "ref": "center",
+          "tol": 4
+        },
+        {
+          "id": "particlesSingleOn",
+          "node": "particleSprites",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "particlesManyOn",
+          "node": "manyCanvas",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "particlesSingle",
+          "list": "singleParticles",
+          "at": "position",
+          "mvtNode": "particleSprites",
+          "prop": "points",
+          "tol": 2
+        },
+        {
+          "id": "particlesMany",
+          "list": "manyParticles",
+          "at": "position",
+          "mvtNode": "manyCanvas",
+          "prop": "points",
+          "tol": 2
+        },
+        {
+          "id": "spinDevice0",
+          "node": "deviceBall0",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "spinDevice0Vector",
+          "node": "deviceArrow0",
+          "ref": "center",
+          "tol": 8
+        },
+        {
+          "id": "sgMagnet0",
+          "node": "sgBody0",
+          "ref": "center",
+          "tol": 4
+        },
+        {
+          "id": "sgMagnet0On",
+          "node": "sgNode0",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "spinDevice1",
+          "node": "deviceBall1",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "spinDevice1Vector",
+          "node": "deviceArrow1",
+          "ref": "center",
+          "tol": 8
+        },
+        {
+          "id": "sgMagnet1",
+          "node": "sgBody1",
+          "ref": "center",
+          "tol": 4
+        },
+        {
+          "id": "sgMagnet1On",
+          "node": "sgNode1",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "spinDevice2",
+          "node": "deviceBall2",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "spinDevice2Vector",
+          "node": "deviceArrow2",
+          "ref": "center",
+          "tol": 8
+        },
+        {
+          "id": "sgMagnet2",
+          "node": "sgBody2",
+          "ref": "center",
+          "tol": 4
+        },
+        {
+          "id": "sgMagnet2On",
+          "node": "sgNode2",
+          "prop": "visible",
+          "tol": 0
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "experiment": "experimentBox",
+        "shoot": "shoot"
+      }
+    },
+    {
+      "index": 1,
+      "toggle": {
+        "corner": "top-right",
+        "dx": 116,
+        "dy": -6,
+        "portrait": {
+          "corner": "top-right",
+          "dx": 116,
+          "dy": -6
+        },
+        "orbit": {
+          "corner": "top-right",
+          "dx": 116,
+          "dy": -6,
+          "extras": "beside"
+        },
+        "landscape": {
+          "corner": "bottom-right",
+          "dx": 0,
+          "dy": 236,
+          "size": "small",
+          "small": {
+            "corner": "bottom-right",
+            "dx": -39,
+            "dy": 0,
+            "size": "small",
+            "anchor": { "node": "resetAll", "place": "above", "gap": 8 },
+            "orbit": {
+              "corner": "bottom-right",
+              "dx": -39,
+              "dy": 0,
+              "size": "small",
+              "anchor": { "node": "resetAll", "place": "above", "gap": 8 },
+              "back": { "corner": "top-right", "dx": -8, "dy": 40 }
+            }
+          }
+        }
+      },
+      "orbit": "observe",
+      "orbitWhy": "turning is for looking only. The bench is a top view of a tabletop (beam, splitter, mirror and detectors in the table plane, each device a real solid), so turning it shows the same paths from another side and nothing on the bench is an in-plane angle tool. The polarization-angle indicators are separate flat 2D panels beside the bench, drawn in their own frame (looking along the beam), and stay as they are. The captions, the push button or rate slider and the 2D count readouts are put away while turning; the counts are shown on the detectors themselves.",
+      "readPaths": {
+        "mode": "experimentModeProperty.value.name",
+        "sLaserPos": "singlePhotonSceneModel.laser.position",
+        "sBeamW": "singlePhotonSceneModel.laser.emittedBeamWidth",
+        "sPbsPos": "singlePhotonSceneModel.polarizingBeamSplitter.centerPosition",
+        "sMirrorPos": "singlePhotonSceneModel.mirror.centerPosition",
+        "sMirrorA": "singlePhotonSceneModel.mirror.mirrorSurfaceLine.start",
+        "sMirrorB": "singlePhotonSceneModel.mirror.mirrorSurfaceLine.end",
+        "sVPos": "singlePhotonSceneModel.verticalPolarizationDetector.position",
+        "sHPos": "singlePhotonSceneModel.horizontalPolarizationDetector.position",
+        "sApD": "singlePhotonSceneModel.verticalPolarizationDetector.apertureDiameter",
+        "sApH": "singlePhotonSceneModel.verticalPolarizationDetector.apertureHeight",
+        "sVCount": "singlePhotonSceneModel.verticalPolarizationDetector.detectionCountProperty.value",
+        "sHCount": "singlePhotonSceneModel.horizontalPolarizationDetector.detectionCountProperty.value",
+        "sPh0": "singlePhotonSceneModel.photonCollection.photons[0].possibleMotionStates",
+        "sPh1": "singlePhotonSceneModel.photonCollection.photons[1].possibleMotionStates",
+        "sPh2": "singlePhotonSceneModel.photonCollection.photons[2].possibleMotionStates",
+        "sPh3": "singlePhotonSceneModel.photonCollection.photons[3].possibleMotionStates",
+        "sPh4": "singlePhotonSceneModel.photonCollection.photons[4].possibleMotionStates",
+        "sPh5": "singlePhotonSceneModel.photonCollection.photons[5].possibleMotionStates",
+        "sPh6": "singlePhotonSceneModel.photonCollection.photons[6].possibleMotionStates",
+        "sPh7": "singlePhotonSceneModel.photonCollection.photons[7].possibleMotionStates",
+        "sPh8": "singlePhotonSceneModel.photonCollection.photons[8].possibleMotionStates",
+        "sPh9": "singlePhotonSceneModel.photonCollection.photons[9].possibleMotionStates",
+        "sPh10": "singlePhotonSceneModel.photonCollection.photons[10].possibleMotionStates",
+        "sPh11": "singlePhotonSceneModel.photonCollection.photons[11].possibleMotionStates",
+        "sPh12": "singlePhotonSceneModel.photonCollection.photons[12].possibleMotionStates",
+        "sPh13": "singlePhotonSceneModel.photonCollection.photons[13].possibleMotionStates",
+        "sPh14": "singlePhotonSceneModel.photonCollection.photons[14].possibleMotionStates",
+        "sPh15": "singlePhotonSceneModel.photonCollection.photons[15].possibleMotionStates",
+        "sPh16": "singlePhotonSceneModel.photonCollection.photons[16].possibleMotionStates",
+        "sPh17": "singlePhotonSceneModel.photonCollection.photons[17].possibleMotionStates",
+        "sPh18": "singlePhotonSceneModel.photonCollection.photons[18].possibleMotionStates",
+        "sPh19": "singlePhotonSceneModel.photonCollection.photons[19].possibleMotionStates",
+        "sPh20": "singlePhotonSceneModel.photonCollection.photons[20].possibleMotionStates",
+        "sPh21": "singlePhotonSceneModel.photonCollection.photons[21].possibleMotionStates",
+        "sPh22": "singlePhotonSceneModel.photonCollection.photons[22].possibleMotionStates",
+        "sPh23": "singlePhotonSceneModel.photonCollection.photons[23].possibleMotionStates",
+        "sPh24": "singlePhotonSceneModel.photonCollection.photons[24].possibleMotionStates",
+        "sPh25": "singlePhotonSceneModel.photonCollection.photons[25].possibleMotionStates",
+        "sPh26": "singlePhotonSceneModel.photonCollection.photons[26].possibleMotionStates",
+        "sPh27": "singlePhotonSceneModel.photonCollection.photons[27].possibleMotionStates",
+        "sPh28": "singlePhotonSceneModel.photonCollection.photons[28].possibleMotionStates",
+        "sPh29": "singlePhotonSceneModel.photonCollection.photons[29].possibleMotionStates",
+        "sPh30": "singlePhotonSceneModel.photonCollection.photons[30].possibleMotionStates",
+        "sPh31": "singlePhotonSceneModel.photonCollection.photons[31].possibleMotionStates",
+        "sPh32": "singlePhotonSceneModel.photonCollection.photons[32].possibleMotionStates",
+        "sPh33": "singlePhotonSceneModel.photonCollection.photons[33].possibleMotionStates",
+        "sPh34": "singlePhotonSceneModel.photonCollection.photons[34].possibleMotionStates",
+        "sPh35": "singlePhotonSceneModel.photonCollection.photons[35].possibleMotionStates",
+        "sPh36": "singlePhotonSceneModel.photonCollection.photons[36].possibleMotionStates",
+        "sPh37": "singlePhotonSceneModel.photonCollection.photons[37].possibleMotionStates",
+        "sPh38": "singlePhotonSceneModel.photonCollection.photons[38].possibleMotionStates",
+        "sPh39": "singlePhotonSceneModel.photonCollection.photons[39].possibleMotionStates",
+        "sPh40": "singlePhotonSceneModel.photonCollection.photons[40].possibleMotionStates",
+        "sPh41": "singlePhotonSceneModel.photonCollection.photons[41].possibleMotionStates",
+        "sPh42": "singlePhotonSceneModel.photonCollection.photons[42].possibleMotionStates",
+        "sPh43": "singlePhotonSceneModel.photonCollection.photons[43].possibleMotionStates",
+        "sPh44": "singlePhotonSceneModel.photonCollection.photons[44].possibleMotionStates",
+        "sPh45": "singlePhotonSceneModel.photonCollection.photons[45].possibleMotionStates",
+        "sPh46": "singlePhotonSceneModel.photonCollection.photons[46].possibleMotionStates",
+        "sPh47": "singlePhotonSceneModel.photonCollection.photons[47].possibleMotionStates",
+        "sPh48": "singlePhotonSceneModel.photonCollection.photons[48].possibleMotionStates",
+        "sPh49": "singlePhotonSceneModel.photonCollection.photons[49].possibleMotionStates",
+        "sPh50": "singlePhotonSceneModel.photonCollection.photons[50].possibleMotionStates",
+        "sPh51": "singlePhotonSceneModel.photonCollection.photons[51].possibleMotionStates",
+        "sPh52": "singlePhotonSceneModel.photonCollection.photons[52].possibleMotionStates",
+        "sPh53": "singlePhotonSceneModel.photonCollection.photons[53].possibleMotionStates",
+        "sPh54": "singlePhotonSceneModel.photonCollection.photons[54].possibleMotionStates",
+        "sPh55": "singlePhotonSceneModel.photonCollection.photons[55].possibleMotionStates",
+        "sPh56": "singlePhotonSceneModel.photonCollection.photons[56].possibleMotionStates",
+        "sPh57": "singlePhotonSceneModel.photonCollection.photons[57].possibleMotionStates",
+        "sPh58": "singlePhotonSceneModel.photonCollection.photons[58].possibleMotionStates",
+        "sPh59": "singlePhotonSceneModel.photonCollection.photons[59].possibleMotionStates",
+        "mLaserPos": "manyPhotonsExperimentSceneModel.laser.position",
+        "mBeamW": "manyPhotonsExperimentSceneModel.laser.emittedBeamWidth",
+        "mPbsPos": "manyPhotonsExperimentSceneModel.polarizingBeamSplitter.centerPosition",
+        "mMirrorPos": "manyPhotonsExperimentSceneModel.mirror.centerPosition",
+        "mMirrorA": "manyPhotonsExperimentSceneModel.mirror.mirrorSurfaceLine.start",
+        "mMirrorB": "manyPhotonsExperimentSceneModel.mirror.mirrorSurfaceLine.end",
+        "mVPos": "manyPhotonsExperimentSceneModel.verticalPolarizationDetector.position",
+        "mHPos": "manyPhotonsExperimentSceneModel.horizontalPolarizationDetector.position",
+        "mApD": "manyPhotonsExperimentSceneModel.verticalPolarizationDetector.apertureDiameter",
+        "mApH": "manyPhotonsExperimentSceneModel.verticalPolarizationDetector.apertureHeight",
+        "mVCount": "manyPhotonsExperimentSceneModel.verticalPolarizationDetector.detectionCountProperty.value",
+        "mHCount": "manyPhotonsExperimentSceneModel.horizontalPolarizationDetector.detectionCountProperty.value",
+        "mPh0": "manyPhotonsExperimentSceneModel.photonCollection.photons[0].possibleMotionStates",
+        "mPh1": "manyPhotonsExperimentSceneModel.photonCollection.photons[1].possibleMotionStates",
+        "mPh2": "manyPhotonsExperimentSceneModel.photonCollection.photons[2].possibleMotionStates",
+        "mPh3": "manyPhotonsExperimentSceneModel.photonCollection.photons[3].possibleMotionStates",
+        "mPh4": "manyPhotonsExperimentSceneModel.photonCollection.photons[4].possibleMotionStates",
+        "mPh5": "manyPhotonsExperimentSceneModel.photonCollection.photons[5].possibleMotionStates",
+        "mPh6": "manyPhotonsExperimentSceneModel.photonCollection.photons[6].possibleMotionStates",
+        "mPh7": "manyPhotonsExperimentSceneModel.photonCollection.photons[7].possibleMotionStates",
+        "mPh8": "manyPhotonsExperimentSceneModel.photonCollection.photons[8].possibleMotionStates",
+        "mPh9": "manyPhotonsExperimentSceneModel.photonCollection.photons[9].possibleMotionStates",
+        "mPh10": "manyPhotonsExperimentSceneModel.photonCollection.photons[10].possibleMotionStates",
+        "mPh11": "manyPhotonsExperimentSceneModel.photonCollection.photons[11].possibleMotionStates",
+        "mPh12": "manyPhotonsExperimentSceneModel.photonCollection.photons[12].possibleMotionStates",
+        "mPh13": "manyPhotonsExperimentSceneModel.photonCollection.photons[13].possibleMotionStates",
+        "mPh14": "manyPhotonsExperimentSceneModel.photonCollection.photons[14].possibleMotionStates",
+        "mPh15": "manyPhotonsExperimentSceneModel.photonCollection.photons[15].possibleMotionStates",
+        "mPh16": "manyPhotonsExperimentSceneModel.photonCollection.photons[16].possibleMotionStates",
+        "mPh17": "manyPhotonsExperimentSceneModel.photonCollection.photons[17].possibleMotionStates",
+        "mPh18": "manyPhotonsExperimentSceneModel.photonCollection.photons[18].possibleMotionStates",
+        "mPh19": "manyPhotonsExperimentSceneModel.photonCollection.photons[19].possibleMotionStates",
+        "mPh20": "manyPhotonsExperimentSceneModel.photonCollection.photons[20].possibleMotionStates",
+        "mPh21": "manyPhotonsExperimentSceneModel.photonCollection.photons[21].possibleMotionStates",
+        "mPh22": "manyPhotonsExperimentSceneModel.photonCollection.photons[22].possibleMotionStates",
+        "mPh23": "manyPhotonsExperimentSceneModel.photonCollection.photons[23].possibleMotionStates",
+        "mPh24": "manyPhotonsExperimentSceneModel.photonCollection.photons[24].possibleMotionStates",
+        "mPh25": "manyPhotonsExperimentSceneModel.photonCollection.photons[25].possibleMotionStates",
+        "mPh26": "manyPhotonsExperimentSceneModel.photonCollection.photons[26].possibleMotionStates",
+        "mPh27": "manyPhotonsExperimentSceneModel.photonCollection.photons[27].possibleMotionStates",
+        "mPh28": "manyPhotonsExperimentSceneModel.photonCollection.photons[28].possibleMotionStates",
+        "mPh29": "manyPhotonsExperimentSceneModel.photonCollection.photons[29].possibleMotionStates",
+        "mPh30": "manyPhotonsExperimentSceneModel.photonCollection.photons[30].possibleMotionStates",
+        "mPh31": "manyPhotonsExperimentSceneModel.photonCollection.photons[31].possibleMotionStates",
+        "mPh32": "manyPhotonsExperimentSceneModel.photonCollection.photons[32].possibleMotionStates",
+        "mPh33": "manyPhotonsExperimentSceneModel.photonCollection.photons[33].possibleMotionStates",
+        "mPh34": "manyPhotonsExperimentSceneModel.photonCollection.photons[34].possibleMotionStates",
+        "mPh35": "manyPhotonsExperimentSceneModel.photonCollection.photons[35].possibleMotionStates",
+        "mPh36": "manyPhotonsExperimentSceneModel.photonCollection.photons[36].possibleMotionStates",
+        "mPh37": "manyPhotonsExperimentSceneModel.photonCollection.photons[37].possibleMotionStates",
+        "mPh38": "manyPhotonsExperimentSceneModel.photonCollection.photons[38].possibleMotionStates",
+        "mPh39": "manyPhotonsExperimentSceneModel.photonCollection.photons[39].possibleMotionStates",
+        "mPh40": "manyPhotonsExperimentSceneModel.photonCollection.photons[40].possibleMotionStates",
+        "mPh41": "manyPhotonsExperimentSceneModel.photonCollection.photons[41].possibleMotionStates",
+        "mPh42": "manyPhotonsExperimentSceneModel.photonCollection.photons[42].possibleMotionStates",
+        "mPh43": "manyPhotonsExperimentSceneModel.photonCollection.photons[43].possibleMotionStates",
+        "mPh44": "manyPhotonsExperimentSceneModel.photonCollection.photons[44].possibleMotionStates",
+        "mPh45": "manyPhotonsExperimentSceneModel.photonCollection.photons[45].possibleMotionStates",
+        "mPh46": "manyPhotonsExperimentSceneModel.photonCollection.photons[46].possibleMotionStates",
+        "mPh47": "manyPhotonsExperimentSceneModel.photonCollection.photons[47].possibleMotionStates",
+        "mPh48": "manyPhotonsExperimentSceneModel.photonCollection.photons[48].possibleMotionStates",
+        "mPh49": "manyPhotonsExperimentSceneModel.photonCollection.photons[49].possibleMotionStates",
+        "mPh50": "manyPhotonsExperimentSceneModel.photonCollection.photons[50].possibleMotionStates",
+        "mPh51": "manyPhotonsExperimentSceneModel.photonCollection.photons[51].possibleMotionStates",
+        "mPh52": "manyPhotonsExperimentSceneModel.photonCollection.photons[52].possibleMotionStates",
+        "mPh53": "manyPhotonsExperimentSceneModel.photonCollection.photons[53].possibleMotionStates",
+        "mPh54": "manyPhotonsExperimentSceneModel.photonCollection.photons[54].possibleMotionStates",
+        "mPh55": "manyPhotonsExperimentSceneModel.photonCollection.photons[55].possibleMotionStates",
+        "mPh56": "manyPhotonsExperimentSceneModel.photonCollection.photons[56].possibleMotionStates",
+        "mPh57": "manyPhotonsExperimentSceneModel.photonCollection.photons[57].possibleMotionStates",
+        "mPh58": "manyPhotonsExperimentSceneModel.photonCollection.photons[58].possibleMotionStates",
+        "mPh59": "manyPhotonsExperimentSceneModel.photonCollection.photons[59].possibleMotionStates",
+        "mPh60": "manyPhotonsExperimentSceneModel.photonCollection.photons[60].possibleMotionStates",
+        "mPh61": "manyPhotonsExperimentSceneModel.photonCollection.photons[61].possibleMotionStates",
+        "mPh62": "manyPhotonsExperimentSceneModel.photonCollection.photons[62].possibleMotionStates",
+        "mPh63": "manyPhotonsExperimentSceneModel.photonCollection.photons[63].possibleMotionStates",
+        "mPh64": "manyPhotonsExperimentSceneModel.photonCollection.photons[64].possibleMotionStates",
+        "mPh65": "manyPhotonsExperimentSceneModel.photonCollection.photons[65].possibleMotionStates",
+        "mPh66": "manyPhotonsExperimentSceneModel.photonCollection.photons[66].possibleMotionStates",
+        "mPh67": "manyPhotonsExperimentSceneModel.photonCollection.photons[67].possibleMotionStates",
+        "mPh68": "manyPhotonsExperimentSceneModel.photonCollection.photons[68].possibleMotionStates",
+        "mPh69": "manyPhotonsExperimentSceneModel.photonCollection.photons[69].possibleMotionStates",
+        "mPh70": "manyPhotonsExperimentSceneModel.photonCollection.photons[70].possibleMotionStates",
+        "mPh71": "manyPhotonsExperimentSceneModel.photonCollection.photons[71].possibleMotionStates",
+        "mPh72": "manyPhotonsExperimentSceneModel.photonCollection.photons[72].possibleMotionStates",
+        "mPh73": "manyPhotonsExperimentSceneModel.photonCollection.photons[73].possibleMotionStates",
+        "mPh74": "manyPhotonsExperimentSceneModel.photonCollection.photons[74].possibleMotionStates",
+        "mPh75": "manyPhotonsExperimentSceneModel.photonCollection.photons[75].possibleMotionStates",
+        "mPh76": "manyPhotonsExperimentSceneModel.photonCollection.photons[76].possibleMotionStates",
+        "mPh77": "manyPhotonsExperimentSceneModel.photonCollection.photons[77].possibleMotionStates",
+        "mPh78": "manyPhotonsExperimentSceneModel.photonCollection.photons[78].possibleMotionStates",
+        "mPh79": "manyPhotonsExperimentSceneModel.photonCollection.photons[79].possibleMotionStates",
+        "mPh80": "manyPhotonsExperimentSceneModel.photonCollection.photons[80].possibleMotionStates",
+        "mPh81": "manyPhotonsExperimentSceneModel.photonCollection.photons[81].possibleMotionStates",
+        "mPh82": "manyPhotonsExperimentSceneModel.photonCollection.photons[82].possibleMotionStates",
+        "mPh83": "manyPhotonsExperimentSceneModel.photonCollection.photons[83].possibleMotionStates",
+        "mPh84": "manyPhotonsExperimentSceneModel.photonCollection.photons[84].possibleMotionStates",
+        "mPh85": "manyPhotonsExperimentSceneModel.photonCollection.photons[85].possibleMotionStates",
+        "mPh86": "manyPhotonsExperimentSceneModel.photonCollection.photons[86].possibleMotionStates",
+        "mPh87": "manyPhotonsExperimentSceneModel.photonCollection.photons[87].possibleMotionStates",
+        "mPh88": "manyPhotonsExperimentSceneModel.photonCollection.photons[88].possibleMotionStates",
+        "mPh89": "manyPhotonsExperimentSceneModel.photonCollection.photons[89].possibleMotionStates",
+        "mPh90": "manyPhotonsExperimentSceneModel.photonCollection.photons[90].possibleMotionStates",
+        "mPh91": "manyPhotonsExperimentSceneModel.photonCollection.photons[91].possibleMotionStates",
+        "mPh92": "manyPhotonsExperimentSceneModel.photonCollection.photons[92].possibleMotionStates",
+        "mPh93": "manyPhotonsExperimentSceneModel.photonCollection.photons[93].possibleMotionStates",
+        "mPh94": "manyPhotonsExperimentSceneModel.photonCollection.photons[94].possibleMotionStates",
+        "mPh95": "manyPhotonsExperimentSceneModel.photonCollection.photons[95].possibleMotionStates",
+        "mPh96": "manyPhotonsExperimentSceneModel.photonCollection.photons[96].possibleMotionStates",
+        "mPh97": "manyPhotonsExperimentSceneModel.photonCollection.photons[97].possibleMotionStates",
+        "mPh98": "manyPhotonsExperimentSceneModel.photonCollection.photons[98].possibleMotionStates",
+        "mPh99": "manyPhotonsExperimentSceneModel.photonCollection.photons[99].possibleMotionStates",
+        "mPh100": "manyPhotonsExperimentSceneModel.photonCollection.photons[100].possibleMotionStates",
+        "mPh101": "manyPhotonsExperimentSceneModel.photonCollection.photons[101].possibleMotionStates",
+        "mPh102": "manyPhotonsExperimentSceneModel.photonCollection.photons[102].possibleMotionStates",
+        "mPh103": "manyPhotonsExperimentSceneModel.photonCollection.photons[103].possibleMotionStates",
+        "mPh104": "manyPhotonsExperimentSceneModel.photonCollection.photons[104].possibleMotionStates",
+        "mPh105": "manyPhotonsExperimentSceneModel.photonCollection.photons[105].possibleMotionStates",
+        "mPh106": "manyPhotonsExperimentSceneModel.photonCollection.photons[106].possibleMotionStates",
+        "mPh107": "manyPhotonsExperimentSceneModel.photonCollection.photons[107].possibleMotionStates",
+        "mPh108": "manyPhotonsExperimentSceneModel.photonCollection.photons[108].possibleMotionStates",
+        "mPh109": "manyPhotonsExperimentSceneModel.photonCollection.photons[109].possibleMotionStates",
+        "mPh110": "manyPhotonsExperimentSceneModel.photonCollection.photons[110].possibleMotionStates",
+        "mPh111": "manyPhotonsExperimentSceneModel.photonCollection.photons[111].possibleMotionStates",
+        "mPh112": "manyPhotonsExperimentSceneModel.photonCollection.photons[112].possibleMotionStates",
+        "mPh113": "manyPhotonsExperimentSceneModel.photonCollection.photons[113].possibleMotionStates",
+        "mPh114": "manyPhotonsExperimentSceneModel.photonCollection.photons[114].possibleMotionStates",
+        "mPh115": "manyPhotonsExperimentSceneModel.photonCollection.photons[115].possibleMotionStates",
+        "mPh116": "manyPhotonsExperimentSceneModel.photonCollection.photons[116].possibleMotionStates",
+        "mPh117": "manyPhotonsExperimentSceneModel.photonCollection.photons[117].possibleMotionStates",
+        "mPh118": "manyPhotonsExperimentSceneModel.photonCollection.photons[118].possibleMotionStates",
+        "mPh119": "manyPhotonsExperimentSceneModel.photonCollection.photons[119].possibleMotionStates",
+        "mPh120": "manyPhotonsExperimentSceneModel.photonCollection.photons[120].possibleMotionStates",
+        "mPh121": "manyPhotonsExperimentSceneModel.photonCollection.photons[121].possibleMotionStates",
+        "mPh122": "manyPhotonsExperimentSceneModel.photonCollection.photons[122].possibleMotionStates",
+        "mPh123": "manyPhotonsExperimentSceneModel.photonCollection.photons[123].possibleMotionStates",
+        "mPh124": "manyPhotonsExperimentSceneModel.photonCollection.photons[124].possibleMotionStates",
+        "mPh125": "manyPhotonsExperimentSceneModel.photonCollection.photons[125].possibleMotionStates",
+        "mPh126": "manyPhotonsExperimentSceneModel.photonCollection.photons[126].possibleMotionStates",
+        "mPh127": "manyPhotonsExperimentSceneModel.photonCollection.photons[127].possibleMotionStates",
+        "mPh128": "manyPhotonsExperimentSceneModel.photonCollection.photons[128].possibleMotionStates",
+        "mPh129": "manyPhotonsExperimentSceneModel.photonCollection.photons[129].possibleMotionStates",
+        "mPh130": "manyPhotonsExperimentSceneModel.photonCollection.photons[130].possibleMotionStates",
+        "mPh131": "manyPhotonsExperimentSceneModel.photonCollection.photons[131].possibleMotionStates",
+        "mPh132": "manyPhotonsExperimentSceneModel.photonCollection.photons[132].possibleMotionStates",
+        "mPh133": "manyPhotonsExperimentSceneModel.photonCollection.photons[133].possibleMotionStates",
+        "mPh134": "manyPhotonsExperimentSceneModel.photonCollection.photons[134].possibleMotionStates",
+        "mPh135": "manyPhotonsExperimentSceneModel.photonCollection.photons[135].possibleMotionStates",
+        "mPh136": "manyPhotonsExperimentSceneModel.photonCollection.photons[136].possibleMotionStates",
+        "mPh137": "manyPhotonsExperimentSceneModel.photonCollection.photons[137].possibleMotionStates",
+        "mPh138": "manyPhotonsExperimentSceneModel.photonCollection.photons[138].possibleMotionStates",
+        "mPh139": "manyPhotonsExperimentSceneModel.photonCollection.photons[139].possibleMotionStates",
+        "mPh140": "manyPhotonsExperimentSceneModel.photonCollection.photons[140].possibleMotionStates",
+        "mPh141": "manyPhotonsExperimentSceneModel.photonCollection.photons[141].possibleMotionStates",
+        "mPh142": "manyPhotonsExperimentSceneModel.photonCollection.photons[142].possibleMotionStates",
+        "mPh143": "manyPhotonsExperimentSceneModel.photonCollection.photons[143].possibleMotionStates",
+        "mPh144": "manyPhotonsExperimentSceneModel.photonCollection.photons[144].possibleMotionStates",
+        "mPh145": "manyPhotonsExperimentSceneModel.photonCollection.photons[145].possibleMotionStates",
+        "mPh146": "manyPhotonsExperimentSceneModel.photonCollection.photons[146].possibleMotionStates",
+        "mPh147": "manyPhotonsExperimentSceneModel.photonCollection.photons[147].possibleMotionStates",
+        "mPh148": "manyPhotonsExperimentSceneModel.photonCollection.photons[148].possibleMotionStates",
+        "mPh149": "manyPhotonsExperimentSceneModel.photonCollection.photons[149].possibleMotionStates",
+        "mPh150": "manyPhotonsExperimentSceneModel.photonCollection.photons[150].possibleMotionStates",
+        "mPh151": "manyPhotonsExperimentSceneModel.photonCollection.photons[151].possibleMotionStates",
+        "mPh152": "manyPhotonsExperimentSceneModel.photonCollection.photons[152].possibleMotionStates",
+        "mPh153": "manyPhotonsExperimentSceneModel.photonCollection.photons[153].possibleMotionStates",
+        "mPh154": "manyPhotonsExperimentSceneModel.photonCollection.photons[154].possibleMotionStates",
+        "mPh155": "manyPhotonsExperimentSceneModel.photonCollection.photons[155].possibleMotionStates",
+        "mPh156": "manyPhotonsExperimentSceneModel.photonCollection.photons[156].possibleMotionStates",
+        "mPh157": "manyPhotonsExperimentSceneModel.photonCollection.photons[157].possibleMotionStates",
+        "mPh158": "manyPhotonsExperimentSceneModel.photonCollection.photons[158].possibleMotionStates",
+        "mPh159": "manyPhotonsExperimentSceneModel.photonCollection.photons[159].possibleMotionStates",
+        "mPh160": "manyPhotonsExperimentSceneModel.photonCollection.photons[160].possibleMotionStates",
+        "mPh161": "manyPhotonsExperimentSceneModel.photonCollection.photons[161].possibleMotionStates",
+        "mPh162": "manyPhotonsExperimentSceneModel.photonCollection.photons[162].possibleMotionStates",
+        "mPh163": "manyPhotonsExperimentSceneModel.photonCollection.photons[163].possibleMotionStates",
+        "mPh164": "manyPhotonsExperimentSceneModel.photonCollection.photons[164].possibleMotionStates",
+        "mPh165": "manyPhotonsExperimentSceneModel.photonCollection.photons[165].possibleMotionStates",
+        "mPh166": "manyPhotonsExperimentSceneModel.photonCollection.photons[166].possibleMotionStates",
+        "mPh167": "manyPhotonsExperimentSceneModel.photonCollection.photons[167].possibleMotionStates",
+        "mPh168": "manyPhotonsExperimentSceneModel.photonCollection.photons[168].possibleMotionStates",
+        "mPh169": "manyPhotonsExperimentSceneModel.photonCollection.photons[169].possibleMotionStates",
+        "mPh170": "manyPhotonsExperimentSceneModel.photonCollection.photons[170].possibleMotionStates",
+        "mPh171": "manyPhotonsExperimentSceneModel.photonCollection.photons[171].possibleMotionStates",
+        "mPh172": "manyPhotonsExperimentSceneModel.photonCollection.photons[172].possibleMotionStates",
+        "mPh173": "manyPhotonsExperimentSceneModel.photonCollection.photons[173].possibleMotionStates",
+        "mPh174": "manyPhotonsExperimentSceneModel.photonCollection.photons[174].possibleMotionStates",
+        "mPh175": "manyPhotonsExperimentSceneModel.photonCollection.photons[175].possibleMotionStates",
+        "mPh176": "manyPhotonsExperimentSceneModel.photonCollection.photons[176].possibleMotionStates",
+        "mPh177": "manyPhotonsExperimentSceneModel.photonCollection.photons[177].possibleMotionStates",
+        "mPh178": "manyPhotonsExperimentSceneModel.photonCollection.photons[178].possibleMotionStates",
+        "mPh179": "manyPhotonsExperimentSceneModel.photonCollection.photons[179].possibleMotionStates",
+        "mPh180": "manyPhotonsExperimentSceneModel.photonCollection.photons[180].possibleMotionStates",
+        "mPh181": "manyPhotonsExperimentSceneModel.photonCollection.photons[181].possibleMotionStates",
+        "mPh182": "manyPhotonsExperimentSceneModel.photonCollection.photons[182].possibleMotionStates",
+        "mPh183": "manyPhotonsExperimentSceneModel.photonCollection.photons[183].possibleMotionStates",
+        "mPh184": "manyPhotonsExperimentSceneModel.photonCollection.photons[184].possibleMotionStates",
+        "mPh185": "manyPhotonsExperimentSceneModel.photonCollection.photons[185].possibleMotionStates",
+        "mPh186": "manyPhotonsExperimentSceneModel.photonCollection.photons[186].possibleMotionStates",
+        "mPh187": "manyPhotonsExperimentSceneModel.photonCollection.photons[187].possibleMotionStates",
+        "mPh188": "manyPhotonsExperimentSceneModel.photonCollection.photons[188].possibleMotionStates",
+        "mPh189": "manyPhotonsExperimentSceneModel.photonCollection.photons[189].possibleMotionStates",
+        "mPh190": "manyPhotonsExperimentSceneModel.photonCollection.photons[190].possibleMotionStates",
+        "mPh191": "manyPhotonsExperimentSceneModel.photonCollection.photons[191].possibleMotionStates",
+        "mPh192": "manyPhotonsExperimentSceneModel.photonCollection.photons[192].possibleMotionStates",
+        "mPh193": "manyPhotonsExperimentSceneModel.photonCollection.photons[193].possibleMotionStates",
+        "mPh194": "manyPhotonsExperimentSceneModel.photonCollection.photons[194].possibleMotionStates",
+        "mPh195": "manyPhotonsExperimentSceneModel.photonCollection.photons[195].possibleMotionStates",
+        "mPh196": "manyPhotonsExperimentSceneModel.photonCollection.photons[196].possibleMotionStates",
+        "mPh197": "manyPhotonsExperimentSceneModel.photonCollection.photons[197].possibleMotionStates",
+        "mPh198": "manyPhotonsExperimentSceneModel.photonCollection.photons[198].possibleMotionStates",
+        "mPh199": "manyPhotonsExperimentSceneModel.photonCollection.photons[199].possibleMotionStates",
+        "mPh200": "manyPhotonsExperimentSceneModel.photonCollection.photons[200].possibleMotionStates",
+        "mPh201": "manyPhotonsExperimentSceneModel.photonCollection.photons[201].possibleMotionStates",
+        "mPh202": "manyPhotonsExperimentSceneModel.photonCollection.photons[202].possibleMotionStates",
+        "mPh203": "manyPhotonsExperimentSceneModel.photonCollection.photons[203].possibleMotionStates",
+        "mPh204": "manyPhotonsExperimentSceneModel.photonCollection.photons[204].possibleMotionStates",
+        "mPh205": "manyPhotonsExperimentSceneModel.photonCollection.photons[205].possibleMotionStates",
+        "mPh206": "manyPhotonsExperimentSceneModel.photonCollection.photons[206].possibleMotionStates",
+        "mPh207": "manyPhotonsExperimentSceneModel.photonCollection.photons[207].possibleMotionStates",
+        "mPh208": "manyPhotonsExperimentSceneModel.photonCollection.photons[208].possibleMotionStates",
+        "mPh209": "manyPhotonsExperimentSceneModel.photonCollection.photons[209].possibleMotionStates",
+        "mPh210": "manyPhotonsExperimentSceneModel.photonCollection.photons[210].possibleMotionStates",
+        "mPh211": "manyPhotonsExperimentSceneModel.photonCollection.photons[211].possibleMotionStates",
+        "mPh212": "manyPhotonsExperimentSceneModel.photonCollection.photons[212].possibleMotionStates",
+        "mPh213": "manyPhotonsExperimentSceneModel.photonCollection.photons[213].possibleMotionStates",
+        "mPh214": "manyPhotonsExperimentSceneModel.photonCollection.photons[214].possibleMotionStates",
+        "mPh215": "manyPhotonsExperimentSceneModel.photonCollection.photons[215].possibleMotionStates",
+        "mPh216": "manyPhotonsExperimentSceneModel.photonCollection.photons[216].possibleMotionStates",
+        "mPh217": "manyPhotonsExperimentSceneModel.photonCollection.photons[217].possibleMotionStates",
+        "mPh218": "manyPhotonsExperimentSceneModel.photonCollection.photons[218].possibleMotionStates",
+        "mPh219": "manyPhotonsExperimentSceneModel.photonCollection.photons[219].possibleMotionStates",
+        "mPh220": "manyPhotonsExperimentSceneModel.photonCollection.photons[220].possibleMotionStates",
+        "mPh221": "manyPhotonsExperimentSceneModel.photonCollection.photons[221].possibleMotionStates",
+        "mPh222": "manyPhotonsExperimentSceneModel.photonCollection.photons[222].possibleMotionStates",
+        "mPh223": "manyPhotonsExperimentSceneModel.photonCollection.photons[223].possibleMotionStates",
+        "mPh224": "manyPhotonsExperimentSceneModel.photonCollection.photons[224].possibleMotionStates",
+        "mPh225": "manyPhotonsExperimentSceneModel.photonCollection.photons[225].possibleMotionStates",
+        "mPh226": "manyPhotonsExperimentSceneModel.photonCollection.photons[226].possibleMotionStates",
+        "mPh227": "manyPhotonsExperimentSceneModel.photonCollection.photons[227].possibleMotionStates",
+        "mPh228": "manyPhotonsExperimentSceneModel.photonCollection.photons[228].possibleMotionStates",
+        "mPh229": "manyPhotonsExperimentSceneModel.photonCollection.photons[229].possibleMotionStates",
+        "mPh230": "manyPhotonsExperimentSceneModel.photonCollection.photons[230].possibleMotionStates",
+        "mPh231": "manyPhotonsExperimentSceneModel.photonCollection.photons[231].possibleMotionStates",
+        "mPh232": "manyPhotonsExperimentSceneModel.photonCollection.photons[232].possibleMotionStates",
+        "mPh233": "manyPhotonsExperimentSceneModel.photonCollection.photons[233].possibleMotionStates",
+        "mPh234": "manyPhotonsExperimentSceneModel.photonCollection.photons[234].possibleMotionStates",
+        "mPh235": "manyPhotonsExperimentSceneModel.photonCollection.photons[235].possibleMotionStates",
+        "mPh236": "manyPhotonsExperimentSceneModel.photonCollection.photons[236].possibleMotionStates",
+        "mPh237": "manyPhotonsExperimentSceneModel.photonCollection.photons[237].possibleMotionStates",
+        "mPh238": "manyPhotonsExperimentSceneModel.photonCollection.photons[238].possibleMotionStates",
+        "mPh239": "manyPhotonsExperimentSceneModel.photonCollection.photons[239].possibleMotionStates",
+        "mPh240": "manyPhotonsExperimentSceneModel.photonCollection.photons[240].possibleMotionStates",
+        "mPh241": "manyPhotonsExperimentSceneModel.photonCollection.photons[241].possibleMotionStates",
+        "mPh242": "manyPhotonsExperimentSceneModel.photonCollection.photons[242].possibleMotionStates",
+        "mPh243": "manyPhotonsExperimentSceneModel.photonCollection.photons[243].possibleMotionStates",
+        "mPh244": "manyPhotonsExperimentSceneModel.photonCollection.photons[244].possibleMotionStates",
+        "mPh245": "manyPhotonsExperimentSceneModel.photonCollection.photons[245].possibleMotionStates",
+        "mPh246": "manyPhotonsExperimentSceneModel.photonCollection.photons[246].possibleMotionStates",
+        "mPh247": "manyPhotonsExperimentSceneModel.photonCollection.photons[247].possibleMotionStates",
+        "mPh248": "manyPhotonsExperimentSceneModel.photonCollection.photons[248].possibleMotionStates",
+        "mPh249": "manyPhotonsExperimentSceneModel.photonCollection.photons[249].possibleMotionStates",
+        "mPh250": "manyPhotonsExperimentSceneModel.photonCollection.photons[250].possibleMotionStates",
+        "mPh251": "manyPhotonsExperimentSceneModel.photonCollection.photons[251].possibleMotionStates",
+        "mPh252": "manyPhotonsExperimentSceneModel.photonCollection.photons[252].possibleMotionStates",
+        "mPh253": "manyPhotonsExperimentSceneModel.photonCollection.photons[253].possibleMotionStates",
+        "mPh254": "manyPhotonsExperimentSceneModel.photonCollection.photons[254].possibleMotionStates",
+        "mPh255": "manyPhotonsExperimentSceneModel.photonCollection.photons[255].possibleMotionStates",
+        "mPh256": "manyPhotonsExperimentSceneModel.photonCollection.photons[256].possibleMotionStates",
+        "mPh257": "manyPhotonsExperimentSceneModel.photonCollection.photons[257].possibleMotionStates",
+        "mPh258": "manyPhotonsExperimentSceneModel.photonCollection.photons[258].possibleMotionStates",
+        "mPh259": "manyPhotonsExperimentSceneModel.photonCollection.photons[259].possibleMotionStates",
+        "mPh260": "manyPhotonsExperimentSceneModel.photonCollection.photons[260].possibleMotionStates",
+        "mPh261": "manyPhotonsExperimentSceneModel.photonCollection.photons[261].possibleMotionStates",
+        "mPh262": "manyPhotonsExperimentSceneModel.photonCollection.photons[262].possibleMotionStates",
+        "mPh263": "manyPhotonsExperimentSceneModel.photonCollection.photons[263].possibleMotionStates",
+        "mPh264": "manyPhotonsExperimentSceneModel.photonCollection.photons[264].possibleMotionStates",
+        "mPh265": "manyPhotonsExperimentSceneModel.photonCollection.photons[265].possibleMotionStates",
+        "mPh266": "manyPhotonsExperimentSceneModel.photonCollection.photons[266].possibleMotionStates",
+        "mPh267": "manyPhotonsExperimentSceneModel.photonCollection.photons[267].possibleMotionStates",
+        "mPh268": "manyPhotonsExperimentSceneModel.photonCollection.photons[268].possibleMotionStates",
+        "mPh269": "manyPhotonsExperimentSceneModel.photonCollection.photons[269].possibleMotionStates",
+        "mPh270": "manyPhotonsExperimentSceneModel.photonCollection.photons[270].possibleMotionStates",
+        "mPh271": "manyPhotonsExperimentSceneModel.photonCollection.photons[271].possibleMotionStates",
+        "mPh272": "manyPhotonsExperimentSceneModel.photonCollection.photons[272].possibleMotionStates",
+        "mPh273": "manyPhotonsExperimentSceneModel.photonCollection.photons[273].possibleMotionStates",
+        "mPh274": "manyPhotonsExperimentSceneModel.photonCollection.photons[274].possibleMotionStates",
+        "mPh275": "manyPhotonsExperimentSceneModel.photonCollection.photons[275].possibleMotionStates",
+        "mPh276": "manyPhotonsExperimentSceneModel.photonCollection.photons[276].possibleMotionStates",
+        "mPh277": "manyPhotonsExperimentSceneModel.photonCollection.photons[277].possibleMotionStates",
+        "mPh278": "manyPhotonsExperimentSceneModel.photonCollection.photons[278].possibleMotionStates",
+        "mPh279": "manyPhotonsExperimentSceneModel.photonCollection.photons[279].possibleMotionStates",
+        "mPh280": "manyPhotonsExperimentSceneModel.photonCollection.photons[280].possibleMotionStates",
+        "mPh281": "manyPhotonsExperimentSceneModel.photonCollection.photons[281].possibleMotionStates",
+        "mPh282": "manyPhotonsExperimentSceneModel.photonCollection.photons[282].possibleMotionStates",
+        "mPh283": "manyPhotonsExperimentSceneModel.photonCollection.photons[283].possibleMotionStates",
+        "mPh284": "manyPhotonsExperimentSceneModel.photonCollection.photons[284].possibleMotionStates",
+        "mPh285": "manyPhotonsExperimentSceneModel.photonCollection.photons[285].possibleMotionStates",
+        "mPh286": "manyPhotonsExperimentSceneModel.photonCollection.photons[286].possibleMotionStates",
+        "mPh287": "manyPhotonsExperimentSceneModel.photonCollection.photons[287].possibleMotionStates",
+        "mPh288": "manyPhotonsExperimentSceneModel.photonCollection.photons[288].possibleMotionStates",
+        "mPh289": "manyPhotonsExperimentSceneModel.photonCollection.photons[289].possibleMotionStates",
+        "mPh290": "manyPhotonsExperimentSceneModel.photonCollection.photons[290].possibleMotionStates",
+        "mPh291": "manyPhotonsExperimentSceneModel.photonCollection.photons[291].possibleMotionStates",
+        "mPh292": "manyPhotonsExperimentSceneModel.photonCollection.photons[292].possibleMotionStates",
+        "mPh293": "manyPhotonsExperimentSceneModel.photonCollection.photons[293].possibleMotionStates",
+        "mPh294": "manyPhotonsExperimentSceneModel.photonCollection.photons[294].possibleMotionStates",
+        "mPh295": "manyPhotonsExperimentSceneModel.photonCollection.photons[295].possibleMotionStates",
+        "mPh296": "manyPhotonsExperimentSceneModel.photonCollection.photons[296].possibleMotionStates",
+        "mPh297": "manyPhotonsExperimentSceneModel.photonCollection.photons[297].possibleMotionStates",
+        "mPh298": "manyPhotonsExperimentSceneModel.photonCollection.photons[298].possibleMotionStates",
+        "mPh299": "manyPhotonsExperimentSceneModel.photonCollection.photons[299].possibleMotionStates"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "resetAll": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "sceneSelector": {
+          "path": [
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "sScene": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 8
+          }
+        },
+        "sArea": {
+          "path": [
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 7
+          }
+        },
+        "sSprites": {
+          "path": [
+            1,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "sBehavior": {
+          "path": [
+            1,
+            3,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "sLaserNozzle": {
+          "path": [
+            1,
+            3,
+            2,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "sLaserBody": {
+          "path": [
+            1,
+            3,
+            2,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "sLaserCtl": {
+          "path": [
+            1,
+            3,
+            2,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "sLaserLabel": {
+          "path": [
+            1,
+            3,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "sPbsLine": {
+          "path": [
+            1,
+            3,
+            3,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "sPbsBox": {
+          "path": [
+            1,
+            3,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "sPbsLabel": {
+          "path": [
+            1,
+            3,
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 1
+          }
+        },
+        "sMirrorLine": {
+          "path": [
+            1,
+            3,
+            6,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "sMirrorLabel": {
+          "path": [
+            1,
+            3,
+            6,
+            1
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "sVAperture": {
+          "path": [
+            1,
+            3,
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "sVBody": {
+          "path": [
+            1,
+            3,
+            4,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "sVReadout": {
+          "path": [
+            1,
+            3,
+            4,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "sVLabel": {
+          "path": [
+            1,
+            3,
+            4,
+            3
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 1
+          }
+        },
+        "sHAperture": {
+          "path": [
+            1,
+            3,
+            5,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "sHBody": {
+          "path": [
+            1,
+            3,
+            5,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "sHReadout": {
+          "path": [
+            1,
+            3,
+            5,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "sHLabel": {
+          "path": [
+            1,
+            3,
+            5,
+            3
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 1
+          }
+        },
+        "sVNum": {
+          "path": [
+            1,
+            3,
+            4,
+            2,
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "sHNum": {
+          "path": [
+            1,
+            3,
+            5,
+            2,
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "mScene": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 8
+          }
+        },
+        "mArea": {
+          "path": [
+            2,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 7
+          }
+        },
+        "mSprites": {
+          "path": [
+            2,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "mBehavior": {
+          "path": [
+            2,
+            3,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "mLaserNozzle": {
+          "path": [
+            2,
+            3,
+            2,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "mLaserBody": {
+          "path": [
+            2,
+            3,
+            2,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "mLaserCtl": {
+          "path": [
+            2,
+            3,
+            2,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "mLaserLabel": {
+          "path": [
+            2,
+            3,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "mPbsLine": {
+          "path": [
+            2,
+            3,
+            3,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "mPbsBox": {
+          "path": [
+            2,
+            3,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "mPbsLabel": {
+          "path": [
+            2,
+            3,
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 1
+          }
+        },
+        "mMirrorLine": {
+          "path": [
+            2,
+            3,
+            6,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "mMirrorLabel": {
+          "path": [
+            2,
+            3,
+            6,
+            1
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "mVAperture": {
+          "path": [
+            2,
+            3,
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "mVBody": {
+          "path": [
+            2,
+            3,
+            4,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "mVReadout": {
+          "path": [
+            2,
+            3,
+            4,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "mVLabel": {
+          "path": [
+            2,
+            3,
+            4,
+            3
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 1
+          }
+        },
+        "mHAperture": {
+          "path": [
+            2,
+            3,
+            5,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "mHBody": {
+          "path": [
+            2,
+            3,
+            5,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "mHReadout": {
+          "path": [
+            2,
+            3,
+            5,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "mHLabel": {
+          "path": [
+            2,
+            3,
+            5,
+            3
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 1
+          }
+        },
+        "mVNum": {
+          "path": [
+            2,
+            3,
+            4,
+            2,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "mHNum": {
+          "path": [
+            2,
+            3,
+            5,
+            2,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "mRateLabel": {
+          "path": [
+            2,
+            3,
+            2,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "sSprites",
+          "mode": "visible"
+        },
+        {
+          "node": "sLaserNozzle",
+          "mode": "opacity"
+        },
+        {
+          "node": "sLaserBody",
+          "mode": "opacity"
+        },
+        {
+          "node": "sPbsLine",
+          "mode": "opacity"
+        },
+        {
+          "node": "sPbsBox",
+          "mode": "opacity"
+        },
+        {
+          "node": "sMirrorLine",
+          "mode": "opacity"
+        },
+        {
+          "node": "sVAperture",
+          "mode": "opacity"
+        },
+        {
+          "node": "sVBody",
+          "mode": "opacity"
+        },
+        {
+          "node": "sHAperture",
+          "mode": "opacity"
+        },
+        {
+          "node": "sHBody",
+          "mode": "opacity"
+        },
+        {
+          "node": "mSprites",
+          "mode": "visible"
+        },
+        {
+          "node": "mLaserNozzle",
+          "mode": "opacity"
+        },
+        {
+          "node": "mLaserBody",
+          "mode": "opacity"
+        },
+        {
+          "node": "mPbsLine",
+          "mode": "opacity"
+        },
+        {
+          "node": "mPbsBox",
+          "mode": "opacity"
+        },
+        {
+          "node": "mMirrorLine",
+          "mode": "opacity"
+        },
+        {
+          "node": "mVAperture",
+          "mode": "opacity"
+        },
+        {
+          "node": "mVBody",
+          "mode": "opacity"
+        },
+        {
+          "node": "mHAperture",
+          "mode": "opacity"
+        },
+        {
+          "node": "mHBody",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "sLaserCtl",
+        "sLaserLabel",
+        "sPbsLabel",
+        "sMirrorLabel",
+        "sVReadout",
+        "sVLabel",
+        "sHReadout",
+        "sHLabel",
+        "mRateLabel",
+        "mLaserCtl",
+        "mLaserLabel",
+        "mPbsLabel",
+        "mMirrorLabel",
+        "mVReadout",
+        "mVLabel",
+        "mHReadout",
+        "mHLabel"
+      ],
+      "objects": [
+        {
+          "id": "benchSingle",
+          "node": "sScene",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "laserSingle",
+          "node": "sLaserBody",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "pbsSingle",
+          "node": "sPbsBox",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "mirrorSingle",
+          "node": "sMirrorLine",
+          "ref": "center",
+          "tol": 4
+        },
+        {
+          "id": "vDetectorSingle",
+          "node": "sVBody",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "hDetectorSingle",
+          "node": "sHBody",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "benchMany",
+          "node": "mScene",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "laserMany",
+          "node": "mLaserBody",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "pbsMany",
+          "node": "mPbsBox",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "mirrorMany",
+          "node": "mMirrorLine",
+          "ref": "center",
+          "tol": 4
+        },
+        {
+          "id": "vDetectorMany",
+          "node": "mVBody",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "hDetectorMany",
+          "node": "mHBody",
+          "ref": "center",
+          "tol": 3
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "sceneSelector": "sceneSelector",
+        "emit": "sLaserCtl",
+        "behavior": "sBehavior"
+      },
+      "orbitView": {
+        "targetX": -108,
+        "portrait": {
+          "zoom": 0.78,
+          "targetX": -55,
+          "targetY": 322
+        }
+      }
+    },
+    {
+      "index": 0,
+      "orbit": "observe",
+      "orbitWhy": "owner policy: turning is for looking only; the probability readouts and the many-coin measurement panel are flat 2D tools that do not turn (the readout would sit across the turned coin), so they are put away while turning",
+      "readPaths": {
+        "mode": "experimentModeProperty.value.name",
+        "clPreparing": "classicalCoinExperimentSceneModel.preparingExperimentProperty.value",
+        "clState": "classicalCoinExperimentSceneModel.singleCoin.measurementStateProperty.value",
+        "clValue": "classicalCoinExperimentSceneModel.singleCoin.measuredValueProperty.value",
+        "clInitial": "classicalCoinExperimentSceneModel.initialCoinStateProperty.value",
+        "clUp": "classicalCoinExperimentSceneModel.upProbabilityProperty.value",
+        "qPreparing": "quantumCoinExperimentSceneModel.preparingExperimentProperty.value",
+        "qState": "quantumCoinExperimentSceneModel.singleCoin.measurementStateProperty.value",
+        "qValue": "quantumCoinExperimentSceneModel.singleCoin.measuredValueProperty.value",
+        "qInitial": "quantumCoinExperimentSceneModel.initialCoinStateProperty.value",
+        "qUp": "quantumCoinExperimentSceneModel.upProbabilityProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "resetAll": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ready": {
+          "path": [
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "sceneSelector": {
+          "path": [
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "clView": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "clPrepCoin": {
+          "path": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "clTestBox": {
+          "path": [
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "qView": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "qPrepCoin": {
+          "path": [
+            2,
+            0,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "qTestBox": {
+          "path": [
+            2,
+            1,
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "clProb": {
+          "path": [
+            1,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "qProb": {
+          "path": [
+            2,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "clMulti": {
+          "path": [
+            1,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "qMulti": {
+          "path": [
+            2,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "clPrepCoin",
+          "mode": "opacity"
+        },
+        {
+          "node": "clTestBox",
+          "mode": "opacity"
+        },
+        {
+          "node": "qPrepCoin",
+          "mode": "opacity"
+        },
+        {
+          "node": "qTestBox",
+          "mode": "opacity"
+        },
+        {
+          "node": "clView",
+          "mode": "opacity",
+          "match": "quantumMeasurement.CoinNode"
+        },
+        {
+          "node": "qView",
+          "mode": "opacity",
+          "match": "quantumMeasurement.CoinNode"
+        }
+      ],
+      "orbitHide": [
+        "clProb",
+        "qProb",
+        "clMulti",
+        "qMulti"
+      ],
+      "objects": [
+        {
+          "id": "prepCoinClassical",
+          "node": "clPrepCoin",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "testBoxClassical",
+          "node": "clTestBox",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "boxCoinClassical",
+          "node": "clTestBox",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "prepCoinQuantum",
+          "node": "qPrepCoin",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "testBoxQuantum",
+          "node": "qTestBox",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "boxCoinQuantum",
+          "node": "qTestBox",
+          "ref": "center",
+          "tol": 3
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "ready": "ready",
+        "sceneSelector": "sceneSelector"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "bloch-polar-0.6",
+      "screen": 3,
+      "set": {
+        "preparationBlochSphere.polarAngleProperty": 0.6
+      }
+    },
+    {
+      "name": "bloch-polar-1.4",
+      "screen": 3,
+      "set": {
+        "preparationBlochSphere.polarAngleProperty": 1.4
+      }
+    },
+    {
+      "name": "bloch-azimuth-1.0",
+      "screen": 3,
+      "set": {
+        "preparationBlochSphere.azimuthalAngleProperty": 1
+      }
+    },
+    {
+      "name": "bloch-polar-2.2",
+      "screen": 3,
+      "set": {
+        "preparationBlochSphere.polarAngleProperty": 2.2
+      }
+    },
+    {
+      "name": "bloch-azimuth-4.0",
+      "screen": 3,
+      "set": {
+        "preparationBlochSphere.azimuthalAngleProperty": 4
+      }
+    },
+    {
+      "name": "bloch-polar-3.0",
+      "screen": 3,
+      "set": {
+        "preparationBlochSphere.polarAngleProperty": 3
+      }
+    },
+    {
+      "name": "bloch-x10",
+      "screen": 3,
+      "set": {
+        "isSingleMeasurementModeProperty": false
+      }
+    },
+    {
+      "name": "coins-quantum-0.3",
+      "screen": 0,
+      "case": "양자 동전: 업 확률 0.3이면 진폭 √0.3, √0.7"
+    },
+    {
+      "name": "coins-q-up-0.6",
+      "screen": 0,
+      "set": {
+        "quantumCoinExperimentSceneModel.upProbabilityProperty": 0.6
+      }
+    },
+    {
+      "name": "coins-q-up-0.85",
+      "screen": 0,
+      "set": {
+        "quantumCoinExperimentSceneModel.upProbabilityProperty": 0.85
+      }
+    },
+    {
+      "name": "coins-q-up-0.15",
+      "screen": 0,
+      "set": {
+        "quantumCoinExperimentSceneModel.upProbabilityProperty": 0.15
+      }
+    },
+    {
+      "name": "coins-q-up-0.5",
+      "screen": 0,
+      "set": {
+        "quantumCoinExperimentSceneModel.upProbabilityProperty": 0.5
+      }
+    },
+    {
+      "name": "photons-vertical",
+      "screen": 1,
+      "set": {
+        "singlePhotonSceneModel.laser.presetPolarizationDirectionProperty": "vertical"
+      }
+    },
+    {
+      "name": "photons-custom-30",
+      "screen": 1,
+      "case": "광자: 편광 각 30°이면 통과 확률 cos²30°"
+    },
+    {
+      "name": "photons-many-horizontal",
+      "screen": 1,
+      "set": {
+        "manyPhotonsExperimentSceneModel.laser.presetPolarizationDirectionProperty": "horizontal"
+      }
+    },
+    {
+      "name": "spin-exp2-z-plus",
+      "screen": 2,
+      "case": "스핀: +Z 스핀을 x 방향으로 재면 반반 (θ = 90°)"
+    },
+    {
+      "name": "spin-exp1-z-minus",
+      "screen": 2,
+      "case": "스핀: −Z 스핀을 z 방향으로 재면 업 확률 0 (경계, θ = 180°)"
+    },
+    {
+      "name": "spin-custom-half",
+      "screen": 2,
+      "case": "스핀: 사용자 정의, |α|² = 0.5이면 상태 (|↑⟩+|↓⟩)/√2는 +x 방향 스핀이라 x축 측정에서 위(↑) 확률 1 (보른 규칙 P(+x) = |α+β|²/2에서 계산, 슬라이더와 실제 |α|²가 같은 점)"
+    },
+    {
+      "name": "spin-custom-0.75",
+      "screen": 2,
+      "case": "스핀: 사용자 정의, 슬라이더 0.75 (PhET 규칙 θ = π(1 − 슬라이더) 확인용이며 이론값 아님: 보른 규칙의 |α|² = 0.75라면 측정 축과 30°, 위(↑) 확률 0.9330이어야 함. 이 시뮬레이션은 45°, cos²(22.5°) = 0.8536으로 준비함)"
+    },
+    {
+      "name": "spin-shoot-three",
+      "screen": 2,
+      "set": {
+        "particleSourceModel.isContinuousModeProperty": false
+      },
+      "call": [
+        {
+          "on": "singleParticlesCollection",
+          "fn": "shootSingleParticle"
+        },
+        {
+          "fn": "step",
+          "args": [
+            0.25
+          ]
+        },
+        {
+          "on": "singleParticlesCollection",
+          "fn": "shootSingleParticle"
+        },
+        {
+          "fn": "step",
+          "args": [
+            0.25
+          ]
+        },
+        {
+          "on": "singleParticlesCollection",
+          "fn": "shootSingleParticle"
+        },
+        {
+          "fn": "step",
+          "args": [
+            0.25
+          ]
+        },
+        {
+          "fn": "step",
+          "args": [
+            0.25
+          ]
+        },
+        {
+          "on": "singleParticlesCollection.particles.0.velocity",
+          "fn": "setXY",
+          "args": [
+            0,
+            0
+          ]
+        },
+        {
+          "on": "singleParticlesCollection.particles.1.velocity",
+          "fn": "setXY",
+          "args": [
+            0,
+            0
+          ]
+        },
+        {
+          "on": "singleParticlesCollection.particles.2.velocity",
+          "fn": "setXY",
+          "args": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "spin-sgx",
+      "screen": 2,
+      "set": {
+        "sternGerlachs[0].isZOrientedProperty": false
+      }
+    },
+    {
+      "name": "spin-sgx-shoot",
+      "screen": 2,
+      "call": [
+        {
+          "fn": "prepare"
+        },
+        {
+          "on": "singleParticlesCollection",
+          "fn": "shootSingleParticle"
+        },
+        {
+          "fn": "step",
+          "args": [
+            0.25
+          ]
+        },
+        {
+          "fn": "step",
+          "args": [
+            0.25
+          ]
+        },
+        {
+          "fn": "step",
+          "args": [
+            0.25
+          ]
+        },
+        {
+          "fn": "step",
+          "args": [
+            0.25
+          ]
+        },
+        {
+          "fn": "step",
+          "args": [
+            0.25
+          ]
+        },
+        {
+          "fn": "step",
+          "args": [
+            0.25
+          ]
+        },
+        {
+          "fn": "step",
+          "args": [
+            0.25
+          ]
+        },
+        {
+          "fn": "step",
+          "args": [
+            0.25
+          ]
+        },
+        {
+          "on": "singleParticlesCollection.particles.0.velocity",
+          "fn": "setXY",
+          "args": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "spin-continuous",
+      "screen": 2,
+      "set": {
+        "particleSourceModel.sourceModeProperty": {
+          "$enum": "CONTINUOUS"
+        },
+        "particleSourceModel.particleAmountProperty": 1
+      }
+    },
+    {
+      "name": "spin-custom-one",
+      "screen": 2,
+      "case": "스핀: 사용자 정의, |α|² = 1이면 상태 |↑⟩(+z)를 x축으로 재어 위(↑) 확률 1/2 (보른 규칙 P(+x) = |α+β|²/2에서 계산)"
+    }
+  ],
+  "derived": [
+    {
+      "export": "blochVector",
+      "screen": 3,
+      "test": "tests/scenes/quantum-measurement/derive.test.mjs",
+      "trend": {
+        "read": "prepPolar",
+        "scene": "blochPrepVector",
+        "relation": "monotone"
+      }
+    },
+    {
+      "export": "blochToView",
+      "screen": 3,
+      "test": "tests/scenes/quantum-measurement/derive.test.mjs",
+      "trend": {
+        "read": "prepPolar",
+        "scene": "blochPrepVector",
+        "relation": "monotone"
+      }
+    },
+    {
+      "export": "coinBlend",
+      "screen": 0,
+      "test": "tests/scenes/quantum-measurement/derive.test.mjs",
+      "trend": {
+        "read": "qUp",
+        "scene": "prepCoinQuantum",
+        "relation": "increasing"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "na": "no draggable art: the Bloch spheres are set with the sliders and buttons; the coins, the Stern-Gerlach magnets and the optics bench have no draggable parts"
+    },
+    {
+      "op": "touch",
+      "na": "no draggable art"
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order"
+    },
+    {
+      "op": "focus-highlight"
+    },
+    {
+      "op": "home-back"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "na": "this sim has no zoom"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover"
+    }
+  ]
+}

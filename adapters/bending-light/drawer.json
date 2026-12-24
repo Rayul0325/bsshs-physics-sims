@@ -1,0 +1,31 @@
+{
+  "simId": "bending-light",
+  "schemaVersion": 1,
+  "groups": [
+    { "id": "angle", "name": "각도" },
+    { "id": "index", "name": "굴절률" },
+    { "id": "power", "name": "반사·굴절한 빛의 세기 (s 편광 기준)" },
+    { "id": "sine", "name": "스넬 법칙 계산값" },
+    { "id": "light", "name": "빛의 성질" }
+  ],
+  "measurements": [
+    { "key": "incidentAngle", "name": "입사각", "short": "입사각", "unit": "°", "primary": true, "order": 1, "precision": 3, "hint": "법선(면에 수직인 선)과 들어오는 빛 사이의 각", "group": "angle" },
+    { "key": "reflectionAngle", "name": "반사각", "unit": "°", "group": "angle" },
+    { "key": "refractionAngle", "name": "굴절각", "short": "굴절각", "unit": "°", "primary": true, "order": 2, "precision": 3, "hint": "법선과 꺾여 나가는 빛 사이의 각", "group": "angle" },
+    { "key": "refractiveIndex1", "name": "입사 쪽 매질의 굴절률", "short": "n₁ 입사 쪽", "unit": "", "primary": true, "order": 3, "hint": "빛이 들어오는 쪽 매질의 굴절률", "group": "index" },
+    { "key": "refractiveIndex2", "name": "굴절 쪽 매질의 굴절률", "short": "n₂ 굴절 쪽", "unit": "", "primary": true, "order": 4, "hint": "클수록 빛이 법선 쪽으로 더 꺾임", "group": "index" },
+    { "key": "sinIncidentAngle", "name": "입사각의 사인 (sin θ₁)", "unit": "", "group": "sine" },
+    { "key": "sinRefractionAngle", "name": "굴절각의 사인 (sin θ₂)", "unit": "", "group": "sine" },
+    { "key": "reflectedPower", "name": "반사된 빛의 세기 (s 편광 기준)", "unit": "%", "group": "power" },
+    { "key": "transmittedPower", "name": "굴절된 빛의 세기 (s 편광 기준)", "unit": "%", "group": "power" },
+    { "key": "wavelength", "name": "레이저 파장 (진공)", "unit": "nm", "classUnit": { "unit": "m", "factor": 1e-9 }, "group": "light" },
+    { "key": "refractiveIndex", "name": "굴절률 n (굴절 쪽 매질)", "unit": "", "group": "index" },
+    { "key": "lightSpeedInMedium", "name": "굴절 쪽 매질 속 빛의 속력", "unit": "c", "classUnit": { "unit": "m/s", "factor": 299792458 }, "group": "light" },
+    { "key": "wavelengthInMedium", "name": "굴절 쪽 매질 속 파장", "unit": "nm", "classUnit": { "unit": "m", "factor": 1e-9 }, "group": "light" }
+  ],
+  "graphs": [
+    { "id": "snell-sines", "title": "sin θ₁과 sin θ₂ (기울기 = n₁/n₂)", "x": "sinIncidentAngle", "y": "sinRefractionAngle", "fit": "linear" },
+    { "id": "refraction-vs-incidence", "title": "입사각과 굴절각", "x": "incidentAngle", "y": "refractionAngle", "fit": null },
+    { "id": "power-vs-incidence", "title": "입사각과 반사·굴절 빛의 세기 (s 편광 기준, 전반사)", "x": "incidentAngle", "y": [ "reflectedPower", "transmittedPower" ], "fit": null }
+  ]
+}

@@ -1,0 +1,2114 @@
+{
+  "schemaVersion": 1,
+  "simId": "build-a-nucleus",
+  "orbit": "observe",
+  "genuine3d": false,
+  "projection": "ortho",
+  "orbitView": {
+    "yaw": -0.45,
+    "pitch": 0.35,
+    "zoom": 1.35,
+    "portraitZoom": 1,
+    "targetX": -80,
+    "targetY": -10
+  },
+  "toggle": {
+    "corner": "bottom-left",
+    "dx": 0,
+    "dy": 135,
+    "portrait": {
+      "corner": "bottom-left",
+      "dx": 0,
+      "dy": 24
+    },
+    "landscape": {
+      "corner": "bottom-left",
+      "dx": 0,
+      "dy": 56
+    }
+  },
+  "screens": [
+    {
+      "index": 0,
+      "toggle": {
+        "corner": "bottom-left",
+        "dx": 0,
+        "dy": 0,
+        "anchor": { "node": "creators", "place": "above", "gap": 12 },
+        "portrait": { "corner": "bottom-left", "dx": 0, "dy": 24 },
+        "landscape": {
+          "corner": "bottom-left",
+          "dx": 0,
+          "dy": 56,
+          "small": {
+            "corner": "bottom-left",
+            "dx": 0,
+            "dy": 56,
+            "concepts": { "corner": "bottom-left", "dx": 185, "dy": 56, "maxWidth": 160 },
+            "orbit": { "corner": "bottom-left", "dx": 0, "dy": 56 }
+          }
+        }
+      },
+      "orbit": "observe",
+      "orbitWhy": "owner policy: turning is for looking only. The nucleus, the electron cloud and the creator cups are solids, so turning shows the same nucleus from another side (its depth is a drawing, labelled 「개념도」); the element name, the stability caption, the empty-atom ring and the creator captions are flat 2D labels, so they are put away while turning. The half-life number line, the panels and the buttons stay as they are.",
+      "readPaths": {
+        "particles": "particles",
+        "atomProtons": "particleAtom.protons",
+        "atomNeutrons": "particleAtom.neutrons",
+        "protonCount": "particleAtom.protonCountProperty.value",
+        "neutronCount": "particleAtom.neutronCountProperty.value",
+        "outgoing": "outgoingParticles"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 12
+          }
+        },
+        "creators": {
+          "path": [
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "protonArrows": {
+          "path": [
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "protonUp": {
+          "path": [
+            3,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "protonDown": {
+          "path": [
+            3,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "protonCreator": {
+          "path": [
+            3,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "protonBall": {
+          "path": [
+            3,
+            1,
+            0,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "protonLabel": {
+          "path": [
+            3,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "doubleArrows": {
+          "path": [
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "doubleUp": {
+          "path": [
+            3,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "doubleDown": {
+          "path": [
+            3,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "neutronCreator": {
+          "path": [
+            3,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "neutronBall": {
+          "path": [
+            3,
+            3,
+            0,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "neutronLabel": {
+          "path": [
+            3,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "neutronArrows": {
+          "path": [
+            3,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "neutronUp": {
+          "path": [
+            3,
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "neutronDown": {
+          "path": [
+            3,
+            4,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "numberPanel": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "elementName": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "halfLife": {
+          "path": [
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "halfLifeInfo": {
+          "path": [
+            5,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "symbolBox": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "undo": {
+          "path": [
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "decays": {
+          "path": [
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "cloudCheckbox": {
+          "path": [
+            9
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "stability": {
+          "path": [
+            10
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "atomNode": {
+          "path": [
+            11
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 24
+          }
+        },
+        "emptyCircle": {
+          "path": [
+            11,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "cloud": {
+          "path": [
+            11,
+            1
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "layer0": {
+          "path": [
+            11,
+            23
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer1": {
+          "path": [
+            11,
+            22
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer2": {
+          "path": [
+            11,
+            21
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer3": {
+          "path": [
+            11,
+            20
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer4": {
+          "path": [
+            11,
+            19
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer5": {
+          "path": [
+            11,
+            18
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer6": {
+          "path": [
+            11,
+            17
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer7": {
+          "path": [
+            11,
+            16
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer8": {
+          "path": [
+            11,
+            15
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer9": {
+          "path": [
+            11,
+            14
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer10": {
+          "path": [
+            11,
+            13
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer11": {
+          "path": [
+            11,
+            12
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer12": {
+          "path": [
+            11,
+            11
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer13": {
+          "path": [
+            11,
+            10
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer14": {
+          "path": [
+            11,
+            9
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer15": {
+          "path": [
+            11,
+            8
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer16": {
+          "path": [
+            11,
+            7
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer17": {
+          "path": [
+            11,
+            6
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer18": {
+          "path": [
+            11,
+            5
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer19": {
+          "path": [
+            11,
+            4
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer20": {
+          "path": [
+            11,
+            3
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer21": {
+          "path": [
+            11,
+            2
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "layer0",
+          "mode": "layer"
+        },
+        {
+          "node": "layer1",
+          "mode": "layer"
+        },
+        {
+          "node": "layer2",
+          "mode": "layer"
+        },
+        {
+          "node": "layer3",
+          "mode": "layer"
+        },
+        {
+          "node": "layer4",
+          "mode": "layer"
+        },
+        {
+          "node": "layer5",
+          "mode": "layer"
+        },
+        {
+          "node": "layer6",
+          "mode": "layer"
+        },
+        {
+          "node": "layer7",
+          "mode": "layer"
+        },
+        {
+          "node": "layer8",
+          "mode": "layer"
+        },
+        {
+          "node": "layer9",
+          "mode": "layer"
+        },
+        {
+          "node": "layer10",
+          "mode": "layer"
+        },
+        {
+          "node": "layer11",
+          "mode": "layer"
+        },
+        {
+          "node": "layer12",
+          "mode": "layer"
+        },
+        {
+          "node": "layer13",
+          "mode": "layer"
+        },
+        {
+          "node": "layer14",
+          "mode": "layer"
+        },
+        {
+          "node": "layer15",
+          "mode": "layer"
+        },
+        {
+          "node": "layer16",
+          "mode": "layer"
+        },
+        {
+          "node": "layer17",
+          "mode": "layer"
+        },
+        {
+          "node": "layer18",
+          "mode": "layer"
+        },
+        {
+          "node": "layer19",
+          "mode": "layer"
+        },
+        {
+          "node": "layer20",
+          "mode": "layer"
+        },
+        {
+          "node": "layer21",
+          "mode": "layer"
+        },
+        {
+          "node": "cloud",
+          "mode": "opacity"
+        },
+        {
+          "node": "protonBall",
+          "mode": "opacity"
+        },
+        {
+          "node": "neutronBall",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "elementName",
+        "stability",
+        "emptyCircle",
+        "protonLabel",
+        "neutronLabel"
+      ],
+      "pickYield": [
+        {
+          "node": "layer0",
+          "perChild": true,
+          "yieldTo": [
+            "numberPanel",
+            "halfLife",
+            "symbolBox",
+            "undo",
+            "decays",
+            "cloudCheckbox",
+            "resetAll",
+            "protonArrows",
+            "doubleArrows",
+            "neutronArrows"
+          ]
+        }
+      ],
+      "objects": [
+        {
+          "id": "layer0",
+          "node": "layer0",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "layer1",
+          "node": "layer1",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "layer2",
+          "node": "layer2",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "layer3",
+          "node": "layer3",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "layer4",
+          "node": "layer4",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "layer5",
+          "node": "layer5",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "layer6",
+          "node": "layer6",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "layer7",
+          "node": "layer7",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "layer8",
+          "node": "layer8",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "layer9",
+          "node": "layer9",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "layer10",
+          "node": "layer10",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "layer11",
+          "node": "layer11",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "layer12",
+          "node": "layer12",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "layer13",
+          "node": "layer13",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "layer14",
+          "node": "layer14",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "layer15",
+          "node": "layer15",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "layer16",
+          "node": "layer16",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "layer17",
+          "node": "layer17",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "layer18",
+          "node": "layer18",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "layer19",
+          "node": "layer19",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "layer20",
+          "node": "layer20",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "layer21",
+          "node": "layer21",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "nucleus",
+          "node": "atomNode",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "cloudSize",
+          "node": "cloud",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "cloudOn",
+          "node": "cloud",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "protonStack",
+          "node": "protonCreator",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "neutronStack",
+          "node": "neutronCreator",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "protonStackDim",
+          "node": "protonCreator",
+          "prop": "opacity",
+          "tol": 0.01
+        },
+        {
+          "id": "neutronStackDim",
+          "node": "neutronCreator",
+          "prop": "opacity",
+          "tol": 0.01
+        },
+        {
+          "id": "protonStackOn",
+          "node": "protonCreator",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "neutronStackOn",
+          "node": "neutronCreator",
+          "prop": "visible",
+          "tol": 0
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "protonUp": "protonUp",
+        "protonDown": "protonDown",
+        "doubleUp": "doubleUp",
+        "doubleDown": "doubleDown",
+        "neutronUp": "neutronUp",
+        "neutronDown": "neutronDown",
+        "protonCreator": "protonCreator",
+        "neutronCreator": "neutronCreator",
+        "cloudCheckbox": "cloudCheckbox",
+        "halfLifeInfo": "halfLifeInfo"
+      }
+    },
+    {
+      "index": 1,
+      "orbit": "none",
+      "toggle": {
+        "corner": "top-left",
+        "dx": 0,
+        "dy": 0,
+        "anchor": { "node": "numberPanel", "place": "below", "gap": 8 },
+        "portrait": { "corner": "top-left", "dx": 0, "dy": 86 },
+        "landscape": { "corner": "top-left", "dx": 0, "dy": 38, "extras": "beside", "maxWidth": 220 }
+      },
+      "orbitWhy": "rotation off: this screen is read in its plane. The height of an energy-level rail is the order of the shell model levels along the 2D 「에너지」 arrow, the dashed lines tie the shells to the small atom, and the nuclide chart is a chart to read; turning would slide the nucleons off the 2D energy axis and away from the chart cell they stand for. The fixed view still draws the nucleons, rails and small atom in 3D.",
+      "readPaths": {
+        "particles": "particles",
+        "atomProtons": "particleAtom.protons",
+        "atomNeutrons": "particleAtom.neutrons",
+        "protonCount": "particleAtom.protonCountProperty.value",
+        "neutronCount": "particleAtom.neutronCountProperty.value",
+        "outgoing": "outgoingParticles",
+        "miniProtons": "miniParticleAtom.protons",
+        "miniNeutrons": "miniParticleAtom.neutrons"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 19
+          }
+        },
+        "creators": {
+          "path": [
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "protonArrows": {
+          "path": [
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "protonUp": {
+          "path": [
+            3,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "protonDown": {
+          "path": [
+            3,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "protonCreator": {
+          "path": [
+            3,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "protonBall": {
+          "path": [
+            3,
+            1,
+            0,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "protonLabel": {
+          "path": [
+            3,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "doubleArrows": {
+          "path": [
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "doubleUp": {
+          "path": [
+            3,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "doubleDown": {
+          "path": [
+            3,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "neutronCreator": {
+          "path": [
+            3,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "neutronBall": {
+          "path": [
+            3,
+            3,
+            0,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "neutronLabel": {
+          "path": [
+            3,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "neutronArrows": {
+          "path": [
+            3,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "neutronUp": {
+          "path": [
+            3,
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "neutronDown": {
+          "path": [
+            3,
+            4,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "numberPanel": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "elementName": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "periodic": {
+          "path": [
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "shellText": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "pShell": {
+          "path": [
+            9
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "pRail0": {
+          "path": [
+            9,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "pRail1": {
+          "path": [
+            9,
+            1
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "pRail2": {
+          "path": [
+            9,
+            2
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "nShell": {
+          "path": [
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "nRail0": {
+          "path": [
+            10,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "nRail1": {
+          "path": [
+            10,
+            1
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "nRail2": {
+          "path": [
+            10,
+            2
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "chartBox": {
+          "path": [
+            13
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "chartRadio": {
+          "path": [
+            14
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "chartPartial": {
+          "path": [
+            14,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "chartZoom": {
+          "path": [
+            14,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "magicCheckbox": {
+          "path": [
+            15
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "fullChart": {
+          "path": [
+            16
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "atomNode": {
+          "path": [
+            17
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 24
+          }
+        },
+        "emptyCircle": {
+          "path": [
+            17,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "cloud": {
+          "path": [
+            17,
+            1
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "mlayer0": {
+          "path": [
+            17,
+            23
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "mlayer1": {
+          "path": [
+            17,
+            22
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "mlayer2": {
+          "path": [
+            17,
+            21
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "mlayer3": {
+          "path": [
+            17,
+            20
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "mlayer4": {
+          "path": [
+            17,
+            19
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "mlayer5": {
+          "path": [
+            17,
+            18
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "mlayer6": {
+          "path": [
+            17,
+            17
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "mlayer7": {
+          "path": [
+            17,
+            16
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "mlayer8": {
+          "path": [
+            17,
+            15
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "mlayer9": {
+          "path": [
+            17,
+            14
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "mlayer10": {
+          "path": [
+            17,
+            13
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "mlayer11": {
+          "path": [
+            17,
+            12
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "mlayer12": {
+          "path": [
+            17,
+            11
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "mlayer13": {
+          "path": [
+            17,
+            10
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "mlayer14": {
+          "path": [
+            17,
+            9
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "mlayer15": {
+          "path": [
+            17,
+            8
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "mlayer16": {
+          "path": [
+            17,
+            7
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "mlayer17": {
+          "path": [
+            17,
+            6
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "mlayer18": {
+          "path": [
+            17,
+            5
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "mlayer19": {
+          "path": [
+            17,
+            4
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "mlayer20": {
+          "path": [
+            17,
+            3
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "mlayer21": {
+          "path": [
+            17,
+            2
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "shellLayer": {
+          "path": [
+            18
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "pShell",
+          "mode": "opacity"
+        },
+        {
+          "node": "nShell",
+          "mode": "opacity"
+        },
+        {
+          "node": "shellLayer",
+          "mode": "layer"
+        },
+        {
+          "node": "mlayer0",
+          "mode": "layer"
+        },
+        {
+          "node": "mlayer1",
+          "mode": "layer"
+        },
+        {
+          "node": "mlayer2",
+          "mode": "layer"
+        },
+        {
+          "node": "mlayer3",
+          "mode": "layer"
+        },
+        {
+          "node": "mlayer4",
+          "mode": "layer"
+        },
+        {
+          "node": "mlayer5",
+          "mode": "layer"
+        },
+        {
+          "node": "mlayer6",
+          "mode": "layer"
+        },
+        {
+          "node": "mlayer7",
+          "mode": "layer"
+        },
+        {
+          "node": "mlayer8",
+          "mode": "layer"
+        },
+        {
+          "node": "mlayer9",
+          "mode": "layer"
+        },
+        {
+          "node": "mlayer10",
+          "mode": "layer"
+        },
+        {
+          "node": "mlayer11",
+          "mode": "layer"
+        },
+        {
+          "node": "mlayer12",
+          "mode": "layer"
+        },
+        {
+          "node": "mlayer13",
+          "mode": "layer"
+        },
+        {
+          "node": "mlayer14",
+          "mode": "layer"
+        },
+        {
+          "node": "mlayer15",
+          "mode": "layer"
+        },
+        {
+          "node": "mlayer16",
+          "mode": "layer"
+        },
+        {
+          "node": "mlayer17",
+          "mode": "layer"
+        },
+        {
+          "node": "mlayer18",
+          "mode": "layer"
+        },
+        {
+          "node": "mlayer19",
+          "mode": "layer"
+        },
+        {
+          "node": "mlayer20",
+          "mode": "layer"
+        },
+        {
+          "node": "mlayer21",
+          "mode": "layer"
+        },
+        {
+          "node": "cloud",
+          "mode": "opacity"
+        },
+        {
+          "node": "protonBall",
+          "mode": "opacity"
+        },
+        {
+          "node": "neutronBall",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [],
+      "pickYield": [
+        {
+          "node": "shellLayer",
+          "perChild": true,
+          "yieldTo": [
+            "numberPanel",
+            "periodic",
+            "shellText",
+            "chartBox",
+            "chartRadio",
+            "magicCheckbox",
+            "fullChart",
+            "resetAll",
+            "protonArrows",
+            "doubleArrows",
+            "neutronArrows"
+          ]
+        }
+      ],
+      "pools": [
+        {
+          "id": "shell",
+          "list": "particles",
+          "parent": "shellLayer",
+          "match": "particle"
+        }
+      ],
+      "objects": [
+        {
+          "id": "shell",
+          "pool": "shell",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "shellSet",
+          "pool": "shell",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "mlayer0",
+          "node": "mlayer0",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "mlayer1",
+          "node": "mlayer1",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "mlayer2",
+          "node": "mlayer2",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "mlayer3",
+          "node": "mlayer3",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "mlayer4",
+          "node": "mlayer4",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "miniAtom",
+          "node": "atomNode",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "cloudSize",
+          "node": "cloud",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "cloudOn",
+          "node": "cloud",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "pRail0",
+          "node": "pRail0",
+          "prop": "height",
+          "tol": 0.3
+        },
+        {
+          "id": "pRail1",
+          "node": "pRail1",
+          "prop": "height",
+          "tol": 0.3
+        },
+        {
+          "id": "pRail2",
+          "node": "pRail2",
+          "prop": "height",
+          "tol": 0.3
+        },
+        {
+          "id": "nRail0",
+          "node": "nRail0",
+          "prop": "height",
+          "tol": 0.3
+        },
+        {
+          "id": "nRail1",
+          "node": "nRail1",
+          "prop": "height",
+          "tol": 0.3
+        },
+        {
+          "id": "nRail2",
+          "node": "nRail2",
+          "prop": "height",
+          "tol": 0.3
+        },
+        {
+          "id": "pRail0At",
+          "node": "pRail0",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "pRail1At",
+          "node": "pRail1",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "pRail2At",
+          "node": "pRail2",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "nRail0At",
+          "node": "nRail0",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "nRail1At",
+          "node": "nRail1",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "nRail2At",
+          "node": "nRail2",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "protonStack",
+          "node": "protonCreator",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "neutronStack",
+          "node": "neutronCreator",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "protonStackDim",
+          "node": "protonCreator",
+          "prop": "opacity",
+          "tol": 0.01
+        },
+        {
+          "id": "neutronStackDim",
+          "node": "neutronCreator",
+          "prop": "opacity",
+          "tol": 0.01
+        },
+        {
+          "id": "protonStackOn",
+          "node": "protonCreator",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "neutronStackOn",
+          "node": "neutronCreator",
+          "prop": "visible",
+          "tol": 0
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "protonUp": "protonUp",
+        "protonDown": "protonDown",
+        "doubleUp": "doubleUp",
+        "doubleDown": "doubleDown",
+        "neutronUp": "neutronUp",
+        "neutronDown": "neutronDown",
+        "protonCreator": "protonCreator",
+        "neutronCreator": "neutronCreator",
+        "chartPartial": "chartPartial",
+        "chartZoom": "chartZoom",
+        "magicCheckbox": "magicCheckbox",
+        "fullChart": "fullChart"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "helium-4",
+      "screen": 0,
+      "add": [
+        {
+          "factory": "populateAtom",
+          "args": [
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "carbon-12",
+      "screen": 0,
+      "add": [
+        {
+          "factory": "populateAtom",
+          "args": [
+            6,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "name": "uranium-238",
+      "screen": 0,
+      "add": [
+        {
+          "factory": "populateAtom",
+          "args": [
+            92,
+            146
+          ]
+        }
+      ]
+    },
+    {
+      "name": "plutonium-240",
+      "screen": 0,
+      "add": [
+        {
+          "factory": "populateAtom",
+          "args": [
+            94,
+            146
+          ]
+        }
+      ]
+    },
+    {
+      "name": "carbon-11-dragged",
+      "screen": 0,
+      "add": [
+        {
+          "factory": "populateAtom",
+          "args": [
+            6,
+            6
+          ]
+        }
+      ],
+      "set": {
+        "particles.1.userControlledProperty": true,
+        "particles.1.positionProperty": {
+          "x": -150,
+          "y": 120
+        }
+      }
+    },
+    {
+      "name": "lithium-7",
+      "screen": 1,
+      "add": [
+        {
+          "factory": "populateAtom",
+          "args": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "name": "boron-11",
+      "screen": 1,
+      "add": [
+        {
+          "factory": "populateAtom",
+          "args": [
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "name": "oxygen-16",
+      "screen": 1,
+      "add": [
+        {
+          "factory": "populateAtom",
+          "args": [
+            8,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "name": "neon-22",
+      "screen": 1,
+      "add": [
+        {
+          "factory": "populateAtom",
+          "args": [
+            10,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lithium-6-dragged",
+      "screen": 1,
+      "add": [
+        {
+          "factory": "populateAtom",
+          "args": [
+            3,
+            4
+          ]
+        }
+      ],
+      "set": {
+        "particles.1.userControlledProperty": true,
+        "particles.1.positionProperty": {
+          "x": 430,
+          "y": 60
+        }
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "packNucleus",
+      "test": "tests/scenes/build-a-nucleus/derive.test.mjs",
+      "concept": "크기·깊이·핵 모양은 그림용",
+      "screen": 0
+    },
+    {
+      "export": "levelFill",
+      "test": "tests/scenes/build-a-nucleus/derive.test.mjs",
+      "concept": "준위 간격·앞뒤 깊이는 그림용",
+      "screen": 1
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "screen": 0,
+      "node": "protonCreator",
+      "dx": 126,
+      "dy": -270,
+      "read": [
+        "protonCount",
+        "neutronCount"
+      ]
+    },
+    {
+      "op": "touch",
+      "screen": 0,
+      "node": "protonCreator",
+      "dx": 38,
+      "dy": -82,
+      "read": [
+        "protonCount",
+        "neutronCount"
+      ]
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order"
+    },
+    {
+      "op": "focus-highlight"
+    },
+    {
+      "op": "home-back"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "na": "this sim has no zoom control"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover",
+      "states": [
+        "uranium-238"
+      ]
+    },
+    {
+      "op": "hitbox",
+      "step": 6,
+      "tolPx": 4,
+      "maxShare": 0.04,
+      "views": [
+        {
+          "mode": "fixed"
+        }
+      ],
+      "poses": [
+        {
+          "name": "start",
+          "screen": 0
+        },
+        {
+          "name": "carbon-12",
+          "screen": 0,
+          "add": [
+            {
+              "factory": "populateAtom",
+              "args": [
+                6,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "name": "uranium-238",
+          "screen": 0,
+          "add": [
+            {
+              "factory": "populateAtom",
+              "args": [
+                92,
+                146
+              ]
+            }
+          ]
+        },
+        {
+          "name": "lithium-7",
+          "screen": 1,
+          "add": [
+            {
+              "factory": "populateAtom",
+              "args": [
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "neon-22",
+          "screen": 1,
+          "add": [
+            {
+              "factory": "populateAtom",
+              "args": [
+                10,
+                12
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

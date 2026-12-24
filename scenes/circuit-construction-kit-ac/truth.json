@@ -1,0 +1,6098 @@
+{
+  "schemaVersion": 1,
+  "simId": "circuit-construction-kit-ac",
+  "orbit": "observe",
+  "orbitReason": "observe: the parts lie on a lab board and are watched from any side; nothing is dragged while turning. While turning, the meters stay where the student put them and keep their readings (voltmeter and non-contact ammeter bodies, voltage and current charts); only their probes and probe leads are hidden, because a probe points at a spot of the circuit and would float detached from it once the board turns. The series ammeter's readout panel would float away from its turned 3D case, so while turning the scene draws that readout on the case top itself (PhET's own panel: its texts, colours and fonts) and PhET's 2D copy is hidden. Also hidden, for the same reason (each is drawn on or next to one part and would float away from it): the value labels of the parts, selection highlights and the cut button, and the stopwatch (a measuring tool). The schematic view is a 2D symbol drawing by definition (PhET draws circuit symbols, not objects), so while it is chosen the screen shows PhET 2D; leaving it returns to the chosen 3D view. The view toggle sits in the bottom row next to the zoom buttons, where it covers no part a student places in the play area's top corner.",
+  "genuine3d": false,
+  "projection": "ortho",
+  "orbitView": {
+    "yaw": -0.4,
+    "pitch": 0.55,
+    "zoom": 1.05,
+    "portraitZoom": 0.85,
+    "targetX": 0,
+    "targetY": -20
+  },
+  "toggle": {
+    "corner": "bottom-left",
+    "dx": 150,
+    "dy": 54,
+    "portrait": {
+      "corner": "bottom-left",
+      "dx": 0,
+      "dy": 60
+    }
+  },
+  "screens": [
+    {
+      "index": 0,
+      "toggle": { "corner": "bottom-left", "dx": 0, "dy": 0, "anchor": { "node": "zoomIn", "place": "right", "gap": 8 }, "portrait": { "corner": "bottom-left", "dx": 0, "dy": 60 }, "landscape": { "corner": "bottom-left", "dx": 0, "dy": 0, "anchor": { "node": "zoomIn", "place": "right", "gap": 8 }, "size": "small", "orbit": { "corner": "bottom-left", "dx": 0, "dy": 0, "anchor": { "node": "zoomIn", "place": "right", "gap": 8 }, "size": "small", "compact": true, "info": "toggle", "caption": { "corner": "top-right", "anchor": { "node": "sensorToolbox", "place": "below", "gap": 30 }, "maxWidth": 110 }, "back": { "corner": "bottom-left", "anchor": { "node": "zoomIn", "place": "right", "gap": 208 } } } } },
+      "orbit": "observe",
+      "flatWhen": { "read": "viewType", "equals": "schematic" },
+      "readPaths": {
+        "viewType": "viewTypeProperty.value",
+        "vertices": "circuit.vertexGroup._array",
+        "charges": "circuit.charges",
+        "currentType": "circuit.currentTypeProperty.value",
+        "playing": "isPlayingProperty.value",
+        "zoom": "currentZoomProperty.value",
+        "bulbCurrent": "circuit.lightBulbGroup._array[0].currentProperty.value",
+        "capacitorVoltage": "circuit.capacitorGroup._array[0].voltageDifferenceProperty.value",
+        "firstVertex": "circuit.vertexGroup._array[0].positionProperty.value",
+        "vertexCount": "circuit.vertexGroup._array.length"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 12
+          }
+        },
+        "backLayer": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "resetAll": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "toolbox": {
+          "path": [
+            3
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "wireTool": {
+          "path": [
+            3,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "viewRadio": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "viewLifelike": {
+          "path": [
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "viewSchematic": {
+          "path": [
+            4,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "panels": {
+          "path": [
+            5,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "displayOptions": {
+          "path": [
+            5,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "sensorToolbox": {
+          "path": [
+            5,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "circuitLayer": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 14
+          }
+        },
+        "lightRays": {
+          "path": [
+            6,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "wireLayer": {
+          "path": [
+            6,
+            2
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "solderLayer": {
+          "path": [
+            6,
+            3
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "fixedLayer": {
+          "path": [
+            6,
+            4
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "vertexLayer": {
+          "path": [
+            6,
+            5
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "chargeLayer": {
+          "path": [
+            6,
+            6
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "socketLayer": {
+          "path": [
+            6,
+            7
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "ammeterFront": {
+          "path": [
+            6,
+            8
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "sensorLayer": {
+          "path": [
+            6,
+            10
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "highlightLayer": {
+          "path": [
+            6,
+            11
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "valueLayer": {
+          "path": [
+            6,
+            12
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "buttonLayer": {
+          "path": [
+            6,
+            13
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "editContainer": {
+          "path": [
+            8
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "timeControl": {
+          "path": [
+            9
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "zoomOut": {
+          "path": [
+            10,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "zoomIn": {
+          "path": [
+            10,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "stopwatch": {
+          "path": [
+            11
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "voltmeter0": {
+          "path": [
+            6,
+            10,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "voltmeter1": {
+          "path": [
+            6,
+            10,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "ammeter0": {
+          "path": [
+            6,
+            10,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "ammeter1": {
+          "path": [
+            6,
+            10,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "voltageChart0": {
+          "path": [
+            6,
+            10,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "voltageChart1": {
+          "path": [
+            6,
+            10,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "currentChart0": {
+          "path": [
+            6,
+            10,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "currentChart1": {
+          "path": [
+            6,
+            10,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "backLayer",
+          "mode": "layer"
+        },
+        {
+          "node": "lightRays",
+          "mode": "layer"
+        },
+        {
+          "node": "wireLayer",
+          "mode": "layer"
+        },
+        {
+          "node": "solderLayer",
+          "mode": "layer"
+        },
+        {
+          "node": "fixedLayer",
+          "mode": "layer"
+        },
+        {
+          "node": "vertexLayer",
+          "mode": "layer"
+        },
+        {
+          "node": "chargeLayer",
+          "mode": "layer"
+        },
+        {
+          "node": "socketLayer",
+          "mode": "layer"
+        }
+      ],
+      "orbitHide": [
+        {
+          "node": "voltmeter0",
+          "fromChild": 1
+        },
+        {
+          "node": "voltmeter1",
+          "fromChild": 1
+        },
+        {
+          "node": "ammeter0",
+          "fromChild": 1
+        },
+        {
+          "node": "ammeter1",
+          "fromChild": 1
+        },
+        {
+          "node": "voltageChart0",
+          "fromChild": 1
+        },
+        {
+          "node": "voltageChart1",
+          "fromChild": 1
+        },
+        {
+          "node": "currentChart0",
+          "fromChild": 1
+        },
+        {
+          "node": "currentChart1",
+          "fromChild": 1
+        },
+        "valueLayer",
+        "highlightLayer",
+        "buttonLayer",
+        "ammeterFront",
+        "stopwatch"
+      ],
+      "pools": [
+        {
+          "id": "wires",
+          "list": "circuit.wireGroup._array",
+          "parent": "wireLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "batteries",
+          "list": "circuit.batteryGroup._array",
+          "parent": "fixedLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "acSources",
+          "list": "circuit.acVoltageGroup._array",
+          "parent": "fixedLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "resistors",
+          "list": "circuit.resistorGroup._array",
+          "parent": "fixedLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "fuses",
+          "list": "circuit.fuseGroup._array",
+          "parent": "fixedLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "switches",
+          "list": "circuit.switchGroup._array",
+          "parent": "fixedLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "bulbs",
+          "list": "circuit.lightBulbGroup._array",
+          "parent": "fixedLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "vertices",
+          "list": "circuit.vertexGroup._array",
+          "parent": "vertexLayer",
+          "match": "vertex"
+        }
+      ],
+      "objects": [
+        {
+          "id": "board",
+          "node": "wireLayer",
+          "ref": "origin",
+          "tol": 1
+        },
+        {
+          "id": "electrons",
+          "node": "chargeLayer",
+          "prop": "points",
+          "tol": 2
+        },
+        {
+          "id": "wires",
+          "pool": "wires",
+          "tol": 2
+        },
+        {
+          "id": "batteries",
+          "pool": "batteries",
+          "tol": 2
+        },
+        {
+          "id": "acSources",
+          "pool": "acSources",
+          "tol": 2
+        },
+        {
+          "id": "resistors",
+          "pool": "resistors",
+          "tol": 2
+        },
+        {
+          "id": "fuses",
+          "pool": "fuses",
+          "tol": 2
+        },
+        {
+          "id": "switches",
+          "pool": "switches",
+          "tol": 2
+        },
+        {
+          "id": "bulbs",
+          "pool": "bulbs",
+          "tol": 2
+        },
+        {
+          "id": "vertices",
+          "pool": "vertices",
+          "tol": 2
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "zoomIn": "zoomIn",
+        "zoomOut": "zoomOut",
+        "viewLifelike": "viewLifelike",
+        "viewSchematic": "viewSchematic"
+      }
+    },
+    {
+      "index": 1,
+      "toggle": { "corner": "bottom-left", "dx": 0, "dy": 0, "anchor": { "node": "zoomIn", "place": "right", "gap": 8 }, "portrait": { "corner": "bottom-left", "dx": 0, "dy": 60 }, "landscape": { "corner": "bottom-left", "dx": 0, "dy": 0, "anchor": { "node": "zoomIn", "place": "right", "gap": 8 }, "size": "small", "orbit": { "corner": "bottom-left", "dx": 0, "dy": 0, "anchor": { "node": "zoomIn", "place": "right", "gap": 8 }, "size": "small", "compact": true, "info": "toggle", "caption": { "corner": "top-right", "anchor": { "node": "sensorToolbox", "place": "below", "gap": 30 }, "maxWidth": 110 }, "back": { "corner": "bottom-left", "anchor": { "node": "zoomIn", "place": "right", "gap": 208 } } } } },
+      "orbit": "observe",
+      "flatWhen": { "read": "viewType", "equals": "schematic" },
+      "readPaths": {
+        "viewType": "viewTypeProperty.value",
+        "vertices": "circuit.vertexGroup._array",
+        "charges": "circuit.charges",
+        "currentType": "circuit.currentTypeProperty.value",
+        "playing": "isPlayingProperty.value",
+        "zoom": "currentZoomProperty.value",
+        "bulbCurrent": "circuit.lightBulbGroup._array[0].currentProperty.value",
+        "capacitorVoltage": "circuit.capacitorGroup._array[0].voltageDifferenceProperty.value",
+        "firstVertex": "circuit.vertexGroup._array[0].positionProperty.value",
+        "vertexCount": "circuit.vertexGroup._array.length"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 12
+          }
+        },
+        "backLayer": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "resetAll": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "toolbox": {
+          "path": [
+            3
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "wireTool": {
+          "path": [
+            3,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "viewRadio": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "viewLifelike": {
+          "path": [
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "viewSchematic": {
+          "path": [
+            4,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "panels": {
+          "path": [
+            5,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "displayOptions": {
+          "path": [
+            5,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "sensorToolbox": {
+          "path": [
+            5,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "circuitLayer": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 14
+          }
+        },
+        "lightRays": {
+          "path": [
+            6,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "wireLayer": {
+          "path": [
+            6,
+            2
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "solderLayer": {
+          "path": [
+            6,
+            3
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "fixedLayer": {
+          "path": [
+            6,
+            4
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "vertexLayer": {
+          "path": [
+            6,
+            5
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "chargeLayer": {
+          "path": [
+            6,
+            6
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "socketLayer": {
+          "path": [
+            6,
+            7
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "ammeterFront": {
+          "path": [
+            6,
+            8
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "sensorLayer": {
+          "path": [
+            6,
+            10
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "highlightLayer": {
+          "path": [
+            6,
+            11
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "valueLayer": {
+          "path": [
+            6,
+            12
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "buttonLayer": {
+          "path": [
+            6,
+            13
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "editContainer": {
+          "path": [
+            8
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "timeControl": {
+          "path": [
+            9
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "zoomOut": {
+          "path": [
+            10,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "zoomIn": {
+          "path": [
+            10,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "stopwatch": {
+          "path": [
+            11
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "voltmeter0": {
+          "path": [
+            6,
+            10,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "voltmeter1": {
+          "path": [
+            6,
+            10,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "ammeter0": {
+          "path": [
+            6,
+            10,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "ammeter1": {
+          "path": [
+            6,
+            10,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "voltageChart0": {
+          "path": [
+            6,
+            10,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "voltageChart1": {
+          "path": [
+            6,
+            10,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "currentChart0": {
+          "path": [
+            6,
+            10,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "currentChart1": {
+          "path": [
+            6,
+            10,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "backLayer",
+          "mode": "layer"
+        },
+        {
+          "node": "lightRays",
+          "mode": "layer"
+        },
+        {
+          "node": "wireLayer",
+          "mode": "layer"
+        },
+        {
+          "node": "solderLayer",
+          "mode": "layer"
+        },
+        {
+          "node": "fixedLayer",
+          "mode": "layer"
+        },
+        {
+          "node": "vertexLayer",
+          "mode": "layer"
+        },
+        {
+          "node": "chargeLayer",
+          "mode": "layer"
+        },
+        {
+          "node": "socketLayer",
+          "mode": "layer"
+        }
+      ],
+      "orbitHide": [
+        {
+          "node": "voltmeter0",
+          "fromChild": 1
+        },
+        {
+          "node": "voltmeter1",
+          "fromChild": 1
+        },
+        {
+          "node": "ammeter0",
+          "fromChild": 1
+        },
+        {
+          "node": "ammeter1",
+          "fromChild": 1
+        },
+        {
+          "node": "voltageChart0",
+          "fromChild": 1
+        },
+        {
+          "node": "voltageChart1",
+          "fromChild": 1
+        },
+        {
+          "node": "currentChart0",
+          "fromChild": 1
+        },
+        {
+          "node": "currentChart1",
+          "fromChild": 1
+        },
+        "valueLayer",
+        "highlightLayer",
+        "buttonLayer",
+        "ammeterFront",
+        "stopwatch"
+      ],
+      "pools": [
+        {
+          "id": "wires",
+          "list": "circuit.wireGroup._array",
+          "parent": "wireLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "batteries",
+          "list": "circuit.batteryGroup._array",
+          "parent": "fixedLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "acSources",
+          "list": "circuit.acVoltageGroup._array",
+          "parent": "fixedLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "resistors",
+          "list": "circuit.resistorGroup._array",
+          "parent": "fixedLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "fuses",
+          "list": "circuit.fuseGroup._array",
+          "parent": "fixedLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "switches",
+          "list": "circuit.switchGroup._array",
+          "parent": "fixedLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "bulbs",
+          "list": "circuit.lightBulbGroup._array",
+          "parent": "fixedLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "capacitors",
+          "list": "circuit.capacitorGroup._array",
+          "parent": "fixedLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "inductors",
+          "list": "circuit.inductorGroup._array",
+          "parent": "fixedLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "vertices",
+          "list": "circuit.vertexGroup._array",
+          "parent": "vertexLayer",
+          "match": "vertex"
+        }
+      ],
+      "objects": [
+        {
+          "id": "board",
+          "node": "wireLayer",
+          "ref": "origin",
+          "tol": 1
+        },
+        {
+          "id": "electrons",
+          "node": "chargeLayer",
+          "prop": "points",
+          "tol": 2
+        },
+        {
+          "id": "wires",
+          "pool": "wires",
+          "tol": 2
+        },
+        {
+          "id": "batteries",
+          "pool": "batteries",
+          "tol": 2
+        },
+        {
+          "id": "acSources",
+          "pool": "acSources",
+          "tol": 2
+        },
+        {
+          "id": "resistors",
+          "pool": "resistors",
+          "tol": 2
+        },
+        {
+          "id": "fuses",
+          "pool": "fuses",
+          "tol": 2
+        },
+        {
+          "id": "switches",
+          "pool": "switches",
+          "tol": 2
+        },
+        {
+          "id": "bulbs",
+          "pool": "bulbs",
+          "tol": 2
+        },
+        {
+          "id": "capacitors",
+          "pool": "capacitors",
+          "tol": 2
+        },
+        {
+          "id": "inductors",
+          "pool": "inductors",
+          "tol": 2
+        },
+        {
+          "id": "vertices",
+          "pool": "vertices",
+          "tol": 2
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "zoomIn": "zoomIn",
+        "zoomOut": "zoomOut",
+        "viewLifelike": "viewLifelike",
+        "viewSchematic": "viewSchematic"
+      }
+    },
+    {
+      "index": 2,
+      "toggle": { "corner": "bottom-left", "dx": 0, "dy": 0, "anchor": { "node": "zoomIn", "place": "right", "gap": 8 }, "portrait": { "corner": "bottom-left", "dx": 0, "dy": 60 }, "landscape": { "corner": "bottom-left", "dx": 0, "dy": 0, "anchor": { "node": "zoomIn", "place": "right", "gap": 8 }, "size": "small", "orbit": { "corner": "bottom-left", "dx": 0, "dy": 0, "anchor": { "node": "zoomIn", "place": "right", "gap": 8 }, "size": "small", "compact": true, "info": "toggle", "caption": { "corner": "top-right", "anchor": { "node": "sensorToolbox", "place": "below", "gap": 30 }, "maxWidth": 110 }, "back": { "corner": "bottom-left", "anchor": { "node": "zoomIn", "place": "right", "gap": 208 } } } } },
+      "orbit": "observe",
+      "flatWhen": { "read": "viewType", "equals": "schematic" },
+      "readPaths": {
+        "viewType": "viewTypeProperty.value",
+        "vertices": "circuit.vertexGroup._array",
+        "charges": "circuit.charges",
+        "currentType": "circuit.currentTypeProperty.value",
+        "playing": "isPlayingProperty.value",
+        "zoom": "currentZoomProperty.value",
+        "bulbCurrent": "circuit.lightBulbGroup._array[0].currentProperty.value",
+        "capacitorVoltage": "circuit.capacitorGroup._array[0].voltageDifferenceProperty.value",
+        "firstVertex": "circuit.vertexGroup._array[0].positionProperty.value",
+        "vertexCount": "circuit.vertexGroup._array.length"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 12
+          }
+        },
+        "backLayer": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "resetAll": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "toolbox": {
+          "path": [
+            3
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "wireTool": {
+          "path": [
+            3,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "viewRadio": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "viewLifelike": {
+          "path": [
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "viewSchematic": {
+          "path": [
+            4,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "panels": {
+          "path": [
+            5,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "displayOptions": {
+          "path": [
+            5,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "sensorToolbox": {
+          "path": [
+            5,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "circuitLayer": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 14
+          }
+        },
+        "lightRays": {
+          "path": [
+            6,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "wireLayer": {
+          "path": [
+            6,
+            2
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "solderLayer": {
+          "path": [
+            6,
+            3
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "fixedLayer": {
+          "path": [
+            6,
+            4
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "vertexLayer": {
+          "path": [
+            6,
+            5
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "chargeLayer": {
+          "path": [
+            6,
+            6
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "socketLayer": {
+          "path": [
+            6,
+            7
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "ammeterFront": {
+          "path": [
+            6,
+            8
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "sensorLayer": {
+          "path": [
+            6,
+            10
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "highlightLayer": {
+          "path": [
+            6,
+            11
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "valueLayer": {
+          "path": [
+            6,
+            12
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "buttonLayer": {
+          "path": [
+            6,
+            13
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "editContainer": {
+          "path": [
+            8
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "timeControl": {
+          "path": [
+            9
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "zoomOut": {
+          "path": [
+            10,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "zoomIn": {
+          "path": [
+            10,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "stopwatch": {
+          "path": [
+            11
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "advanced": {
+          "path": [
+            5,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "voltmeter0": {
+          "path": [
+            6,
+            10,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "voltmeter1": {
+          "path": [
+            6,
+            10,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "ammeter0": {
+          "path": [
+            6,
+            10,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "ammeter1": {
+          "path": [
+            6,
+            10,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "voltageChart0": {
+          "path": [
+            6,
+            10,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "voltageChart1": {
+          "path": [
+            6,
+            10,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "currentChart0": {
+          "path": [
+            6,
+            10,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "currentChart1": {
+          "path": [
+            6,
+            10,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "backLayer",
+          "mode": "layer"
+        },
+        {
+          "node": "lightRays",
+          "mode": "layer"
+        },
+        {
+          "node": "wireLayer",
+          "mode": "layer"
+        },
+        {
+          "node": "solderLayer",
+          "mode": "layer"
+        },
+        {
+          "node": "fixedLayer",
+          "mode": "layer"
+        },
+        {
+          "node": "vertexLayer",
+          "mode": "layer"
+        },
+        {
+          "node": "chargeLayer",
+          "mode": "layer"
+        },
+        {
+          "node": "socketLayer",
+          "mode": "layer"
+        }
+      ],
+      "orbitHide": [
+        {
+          "node": "voltmeter0",
+          "fromChild": 1
+        },
+        {
+          "node": "voltmeter1",
+          "fromChild": 1
+        },
+        {
+          "node": "ammeter0",
+          "fromChild": 1
+        },
+        {
+          "node": "ammeter1",
+          "fromChild": 1
+        },
+        {
+          "node": "voltageChart0",
+          "fromChild": 1
+        },
+        {
+          "node": "voltageChart1",
+          "fromChild": 1
+        },
+        {
+          "node": "currentChart0",
+          "fromChild": 1
+        },
+        {
+          "node": "currentChart1",
+          "fromChild": 1
+        },
+        "valueLayer",
+        "highlightLayer",
+        "buttonLayer",
+        "ammeterFront",
+        "stopwatch"
+      ],
+      "pools": [
+        {
+          "id": "wires",
+          "list": "circuit.wireGroup._array",
+          "parent": "wireLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "batteries",
+          "list": "circuit.batteryGroup._array",
+          "parent": "fixedLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "acSources",
+          "list": "circuit.acVoltageGroup._array",
+          "parent": "fixedLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "resistors",
+          "list": "circuit.resistorGroup._array",
+          "parent": "fixedLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "fuses",
+          "list": "circuit.fuseGroup._array",
+          "parent": "fixedLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "switches",
+          "list": "circuit.switchGroup._array",
+          "parent": "fixedLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "bulbs",
+          "list": "circuit.lightBulbGroup._array",
+          "parent": "fixedLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "capacitors",
+          "list": "circuit.capacitorGroup._array",
+          "parent": "fixedLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "inductors",
+          "list": "circuit.inductorGroup._array",
+          "parent": "fixedLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "ammeters",
+          "list": "circuit.seriesAmmeterGroup._array",
+          "parent": "fixedLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "realBulbs",
+          "list": "circuit.realLightBulbGroup._array",
+          "parent": "fixedLayer",
+          "match": "circuitElement"
+        },
+        {
+          "id": "vertices",
+          "list": "circuit.vertexGroup._array",
+          "parent": "vertexLayer",
+          "match": "vertex"
+        }
+      ],
+      "objects": [
+        {
+          "id": "board",
+          "node": "wireLayer",
+          "ref": "origin",
+          "tol": 1
+        },
+        {
+          "id": "electrons",
+          "node": "chargeLayer",
+          "prop": "points",
+          "tol": 2
+        },
+        {
+          "id": "wires",
+          "pool": "wires",
+          "tol": 2
+        },
+        {
+          "id": "batteries",
+          "pool": "batteries",
+          "tol": 2
+        },
+        {
+          "id": "acSources",
+          "pool": "acSources",
+          "tol": 2
+        },
+        {
+          "id": "resistors",
+          "pool": "resistors",
+          "tol": 2
+        },
+        {
+          "id": "fuses",
+          "pool": "fuses",
+          "tol": 2
+        },
+        {
+          "id": "switches",
+          "pool": "switches",
+          "tol": 2
+        },
+        {
+          "id": "bulbs",
+          "pool": "bulbs",
+          "tol": 2
+        },
+        {
+          "id": "capacitors",
+          "pool": "capacitors",
+          "tol": 2
+        },
+        {
+          "id": "inductors",
+          "pool": "inductors",
+          "tol": 2
+        },
+        {
+          "id": "ammeters",
+          "pool": "ammeters",
+          "tol": 2
+        },
+        {
+          "id": "realBulbs",
+          "pool": "realBulbs",
+          "tol": 2
+        },
+        {
+          "id": "vertices",
+          "pool": "vertices",
+          "tol": 2
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "zoomIn": "zoomIn",
+        "zoomOut": "zoomOut",
+        "viewLifelike": "viewLifelike",
+        "viewSchematic": "viewSchematic"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "s0-ac",
+      "screen": 0,
+      "add": [
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -200,
+                150
+              ]
+            }
+          ],
+          "as": "a"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -132,
+                150
+              ]
+            }
+          ],
+          "as": "b"
+        },
+        {
+          "factory": "circuit.acVoltageGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "a"
+            },
+            {
+              "$ref": "b"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                100,
+                150
+              ]
+            }
+          ],
+          "as": "c"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "b"
+            },
+            {
+              "$ref": "c"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                60,
+                -50
+              ]
+            }
+          ],
+          "as": "s"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                85.45584412271572,
+                -75.45584412271572
+              ]
+            }
+          ],
+          "as": "e"
+        },
+        {
+          "factory": "circuit.lightBulbGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "s"
+            },
+            {
+              "$ref": "e"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "c"
+            },
+            {
+              "$ref": "s"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -200,
+                -75.45584412271572
+              ]
+            }
+          ],
+          "as": "d"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "e"
+            },
+            {
+              "$ref": "d"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "d"
+            },
+            {
+              "$ref": "a"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        }
+      ],
+      "set": {
+        "isPlayingProperty": false
+      }
+    },
+    {
+      "name": "s0-kinds-build",
+      "screen": 0,
+      "add": [
+        {
+          "factory": "circuit.resistorGroup.defaultArguments",
+          "as": "rdef"
+        },
+        {
+          "factory": "circuit.charges.at.call",
+          "args": [
+            {
+              "$ref": "rdef"
+            },
+            2
+          ],
+          "as": "tRESISTOR"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -330,
+                -230
+              ]
+            }
+          ],
+          "as": "p1"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -220,
+                -230
+              ]
+            }
+          ],
+          "as": "p2"
+        },
+        {
+          "factory": "circuit.resistorGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p1"
+            },
+            {
+              "$ref": "p2"
+            },
+            {
+              "$ref": "tRESISTOR"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -150,
+                -230
+              ]
+            }
+          ],
+          "as": "p3"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -40,
+                -230
+              ]
+            }
+          ],
+          "as": "p4"
+        },
+        {
+          "factory": "circuit.fuseGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p3"
+            },
+            {
+              "$ref": "p4"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                30,
+                -230
+              ]
+            }
+          ],
+          "as": "p5"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                142,
+                -230
+              ]
+            }
+          ],
+          "as": "p6"
+        },
+        {
+          "factory": "circuit.switchGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p5"
+            },
+            {
+              "$ref": "p6"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                30,
+                -100
+              ]
+            }
+          ],
+          "as": "p7"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                142,
+                -100
+              ]
+            }
+          ],
+          "as": "p8"
+        },
+        {
+          "factory": "circuit.switchGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p7"
+            },
+            {
+              "$ref": "p8"
+            }
+          ],
+          "into": "circuit.circuitElements",
+          "set": {
+            "closedProperty": true
+          }
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -330,
+                -100
+              ]
+            }
+          ],
+          "as": "p9"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -262,
+                -100
+              ]
+            }
+          ],
+          "as": "p10"
+        },
+        {
+          "factory": "circuit.acVoltageGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p9"
+            },
+            {
+              "$ref": "p10"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -180,
+                -60
+              ]
+            }
+          ],
+          "as": "k1"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -154.54415587728428,
+                -85.45584412271572
+              ]
+            }
+          ],
+          "as": "k2"
+        },
+        {
+          "factory": "circuit.lightBulbGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "k1"
+            },
+            {
+              "$ref": "k2"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -340,
+                60
+              ]
+            }
+          ],
+          "as": "p11"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -140,
+                60
+              ]
+            }
+          ],
+          "as": "p12"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p11"
+            },
+            {
+              "$ref": "p12"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -240,
+                -20
+              ]
+            }
+          ],
+          "as": "p13"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -240,
+                180
+              ]
+            }
+          ],
+          "as": "p14"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p13"
+            },
+            {
+              "$ref": "p14"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                40,
+                60
+              ]
+            }
+          ],
+          "as": "p15"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                142,
+                60
+              ]
+            }
+          ],
+          "as": "p16"
+        },
+        {
+          "factory": "circuit.batteryGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p15"
+            },
+            {
+              "$ref": "p16"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                0,
+                120
+              ]
+            }
+          ],
+          "as": "p17"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                200,
+                120
+              ]
+            }
+          ],
+          "as": "p18"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p17"
+            },
+            {
+              "$ref": "p18"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                240,
+                -40
+              ]
+            }
+          ],
+          "as": "p19"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                240,
+                62
+              ]
+            }
+          ],
+          "as": "p20"
+        },
+        {
+          "factory": "circuit.batteryGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p19"
+            },
+            {
+              "$ref": "p20"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                240,
+                172
+              ]
+            }
+          ],
+          "as": "p21"
+        },
+        {
+          "factory": "circuit.resistorGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p20"
+            },
+            {
+              "$ref": "p21"
+            },
+            {
+              "$ref": "tRESISTOR"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                290,
+                172
+              ]
+            }
+          ],
+          "as": "p22"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p21"
+            },
+            {
+              "$ref": "p22"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p22"
+            },
+            {
+              "$ref": "p19"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        }
+      ],
+      "set": {
+        "isPlayingProperty": false,
+        "circuit.showCurrentProperty": false
+      }
+    },
+    {
+      "name": "s0-kinds",
+      "screen": 0,
+      "set": {
+        "circuit.showCurrentProperty": true
+      }
+    },
+    {
+      "name": "s0-dc",
+      "screen": 0,
+      "add": [
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -200,
+                150
+              ]
+            }
+          ],
+          "as": "a"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -98,
+                150
+              ]
+            }
+          ],
+          "as": "b"
+        },
+        {
+          "factory": "circuit.batteryGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "a"
+            },
+            {
+              "$ref": "b"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                100,
+                150
+              ]
+            }
+          ],
+          "as": "c"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "b"
+            },
+            {
+              "$ref": "c"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                60,
+                -50
+              ]
+            }
+          ],
+          "as": "s"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                85.45584412271572,
+                -75.45584412271572
+              ]
+            }
+          ],
+          "as": "e"
+        },
+        {
+          "factory": "circuit.lightBulbGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "s"
+            },
+            {
+              "$ref": "e"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "c"
+            },
+            {
+              "$ref": "s"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -200,
+                -75.45584412271572
+              ]
+            }
+          ],
+          "as": "d"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "e"
+            },
+            {
+              "$ref": "d"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "d"
+            },
+            {
+              "$ref": "a"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        }
+      ],
+      "set": {
+        "isPlayingProperty": false
+      }
+    },
+    {
+      "name": "s0-dc-3V",
+      "screen": 0,
+      "set": {
+        "circuit.batteryGroup._array[0].voltageProperty": 3
+      }
+    },
+    {
+      "name": "s0-dc-6V",
+      "screen": 0,
+      "set": {
+        "circuit.batteryGroup._array[0].voltageProperty": 6
+      }
+    },
+    {
+      "name": "s0-dc-15V",
+      "screen": 0,
+      "set": {
+        "circuit.batteryGroup._array[0].voltageProperty": 15
+      }
+    },
+    {
+      "name": "s1-rlc",
+      "screen": 1,
+      "add": [
+        {
+          "factory": "circuit.resistorGroup.defaultArguments",
+          "as": "rdef"
+        },
+        {
+          "factory": "circuit.charges.at.call",
+          "args": [
+            {
+              "$ref": "rdef"
+            },
+            2
+          ],
+          "as": "tRESISTOR"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -250,
+                160
+              ]
+            }
+          ],
+          "as": "a"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -182,
+                160
+              ]
+            }
+          ],
+          "as": "b"
+        },
+        {
+          "factory": "circuit.acVoltageGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "a"
+            },
+            {
+              "$ref": "b"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -72,
+                160
+              ]
+            }
+          ],
+          "as": "c"
+        },
+        {
+          "factory": "circuit.resistorGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "b"
+            },
+            {
+              "$ref": "c"
+            },
+            {
+              "$ref": "tRESISTOR"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                100,
+                160
+              ]
+            }
+          ],
+          "as": "d"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "c"
+            },
+            {
+              "$ref": "d"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                100,
+                50
+              ]
+            }
+          ],
+          "as": "e"
+        },
+        {
+          "factory": "circuit.inductorGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "d"
+            },
+            {
+              "$ref": "e"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                100,
+                -60
+              ]
+            }
+          ],
+          "as": "f"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "e"
+            },
+            {
+              "$ref": "f"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -10,
+                -60
+              ]
+            }
+          ],
+          "as": "g"
+        },
+        {
+          "factory": "circuit.capacitorGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "f"
+            },
+            {
+              "$ref": "g"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -250,
+                -60
+              ]
+            }
+          ],
+          "as": "h"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "g"
+            },
+            {
+              "$ref": "h"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "h"
+            },
+            {
+              "$ref": "a"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        }
+      ],
+      "set": {
+        "isPlayingProperty": false,
+        "circuit.showCurrentProperty": false
+      }
+    },
+    {
+      "name": "s1-kinds-build",
+      "screen": 1,
+      "add": [
+        {
+          "factory": "circuit.resistorGroup.defaultArguments",
+          "as": "rdef"
+        },
+        {
+          "factory": "circuit.charges.at.call",
+          "args": [
+            {
+              "$ref": "rdef"
+            },
+            2
+          ],
+          "as": "tRESISTOR"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -150,
+                -230
+              ]
+            }
+          ],
+          "as": "p23"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -40,
+                -230
+              ]
+            }
+          ],
+          "as": "p24"
+        },
+        {
+          "factory": "circuit.inductorGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p23"
+            },
+            {
+              "$ref": "p24"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                30,
+                -230
+              ]
+            }
+          ],
+          "as": "p25"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                98,
+                -230
+              ]
+            }
+          ],
+          "as": "p26"
+        },
+        {
+          "factory": "circuit.acVoltageGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p25"
+            },
+            {
+              "$ref": "p26"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -340,
+                -60
+              ]
+            }
+          ],
+          "as": "p27"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -340,
+                50
+              ]
+            }
+          ],
+          "as": "p28"
+        },
+        {
+          "factory": "circuit.inductorGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p27"
+            },
+            {
+              "$ref": "p28"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -180,
+                -60
+              ]
+            }
+          ],
+          "as": "p29"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -70,
+                -60
+              ]
+            }
+          ],
+          "as": "p30"
+        },
+        {
+          "factory": "circuit.resistorGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p29"
+            },
+            {
+              "$ref": "p30"
+            },
+            {
+              "$ref": "tRESISTOR"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                20,
+                -60
+              ]
+            }
+          ],
+          "as": "p31"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                130,
+                -60
+              ]
+            }
+          ],
+          "as": "p32"
+        },
+        {
+          "factory": "circuit.fuseGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p31"
+            },
+            {
+              "$ref": "p32"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -180,
+                60
+              ]
+            }
+          ],
+          "as": "p33"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -68,
+                60
+              ]
+            }
+          ],
+          "as": "p34"
+        },
+        {
+          "factory": "circuit.switchGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p33"
+            },
+            {
+              "$ref": "p34"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                20,
+                60
+              ]
+            }
+          ],
+          "as": "p35"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                132,
+                60
+              ]
+            }
+          ],
+          "as": "p36"
+        },
+        {
+          "factory": "circuit.switchGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p35"
+            },
+            {
+              "$ref": "p36"
+            }
+          ],
+          "into": "circuit.circuitElements",
+          "set": {
+            "closedProperty": true
+          }
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -340,
+                160
+              ]
+            }
+          ],
+          "as": "p37"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -140,
+                160
+              ]
+            }
+          ],
+          "as": "p38"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p37"
+            },
+            {
+              "$ref": "p38"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -300,
+                130
+              ]
+            }
+          ],
+          "as": "p39"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -198,
+                130
+              ]
+            }
+          ],
+          "as": "p40"
+        },
+        {
+          "factory": "circuit.batteryGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p39"
+            },
+            {
+              "$ref": "p40"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                60,
+                170
+              ]
+            }
+          ],
+          "as": "k1"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                85.45584412271572,
+                144.54415587728428
+              ]
+            }
+          ],
+          "as": "k2"
+        },
+        {
+          "factory": "circuit.lightBulbGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "k1"
+            },
+            {
+              "$ref": "k2"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                240,
+                -40
+              ]
+            }
+          ],
+          "as": "p41"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                240,
+                62
+              ]
+            }
+          ],
+          "as": "p42"
+        },
+        {
+          "factory": "circuit.batteryGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p41"
+            },
+            {
+              "$ref": "p42"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                240,
+                172
+              ]
+            }
+          ],
+          "as": "p43"
+        },
+        {
+          "factory": "circuit.resistorGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p42"
+            },
+            {
+              "$ref": "p43"
+            },
+            {
+              "$ref": "tRESISTOR"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                290,
+                172
+              ]
+            }
+          ],
+          "as": "p44"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p43"
+            },
+            {
+              "$ref": "p44"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p44"
+            },
+            {
+              "$ref": "p41"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        }
+      ],
+      "set": {
+        "isPlayingProperty": false,
+        "circuit.showCurrentProperty": false
+      }
+    },
+    {
+      "name": "s1-kinds",
+      "screen": 1,
+      "set": {
+        "circuit.showCurrentProperty": true
+      }
+    },
+    {
+      "name": "s1-cap",
+      "screen": 1,
+      "add": [
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -150,
+                120
+              ]
+            }
+          ],
+          "as": "a"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -48,
+                120
+              ]
+            }
+          ],
+          "as": "b"
+        },
+        {
+          "factory": "circuit.batteryGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "a"
+            },
+            {
+              "$ref": "b"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                60,
+                120
+              ]
+            }
+          ],
+          "as": "c"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "b"
+            },
+            {
+              "$ref": "c"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                60,
+                10
+              ]
+            }
+          ],
+          "as": "d"
+        },
+        {
+          "factory": "circuit.capacitorGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "c"
+            },
+            {
+              "$ref": "d"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -150,
+                10
+              ]
+            }
+          ],
+          "as": "f"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "d"
+            },
+            {
+              "$ref": "f"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "f"
+            },
+            {
+              "$ref": "a"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        }
+      ],
+      "set": {
+        "circuit.showCurrentProperty": false
+      }
+    },
+    {
+      "name": "s1-cap-3V",
+      "screen": 1,
+      "set": {
+        "circuit.batteryGroup._array[0].voltageProperty": 3
+      }
+    },
+    {
+      "name": "s1-cap-6V",
+      "screen": 1,
+      "set": {
+        "circuit.batteryGroup._array[0].voltageProperty": 6
+      }
+    },
+    {
+      "name": "s1-cap-15V",
+      "screen": 1,
+      "set": {
+        "circuit.batteryGroup._array[0].voltageProperty": 15
+      }
+    },
+    {
+      "name": "s1-cap-paused",
+      "screen": 1,
+      "set": {
+        "isPlayingProperty": false
+      }
+    },
+    {
+      "name": "s2-lab-build",
+      "screen": 2,
+      "add": [
+        {
+          "factory": "circuit.resistorGroup.defaultArguments",
+          "as": "rdef"
+        },
+        {
+          "factory": "circuit.charges.at.call",
+          "args": [
+            {
+              "$ref": "rdef"
+            },
+            2
+          ],
+          "as": "tRESISTOR"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -340,
+                -250
+              ]
+            }
+          ],
+          "as": "p45"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -219,
+                -250
+              ]
+            }
+          ],
+          "as": "p46"
+        },
+        {
+          "factory": "circuit.seriesAmmeterGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p45"
+            },
+            {
+              "$ref": "p46"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -150,
+                -230
+              ]
+            }
+          ],
+          "as": "r1"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -124.54415587728428,
+                -255.45584412271572
+              ]
+            }
+          ],
+          "as": "r2"
+        },
+        {
+          "factory": "circuit.realLightBulbGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "r1"
+            },
+            {
+              "$ref": "r2"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -60,
+                -230
+              ]
+            }
+          ],
+          "as": "b1"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -34.54415587728429,
+                -255.45584412271572
+              ]
+            }
+          ],
+          "as": "b2"
+        },
+        {
+          "factory": "circuit.lightBulbGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "b1"
+            },
+            {
+              "$ref": "b2"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                40,
+                -250
+              ]
+            }
+          ],
+          "as": "p47"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                108,
+                -250
+              ]
+            }
+          ],
+          "as": "p48"
+        },
+        {
+          "factory": "circuit.acVoltageGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p47"
+            },
+            {
+              "$ref": "p48"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -180,
+                -110
+              ]
+            }
+          ],
+          "as": "p49"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -70,
+                -110
+              ]
+            }
+          ],
+          "as": "p50"
+        },
+        {
+          "factory": "circuit.inductorGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p49"
+            },
+            {
+              "$ref": "p50"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -10,
+                -110
+              ]
+            }
+          ],
+          "as": "p51"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                100,
+                -110
+              ]
+            }
+          ],
+          "as": "p52"
+        },
+        {
+          "factory": "circuit.fuseGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p51"
+            },
+            {
+              "$ref": "p52"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -340,
+                20
+              ]
+            }
+          ],
+          "as": "p53"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -228,
+                20
+              ]
+            }
+          ],
+          "as": "p54"
+        },
+        {
+          "factory": "circuit.switchGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p53"
+            },
+            {
+              "$ref": "p54"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -180,
+                20
+              ]
+            }
+          ],
+          "as": "p55"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -70,
+                20
+              ]
+            }
+          ],
+          "as": "p56"
+        },
+        {
+          "factory": "circuit.resistorGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p55"
+            },
+            {
+              "$ref": "p56"
+            },
+            {
+              "$ref": "tRESISTOR"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -10,
+                20
+              ]
+            }
+          ],
+          "as": "p57"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                140,
+                20
+              ]
+            }
+          ],
+          "as": "p58"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p57"
+            },
+            {
+              "$ref": "p58"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                250,
+                -40
+              ]
+            }
+          ],
+          "as": "p59"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                250,
+                62
+              ]
+            }
+          ],
+          "as": "p60"
+        },
+        {
+          "factory": "circuit.batteryGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p59"
+            },
+            {
+              "$ref": "p60"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                250,
+                172
+              ]
+            }
+          ],
+          "as": "p61"
+        },
+        {
+          "factory": "circuit.resistorGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p60"
+            },
+            {
+              "$ref": "p61"
+            },
+            {
+              "$ref": "tRESISTOR"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                290,
+                172
+              ]
+            }
+          ],
+          "as": "p62"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p61"
+            },
+            {
+              "$ref": "p62"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p62"
+            },
+            {
+              "$ref": "p59"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        }
+      ],
+      "set": {
+        "isPlayingProperty": false,
+        "circuit.showCurrentProperty": false
+      }
+    },
+    {
+      "name": "s2-lab",
+      "screen": 2,
+      "set": {
+        "circuit.showCurrentProperty": true
+      }
+    },
+    {
+      "name": "s2-cap",
+      "screen": 2,
+      "add": [
+        {
+          "factory": "circuit.resistorGroup.defaultArguments",
+          "as": "rdef"
+        },
+        {
+          "factory": "circuit.charges.at.call",
+          "args": [
+            {
+              "$ref": "rdef"
+            },
+            2
+          ],
+          "as": "tRESISTOR"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -340,
+                -250
+              ]
+            }
+          ],
+          "as": "p63"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -219,
+                -250
+              ]
+            }
+          ],
+          "as": "p64"
+        },
+        {
+          "factory": "circuit.seriesAmmeterGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p63"
+            },
+            {
+              "$ref": "p64"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -150,
+                -230
+              ]
+            }
+          ],
+          "as": "r1"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -124.54415587728428,
+                -255.45584412271572
+              ]
+            }
+          ],
+          "as": "r2"
+        },
+        {
+          "factory": "circuit.realLightBulbGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "r1"
+            },
+            {
+              "$ref": "r2"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -60,
+                -230
+              ]
+            }
+          ],
+          "as": "b1"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -34.54415587728429,
+                -255.45584412271572
+              ]
+            }
+          ],
+          "as": "b2"
+        },
+        {
+          "factory": "circuit.lightBulbGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "b1"
+            },
+            {
+              "$ref": "b2"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                40,
+                -250
+              ]
+            }
+          ],
+          "as": "p65"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                108,
+                -250
+              ]
+            }
+          ],
+          "as": "p66"
+        },
+        {
+          "factory": "circuit.acVoltageGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p65"
+            },
+            {
+              "$ref": "p66"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -340,
+                -110
+              ]
+            }
+          ],
+          "as": "p67"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -230,
+                -110
+              ]
+            }
+          ],
+          "as": "p68"
+        },
+        {
+          "factory": "circuit.capacitorGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p67"
+            },
+            {
+              "$ref": "p68"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -180,
+                -110
+              ]
+            }
+          ],
+          "as": "p69"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -70,
+                -110
+              ]
+            }
+          ],
+          "as": "p70"
+        },
+        {
+          "factory": "circuit.inductorGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p69"
+            },
+            {
+              "$ref": "p70"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -10,
+                -110
+              ]
+            }
+          ],
+          "as": "p71"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                100,
+                -110
+              ]
+            }
+          ],
+          "as": "p72"
+        },
+        {
+          "factory": "circuit.fuseGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p71"
+            },
+            {
+              "$ref": "p72"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -340,
+                20
+              ]
+            }
+          ],
+          "as": "p73"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -228,
+                20
+              ]
+            }
+          ],
+          "as": "p74"
+        },
+        {
+          "factory": "circuit.switchGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p73"
+            },
+            {
+              "$ref": "p74"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -180,
+                20
+              ]
+            }
+          ],
+          "as": "p75"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -70,
+                20
+              ]
+            }
+          ],
+          "as": "p76"
+        },
+        {
+          "factory": "circuit.resistorGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p75"
+            },
+            {
+              "$ref": "p76"
+            },
+            {
+              "$ref": "tRESISTOR"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -10,
+                20
+              ]
+            }
+          ],
+          "as": "p77"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                140,
+                20
+              ]
+            }
+          ],
+          "as": "p78"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "p77"
+            },
+            {
+              "$ref": "p78"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -150,
+                120
+              ]
+            }
+          ],
+          "as": "a"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -48,
+                120
+              ]
+            }
+          ],
+          "as": "b"
+        },
+        {
+          "factory": "circuit.batteryGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "a"
+            },
+            {
+              "$ref": "b"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                60,
+                120
+              ]
+            }
+          ],
+          "as": "c"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "b"
+            },
+            {
+              "$ref": "c"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                60,
+                10
+              ]
+            }
+          ],
+          "as": "d"
+        },
+        {
+          "factory": "circuit.capacitorGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "c"
+            },
+            {
+              "$ref": "d"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.vertexGroup.createNextElement",
+          "args": [
+            {
+              "$vector": [
+                -150,
+                10
+              ]
+            }
+          ],
+          "as": "f"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "d"
+            },
+            {
+              "$ref": "f"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        },
+        {
+          "factory": "circuit.wireGroup.createNextElement",
+          "args": [
+            {
+              "$ref": "f"
+            },
+            {
+              "$ref": "a"
+            }
+          ],
+          "into": "circuit.circuitElements"
+        }
+      ],
+      "set": {
+        "isPlayingProperty": false,
+        "circuit.showCurrentProperty": false
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "bulbBrightness",
+      "test": "tests/scenes/circuit-construction-kit-ac/derive.test.mjs",
+      "trend": {
+        "read": "bulbCurrent",
+        "scene": "bulbs[0]",
+        "relation": "monotone"
+      },
+      "screen": 0
+    },
+    {
+      "export": "plateChargeCount",
+      "test": "tests/scenes/circuit-construction-kit-ac/derive.test.mjs",
+      "trend": {
+        "read": "capacitorVoltage",
+        "scene": "capacitors[0]",
+        "relation": "monotone"
+      },
+      "screen": 1
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "node": "wireTool",
+      "dx": 360,
+      "dy": 40,
+      "read": [
+        "firstVertex",
+        "vertexCount"
+      ]
+    },
+    {
+      "op": "touch",
+      "node": "wireTool",
+      "dx": 300,
+      "dy": 30,
+      "read": [
+        "vertexCount"
+      ]
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order",
+      "na": "this PhET build (1.0.22) has no keyboard navigation: the plain 2D page has no Tab stops either (V15 measured [] on both pages)"
+    },
+    {
+      "op": "focus-highlight",
+      "na": "no Tab stops in this PhET build (2D and 3D alike), so there is no focus highlight to compare"
+    },
+    {
+      "op": "home-back"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover",
+      "states": [
+        "s0-ac",
+        "s1-rlc",
+        "s2-lab-build"
+      ]
+    },
+    {
+      "op": "hitbox",
+      "step": 4,
+      "tolPx": 4,
+      "maxShare": 0.04,
+      "poses": [
+        {
+          "name": "ac-loop",
+          "screen": 0,
+          "add": [
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -200,
+                    150
+                  ]
+                }
+              ],
+              "as": "a"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -132,
+                    150
+                  ]
+                }
+              ],
+              "as": "b"
+            },
+            {
+              "factory": "circuit.acVoltageGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "a"
+                },
+                {
+                  "$ref": "b"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    100,
+                    150
+                  ]
+                }
+              ],
+              "as": "c"
+            },
+            {
+              "factory": "circuit.wireGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "b"
+                },
+                {
+                  "$ref": "c"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    60,
+                    -50
+                  ]
+                }
+              ],
+              "as": "s"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    85.45584412271572,
+                    -75.45584412271572
+                  ]
+                }
+              ],
+              "as": "e"
+            },
+            {
+              "factory": "circuit.lightBulbGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "s"
+                },
+                {
+                  "$ref": "e"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.wireGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "c"
+                },
+                {
+                  "$ref": "s"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -200,
+                    -75.45584412271572
+                  ]
+                }
+              ],
+              "as": "d"
+            },
+            {
+              "factory": "circuit.wireGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "e"
+                },
+                {
+                  "$ref": "d"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.wireGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "d"
+                },
+                {
+                  "$ref": "a"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            }
+          ]
+        },
+        {
+          "name": "rlc",
+          "screen": 1,
+          "add": [
+            {
+              "factory": "circuit.resistorGroup.defaultArguments",
+              "as": "rdef"
+            },
+            {
+              "factory": "circuit.charges.at.call",
+              "args": [
+                {
+                  "$ref": "rdef"
+                },
+                2
+              ],
+              "as": "tRESISTOR"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -250,
+                    160
+                  ]
+                }
+              ],
+              "as": "a"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -182,
+                    160
+                  ]
+                }
+              ],
+              "as": "b"
+            },
+            {
+              "factory": "circuit.acVoltageGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "a"
+                },
+                {
+                  "$ref": "b"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -72,
+                    160
+                  ]
+                }
+              ],
+              "as": "c"
+            },
+            {
+              "factory": "circuit.resistorGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "b"
+                },
+                {
+                  "$ref": "c"
+                },
+                {
+                  "$ref": "tRESISTOR"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    100,
+                    160
+                  ]
+                }
+              ],
+              "as": "d"
+            },
+            {
+              "factory": "circuit.wireGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "c"
+                },
+                {
+                  "$ref": "d"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    100,
+                    50
+                  ]
+                }
+              ],
+              "as": "e"
+            },
+            {
+              "factory": "circuit.inductorGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "d"
+                },
+                {
+                  "$ref": "e"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    100,
+                    -60
+                  ]
+                }
+              ],
+              "as": "f"
+            },
+            {
+              "factory": "circuit.wireGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "e"
+                },
+                {
+                  "$ref": "f"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -10,
+                    -60
+                  ]
+                }
+              ],
+              "as": "g"
+            },
+            {
+              "factory": "circuit.capacitorGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "f"
+                },
+                {
+                  "$ref": "g"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -250,
+                    -60
+                  ]
+                }
+              ],
+              "as": "h"
+            },
+            {
+              "factory": "circuit.wireGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "g"
+                },
+                {
+                  "$ref": "h"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.wireGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "h"
+                },
+                {
+                  "$ref": "a"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            }
+          ]
+        },
+        {
+          "name": "kinds0",
+          "screen": 0,
+          "add": [
+            {
+              "factory": "circuit.resistorGroup.defaultArguments",
+              "as": "rdef"
+            },
+            {
+              "factory": "circuit.charges.at.call",
+              "args": [
+                {
+                  "$ref": "rdef"
+                },
+                2
+              ],
+              "as": "tRESISTOR"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -330,
+                    -230
+                  ]
+                }
+              ],
+              "as": "p79"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -220,
+                    -230
+                  ]
+                }
+              ],
+              "as": "p80"
+            },
+            {
+              "factory": "circuit.resistorGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p79"
+                },
+                {
+                  "$ref": "p80"
+                },
+                {
+                  "$ref": "tRESISTOR"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -150,
+                    -230
+                  ]
+                }
+              ],
+              "as": "p81"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -40,
+                    -230
+                  ]
+                }
+              ],
+              "as": "p82"
+            },
+            {
+              "factory": "circuit.fuseGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p81"
+                },
+                {
+                  "$ref": "p82"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    30,
+                    -230
+                  ]
+                }
+              ],
+              "as": "p83"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    142,
+                    -230
+                  ]
+                }
+              ],
+              "as": "p84"
+            },
+            {
+              "factory": "circuit.switchGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p83"
+                },
+                {
+                  "$ref": "p84"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    30,
+                    -100
+                  ]
+                }
+              ],
+              "as": "p85"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    142,
+                    -100
+                  ]
+                }
+              ],
+              "as": "p86"
+            },
+            {
+              "factory": "circuit.switchGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p85"
+                },
+                {
+                  "$ref": "p86"
+                }
+              ],
+              "into": "circuit.circuitElements",
+              "set": {
+                "closedProperty": true
+              }
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -330,
+                    -100
+                  ]
+                }
+              ],
+              "as": "p87"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -262,
+                    -100
+                  ]
+                }
+              ],
+              "as": "p88"
+            },
+            {
+              "factory": "circuit.acVoltageGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p87"
+                },
+                {
+                  "$ref": "p88"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -180,
+                    -60
+                  ]
+                }
+              ],
+              "as": "k1"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -154.54415587728428,
+                    -85.45584412271572
+                  ]
+                }
+              ],
+              "as": "k2"
+            },
+            {
+              "factory": "circuit.lightBulbGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "k1"
+                },
+                {
+                  "$ref": "k2"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -340,
+                    60
+                  ]
+                }
+              ],
+              "as": "p89"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -140,
+                    60
+                  ]
+                }
+              ],
+              "as": "p90"
+            },
+            {
+              "factory": "circuit.wireGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p89"
+                },
+                {
+                  "$ref": "p90"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -240,
+                    -20
+                  ]
+                }
+              ],
+              "as": "p91"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -240,
+                    180
+                  ]
+                }
+              ],
+              "as": "p92"
+            },
+            {
+              "factory": "circuit.wireGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p91"
+                },
+                {
+                  "$ref": "p92"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    40,
+                    60
+                  ]
+                }
+              ],
+              "as": "p93"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    142,
+                    60
+                  ]
+                }
+              ],
+              "as": "p94"
+            },
+            {
+              "factory": "circuit.batteryGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p93"
+                },
+                {
+                  "$ref": "p94"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    0,
+                    120
+                  ]
+                }
+              ],
+              "as": "p95"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    200,
+                    120
+                  ]
+                }
+              ],
+              "as": "p96"
+            },
+            {
+              "factory": "circuit.wireGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p95"
+                },
+                {
+                  "$ref": "p96"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            }
+          ]
+        },
+        {
+          "name": "kinds",
+          "screen": 1,
+          "add": [
+            {
+              "factory": "circuit.resistorGroup.defaultArguments",
+              "as": "rdef"
+            },
+            {
+              "factory": "circuit.charges.at.call",
+              "args": [
+                {
+                  "$ref": "rdef"
+                },
+                2
+              ],
+              "as": "tRESISTOR"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -330,
+                    -230
+                  ]
+                }
+              ],
+              "as": "p97"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -220,
+                    -230
+                  ]
+                }
+              ],
+              "as": "p98"
+            },
+            {
+              "factory": "circuit.capacitorGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p97"
+                },
+                {
+                  "$ref": "p98"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -150,
+                    -230
+                  ]
+                }
+              ],
+              "as": "p99"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -40,
+                    -230
+                  ]
+                }
+              ],
+              "as": "p100"
+            },
+            {
+              "factory": "circuit.inductorGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p99"
+                },
+                {
+                  "$ref": "p100"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    30,
+                    -230
+                  ]
+                }
+              ],
+              "as": "p101"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    98,
+                    -230
+                  ]
+                }
+              ],
+              "as": "p102"
+            },
+            {
+              "factory": "circuit.acVoltageGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p101"
+                },
+                {
+                  "$ref": "p102"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    200,
+                    -150
+                  ]
+                }
+              ],
+              "as": "p103"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    200,
+                    -40
+                  ]
+                }
+              ],
+              "as": "p104"
+            },
+            {
+              "factory": "circuit.capacitorGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p103"
+                },
+                {
+                  "$ref": "p104"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -340,
+                    -60
+                  ]
+                }
+              ],
+              "as": "p105"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -340,
+                    50
+                  ]
+                }
+              ],
+              "as": "p106"
+            },
+            {
+              "factory": "circuit.inductorGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p105"
+                },
+                {
+                  "$ref": "p106"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -180,
+                    -60
+                  ]
+                }
+              ],
+              "as": "p107"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -70,
+                    -60
+                  ]
+                }
+              ],
+              "as": "p108"
+            },
+            {
+              "factory": "circuit.resistorGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p107"
+                },
+                {
+                  "$ref": "p108"
+                },
+                {
+                  "$ref": "tRESISTOR"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    20,
+                    -60
+                  ]
+                }
+              ],
+              "as": "p109"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    130,
+                    -60
+                  ]
+                }
+              ],
+              "as": "p110"
+            },
+            {
+              "factory": "circuit.fuseGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p109"
+                },
+                {
+                  "$ref": "p110"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -180,
+                    60
+                  ]
+                }
+              ],
+              "as": "p111"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -68,
+                    60
+                  ]
+                }
+              ],
+              "as": "p112"
+            },
+            {
+              "factory": "circuit.switchGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p111"
+                },
+                {
+                  "$ref": "p112"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    20,
+                    60
+                  ]
+                }
+              ],
+              "as": "p113"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    132,
+                    60
+                  ]
+                }
+              ],
+              "as": "p114"
+            },
+            {
+              "factory": "circuit.switchGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p113"
+                },
+                {
+                  "$ref": "p114"
+                }
+              ],
+              "into": "circuit.circuitElements",
+              "set": {
+                "closedProperty": true
+              }
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -340,
+                    160
+                  ]
+                }
+              ],
+              "as": "p115"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -140,
+                    160
+                  ]
+                }
+              ],
+              "as": "p116"
+            },
+            {
+              "factory": "circuit.wireGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p115"
+                },
+                {
+                  "$ref": "p116"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -300,
+                    130
+                  ]
+                }
+              ],
+              "as": "p117"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -198,
+                    130
+                  ]
+                }
+              ],
+              "as": "p118"
+            },
+            {
+              "factory": "circuit.batteryGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p117"
+                },
+                {
+                  "$ref": "p118"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    60,
+                    170
+                  ]
+                }
+              ],
+              "as": "k1"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    85.45584412271572,
+                    144.54415587728428
+                  ]
+                }
+              ],
+              "as": "k2"
+            },
+            {
+              "factory": "circuit.lightBulbGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "k1"
+                },
+                {
+                  "$ref": "k2"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            }
+          ]
+        },
+        {
+          "name": "lab",
+          "screen": 2,
+          "add": [
+            {
+              "factory": "circuit.resistorGroup.defaultArguments",
+              "as": "rdef"
+            },
+            {
+              "factory": "circuit.charges.at.call",
+              "args": [
+                {
+                  "$ref": "rdef"
+                },
+                2
+              ],
+              "as": "tRESISTOR"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -340,
+                    -250
+                  ]
+                }
+              ],
+              "as": "p119"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -219,
+                    -250
+                  ]
+                }
+              ],
+              "as": "p120"
+            },
+            {
+              "factory": "circuit.seriesAmmeterGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p119"
+                },
+                {
+                  "$ref": "p120"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -150,
+                    -230
+                  ]
+                }
+              ],
+              "as": "r1"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -124.54415587728428,
+                    -255.45584412271572
+                  ]
+                }
+              ],
+              "as": "r2"
+            },
+            {
+              "factory": "circuit.realLightBulbGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "r1"
+                },
+                {
+                  "$ref": "r2"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -60,
+                    -230
+                  ]
+                }
+              ],
+              "as": "b1"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -34.54415587728429,
+                    -255.45584412271572
+                  ]
+                }
+              ],
+              "as": "b2"
+            },
+            {
+              "factory": "circuit.lightBulbGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "b1"
+                },
+                {
+                  "$ref": "b2"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    40,
+                    -250
+                  ]
+                }
+              ],
+              "as": "p121"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    108,
+                    -250
+                  ]
+                }
+              ],
+              "as": "p122"
+            },
+            {
+              "factory": "circuit.acVoltageGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p121"
+                },
+                {
+                  "$ref": "p122"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -340,
+                    -110
+                  ]
+                }
+              ],
+              "as": "p123"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -230,
+                    -110
+                  ]
+                }
+              ],
+              "as": "p124"
+            },
+            {
+              "factory": "circuit.capacitorGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p123"
+                },
+                {
+                  "$ref": "p124"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -180,
+                    -110
+                  ]
+                }
+              ],
+              "as": "p125"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -70,
+                    -110
+                  ]
+                }
+              ],
+              "as": "p126"
+            },
+            {
+              "factory": "circuit.inductorGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p125"
+                },
+                {
+                  "$ref": "p126"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -10,
+                    -110
+                  ]
+                }
+              ],
+              "as": "p127"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    100,
+                    -110
+                  ]
+                }
+              ],
+              "as": "p128"
+            },
+            {
+              "factory": "circuit.fuseGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p127"
+                },
+                {
+                  "$ref": "p128"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -340,
+                    20
+                  ]
+                }
+              ],
+              "as": "p129"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -228,
+                    20
+                  ]
+                }
+              ],
+              "as": "p130"
+            },
+            {
+              "factory": "circuit.switchGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p129"
+                },
+                {
+                  "$ref": "p130"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -180,
+                    20
+                  ]
+                }
+              ],
+              "as": "p131"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -70,
+                    20
+                  ]
+                }
+              ],
+              "as": "p132"
+            },
+            {
+              "factory": "circuit.resistorGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p131"
+                },
+                {
+                  "$ref": "p132"
+                },
+                {
+                  "$ref": "tRESISTOR"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    -10,
+                    20
+                  ]
+                }
+              ],
+              "as": "p133"
+            },
+            {
+              "factory": "circuit.vertexGroup.createNextElement",
+              "args": [
+                {
+                  "$vector": [
+                    140,
+                    20
+                  ]
+                }
+              ],
+              "as": "p134"
+            },
+            {
+              "factory": "circuit.wireGroup.createNextElement",
+              "args": [
+                {
+                  "$ref": "p133"
+                },
+                {
+                  "$ref": "p134"
+                }
+              ],
+              "into": "circuit.circuitElements"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

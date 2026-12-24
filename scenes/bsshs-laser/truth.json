@@ -1,0 +1,707 @@
+{
+ "schemaVersion": 1,
+ "simId": "bsshs-laser",
+ "orbit": "observe",
+ "genuine3d": false,
+ "orbitView": {
+  "yaw": -0.55,
+  "pitch": 0.26,
+  "zoom": 1.25,
+  "portraitZoom": 1.65
+ },
+ "toggle": {
+  "corner": "bottom-right",
+  "dx": 52,
+  "dy": 158,
+  "portrait": {
+   "corner": "top-right",
+   "dx": 96,
+   "dy": -12,
+   "orbit": { "corner": "top-left", "dx": -12, "dy": -12, "extras": "beside", "size": "small" }
+  },
+  "landscape": {
+   "corner": "bottom-left",
+   "fraction": { "x": 0.527, "y": 1 },
+   "dx": 0,
+   "dy": 78,
+   "size": "small",
+   "orbit": { "corner": "bottom-left", "fraction": { "x": 0.527, "y": 1 }, "dx": 0, "dy": 78, "extras": "beside", "compact": true, "size": "small" }
+  }
+ },
+ "screens": [
+  {
+   "index": 0,
+   "toggle": {
+    "corner": "top-right",
+    "dx": 40,
+    "dy": 0,
+    "anchor": { "node": "readoutPanel", "place": "below", "gap": 8 },
+    "portrait": {
+     "corner": "top-right",
+     "dx": 96,
+     "dy": -12,
+     "size": "small",
+     "orbit": { "corner": "top-right", "dx": 96, "dy": -12, "size": "small", "back": { "corner": "top-left", "dx": -12, "dy": -12 }, "caption": { "corner": "top-left", "dx": -12, "dy": 44 } }
+    },
+    "landscape": {
+     "corner": "bottom-left",
+     "dx": -14,
+     "dy": 0,
+     "size": "small",
+     "anchor": { "node": "timeControl", "place": "above", "gap": 6 },
+     "orbit": { "corner": "bottom-left", "dx": -14, "dy": 0, "size": "small", "extras": "beside", "compact": true, "anchor": { "node": "timeControl", "place": "above", "gap": 6 } },
+     "small": {
+      "corner": "bottom-left",
+      "dx": -14,
+      "dy": 0,
+      "size": "small",
+      "anchor": { "node": "timeControl", "place": "above", "gap": 6 },
+      "collapse": true,
+      "orbit": {
+       "corner": "bottom-left",
+       "dx": -14,
+       "dy": 0,
+       "size": "small",
+       "compact": true,
+       "info": "toggle",
+       "anchor": { "node": "timeControl", "place": "above", "gap": 6 },
+       "collapse": true,
+       "back": { "corner": "bottom-left", "dx": 92, "anchor": { "node": "timeControl", "place": "above", "gap": 6 } },
+       "caption": { "corner": "bottom-left", "dx": -14, "anchor": { "node": "timeControl", "place": "above", "gap": 53 } }
+      }
+     }
+    }
+   },
+   "readPaths": {
+    "pumpRate": "pumpRateProperty.value",
+    "lifetime": "upperLevelLifetimeProperty.value",
+    "reflectivity": "mirrorReflectivityProperty.value",
+    "upperEnergy": "upperLevelEnergyProperty.value",
+    "wavelength": "wavelengthProperty.value",
+    "upperPopulation": "upperPopulationProperty.value",
+    "outputPower": "outputPowerProperty.value",
+    "lasing": "isLasingProperty.value",
+    "playing": "isPlayingProperty.value",
+    "atoms": "photonSystem.atoms",
+    "photons": "photonSystem.photons",
+    "meterFlash": "photonSystem.meterFlash"
+   },
+   "nodes": {
+    "cavityPanelBg": {
+     "path": [
+      1,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "cavity": {
+     "path": [
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 16
+     }
+    },
+    "lampLabel": {
+     "path": [
+      1,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 0
+     }
+    },
+    "lamp2d": {
+     "path": [
+      1,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "pumpArrows": {
+     "path": [
+      1,
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 5
+     }
+    },
+    "beam2d": {
+     "path": [
+      1,
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "medium2d": {
+     "path": [
+      1,
+      1,
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "photons2d": {
+     "path": [
+      1,
+      1,
+      5
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "backMirror2d": {
+     "path": [
+      1,
+      1,
+      6
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "outputMirror2d": {
+     "path": [
+      1,
+      1,
+      7
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "meterHead2d": {
+     "path": [
+      1,
+      1,
+      8
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "meterWindow2d": {
+     "path": [
+      1,
+      1,
+      9
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "meterFlash2d": {
+     "path": [
+      1,
+      1,
+      10
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "backLabel": {
+     "path": [
+      1,
+      1,
+      11
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 0
+     }
+    },
+    "outputLabel": {
+     "path": [
+      1,
+      1,
+      12
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 0
+     }
+    },
+    "mediumLabel": {
+     "path": [
+      1,
+      1,
+      13
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 0
+     }
+    },
+    "meterReadout": {
+     "path": [
+      1,
+      1,
+      14
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "legend": {
+     "path": [
+      1,
+      1,
+      15
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "levelPanel": {
+     "path": [
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "n2Bar": {
+     "path": [
+      2,
+      1,
+      16
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "gainPanel": {
+     "path": [
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "controlPanel": {
+     "path": [
+      4
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "pumpThumb": {
+     "path": [
+      4,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 2
+     }
+    },
+    "pumpRight": {
+     "path": [
+      4,
+      1,
+      0,
+      0,
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "readoutPanel": {
+     "path": [
+      5
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "playPause": {
+     "path": [
+      6,
+      0,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "stepButton": {
+     "path": [
+      6,
+      0,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "slowRadio": {
+     "path": [
+      6,
+      0,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "timeScale": {
+     "path": [
+      7
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 0
+     }
+    },
+    "resetAll": {
+     "path": [
+      8
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "timeControl": {
+     "path": [
+      6
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    }
+   },
+   "hide": [
+    {
+     "node": "cavityPanelBg",
+     "mode": "opacity"
+    },
+    {
+     "node": "lamp2d",
+     "mode": "visible"
+    },
+    {
+     "node": "beam2d",
+     "mode": "visible"
+    },
+    {
+     "node": "medium2d",
+     "mode": "visible"
+    },
+    {
+     "node": "photons2d",
+     "mode": "visible"
+    },
+    {
+     "node": "backMirror2d",
+     "mode": "visible"
+    },
+    {
+     "node": "outputMirror2d",
+     "mode": "visible"
+    },
+    {
+     "node": "meterHead2d",
+     "mode": "visible"
+    },
+    {
+     "node": "meterWindow2d",
+     "mode": "visible"
+    },
+    {
+     "node": "meterFlash2d",
+     "mode": "opacity"
+    }
+   ],
+   "orbitHide": [
+    "lampLabel",
+    "pumpArrows",
+    "backLabel",
+    "outputLabel",
+    "mediumLabel",
+    "meterReadout",
+    "legend"
+   ],
+   "pickYield": [],
+   "objects": [
+    {
+     "id": "rod",
+     "node": "medium2d",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "backMirror",
+     "node": "backMirror2d",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "outputMirror",
+     "node": "outputMirror2d",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "mirrorCoating",
+     "node": "outputMirror2d",
+     "prop": "opacity",
+     "relation": "monotone",
+     "tol": 0
+    },
+    {
+     "id": "lamp",
+     "node": "lamp2d",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "lampGlow",
+     "node": "lamp2d",
+     "prop": "opacity",
+     "relation": "monotone",
+     "tol": 0
+    },
+    {
+     "id": "beam",
+     "node": "beam2d",
+     "prop": "opacity",
+     "tol": 0.005
+    },
+    {
+     "id": "meter",
+     "node": "meterHead2d",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "atoms",
+     "node": "n2Bar",
+     "prop": "width",
+     "relation": "monotone",
+     "tol": 0
+    },
+    {
+     "id": "photons",
+     "node": "photons2d",
+     "prop": "visible",
+     "tol": 0
+    }
+   ],
+   "controls": {
+    "resetAll": "resetAll",
+    "pumpThumb": "pumpThumb",
+    "pumpRight": "pumpRight",
+    "playPause": "playPause",
+    "stepButton": "stepButton",
+    "slowRadio": "slowRadio"
+   }
+  }
+ ],
+ "states": [
+  {
+   "name": "lasing-1000",
+   "case": "문턱 위: W 1000/s, τ 2 ms, R 95 %, E₂ 1.96 eV (밀도 반전이 문턱 값에 고정됨)"
+  },
+  {
+   "name": "no-pump",
+   "case": "펌핑 없음 (경계): 모든 원자가 아래 준위, 빛 없음"
+  },
+  {
+   "name": "no-inversion-300",
+   "case": "밀도 반전 없음: W 300/s → N₂ < N₁, 결맞은 출력 없음"
+  },
+  {
+   "name": "below-threshold-600",
+   "case": "밀도 반전은 있으나 문턱 아래 (경계): W 600/s → 출력 0"
+  },
+  {
+   "name": "linear-3000",
+   "case": "직선 구간: W 3000/s"
+  },
+  {
+   "name": "short-lifetime",
+   "case": "수명이 짧은 위 준위 (경계): τ 0.1 ms, 최대 펌핑에도 밀도 반전 없음"
+  },
+  {
+   "name": "r60-never",
+   "case": "반사율 60 % (경계): 밀도 반전이 커도 이득이 손실보다 작아 발진 없음"
+  },
+  {
+   "name": "r100-closed",
+   "case": "반사율 100 % (경계): 발진하지만 거울로 빛이 나오지 않음"
+  },
+  {
+   "name": "r99-max",
+   "case": "반사율 99 %, 최대 펌핑, 긴 수명"
+  },
+  {
+   "name": "green-233",
+   "case": "초록 레이저: E₂ 2.33 eV"
+  },
+  {
+   "name": "violet-310",
+   "case": "가장 큰 전이 에너지 (경계): E₂ 3.10 eV"
+  },
+  {
+   "name": "red-165",
+   "case": "가장 작은 전이 에너지 (경계): E₂ 1.65 eV"
+  }
+ ],
+ "derived": [
+  {
+   "export": "mirrorTransmittance",
+   "test": "tests/scenes/bsshs-laser/derive.test.mjs",
+   "trend": {
+    "read": "reflectivity",
+    "scene": "outputMirror",
+    "relation": "decreasing"
+   }
+  },
+  {
+   "export": "pumpFlux",
+   "test": "tests/scenes/bsshs-laser/derive.test.mjs",
+   "trend": {
+    "read": "pumpRate",
+    "scene": "lamp",
+    "relation": "increasing"
+   }
+  },
+  {
+   "export": "beamOpacity",
+   "test": "tests/scenes/bsshs-laser/derive.test.mjs",
+   "trend": {
+    "read": "outputPower",
+    "scene": "beam",
+    "relation": "increasing"
+   }
+  },
+  {
+   "export": "packetPoints",
+   "test": "tests/scenes/bsshs-laser/derive.test.mjs",
+   "trend": {
+    "read": "wavelength",
+    "scene": "photons",
+    "relation": "increasing"
+   }
+  }
+ ],
+ "operations": [
+  {
+   "op": "drag",
+   "node": "pumpThumb",
+   "dx": 60,
+   "dy": 0,
+   "read": [
+    "pumpRate"
+   ]
+  },
+  {
+   "op": "click",
+   "node": "playPause",
+   "read": [
+    "playing"
+   ]
+  },
+  {
+   "op": "touch",
+   "node": "pumpThumb",
+   "dx": 40,
+   "dy": 0,
+   "read": [
+    "pumpRate"
+   ]
+  },
+  {
+   "op": "pinch"
+  },
+  {
+   "op": "tab-order",
+   "na": "the 2D build of this sim exposes no focusable element (V15 run 2026-11-08: Tab sequence [] on the 2D page as on the 3D page), so there is no Tab sequence to compare"
+  },
+  {
+   "op": "focus-highlight",
+   "na": "the 2D build has no focusable element, so no focus highlight exists to compare (see tab-order)"
+  },
+  {
+   "op": "home-back",
+   "na": "single-screen sim, no home screen"
+  },
+  {
+   "op": "screens"
+  },
+  {
+   "op": "reset-all"
+  },
+  {
+   "op": "pause"
+  },
+  {
+   "op": "zoom",
+   "na": "this sim has no zoom control"
+  },
+  {
+   "op": "resize"
+  },
+  {
+   "op": "view-switch"
+  },
+  {
+   "op": "no-cover"
+  }
+ ]
+}

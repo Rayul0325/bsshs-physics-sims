@@ -1,0 +1,1934 @@
+{
+  "schemaVersion": 1,
+  "simId": "build-an-atom",
+  "orbit": "observe",
+  "genuine3d": false,
+  "projection": "ortho",
+  "orbitView": {
+    "yaw": -0.3,
+    "pitch": 0.45,
+    "zoom": 1.3,
+    "portraitZoom": 1,
+    "targetX": 125,
+    "targetY": -62,
+    "portrait": {
+      "yaw": -0.3,
+      "pitch": 0.45,
+      "zoom": 0.75,
+      "targetX": -120,
+      "targetY": 252
+    }
+  },
+  "toggle": {
+    "corner": "top-left",
+    "dx": 0,
+    "dy": 120,
+    "portrait": {
+      "corner": "top-left",
+      "dx": 0,
+      "dy": 0
+    },
+    "landscape": {
+      "corner": "top-left",
+      "dx": 0,
+      "dy": 120,
+      "orbit": {
+        "corner": "top-right",
+        "fraction": {
+          "x": 0.58,
+          "y": 0
+        },
+        "dx": 4,
+        "dy": 2,
+        "compact": true
+      }
+    }
+  },
+  "twoDScreens": [
+    {
+      "index": 2,
+      "reason": "the game screen (게임) is a quiz: level buttons, then challenges that are mostly text, number spinners, a periodic table and check buttons; the schematic atoms it shows are made anew for every challenge (a new challenge view each time) and are answers to read, not apparatus. It stays 2D like the other screens' panels."
+    }
+  ],
+  "screens": [
+    {
+      "index": 0,
+      "toggle": {
+        "corner": "top-left",
+        "dx": 0,
+        "dy": 0,
+        "size": "small",
+        "anchor": { "node": "countDisplay", "place": "below", "gap": 2 },
+        "concepts": { "corner": "top-right", "anchor": { "node": "accordions", "place": "left", "gap": 12 }, "maxWidth": 300 },
+        "orbit": {
+          "corner": "top-left",
+          "dx": 0,
+          "dy": 0,
+          "size": "small",
+          "anchor": { "node": "countDisplay", "place": "below", "gap": 2 },
+          "caption": { "corner": "top-right", "dy": 70, "anchor": { "node": "accordions", "place": "left", "gap": 12 }, "maxWidth": 300 },
+          "concepts": { "corner": "top-right", "anchor": { "node": "accordions", "place": "left", "gap": 12 }, "maxWidth": 300 }
+        },
+        "portrait": {
+          "corner": "top-left",
+          "dx": 0,
+          "dy": 0,
+          "orbit": { "corner": "top-left", "dx": 0, "dy": 0, "extras": "beside", "maxWidth": 351 }
+        },
+        "landscape": {
+          "corner": "top-right",
+          "dx": -12,
+          "dy": 0,
+          "size": "small",
+          "compact": true,
+          "collapse": true,
+          "back": { "corner": "top-left", "dy": -6, "anchor": { "node": "accordions", "place": "left", "gap": 4 } },
+          "concepts": { "corner": "top-left", "dx": -110, "anchor": { "node": "countDisplay", "place": "below", "gap": 2 }, "maxWidth": 106, "fold": true },
+          "orbit": {
+            "corner": "top-right",
+            "dx": -12,
+            "dy": 0,
+            "size": "small",
+            "compact": true,
+            "collapse": true,
+            "back": { "corner": "top-left", "dy": -6, "anchor": { "node": "accordions", "place": "left", "gap": 4 } },
+            "caption": { "page": true },
+            "concepts": { "corner": "top-right", "dy": 46, "anchor": { "node": "accordions", "place": "left", "gap": 4 }, "maxWidth": 190, "fold": true, "page": true }
+          },
+          "small": {
+            "corner": "top-right",
+            "dx": -12,
+            "dy": 0,
+            "size": "small",
+            "compact": true,
+            "collapse": true,
+            "back": { "corner": "top-left", "dy": 46, "anchor": { "node": "accordions", "place": "left", "gap": 4 } },
+            "concepts": { "corner": "top-left", "dx": -110, "anchor": { "node": "countDisplay", "place": "below", "gap": 2 }, "maxWidth": 106, "fold": true },
+            "orbit": {
+              "corner": "top-right",
+              "dx": -12,
+              "dy": 0,
+              "size": "small",
+              "compact": true,
+              "collapse": true,
+              "back": { "corner": "top-left", "dy": 46, "anchor": { "node": "accordions", "place": "left", "gap": 4 } },
+              "caption": { "page": true },
+              "concepts": { "corner": "top-left", "dx": -110, "anchor": { "node": "countDisplay", "place": "below", "gap": 4 }, "maxWidth": 164, "fold": true, "page": true }
+            }
+          }
+        }
+      },
+      "orbit": "observe",
+      "orbitWhy": "owner policy: turning is for looking only. The atom and the pails are real solids, so turning shows the same nucleus, shells and pails from another side; the element name, the ion and stability captions and the centre mark are flat 2D labels placed on the atom plane, so they are put away while turning, and the pail captions move onto the pails.",
+      "readPaths": {
+        "nucleons": "nucleons",
+        "electrons": "electrons",
+        "atomPos": "atom.positionProperty.value",
+        "innerShellRadius": "atom.innerElectronShellRadius",
+        "outerShellRadius": "atom.outerElectronShellRadius",
+        "atomElectrons": "atom.electrons.lengthProperty.value",
+        "protons": "atom.protonCountProperty.value",
+        "neutrons": "atom.neutronCountProperty.value",
+        "bucketWidth": "protonBucket.size.width",
+        "bucketHeight": "protonBucket.size.height",
+        "protonBucketPos": "protonBucket.position",
+        "neutronBucketPos": "neutronBucket.position",
+        "electronBucketPos": "electronBucket.position",
+        "protonRadius": "protonBucket._sphereRadius",
+        "neutronRadius": "neutronBucket._sphereRadius",
+        "electronRadius": "electronBucket._sphereRadius",
+        "protonLabel": "protonBucket.captionText.value",
+        "neutronLabel": "neutronBucket.captionText.value",
+        "electronLabel": "electronBucket.captionText.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 7
+          }
+        },
+        "modelControl": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "radioOrbit": {
+          "path": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "radioCloud": {
+          "path": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "checkboxes": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "cbElement": {
+          "path": [
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "cbNeutral": {
+          "path": [
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "cbStable": {
+          "path": [
+            2,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "countDisplay": {
+          "path": [
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "accordions": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "atomArea": {
+          "path": [
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "holes": {
+          "path": [
+            5,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "particleLayer": {
+          "path": [
+            5,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "bucketFronts": {
+          "path": [
+            5,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "protonBucketFront": {
+          "path": [
+            5,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "neutronBucketFront": {
+          "path": [
+            5,
+            2,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "electronBucketFront": {
+          "path": [
+            5,
+            2,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "atomNode": {
+          "path": [
+            5,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 16
+          }
+        },
+        "centerMarker": {
+          "path": [
+            5,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "shellView": {
+          "path": [
+            5,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "cloud": {
+          "path": [
+            5,
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "elementName": {
+          "path": [
+            5,
+            3,
+            3
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "ionText": {
+          "path": [
+            5,
+            3,
+            4
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "stableText": {
+          "path": [
+            5,
+            3,
+            5
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "resetAll": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "layer0": {
+          "path": [
+            5,
+            3,
+            13
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer1": {
+          "path": [
+            5,
+            3,
+            12
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer2": {
+          "path": [
+            5,
+            3,
+            11
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer3": {
+          "path": [
+            5,
+            3,
+            10
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer4": {
+          "path": [
+            5,
+            3,
+            9
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer5": {
+          "path": [
+            5,
+            3,
+            8
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer6": {
+          "path": [
+            5,
+            3,
+            7
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer7": {
+          "path": [
+            5,
+            3,
+            6
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "accordion0Button": {
+          "path": [
+            4,
+            0,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "accordion1Button": {
+          "path": [
+            4,
+            1,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "accordion2Button": {
+          "path": [
+            4,
+            2,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "holes",
+          "mode": "opacity"
+        },
+        {
+          "node": "particleLayer",
+          "mode": "layer"
+        },
+        {
+          "node": "bucketFronts",
+          "mode": "art"
+        },
+        {
+          "node": "shellView",
+          "mode": "opacity"
+        },
+        {
+          "node": "cloud",
+          "mode": "opacity"
+        },
+        {
+          "node": "layer0",
+          "mode": "layer"
+        },
+        {
+          "node": "layer1",
+          "mode": "layer"
+        },
+        {
+          "node": "layer2",
+          "mode": "layer"
+        },
+        {
+          "node": "layer3",
+          "mode": "layer"
+        },
+        {
+          "node": "layer4",
+          "mode": "layer"
+        },
+        {
+          "node": "layer5",
+          "mode": "layer"
+        },
+        {
+          "node": "layer6",
+          "mode": "layer"
+        },
+        {
+          "node": "layer7",
+          "mode": "layer"
+        }
+      ],
+      "orbitHide": [
+        "centerMarker",
+        "elementName",
+        "ionText",
+        "stableText",
+        "bucketFronts"
+      ],
+      "pickYield": [
+        {
+          "node": "particleLayer",
+          "perChild": true,
+          "yieldTo": [
+            "modelControl",
+            "checkboxes",
+            "countDisplay",
+            "accordions",
+            "resetAll"
+          ]
+        },
+        {
+          "node": "layer0",
+          "perChild": true,
+          "yieldTo": [
+            "modelControl",
+            "checkboxes",
+            "countDisplay",
+            "accordions",
+            "resetAll"
+          ]
+        }
+      ],
+      "objects": [
+        {
+          "id": "layer0",
+          "node": "layer0",
+          "prop": "points",
+          "tol": 2
+        },
+        {
+          "id": "layer1",
+          "node": "layer1",
+          "prop": "points",
+          "tol": 2
+        },
+        {
+          "id": "layer2",
+          "node": "layer2",
+          "prop": "points",
+          "tol": 2
+        },
+        {
+          "id": "layer3",
+          "node": "layer3",
+          "prop": "points",
+          "tol": 2
+        },
+        {
+          "id": "layer4",
+          "node": "layer4",
+          "prop": "points",
+          "tol": 2
+        },
+        {
+          "id": "layer5",
+          "node": "layer5",
+          "prop": "points",
+          "tol": 2
+        },
+        {
+          "id": "bucketSet",
+          "node": "particleLayer",
+          "prop": "points",
+          "tol": 2
+        },
+        {
+          "id": "protonBucket",
+          "node": "protonBucketFront",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "neutronBucket",
+          "node": "neutronBucketFront",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "electronBucket",
+          "node": "electronBucketFront",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "buckets",
+          "node": "bucketFronts",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "atom",
+          "node": "atomNode",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "cloudSize",
+          "node": "cloud",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "cloudOn",
+          "node": "cloud",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "shells",
+          "node": "shellView",
+          "prop": "visible",
+          "tol": 0
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "radioOrbit": "radioOrbit",
+        "radioCloud": "radioCloud",
+        "cbElement": "cbElement",
+        "cbNeutral": "cbNeutral",
+        "cbStable": "cbStable",
+        "protonBucket": "protonBucketFront",
+        "neutronBucket": "neutronBucketFront",
+        "electronBucket": "electronBucketFront",
+        "accordion0": "accordion0Button",
+        "accordion1": "accordion1Button",
+        "accordion2": "accordion2Button"
+      }
+    },
+    {
+      "index": 1,
+      "toggle": {
+        "corner": "top-left",
+        "dx": 0,
+        "dy": 0,
+        "size": "small",
+        "anchor": { "node": "countDisplay", "place": "below", "gap": 2 },
+        "concepts": { "corner": "top-right", "anchor": { "node": "accordions", "place": "left", "gap": 12 }, "maxWidth": 300 },
+        "orbit": {
+          "corner": "top-left",
+          "dx": 0,
+          "dy": 0,
+          "size": "small",
+          "anchor": { "node": "countDisplay", "place": "below", "gap": 2 },
+          "caption": { "corner": "top-right", "dy": 70, "anchor": { "node": "accordions", "place": "left", "gap": 12 }, "maxWidth": 300 },
+          "concepts": { "corner": "top-right", "anchor": { "node": "accordions", "place": "left", "gap": 12 }, "maxWidth": 300 }
+        },
+        "portrait": {
+          "corner": "top-left",
+          "dx": 0,
+          "dy": 0,
+          "orbit": { "corner": "top-left", "dx": 0, "dy": 0, "extras": "beside", "maxWidth": 351 }
+        },
+        "landscape": {
+          "corner": "top-right",
+          "dx": -12,
+          "dy": 0,
+          "size": "small",
+          "compact": true,
+          "collapse": true,
+          "back": { "corner": "top-left", "dy": -6, "anchor": { "node": "accordions", "place": "left", "gap": 4 } },
+          "concepts": { "corner": "top-left", "dx": -110, "anchor": { "node": "countDisplay", "place": "below", "gap": 2 }, "maxWidth": 106, "fold": true },
+          "orbit": {
+            "corner": "top-right",
+            "dx": -12,
+            "dy": 0,
+            "size": "small",
+            "compact": true,
+            "collapse": true,
+            "back": { "corner": "top-left", "dy": -6, "anchor": { "node": "accordions", "place": "left", "gap": 4 } },
+            "caption": { "corner": "top-right", "dy": 144, "anchor": { "node": "accordions", "place": "left", "gap": 4 }, "maxWidth": 170 },
+            "concepts": { "corner": "top-right", "dy": 46, "anchor": { "node": "accordions", "place": "left", "gap": 4 }, "maxWidth": 170, "fold": true }
+          },
+          "small": {
+            "corner": "top-right",
+            "dx": -12,
+            "dy": 0,
+            "size": "small",
+            "compact": true,
+            "collapse": true,
+            "back": { "corner": "top-left", "dy": 46, "anchor": { "node": "accordions", "place": "left", "gap": 4 } },
+            "concepts": { "corner": "top-left", "dx": -110, "anchor": { "node": "countDisplay", "place": "below", "gap": 2 }, "maxWidth": 106, "fold": true },
+            "orbit": {
+              "corner": "top-right",
+              "dx": -12,
+              "dy": 0,
+              "size": "small",
+              "compact": true,
+              "collapse": true,
+              "back": { "corner": "top-left", "dy": 46, "anchor": { "node": "accordions", "place": "left", "gap": 4 } },
+              "caption": { "page": true },
+              "concepts": { "corner": "top-left", "dx": -110, "anchor": { "node": "countDisplay", "place": "below", "gap": 4 }, "maxWidth": 164, "fold": true, "page": true }
+            }
+          }
+        }
+      },
+      "orbit": "observe",
+      "orbitWhy": "owner policy: turning is for looking only. The atom and the pails are real solids, so turning shows the same nucleus, shells and pails from another side; the element name, the ion and stability captions and the centre mark are flat 2D labels placed on the atom plane, so they are put away while turning, and the pail captions move onto the pails.",
+      "readPaths": {
+        "nucleons": "nucleons",
+        "electrons": "electrons",
+        "atomPos": "atom.positionProperty.value",
+        "innerShellRadius": "atom.innerElectronShellRadius",
+        "outerShellRadius": "atom.outerElectronShellRadius",
+        "atomElectrons": "atom.electrons.lengthProperty.value",
+        "protons": "atom.protonCountProperty.value",
+        "neutrons": "atom.neutronCountProperty.value",
+        "bucketWidth": "protonBucket.size.width",
+        "bucketHeight": "protonBucket.size.height",
+        "protonBucketPos": "protonBucket.position",
+        "neutronBucketPos": "neutronBucket.position",
+        "electronBucketPos": "electronBucket.position",
+        "protonRadius": "protonBucket._sphereRadius",
+        "neutronRadius": "neutronBucket._sphereRadius",
+        "electronRadius": "electronBucket._sphereRadius",
+        "protonLabel": "protonBucket.captionText.value",
+        "neutronLabel": "neutronBucket.captionText.value",
+        "electronLabel": "electronBucket.captionText.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 7
+          }
+        },
+        "modelControl": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "radioOrbit": {
+          "path": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "radioCloud": {
+          "path": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "checkboxes": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "cbElement": {
+          "path": [
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "cbNeutral": {
+          "path": [
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "cbStable": {
+          "path": [
+            2,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "countDisplay": {
+          "path": [
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "accordions": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "atomArea": {
+          "path": [
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "holes": {
+          "path": [
+            5,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "particleLayer": {
+          "path": [
+            5,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "bucketFronts": {
+          "path": [
+            5,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "protonBucketFront": {
+          "path": [
+            5,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "neutronBucketFront": {
+          "path": [
+            5,
+            2,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "electronBucketFront": {
+          "path": [
+            5,
+            2,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "atomNode": {
+          "path": [
+            5,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 16
+          }
+        },
+        "centerMarker": {
+          "path": [
+            5,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "shellView": {
+          "path": [
+            5,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "cloud": {
+          "path": [
+            5,
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "elementName": {
+          "path": [
+            5,
+            3,
+            3
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "ionText": {
+          "path": [
+            5,
+            3,
+            4
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "stableText": {
+          "path": [
+            5,
+            3,
+            5
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "resetAll": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "layer0": {
+          "path": [
+            5,
+            3,
+            13
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer1": {
+          "path": [
+            5,
+            3,
+            12
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer2": {
+          "path": [
+            5,
+            3,
+            11
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer3": {
+          "path": [
+            5,
+            3,
+            10
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer4": {
+          "path": [
+            5,
+            3,
+            9
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer5": {
+          "path": [
+            5,
+            3,
+            8
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer6": {
+          "path": [
+            5,
+            3,
+            7
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "layer7": {
+          "path": [
+            5,
+            3,
+            6
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "accordion0Button": {
+          "path": [
+            4,
+            0,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "accordion1Button": {
+          "path": [
+            4,
+            1,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "holes",
+          "mode": "opacity"
+        },
+        {
+          "node": "particleLayer",
+          "mode": "layer"
+        },
+        {
+          "node": "bucketFronts",
+          "mode": "art"
+        },
+        {
+          "node": "shellView",
+          "mode": "opacity"
+        },
+        {
+          "node": "cloud",
+          "mode": "opacity"
+        },
+        {
+          "node": "layer0",
+          "mode": "layer"
+        },
+        {
+          "node": "layer1",
+          "mode": "layer"
+        },
+        {
+          "node": "layer2",
+          "mode": "layer"
+        },
+        {
+          "node": "layer3",
+          "mode": "layer"
+        },
+        {
+          "node": "layer4",
+          "mode": "layer"
+        },
+        {
+          "node": "layer5",
+          "mode": "layer"
+        },
+        {
+          "node": "layer6",
+          "mode": "layer"
+        },
+        {
+          "node": "layer7",
+          "mode": "layer"
+        }
+      ],
+      "orbitHide": [
+        "centerMarker",
+        "elementName",
+        "ionText",
+        "stableText",
+        "bucketFronts"
+      ],
+      "pickYield": [
+        {
+          "node": "particleLayer",
+          "perChild": true,
+          "yieldTo": [
+            "modelControl",
+            "checkboxes",
+            "countDisplay",
+            "accordions",
+            "resetAll"
+          ]
+        },
+        {
+          "node": "layer0",
+          "perChild": true,
+          "yieldTo": [
+            "modelControl",
+            "checkboxes",
+            "countDisplay",
+            "accordions",
+            "resetAll"
+          ]
+        }
+      ],
+      "objects": [
+        {
+          "id": "layer0",
+          "node": "layer0",
+          "prop": "points",
+          "tol": 2
+        },
+        {
+          "id": "layer1",
+          "node": "layer1",
+          "prop": "points",
+          "tol": 2
+        },
+        {
+          "id": "layer2",
+          "node": "layer2",
+          "prop": "points",
+          "tol": 2
+        },
+        {
+          "id": "layer3",
+          "node": "layer3",
+          "prop": "points",
+          "tol": 2
+        },
+        {
+          "id": "layer4",
+          "node": "layer4",
+          "prop": "points",
+          "tol": 2
+        },
+        {
+          "id": "layer5",
+          "node": "layer5",
+          "prop": "points",
+          "tol": 2
+        },
+        {
+          "id": "bucketSet",
+          "node": "particleLayer",
+          "prop": "points",
+          "tol": 2
+        },
+        {
+          "id": "protonBucket",
+          "node": "protonBucketFront",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "neutronBucket",
+          "node": "neutronBucketFront",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "electronBucket",
+          "node": "electronBucketFront",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "buckets",
+          "node": "bucketFronts",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "atom",
+          "node": "atomNode",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "cloudSize",
+          "node": "cloud",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "cloudOn",
+          "node": "cloud",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "shells",
+          "node": "shellView",
+          "prop": "visible",
+          "tol": 0
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "radioOrbit": "radioOrbit",
+        "radioCloud": "radioCloud",
+        "cbElement": "cbElement",
+        "cbNeutral": "cbNeutral",
+        "cbStable": "cbStable",
+        "protonBucket": "protonBucketFront",
+        "neutronBucket": "neutronBucketFront",
+        "electronBucket": "electronBucketFront",
+        "accordion0": "accordion0Button",
+        "accordion1": "accordion1Button"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "carbon-12",
+      "add": [
+        {
+          "factory": "adjustParticleCountInAtom",
+          "args": [
+            "proton",
+            6
+          ]
+        },
+        {
+          "factory": "adjustParticleCountInAtom",
+          "args": [
+            "neutron",
+            6
+          ]
+        },
+        {
+          "factory": "adjustParticleCountInAtom",
+          "args": [
+            "electron",
+            6
+          ]
+        }
+      ],
+      "set": {
+        "nucleons.0.animationSpeedProperty": 20000,
+        "nucleons.1.animationSpeedProperty": 20000,
+        "nucleons.2.animationSpeedProperty": 20000,
+        "nucleons.3.animationSpeedProperty": 20000,
+        "nucleons.4.animationSpeedProperty": 20000,
+        "nucleons.5.animationSpeedProperty": 20000,
+        "nucleons.6.animationSpeedProperty": 20000,
+        "nucleons.7.animationSpeedProperty": 20000,
+        "nucleons.8.animationSpeedProperty": 20000,
+        "nucleons.9.animationSpeedProperty": 20000,
+        "nucleons.10.animationSpeedProperty": 20000,
+        "nucleons.11.animationSpeedProperty": 20000,
+        "nucleons.12.animationSpeedProperty": 20000,
+        "nucleons.13.animationSpeedProperty": 20000,
+        "nucleons.14.animationSpeedProperty": 20000,
+        "nucleons.15.animationSpeedProperty": 20000,
+        "nucleons.16.animationSpeedProperty": 20000,
+        "nucleons.17.animationSpeedProperty": 20000,
+        "nucleons.18.animationSpeedProperty": 20000,
+        "nucleons.19.animationSpeedProperty": 20000,
+        "nucleons.20.animationSpeedProperty": 20000,
+        "nucleons.21.animationSpeedProperty": 20000,
+        "nucleons.22.animationSpeedProperty": 20000,
+        "electrons.0.animationSpeedProperty": 20000,
+        "electrons.1.animationSpeedProperty": 20000,
+        "electrons.2.animationSpeedProperty": 20000,
+        "electrons.3.animationSpeedProperty": 20000,
+        "electrons.4.animationSpeedProperty": 20000,
+        "electrons.5.animationSpeedProperty": 20000,
+        "electrons.6.animationSpeedProperty": 20000,
+        "electrons.7.animationSpeedProperty": 20000,
+        "electrons.8.animationSpeedProperty": 20000,
+        "electrons.9.animationSpeedProperty": 20000
+      }
+    },
+    {
+      "name": "neon-20-full",
+      "add": [
+        {
+          "factory": "adjustParticleCountInAtom",
+          "args": [
+            "proton",
+            10
+          ]
+        },
+        {
+          "factory": "adjustParticleCountInAtom",
+          "args": [
+            "neutron",
+            10
+          ]
+        },
+        {
+          "factory": "adjustParticleCountInAtom",
+          "args": [
+            "electron",
+            10
+          ]
+        }
+      ],
+      "set": {
+        "nucleons.0.animationSpeedProperty": 20000,
+        "nucleons.1.animationSpeedProperty": 20000,
+        "nucleons.2.animationSpeedProperty": 20000,
+        "nucleons.3.animationSpeedProperty": 20000,
+        "nucleons.4.animationSpeedProperty": 20000,
+        "nucleons.5.animationSpeedProperty": 20000,
+        "nucleons.6.animationSpeedProperty": 20000,
+        "nucleons.7.animationSpeedProperty": 20000,
+        "nucleons.8.animationSpeedProperty": 20000,
+        "nucleons.9.animationSpeedProperty": 20000,
+        "nucleons.10.animationSpeedProperty": 20000,
+        "nucleons.11.animationSpeedProperty": 20000,
+        "nucleons.12.animationSpeedProperty": 20000,
+        "nucleons.13.animationSpeedProperty": 20000,
+        "nucleons.14.animationSpeedProperty": 20000,
+        "nucleons.15.animationSpeedProperty": 20000,
+        "nucleons.16.animationSpeedProperty": 20000,
+        "nucleons.17.animationSpeedProperty": 20000,
+        "nucleons.18.animationSpeedProperty": 20000,
+        "nucleons.19.animationSpeedProperty": 20000,
+        "nucleons.20.animationSpeedProperty": 20000,
+        "nucleons.21.animationSpeedProperty": 20000,
+        "nucleons.22.animationSpeedProperty": 20000,
+        "electrons.0.animationSpeedProperty": 20000,
+        "electrons.1.animationSpeedProperty": 20000,
+        "electrons.2.animationSpeedProperty": 20000,
+        "electrons.3.animationSpeedProperty": 20000,
+        "electrons.4.animationSpeedProperty": 20000,
+        "electrons.5.animationSpeedProperty": 20000,
+        "electrons.6.animationSpeedProperty": 20000,
+        "electrons.7.animationSpeedProperty": 20000,
+        "electrons.8.animationSpeedProperty": 20000,
+        "electrons.9.animationSpeedProperty": 20000
+      }
+    },
+    {
+      "name": "lithium-ion",
+      "add": [
+        {
+          "factory": "adjustParticleCountInAtom",
+          "args": [
+            "proton",
+            3
+          ]
+        },
+        {
+          "factory": "adjustParticleCountInAtom",
+          "args": [
+            "neutron",
+            4
+          ]
+        },
+        {
+          "factory": "adjustParticleCountInAtom",
+          "args": [
+            "electron",
+            2
+          ]
+        }
+      ],
+      "set": {
+        "nucleons.0.animationSpeedProperty": 20000,
+        "nucleons.1.animationSpeedProperty": 20000,
+        "nucleons.2.animationSpeedProperty": 20000,
+        "nucleons.3.animationSpeedProperty": 20000,
+        "nucleons.4.animationSpeedProperty": 20000,
+        "nucleons.5.animationSpeedProperty": 20000,
+        "nucleons.6.animationSpeedProperty": 20000,
+        "nucleons.7.animationSpeedProperty": 20000,
+        "nucleons.8.animationSpeedProperty": 20000,
+        "nucleons.9.animationSpeedProperty": 20000,
+        "nucleons.10.animationSpeedProperty": 20000,
+        "nucleons.11.animationSpeedProperty": 20000,
+        "nucleons.12.animationSpeedProperty": 20000,
+        "nucleons.13.animationSpeedProperty": 20000,
+        "nucleons.14.animationSpeedProperty": 20000,
+        "nucleons.15.animationSpeedProperty": 20000,
+        "nucleons.16.animationSpeedProperty": 20000,
+        "nucleons.17.animationSpeedProperty": 20000,
+        "nucleons.18.animationSpeedProperty": 20000,
+        "nucleons.19.animationSpeedProperty": 20000,
+        "nucleons.20.animationSpeedProperty": 20000,
+        "nucleons.21.animationSpeedProperty": 20000,
+        "nucleons.22.animationSpeedProperty": 20000,
+        "electrons.0.animationSpeedProperty": 20000,
+        "electrons.1.animationSpeedProperty": 20000,
+        "electrons.2.animationSpeedProperty": 20000,
+        "electrons.3.animationSpeedProperty": 20000,
+        "electrons.4.animationSpeedProperty": 20000,
+        "electrons.5.animationSpeedProperty": 20000,
+        "electrons.6.animationSpeedProperty": 20000,
+        "electrons.7.animationSpeedProperty": 20000,
+        "electrons.8.animationSpeedProperty": 20000,
+        "electrons.9.animationSpeedProperty": 20000
+      }
+    },
+    {
+      "name": "boron-anion",
+      "add": [
+        {
+          "factory": "adjustParticleCountInAtom",
+          "args": [
+            "proton",
+            5
+          ]
+        },
+        {
+          "factory": "adjustParticleCountInAtom",
+          "args": [
+            "neutron",
+            6
+          ]
+        },
+        {
+          "factory": "adjustParticleCountInAtom",
+          "args": [
+            "electron",
+            8
+          ]
+        }
+      ],
+      "set": {
+        "nucleons.0.animationSpeedProperty": 20000,
+        "nucleons.1.animationSpeedProperty": 20000,
+        "nucleons.2.animationSpeedProperty": 20000,
+        "nucleons.3.animationSpeedProperty": 20000,
+        "nucleons.4.animationSpeedProperty": 20000,
+        "nucleons.5.animationSpeedProperty": 20000,
+        "nucleons.6.animationSpeedProperty": 20000,
+        "nucleons.7.animationSpeedProperty": 20000,
+        "nucleons.8.animationSpeedProperty": 20000,
+        "nucleons.9.animationSpeedProperty": 20000,
+        "nucleons.10.animationSpeedProperty": 20000,
+        "nucleons.11.animationSpeedProperty": 20000,
+        "nucleons.12.animationSpeedProperty": 20000,
+        "nucleons.13.animationSpeedProperty": 20000,
+        "nucleons.14.animationSpeedProperty": 20000,
+        "nucleons.15.animationSpeedProperty": 20000,
+        "nucleons.16.animationSpeedProperty": 20000,
+        "nucleons.17.animationSpeedProperty": 20000,
+        "nucleons.18.animationSpeedProperty": 20000,
+        "nucleons.19.animationSpeedProperty": 20000,
+        "nucleons.20.animationSpeedProperty": 20000,
+        "nucleons.21.animationSpeedProperty": 20000,
+        "nucleons.22.animationSpeedProperty": 20000,
+        "electrons.0.animationSpeedProperty": 20000,
+        "electrons.1.animationSpeedProperty": 20000,
+        "electrons.2.animationSpeedProperty": 20000,
+        "electrons.3.animationSpeedProperty": 20000,
+        "electrons.4.animationSpeedProperty": 20000,
+        "electrons.5.animationSpeedProperty": 20000,
+        "electrons.6.animationSpeedProperty": 20000,
+        "electrons.7.animationSpeedProperty": 20000,
+        "electrons.8.animationSpeedProperty": 20000,
+        "electrons.9.animationSpeedProperty": 20000
+      }
+    },
+    { "name": "charge-open", "screen": 0, "viewSet": { "children[4].children[1].expandedProperty": true } },
+    { "name": "charge-mass-open", "screen": 0, "viewSet": { "children[4].children[1].expandedProperty": true, "children[4].children[2].expandedProperty": true } },
+    { "name": "table-closed-charge-mass-open", "screen": 0, "viewSet": { "children[4].children[0].expandedProperty": false, "children[4].children[1].expandedProperty": true, "children[4].children[2].expandedProperty": true } }
+  ],
+  "derived": [
+    {
+      "export": "cloudRadius",
+      "test": "tests/scenes/build-an-atom/derive.test.mjs",
+      "trend": {
+        "read": "atomElectrons",
+        "scene": "cloudSize",
+        "relation": "increasing"
+      },
+      "concept": "구름 모형의 전자구름 크기는 시뮬레이션의 그림 규칙(전자 수에 비례)입니다. 원자핵·전자 크기와 앞뒤 깊이는 실제 비율이 아닙니다"
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "node": "protonBucketFront",
+      "dx": 209,
+      "dy": -359,
+      "read": [
+        "protons",
+        "neutrons",
+        "atomElectrons"
+      ]
+    },
+    {
+      "op": "touch",
+      "node": "protonBucketFront",
+      "dx": 67,
+      "dy": -115,
+      "read": [
+        "protons",
+        "neutrons",
+        "atomElectrons"
+      ]
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order"
+    },
+    {
+      "op": "focus-highlight"
+    },
+    {
+      "op": "home-back"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "na": "this sim has no zoom"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover",
+      "states": [
+        "carbon-12",
+        "neon-20-full",
+        "charge-open",
+        "charge-mass-open",
+        "table-closed-charge-mass-open"
+      ]
+    },
+    {
+      "op": "hitbox",
+      "step": 6,
+      "tolPx": 4,
+      "maxShare": 0.04,
+      "views": [
+        {
+          "mode": "fixed"
+        }
+      ],
+      "poses": [
+        {
+          "name": "start"
+        },
+        {
+          "name": "carbon-12",
+          "add": [
+            {
+              "factory": "adjustParticleCountInAtom",
+              "args": [
+                "proton",
+                6
+              ]
+            },
+            {
+              "factory": "adjustParticleCountInAtom",
+              "args": [
+                "neutron",
+                6
+              ]
+            },
+            {
+              "factory": "adjustParticleCountInAtom",
+              "args": [
+                "electron",
+                6
+              ]
+            }
+          ],
+          "set": {
+            "nucleons.0.animationSpeedProperty": 20000,
+            "nucleons.1.animationSpeedProperty": 20000,
+            "nucleons.2.animationSpeedProperty": 20000,
+            "nucleons.3.animationSpeedProperty": 20000,
+            "nucleons.4.animationSpeedProperty": 20000,
+            "nucleons.5.animationSpeedProperty": 20000,
+            "nucleons.6.animationSpeedProperty": 20000,
+            "nucleons.7.animationSpeedProperty": 20000,
+            "nucleons.8.animationSpeedProperty": 20000,
+            "nucleons.9.animationSpeedProperty": 20000,
+            "nucleons.10.animationSpeedProperty": 20000,
+            "nucleons.11.animationSpeedProperty": 20000,
+            "nucleons.12.animationSpeedProperty": 20000,
+            "nucleons.13.animationSpeedProperty": 20000,
+            "nucleons.14.animationSpeedProperty": 20000,
+            "nucleons.15.animationSpeedProperty": 20000,
+            "nucleons.16.animationSpeedProperty": 20000,
+            "nucleons.17.animationSpeedProperty": 20000,
+            "nucleons.18.animationSpeedProperty": 20000,
+            "nucleons.19.animationSpeedProperty": 20000,
+            "nucleons.20.animationSpeedProperty": 20000,
+            "nucleons.21.animationSpeedProperty": 20000,
+            "nucleons.22.animationSpeedProperty": 20000,
+            "electrons.0.animationSpeedProperty": 20000,
+            "electrons.1.animationSpeedProperty": 20000,
+            "electrons.2.animationSpeedProperty": 20000,
+            "electrons.3.animationSpeedProperty": 20000,
+            "electrons.4.animationSpeedProperty": 20000,
+            "electrons.5.animationSpeedProperty": 20000,
+            "electrons.6.animationSpeedProperty": 20000,
+            "electrons.7.animationSpeedProperty": 20000,
+            "electrons.8.animationSpeedProperty": 20000,
+            "electrons.9.animationSpeedProperty": 20000
+          }
+        },
+        {
+          "name": "neon-20-full",
+          "add": [
+            {
+              "factory": "adjustParticleCountInAtom",
+              "args": [
+                "proton",
+                10
+              ]
+            },
+            {
+              "factory": "adjustParticleCountInAtom",
+              "args": [
+                "neutron",
+                10
+              ]
+            },
+            {
+              "factory": "adjustParticleCountInAtom",
+              "args": [
+                "electron",
+                10
+              ]
+            }
+          ],
+          "set": {
+            "nucleons.0.animationSpeedProperty": 20000,
+            "nucleons.1.animationSpeedProperty": 20000,
+            "nucleons.2.animationSpeedProperty": 20000,
+            "nucleons.3.animationSpeedProperty": 20000,
+            "nucleons.4.animationSpeedProperty": 20000,
+            "nucleons.5.animationSpeedProperty": 20000,
+            "nucleons.6.animationSpeedProperty": 20000,
+            "nucleons.7.animationSpeedProperty": 20000,
+            "nucleons.8.animationSpeedProperty": 20000,
+            "nucleons.9.animationSpeedProperty": 20000,
+            "nucleons.10.animationSpeedProperty": 20000,
+            "nucleons.11.animationSpeedProperty": 20000,
+            "nucleons.12.animationSpeedProperty": 20000,
+            "nucleons.13.animationSpeedProperty": 20000,
+            "nucleons.14.animationSpeedProperty": 20000,
+            "nucleons.15.animationSpeedProperty": 20000,
+            "nucleons.16.animationSpeedProperty": 20000,
+            "nucleons.17.animationSpeedProperty": 20000,
+            "nucleons.18.animationSpeedProperty": 20000,
+            "nucleons.19.animationSpeedProperty": 20000,
+            "nucleons.20.animationSpeedProperty": 20000,
+            "nucleons.21.animationSpeedProperty": 20000,
+            "nucleons.22.animationSpeedProperty": 20000,
+            "electrons.0.animationSpeedProperty": 20000,
+            "electrons.1.animationSpeedProperty": 20000,
+            "electrons.2.animationSpeedProperty": 20000,
+            "electrons.3.animationSpeedProperty": 20000,
+            "electrons.4.animationSpeedProperty": 20000,
+            "electrons.5.animationSpeedProperty": 20000,
+            "electrons.6.animationSpeedProperty": 20000,
+            "electrons.7.animationSpeedProperty": 20000,
+            "electrons.8.animationSpeedProperty": 20000,
+            "electrons.9.animationSpeedProperty": 20000
+          }
+        },
+        {
+          "name": "nucleus-only",
+          "add": [
+            {
+              "factory": "adjustParticleCountInAtom",
+              "args": [
+                "proton",
+                10
+              ]
+            },
+            {
+              "factory": "adjustParticleCountInAtom",
+              "args": [
+                "neutron",
+                13
+              ]
+            },
+            {
+              "factory": "adjustParticleCountInAtom",
+              "args": [
+                "electron",
+                0
+              ]
+            }
+          ],
+          "set": {
+            "nucleons.0.animationSpeedProperty": 20000,
+            "nucleons.1.animationSpeedProperty": 20000,
+            "nucleons.2.animationSpeedProperty": 20000,
+            "nucleons.3.animationSpeedProperty": 20000,
+            "nucleons.4.animationSpeedProperty": 20000,
+            "nucleons.5.animationSpeedProperty": 20000,
+            "nucleons.6.animationSpeedProperty": 20000,
+            "nucleons.7.animationSpeedProperty": 20000,
+            "nucleons.8.animationSpeedProperty": 20000,
+            "nucleons.9.animationSpeedProperty": 20000,
+            "nucleons.10.animationSpeedProperty": 20000,
+            "nucleons.11.animationSpeedProperty": 20000,
+            "nucleons.12.animationSpeedProperty": 20000,
+            "nucleons.13.animationSpeedProperty": 20000,
+            "nucleons.14.animationSpeedProperty": 20000,
+            "nucleons.15.animationSpeedProperty": 20000,
+            "nucleons.16.animationSpeedProperty": 20000,
+            "nucleons.17.animationSpeedProperty": 20000,
+            "nucleons.18.animationSpeedProperty": 20000,
+            "nucleons.19.animationSpeedProperty": 20000,
+            "nucleons.20.animationSpeedProperty": 20000,
+            "nucleons.21.animationSpeedProperty": 20000,
+            "nucleons.22.animationSpeedProperty": 20000,
+            "electrons.0.animationSpeedProperty": 20000,
+            "electrons.1.animationSpeedProperty": 20000,
+            "electrons.2.animationSpeedProperty": 20000,
+            "electrons.3.animationSpeedProperty": 20000,
+            "electrons.4.animationSpeedProperty": 20000,
+            "electrons.5.animationSpeedProperty": 20000,
+            "electrons.6.animationSpeedProperty": 20000,
+            "electrons.7.animationSpeedProperty": 20000,
+            "electrons.8.animationSpeedProperty": 20000,
+            "electrons.9.animationSpeedProperty": 20000
+          }
+        },
+        {
+          "name": "one-each",
+          "add": [
+            {
+              "factory": "adjustParticleCountInAtom",
+              "args": [
+                "proton",
+                1
+              ]
+            },
+            {
+              "factory": "adjustParticleCountInAtom",
+              "args": [
+                "neutron",
+                1
+              ]
+            },
+            {
+              "factory": "adjustParticleCountInAtom",
+              "args": [
+                "electron",
+                1
+              ]
+            }
+          ],
+          "set": {
+            "nucleons.0.animationSpeedProperty": 20000,
+            "nucleons.1.animationSpeedProperty": 20000,
+            "nucleons.2.animationSpeedProperty": 20000,
+            "nucleons.3.animationSpeedProperty": 20000,
+            "nucleons.4.animationSpeedProperty": 20000,
+            "nucleons.5.animationSpeedProperty": 20000,
+            "nucleons.6.animationSpeedProperty": 20000,
+            "nucleons.7.animationSpeedProperty": 20000,
+            "nucleons.8.animationSpeedProperty": 20000,
+            "nucleons.9.animationSpeedProperty": 20000,
+            "nucleons.10.animationSpeedProperty": 20000,
+            "nucleons.11.animationSpeedProperty": 20000,
+            "nucleons.12.animationSpeedProperty": 20000,
+            "nucleons.13.animationSpeedProperty": 20000,
+            "nucleons.14.animationSpeedProperty": 20000,
+            "nucleons.15.animationSpeedProperty": 20000,
+            "nucleons.16.animationSpeedProperty": 20000,
+            "nucleons.17.animationSpeedProperty": 20000,
+            "nucleons.18.animationSpeedProperty": 20000,
+            "nucleons.19.animationSpeedProperty": 20000,
+            "nucleons.20.animationSpeedProperty": 20000,
+            "nucleons.21.animationSpeedProperty": 20000,
+            "nucleons.22.animationSpeedProperty": 20000,
+            "electrons.0.animationSpeedProperty": 20000,
+            "electrons.1.animationSpeedProperty": 20000,
+            "electrons.2.animationSpeedProperty": 20000,
+            "electrons.3.animationSpeedProperty": 20000,
+            "electrons.4.animationSpeedProperty": 20000,
+            "electrons.5.animationSpeedProperty": 20000,
+            "electrons.6.animationSpeedProperty": 20000,
+            "electrons.7.animationSpeedProperty": 20000,
+            "electrons.8.animationSpeedProperty": 20000,
+            "electrons.9.animationSpeedProperty": 20000
+          }
+        }
+      ]
+    }
+  ]
+}

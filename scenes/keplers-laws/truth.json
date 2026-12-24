@@ -1,0 +1,2500 @@
+{
+  "schemaVersion": 1,
+  "simId": "keplers-laws",
+  "orbit": "none",
+  "genuine3d": false,
+  "projection": "ortho",
+  "quality": { "minPixelRatio": 1 },
+  "orbitReason": "돌려 보기 없음(네 화면 모두, 소유자 결정): 제2법칙의 같은 시간 동안 쓸고 간 넓이는 궤도면을 위에서 수직으로 볼 때만 같게 보인다. 비스듬히 보거나 원근으로 보면 같은 넓이의 부채꼴이 서로 다르게 보여 법칙을 잘못 읽게 된다. 장반축·단반축·초점 거리·주기도 궤도면 안에서 읽는 값이다. 그래서 고정 3D(궤도면을 수직으로 내려다보는 정사영)만 쓴다",
+  "screenNotes": {
+    "0": "제1법칙: 3D = 해와 행성(모델 위치, PhET가 그리는 반지름, 모델 색), 별 배경. 궤도 타원·초점·축·끈·이심률·목표 궤도는 PhET 그림 그대로(평면 그림을 3D 층에 1:1로 옮겨 구 아래에 그림), 글자·패널·속도·중력 벡터는 PhET 2D",
+    "1": "제2법칙: 3D = 해와 행성, 별 배경. 쓸고 간 넓이(부채꼴)·주기 분할 점·근일점/원일점 표시는 PhET 그림 그대로(같은 모양·색을 3D 층에 1:1로, 구 아래), 넓이·시간 값과 막대그래프는 PhET 2D",
+    "2": "제3법칙: 3D = 해와 행성(별 질량에 따라 PhET가 그리는 반지름), 별 배경. 장반축·주기 추적은 PhET 그림 그대로(3D 층에 1:1), T–a 그래프·별 질량 패널·주기 타이머는 PhET 2D",
+    "3": "모든 법칙: 앞 세 화면과 같은 장면. 아래 왼쪽 법칙 선택 단추로 고른 법칙의 그림을 PhET가 바꾸면 3D 층의 그림도 그대로 따라간다"
+  },
+  "toggle": {
+    "corner": "bottom-right",
+    "dx": 232,
+    "dy": 98,
+    "portrait": {
+      "corner": "top-left",
+      "dx": 0,
+      "dy": 0
+    },
+    "landscape": {
+      "corner": "top-left",
+      "dx": 176,
+      "dy": 0,
+      "extras": "beside"
+    }
+  },
+  "screens": [
+    {
+      "index": 0,
+      "toggle": {
+        "corner": "top-right",
+        "dx": 0,
+        "dy": 0,
+        "extras": "beside",
+        "anchor": {
+          "node": "zoomOut",
+          "place": "left",
+          "gap": 8
+        },
+        "concepts": {
+          "corner": "bottom-left",
+          "dx": 0,
+          "dy": 0,
+          "maxWidth": 250
+        },
+        "landscape": {
+          "corner": "top-right",
+          "dx": 0,
+          "dy": 0,
+          "extras": "beside",
+          "maxWidth": 170,
+          "anchor": {
+            "node": "zoomOut",
+            "place": "left",
+            "gap": 8
+          },
+          "concepts": {
+            "corner": "bottom-left",
+            "dx": 0,
+            "dy": 0,
+            "maxWidth": 250
+          },
+          "small": {
+            "corner": "top-right",
+            "dx": 0,
+            "dy": 0,
+            "anchor": {
+              "node": "zoomIn",
+              "place": "below",
+              "gap": 6
+            },
+            "concepts": {
+              "corner": "bottom-left",
+              "dx": 0,
+              "dy": 0,
+              "maxWidth": 200
+            }
+          }
+        }
+      },
+      "orbit": "none",
+      "readPaths": {
+        "sunPos": "sun.positionProperty.value",
+        "sunRadius": "sun.radiusProperty.value",
+        "sunMass": "sun.massProperty.value",
+        "sunR": "sun.colorProperty.value.r",
+        "sunG": "sun.colorProperty.value.g",
+        "sunB": "sun.colorProperty.value.b",
+        "planetPos": "planet.positionProperty.value",
+        "planetRadius": "planet.radiusProperty.value",
+        "planetVel": "planet.velocityProperty.value",
+        "planetR": "planet.colorProperty.value.r",
+        "planetG": "planet.colorProperty.value.g",
+        "planetB": "planet.colorProperty.value.b",
+        "zoom": "zoomScaleProperty.value",
+        "playing": "isPlayingProperty.value",
+        "allowed": "engine.allowedOrbitProperty.value",
+        "semiMajor": "engine.semiMajorAxisProperty.value",
+        "eccentricity": "engine.eccentricityProperty.value",
+        "segmentArea": "engine.segmentArea",
+        "divisions": "periodDivisionsProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "orbitLayer": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "children": 3
+          }
+        },
+        "ellipse": {
+          "path": [
+            1,
+            1
+          ],
+          "sig": {
+            "children": 4
+          }
+        },
+        "sectors": {
+          "path": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "sig": {
+            "children": 6
+          }
+        },
+        "targetOrbit": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "axes": {
+          "path": [
+            1,
+            1,
+            1
+          ],
+          "sig": {
+            "children": 4
+          }
+        },
+        "periapsis": {
+          "path": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "apoapsis": {
+          "path": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "divisions": {
+          "path": [
+            1,
+            1,
+            2,
+            3
+          ],
+          "sig": {
+            "children": 6
+          }
+        },
+        "trackerLayer": {
+          "path": [
+            1,
+            1,
+            3
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "axis": {
+          "path": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "semiMinor": {
+          "path": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "string": {
+          "path": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "focal": {
+          "path": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "semiMajor": {
+          "path": [
+            1,
+            1,
+            3,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "tracker": {
+          "path": [
+            1,
+            1,
+            3,
+            1
+          ],
+          "sig": {
+            "children": 1
+          }
+        },
+        "sun": {
+          "path": [
+            2,
+            0
+          ],
+          "sig": {
+            "children": 1
+          }
+        },
+        "planet": {
+          "path": [
+            2,
+            1
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "cue": {
+          "path": [
+            2,
+            1,
+            1
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "velocity": {
+          "path": [
+            3,
+            0
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "zoomOut": {
+          "path": [
+            4,
+            2,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "zoomIn": {
+          "path": [
+            4,
+            2,
+            0,
+            0,
+            1
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "playPause": {
+          "path": [
+            4,
+            3,
+            0,
+            0
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            4,
+            4
+          ],
+          "sig": {
+            "children": 2
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "sun",
+          "mode": "self"
+        },
+        {
+          "node": "planet",
+          "mode": "self"
+        },
+        {
+          "node": "cue",
+          "mode": "opacity"
+        },
+        {
+          "node": "ellipse",
+          "mode": "self"
+        },
+        {
+          "node": "orbitLayer",
+          "mode": "children"
+        }
+      ],
+      "orbitHide": [],
+      "objects": [
+        {
+          "id": "planet",
+          "node": "planet",
+          "ref": "origin",
+          "tol": 1.5,
+          "grabMargin": "phet-dilation",
+          "grabArea": { "kind": "phet-bounds", "node": "cue" }
+        },
+        {
+          "id": "planetShown",
+          "node": "planet",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "cueArrows",
+          "node": "cue",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "sun",
+          "node": "sun",
+          "ref": "origin",
+          "tol": 1.5
+        },
+        {
+          "id": "sunShown",
+          "node": "sun",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "orbitArt",
+          "node": "orbitLayer",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "ellipseArt",
+          "node": "ellipse",
+          "ref": "origin",
+          "tol": 1.5
+        },
+        {
+          "id": "axisShown",
+          "node": "axis",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "axisW",
+          "node": "axis",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "axisH",
+          "node": "axis",
+          "prop": "height",
+          "tol": 1.5
+        },
+        {
+          "id": "semiMinorShown",
+          "node": "semiMinor",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "semiMinorW",
+          "node": "semiMinor",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "semiMinorH",
+          "node": "semiMinor",
+          "prop": "height",
+          "tol": 1.5
+        },
+        {
+          "id": "stringShown",
+          "node": "string",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "stringW",
+          "node": "string",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "stringH",
+          "node": "string",
+          "prop": "height",
+          "tol": 1.5
+        },
+        {
+          "id": "focalShown",
+          "node": "focal",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "focalW",
+          "node": "focal",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "focalH",
+          "node": "focal",
+          "prop": "height",
+          "tol": 1.5
+        },
+        {
+          "id": "semiMajorShown",
+          "node": "semiMajor",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "semiMajorW",
+          "node": "semiMajor",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "semiMajorH",
+          "node": "semiMajor",
+          "prop": "height",
+          "tol": 1.5
+        },
+        {
+          "id": "trackerShown",
+          "node": "tracker",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "trackerW",
+          "node": "tracker",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "trackerH",
+          "node": "tracker",
+          "prop": "height",
+          "tol": 1.5
+        },
+        {
+          "id": "periapsisShown",
+          "node": "periapsis",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "periapsisW",
+          "node": "periapsis",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "periapsisH",
+          "node": "periapsis",
+          "prop": "height",
+          "tol": 1.5
+        },
+        {
+          "id": "apoapsisShown",
+          "node": "apoapsis",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "apoapsisW",
+          "node": "apoapsis",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "apoapsisH",
+          "node": "apoapsis",
+          "prop": "height",
+          "tol": 1.5
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "zoomOut": "zoomOut",
+        "playPause": "playPause"
+      }
+    },
+    {
+      "index": 1,
+      "toggle": {
+        "corner": "top-right",
+        "dx": 0,
+        "dy": 0,
+        "extras": "beside",
+        "anchor": {
+          "node": "zoomOut",
+          "place": "left",
+          "gap": 8
+        },
+        "landscape": {
+          "corner": "top-right",
+          "dx": 0,
+          "dy": 0,
+          "extras": "beside",
+          "maxWidth": 170,
+          "anchor": {
+            "node": "zoomOut",
+            "place": "left",
+            "gap": 8
+          }
+        }
+      },
+      "orbit": "none",
+      "readPaths": {
+        "sunPos": "sun.positionProperty.value",
+        "sunRadius": "sun.radiusProperty.value",
+        "sunMass": "sun.massProperty.value",
+        "sunR": "sun.colorProperty.value.r",
+        "sunG": "sun.colorProperty.value.g",
+        "sunB": "sun.colorProperty.value.b",
+        "planetPos": "planet.positionProperty.value",
+        "planetRadius": "planet.radiusProperty.value",
+        "planetVel": "planet.velocityProperty.value",
+        "planetR": "planet.colorProperty.value.r",
+        "planetG": "planet.colorProperty.value.g",
+        "planetB": "planet.colorProperty.value.b",
+        "zoom": "zoomScaleProperty.value",
+        "playing": "isPlayingProperty.value",
+        "allowed": "engine.allowedOrbitProperty.value",
+        "semiMajor": "engine.semiMajorAxisProperty.value",
+        "eccentricity": "engine.eccentricityProperty.value",
+        "segmentArea": "engine.segmentArea",
+        "divisions": "periodDivisionsProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "orbitLayer": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "children": 3
+          }
+        },
+        "ellipse": {
+          "path": [
+            1,
+            1
+          ],
+          "sig": {
+            "children": 4
+          }
+        },
+        "sectors": {
+          "path": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "sig": {
+            "children": 6
+          }
+        },
+        "targetOrbit": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "axes": {
+          "path": [
+            1,
+            1,
+            1
+          ],
+          "sig": {
+            "children": 4
+          }
+        },
+        "periapsis": {
+          "path": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "apoapsis": {
+          "path": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "divisions": {
+          "path": [
+            1,
+            1,
+            2,
+            3
+          ],
+          "sig": {
+            "children": 6
+          }
+        },
+        "trackerLayer": {
+          "path": [
+            1,
+            1,
+            3
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "axis": {
+          "path": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "semiMinor": {
+          "path": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "string": {
+          "path": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "focal": {
+          "path": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "semiMajor": {
+          "path": [
+            1,
+            1,
+            3,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "tracker": {
+          "path": [
+            1,
+            1,
+            3,
+            1
+          ],
+          "sig": {
+            "children": 1
+          }
+        },
+        "sun": {
+          "path": [
+            2,
+            0
+          ],
+          "sig": {
+            "children": 1
+          }
+        },
+        "planet": {
+          "path": [
+            2,
+            1
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "cue": {
+          "path": [
+            2,
+            1,
+            1
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "velocity": {
+          "path": [
+            3,
+            0
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "zoomOut": {
+          "path": [
+            4,
+            2,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "zoomIn": {
+          "path": [
+            4,
+            2,
+            0,
+            0,
+            1
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "playPause": {
+          "path": [
+            4,
+            3,
+            0,
+            0
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            4,
+            4
+          ],
+          "sig": {
+            "children": 2
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "sun",
+          "mode": "self"
+        },
+        {
+          "node": "planet",
+          "mode": "self"
+        },
+        {
+          "node": "cue",
+          "mode": "opacity"
+        },
+        {
+          "node": "ellipse",
+          "mode": "self"
+        },
+        {
+          "node": "orbitLayer",
+          "mode": "children"
+        }
+      ],
+      "orbitHide": [],
+      "objects": [
+        {
+          "id": "planet",
+          "node": "planet",
+          "ref": "origin",
+          "tol": 1.5,
+          "grabMargin": "phet-dilation",
+          "grabArea": { "kind": "phet-bounds", "node": "cue" }
+        },
+        {
+          "id": "planetShown",
+          "node": "planet",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "cueArrows",
+          "node": "cue",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "sun",
+          "node": "sun",
+          "ref": "origin",
+          "tol": 1.5
+        },
+        {
+          "id": "sunShown",
+          "node": "sun",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "orbitArt",
+          "node": "orbitLayer",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "sectorShown",
+          "node": "sectors",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "ellipseArt",
+          "node": "ellipse",
+          "ref": "origin",
+          "tol": 1.5
+        },
+        {
+          "id": "axisShown",
+          "node": "axis",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "axisW",
+          "node": "axis",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "axisH",
+          "node": "axis",
+          "prop": "height",
+          "tol": 1.5
+        },
+        {
+          "id": "semiMinorShown",
+          "node": "semiMinor",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "stringShown",
+          "node": "string",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "focalShown",
+          "node": "focal",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "semiMajorShown",
+          "node": "semiMajor",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "semiMajorW",
+          "node": "semiMajor",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "semiMajorH",
+          "node": "semiMajor",
+          "prop": "height",
+          "tol": 1.5
+        },
+        {
+          "id": "trackerShown",
+          "node": "tracker",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "trackerW",
+          "node": "tracker",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "trackerH",
+          "node": "tracker",
+          "prop": "height",
+          "tol": 1.5
+        },
+        {
+          "id": "periapsisShown",
+          "node": "periapsis",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "periapsisW",
+          "node": "periapsis",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "periapsisH",
+          "node": "periapsis",
+          "prop": "height",
+          "tol": 1.5
+        },
+        {
+          "id": "apoapsisShown",
+          "node": "apoapsis",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "apoapsisW",
+          "node": "apoapsis",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "apoapsisH",
+          "node": "apoapsis",
+          "prop": "height",
+          "tol": 1.5
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "zoomOut": "zoomOut",
+        "playPause": "playPause"
+      }
+    },
+    {
+      "index": 2,
+      "toggle": {
+        "corner": "top-right",
+        "dx": 0,
+        "dy": 0,
+        "extras": "beside",
+        "anchor": {
+          "node": "zoomOut",
+          "place": "left",
+          "gap": 8
+        },
+        "concepts": {
+          "corner": "bottom-left",
+          "dx": 0,
+          "dy": 0,
+          "maxWidth": 250
+        },
+        "landscape": {
+          "corner": "top-right",
+          "dx": 0,
+          "dy": 0,
+          "extras": "beside",
+          "maxWidth": 170,
+          "anchor": {
+            "node": "zoomOut",
+            "place": "left",
+            "gap": 8
+          },
+          "concepts": {
+            "corner": "top-right",
+            "fraction": {
+              "x": 0.5,
+              "y": 0
+            },
+            "dx": 25,
+            "dy": 6,
+            "maxWidth": 170
+          },
+          "small": {
+            "corner": "top-right",
+            "dx": 0,
+            "dy": 0,
+            "anchor": {
+              "node": "zoomIn",
+              "place": "below",
+              "gap": 6
+            },
+            "concepts": {
+              "corner": "top-right",
+              "fraction": {
+                "x": 0.5,
+                "y": 0
+              },
+              "dx": 25,
+              "dy": 6,
+              "maxWidth": 108
+            }
+          }
+        }
+      },
+      "orbit": "none",
+      "readPaths": {
+        "sunPos": "sun.positionProperty.value",
+        "sunRadius": "sun.radiusProperty.value",
+        "sunMass": "sun.massProperty.value",
+        "sunR": "sun.colorProperty.value.r",
+        "sunG": "sun.colorProperty.value.g",
+        "sunB": "sun.colorProperty.value.b",
+        "planetPos": "planet.positionProperty.value",
+        "planetRadius": "planet.radiusProperty.value",
+        "planetVel": "planet.velocityProperty.value",
+        "planetR": "planet.colorProperty.value.r",
+        "planetG": "planet.colorProperty.value.g",
+        "planetB": "planet.colorProperty.value.b",
+        "zoom": "zoomScaleProperty.value",
+        "playing": "isPlayingProperty.value",
+        "allowed": "engine.allowedOrbitProperty.value",
+        "semiMajor": "engine.semiMajorAxisProperty.value",
+        "eccentricity": "engine.eccentricityProperty.value",
+        "segmentArea": "engine.segmentArea",
+        "divisions": "periodDivisionsProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "orbitLayer": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "children": 3
+          }
+        },
+        "ellipse": {
+          "path": [
+            1,
+            1
+          ],
+          "sig": {
+            "children": 4
+          }
+        },
+        "sectors": {
+          "path": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "sig": {
+            "children": 6
+          }
+        },
+        "targetOrbit": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "axes": {
+          "path": [
+            1,
+            1,
+            1
+          ],
+          "sig": {
+            "children": 4
+          }
+        },
+        "periapsis": {
+          "path": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "apoapsis": {
+          "path": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "divisions": {
+          "path": [
+            1,
+            1,
+            2,
+            3
+          ],
+          "sig": {
+            "children": 6
+          }
+        },
+        "trackerLayer": {
+          "path": [
+            1,
+            1,
+            3
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "axis": {
+          "path": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "semiMinor": {
+          "path": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "string": {
+          "path": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "focal": {
+          "path": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "semiMajor": {
+          "path": [
+            1,
+            1,
+            3,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "tracker": {
+          "path": [
+            1,
+            1,
+            3,
+            1
+          ],
+          "sig": {
+            "children": 1
+          }
+        },
+        "sun": {
+          "path": [
+            2,
+            0
+          ],
+          "sig": {
+            "children": 1
+          }
+        },
+        "planet": {
+          "path": [
+            2,
+            1
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "cue": {
+          "path": [
+            2,
+            1,
+            1
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "velocity": {
+          "path": [
+            3,
+            0
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "zoomOut": {
+          "path": [
+            4,
+            2,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "zoomIn": {
+          "path": [
+            4,
+            2,
+            0,
+            0,
+            1
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "playPause": {
+          "path": [
+            4,
+            3,
+            0,
+            0
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            4,
+            4
+          ],
+          "sig": {
+            "children": 2
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "sun",
+          "mode": "self"
+        },
+        {
+          "node": "planet",
+          "mode": "self"
+        },
+        {
+          "node": "cue",
+          "mode": "opacity"
+        },
+        {
+          "node": "ellipse",
+          "mode": "self"
+        },
+        {
+          "node": "orbitLayer",
+          "mode": "children"
+        }
+      ],
+      "orbitHide": [],
+      "objects": [
+        {
+          "id": "planet",
+          "node": "planet",
+          "ref": "origin",
+          "tol": 1.5,
+          "grabMargin": "phet-dilation",
+          "grabArea": { "kind": "phet-bounds", "node": "cue" }
+        },
+        {
+          "id": "planetShown",
+          "node": "planet",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "cueArrows",
+          "node": "cue",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "sun",
+          "node": "sun",
+          "ref": "origin",
+          "tol": 1.5
+        },
+        {
+          "id": "sunShown",
+          "node": "sun",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "orbitArt",
+          "node": "orbitLayer",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "ellipseArt",
+          "node": "ellipse",
+          "ref": "origin",
+          "tol": 1.5
+        },
+        {
+          "id": "axisShown",
+          "node": "axis",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "axisW",
+          "node": "axis",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "axisH",
+          "node": "axis",
+          "prop": "height",
+          "tol": 1.5
+        },
+        {
+          "id": "semiMinorShown",
+          "node": "semiMinor",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "stringShown",
+          "node": "string",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "focalShown",
+          "node": "focal",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "semiMajorShown",
+          "node": "semiMajor",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "semiMajorW",
+          "node": "semiMajor",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "semiMajorH",
+          "node": "semiMajor",
+          "prop": "height",
+          "tol": 1.5
+        },
+        {
+          "id": "trackerShown",
+          "node": "tracker",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "trackerW",
+          "node": "tracker",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "trackerH",
+          "node": "tracker",
+          "prop": "height",
+          "tol": 1.5
+        },
+        {
+          "id": "periapsisShown",
+          "node": "periapsis",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "periapsisW",
+          "node": "periapsis",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "periapsisH",
+          "node": "periapsis",
+          "prop": "height",
+          "tol": 1.5
+        },
+        {
+          "id": "apoapsisShown",
+          "node": "apoapsis",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "apoapsisW",
+          "node": "apoapsis",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "apoapsisH",
+          "node": "apoapsis",
+          "prop": "height",
+          "tol": 1.5
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "zoomOut": "zoomOut",
+        "playPause": "playPause"
+      }
+    },
+    {
+      "index": 3,
+      "toggle": {
+        "corner": "top-right",
+        "dx": 0,
+        "dy": 0,
+        "extras": "beside",
+        "anchor": {
+          "node": "zoomOut",
+          "place": "left",
+          "gap": 8
+        },
+        "concepts": {
+          "corner": "top-right",
+          "dx": 0,
+          "dy": 0,
+          "anchor": {
+            "node": "zoomIn",
+            "place": "below",
+            "gap": 28
+          },
+          "maxWidth": 180
+        },
+        "landscape": {
+          "corner": "top-right",
+          "dx": 0,
+          "dy": 0,
+          "extras": "beside",
+          "maxWidth": 170,
+          "anchor": {
+            "node": "zoomOut",
+            "place": "left",
+            "gap": 8
+          },
+          "concepts": {
+            "corner": "top-right",
+            "fraction": {
+              "x": 0.5,
+              "y": 0
+            },
+            "dx": 93,
+            "dy": 6,
+            "maxWidth": 144
+          },
+          "small": {
+            "corner": "top-right",
+            "dx": 0,
+            "dy": 0,
+            "anchor": {
+              "node": "zoomIn",
+              "place": "below",
+              "gap": 6
+            },
+            "concepts": {
+              "corner": "top-right",
+              "fraction": {
+                "x": 0.5,
+                "y": 0
+              },
+              "dx": 48,
+              "dy": 6,
+              "maxWidth": 86
+            }
+          }
+        }
+      },
+      "orbit": "none",
+      "readPaths": {
+        "sunPos": "sun.positionProperty.value",
+        "sunRadius": "sun.radiusProperty.value",
+        "sunMass": "sun.massProperty.value",
+        "sunR": "sun.colorProperty.value.r",
+        "sunG": "sun.colorProperty.value.g",
+        "sunB": "sun.colorProperty.value.b",
+        "planetPos": "planet.positionProperty.value",
+        "planetRadius": "planet.radiusProperty.value",
+        "planetVel": "planet.velocityProperty.value",
+        "planetR": "planet.colorProperty.value.r",
+        "planetG": "planet.colorProperty.value.g",
+        "planetB": "planet.colorProperty.value.b",
+        "zoom": "zoomScaleProperty.value",
+        "playing": "isPlayingProperty.value",
+        "allowed": "engine.allowedOrbitProperty.value",
+        "semiMajor": "engine.semiMajorAxisProperty.value",
+        "eccentricity": "engine.eccentricityProperty.value",
+        "segmentArea": "engine.segmentArea",
+        "divisions": "periodDivisionsProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "orbitLayer": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "children": 3
+          }
+        },
+        "ellipse": {
+          "path": [
+            1,
+            1
+          ],
+          "sig": {
+            "children": 4
+          }
+        },
+        "sectors": {
+          "path": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "sig": {
+            "children": 6
+          }
+        },
+        "targetOrbit": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "axes": {
+          "path": [
+            1,
+            1,
+            1
+          ],
+          "sig": {
+            "children": 4
+          }
+        },
+        "periapsis": {
+          "path": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "apoapsis": {
+          "path": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "divisions": {
+          "path": [
+            1,
+            1,
+            2,
+            3
+          ],
+          "sig": {
+            "children": 6
+          }
+        },
+        "trackerLayer": {
+          "path": [
+            1,
+            1,
+            3
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "axis": {
+          "path": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "semiMinor": {
+          "path": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "string": {
+          "path": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "focal": {
+          "path": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "semiMajor": {
+          "path": [
+            1,
+            1,
+            3,
+            0
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "tracker": {
+          "path": [
+            1,
+            1,
+            3,
+            1
+          ],
+          "sig": {
+            "children": 1
+          }
+        },
+        "sun": {
+          "path": [
+            2,
+            0
+          ],
+          "sig": {
+            "children": 1
+          }
+        },
+        "planet": {
+          "path": [
+            2,
+            1
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "cue": {
+          "path": [
+            2,
+            1,
+            1
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "velocity": {
+          "path": [
+            3,
+            0
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "zoomOut": {
+          "path": [
+            4,
+            2,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "zoomIn": {
+          "path": [
+            4,
+            2,
+            0,
+            0,
+            1
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "playPause": {
+          "path": [
+            4,
+            4,
+            0,
+            0
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            4,
+            5
+          ],
+          "sig": {
+            "children": 2
+          }
+        },
+        "lawSecond": {
+          "path": [
+            4,
+            3,
+            0,
+            0,
+            1
+          ],
+          "sig": {
+            "children": 3
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "sun",
+          "mode": "self"
+        },
+        {
+          "node": "planet",
+          "mode": "self"
+        },
+        {
+          "node": "cue",
+          "mode": "opacity"
+        },
+        {
+          "node": "ellipse",
+          "mode": "self"
+        },
+        {
+          "node": "orbitLayer",
+          "mode": "children"
+        }
+      ],
+      "orbitHide": [],
+      "objects": [
+        {
+          "id": "planet",
+          "node": "planet",
+          "ref": "origin",
+          "tol": 1.5,
+          "grabMargin": "phet-dilation",
+          "grabArea": { "kind": "phet-bounds", "node": "cue" }
+        },
+        {
+          "id": "planetShown",
+          "node": "planet",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "cueArrows",
+          "node": "cue",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "sun",
+          "node": "sun",
+          "ref": "origin",
+          "tol": 1.5
+        },
+        {
+          "id": "sunShown",
+          "node": "sun",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "orbitArt",
+          "node": "orbitLayer",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "sectorShown",
+          "node": "sectors",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "ellipseArt",
+          "node": "ellipse",
+          "ref": "origin",
+          "tol": 1.5
+        },
+        {
+          "id": "axisShown",
+          "node": "axis",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "axisW",
+          "node": "axis",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "axisH",
+          "node": "axis",
+          "prop": "height",
+          "tol": 1.5
+        },
+        {
+          "id": "semiMinorShown",
+          "node": "semiMinor",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "semiMinorW",
+          "node": "semiMinor",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "semiMinorH",
+          "node": "semiMinor",
+          "prop": "height",
+          "tol": 1.5
+        },
+        {
+          "id": "stringShown",
+          "node": "string",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "stringW",
+          "node": "string",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "stringH",
+          "node": "string",
+          "prop": "height",
+          "tol": 1.5
+        },
+        {
+          "id": "focalShown",
+          "node": "focal",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "focalW",
+          "node": "focal",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "focalH",
+          "node": "focal",
+          "prop": "height",
+          "tol": 1.5
+        },
+        {
+          "id": "semiMajorShown",
+          "node": "semiMajor",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "semiMajorW",
+          "node": "semiMajor",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "semiMajorH",
+          "node": "semiMajor",
+          "prop": "height",
+          "tol": 1.5
+        },
+        {
+          "id": "trackerShown",
+          "node": "tracker",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "trackerW",
+          "node": "tracker",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "trackerH",
+          "node": "tracker",
+          "prop": "height",
+          "tol": 1.5
+        },
+        {
+          "id": "periapsisShown",
+          "node": "periapsis",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "periapsisW",
+          "node": "periapsis",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "periapsisH",
+          "node": "periapsis",
+          "prop": "height",
+          "tol": 1.5
+        },
+        {
+          "id": "apoapsisShown",
+          "node": "apoapsis",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "apoapsisW",
+          "node": "apoapsis",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "apoapsisH",
+          "node": "apoapsis",
+          "prop": "height",
+          "tol": 1.5
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "zoomOut": "zoomOut",
+        "playPause": "playPause",
+        "lawSecond": "lawSecond"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "moved",
+      "set": {
+        "planet.positionProperty": {
+          "x": 1.2,
+          "y": 0.9
+        }
+      }
+    },
+    {
+      "name": "moved-far",
+      "set": {
+        "planet.positionProperty": {
+          "x": -2.4,
+          "y": -0.6
+        }
+      }
+    },
+    {
+      "name": "heavy-star",
+      "set": {
+        "sun.massProperty": 300
+      }
+    },
+    {
+      "name": "light-star",
+      "set": {
+        "sun.massProperty": 100
+      }
+    },
+    {
+      "name": "zoomed-out",
+      "set": {
+        "zoomLevelProperty": 1
+      }
+    },
+    {
+      "name": "divisions-2",
+      "screen": 1,
+      "set": {
+        "periodDivisionsProperty": 2
+      }
+    },
+    {
+      "name": "divisions-6-eccentric",
+      "screen": 1,
+      "set": {
+        "periodDivisionsProperty": 6,
+        "planet.positionProperty": {
+          "x": 1.6,
+          "y": -0.5
+        }
+      }
+    },
+    {
+      "name": "divisions-3-wide",
+      "screen": 1,
+      "set": {
+        "periodDivisionsProperty": 3,
+        "planet.positionProperty": {
+          "x": 2.3,
+          "y": 0.4
+        }
+      }
+    },
+    {
+      "name": "all-second-law",
+      "screen": 3,
+      "set": {
+        "selectedLawProperty": {
+          "$enum": "SECOND_LAW"
+        }
+      }
+    },
+    {
+      "name": "s0-axes-options",
+      "screen": 0,
+      "viewSet": {
+        "visibleProperties.axesVisibleProperty": true,
+        "visibleProperties.semiaxesCheckedProperty": true,
+        "visibleProperties.fociVisibleProperty": true,
+        "visibleProperties.stringCheckedProperty": true,
+        "visibleProperties.eccentricityVisibleProperty": true
+      }
+    },
+    {
+      "name": "s2-period",
+      "screen": 2,
+      "viewSet": {
+        "visibleProperties.periodVisibleProperty": true
+      }
+    },
+    {
+      "name": "s3-third-period",
+      "screen": 3,
+      "set": {
+        "selectedLawProperty": {
+          "$enum": "THIRD_LAW"
+        }
+      },
+      "viewSet": {
+        "visibleProperties.periodVisibleProperty": true
+      }
+    },
+    {
+      "name": "s3-axes-period",
+      "screen": 3,
+      "set": {
+        "selectedLawProperty": {
+          "$enum": "FIRST_LAW"
+        }
+      },
+      "viewSet": {
+        "visibleProperties.axesVisibleProperty": true,
+        "visibleProperties.semiaxesCheckedProperty": true,
+        "visibleProperties.fociVisibleProperty": true,
+        "visibleProperties.stringCheckedProperty": true,
+        "visibleProperties.eccentricityVisibleProperty": true,
+        "visibleProperties.periodVisibleProperty": true
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "trianglesArea",
+      "screen": 1,
+      "test": "tests/scenes/keplers-laws/areas.test.mjs",
+      "trend": {
+        "read": "segmentArea",
+        "scene": "sectorShown",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "bodyViewRadius",
+      "test": "tests/scenes/keplers-laws/derive.test.mjs",
+      "trend": {
+        "read": "sunRadius",
+        "scene": "sun",
+        "relation": "increasing"
+      },
+      "concept": "해·행성 크기는 실제 비율이 아닙니다(위치·궤도는 모델 값)"
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "screen": 0,
+      "node": "planet",
+      "dx": -60,
+      "dy": 40,
+      "read": [
+        "planetPos"
+      ]
+    },
+    {
+      "op": "touch",
+      "screen": 2,
+      "node": "planet",
+      "dx": 40,
+      "dy": -30,
+      "read": [
+        "planetPos"
+      ]
+    },
+    {
+      "op": "pinch",
+      "na": "돌려 보기 없음(네 화면 모두 orbit none): 같은 넓이·축·주기는 궤도면을 수직으로 볼 때만 바르게 읽히므로 회전을 끄고 고정 3D만 쓴다"
+    },
+    {
+      "op": "tab-order"
+    },
+    {
+      "op": "focus-highlight"
+    },
+    {
+      "op": "home-back"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "node": "zoomOut",
+      "times": 1
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover",
+      "states": [
+        "s0-axes-options",
+        "s2-period",
+        "s3-third-period",
+        "s3-axes-period"
+      ]
+    },
+    {
+      "op": "hitbox",
+      "step": 6,
+      "tolPx": 4,
+      "maxShare": 0.04,
+      "views": [
+        {
+          "mode": "fixed"
+        }
+      ],
+      "poses": [
+        {
+          "name": "s0-start",
+          "screen": 0
+        },
+        {
+          "name": "s0-after-play",
+          "screen": 0,
+          "add": [
+            {
+              "factory": "isPlayingProperty.set",
+              "args": [
+                true
+              ]
+            },
+            {
+              "factory": "isPlayingProperty.set",
+              "args": [
+                false
+              ]
+            }
+          ]
+        },
+        {
+          "name": "s0-near-sun",
+          "screen": 0,
+          "add": [
+            {
+              "factory": "isPlayingProperty.set",
+              "args": [
+                true
+              ]
+            },
+            {
+              "factory": "isPlayingProperty.set",
+              "args": [
+                false
+              ]
+            }
+          ],
+          "set": {
+            "planet.positionProperty": {
+              "x": 0.45,
+              "y": 0.2
+            }
+          }
+        },
+        {
+          "name": "s0-zoomed-out",
+          "screen": 0,
+          "add": [
+            {
+              "factory": "isPlayingProperty.set",
+              "args": [
+                true
+              ]
+            },
+            {
+              "factory": "isPlayingProperty.set",
+              "args": [
+                false
+              ]
+            }
+          ],
+          "set": {
+            "zoomLevelProperty": 1,
+            "planet.positionProperty": {
+              "x": -1.5,
+              "y": 1.1
+            }
+          }
+        },
+        {
+          "name": "s1-sectors",
+          "screen": 1,
+          "add": [
+            {
+              "factory": "isPlayingProperty.set",
+              "args": [
+                true
+              ]
+            },
+            {
+              "factory": "isPlayingProperty.set",
+              "args": [
+                false
+              ]
+            }
+          ],
+          "set": {
+            "planet.positionProperty": {
+              "x": 1.6,
+              "y": -0.5
+            }
+          }
+        },
+        {
+          "name": "s2-heavy-star",
+          "screen": 2,
+          "add": [
+            {
+              "factory": "isPlayingProperty.set",
+              "args": [
+                true
+              ]
+            },
+            {
+              "factory": "isPlayingProperty.set",
+              "args": [
+                false
+              ]
+            }
+          ],
+          "set": {
+            "sun.massProperty": 400
+          }
+        },
+        {
+          "name": "s3-second-law",
+          "screen": 3,
+          "add": [
+            {
+              "factory": "isPlayingProperty.set",
+              "args": [
+                true
+              ]
+            },
+            {
+              "factory": "isPlayingProperty.set",
+              "args": [
+                false
+              ]
+            }
+          ],
+          "set": {
+            "selectedLawProperty": {
+              "$enum": "SECOND_LAW"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

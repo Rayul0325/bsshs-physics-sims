@@ -1,0 +1,2385 @@
+{
+  "schemaVersion": 1,
+  "simId": "pendulum-lab",
+  "orbit": "observe",
+  "genuine3d": false,
+  "projection": "ortho",
+  "orbitView": {
+    "yaw": -0.5,
+    "pitch": 0.26,
+    "zoom": 1.25,
+    "targetY": 40,
+    "portraitZoom": 1.1
+  },
+  "toggle": {
+    "corner": "bottom-left",
+    "dx": 210,
+    "dy": 58,
+    "portrait": {
+      "corner": "bottom-left",
+      "dx": 0,
+      "dy": 66
+    }
+  },
+  "notes": {
+    "depth": "The sim is planar. Pendulum 1 swings in the depth lane z = +30 layout px and pendulum 2 in z = -30 (a bob is at most 51 px deep), the pivot axle runs through both lanes and the clamp stand stands behind them; in 「고정」 (orthographic) every lane projects exactly onto the 2D picture.",
+    "bobs": "Bob centre = the model length and angle through derive.bobCentre/toLayout every frame. The bob is a painted steel cylinder whose outline seen from the front is exactly PhET's 73 x 98 rectangle times PhET's drawing scale (PendulaNode massToScale, read from the 2D node): that size rule is PhET's picture, not a density-true size, as in the 2D sim. The engraved ring marks the centre of mass (PhET's line across the bob), where the length is measured.",
+    "dragPlane": "dragPlane is PhET's invisible full-screen Plane that carries the ClosestDragListener (a press within 15 cm of a bob grabs it); it draws nothing, so it is listed as hidden (opacity 0, still pickable, behaviour unchanged).",
+    "planet": "Gravity and the planet are model values shown only by PhET's 2D controls; the scene draws nothing that depends on them besides the motion itself."
+  },
+  "screens": [
+    {
+      "index": 0,
+      "toggle": {
+        "corner": "bottom-right",
+        "dx": 0,
+        "dy": 0,
+        "anchor": {
+          "node": "countRadio",
+          "place": "left",
+          "gap": 12
+        },
+        "portrait": {
+          "corner": "bottom-left",
+          "dx": 0,
+          "dy": 66
+        },
+        "landscape": {
+          "corner": "bottom-right",
+          "dx": 0,
+          "dy": 0,
+          "size": "small",
+          "anchor": {
+            "node": "countRadio",
+            "place": "left",
+            "gap": 6
+          },
+          "collapse": true,
+          "orbit": {
+            "corner": "bottom-right",
+            "dx": 0,
+            "dy": 0,
+            "size": "small",
+            "anchor": {
+              "node": "countRadio",
+              "place": "left",
+              "gap": 6
+            },
+            "collapse": true,
+            "back": {
+              "corner": "top-left",
+              "dx": 12,
+              "dy": 0,
+              "fraction": {
+                "x": 0,
+                "y": 0.3
+              }
+            },
+            "caption": {
+              "corner": "top-left",
+              "dx": 12,
+              "dy": 0,
+              "fraction": {
+                "x": 0,
+                "y": 0.13
+              },
+              "maxWidth": 160
+            }
+          }
+        }
+      },
+      "orbit": "observe",
+      "orbitWhy": "owner policy: turning is for looking only. The bobs, cords, pivot and clamp stand are real solids, so turning shows the same apparatus from another side; the swing angle is read on the protractor, which (like the ruler, stopwatch, period trace and every readout) is flat 2D in the swing plane and is put away while turning. Each pendulum swings in its own vertical plane (its own depth lane), so turning never shows one bob passing through the other.",
+      "readPaths": {
+        "count": "numberOfPendulaProperty.value",
+        "playing": "isPlayingProperty.value",
+        "gravity": "gravityProperty.value",
+        "p1angle": "pendula[0].angleProperty.value",
+        "p1len": "pendula[0].lengthProperty.value",
+        "p1mass": "pendula[0].massProperty.value",
+        "p1on": "pendula[0].isVisibleProperty.value",
+        "p1color": "pendula[0].color",
+        "p2angle": "pendula[1].angleProperty.value",
+        "p2len": "pendula[1].lengthProperty.value",
+        "p2mass": "pendula[1].massProperty.value",
+        "p2on": "pendula[1].isVisibleProperty.value",
+        "p2color": "pendula[1].color"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 11
+          }
+        },
+        "dragPlane": {
+          "path": [
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "protractor": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 7
+          }
+        },
+        "toolsPanel": {
+          "path": [
+            2,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "rightPanels": {
+          "path": [
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "playback": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "returnButton": {
+          "path": [
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "countRadio": {
+          "path": [
+            4,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "playPause": {
+          "path": [
+            4,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "stepButton": {
+          "path": [
+            4,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "speedRadio": {
+          "path": [
+            4,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "trace1": {
+          "path": [
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "trace2": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "pendula": {
+          "path": [
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "pend1": {
+          "path": [
+            7,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "line1": {
+          "path": [
+            7,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "bob1": {
+          "path": [
+            7,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "pend2": {
+          "path": [
+            7,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "line2": {
+          "path": [
+            7,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "bob2": {
+          "path": [
+            7,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "ruler": {
+          "path": [
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 13
+          }
+        },
+        "stopwatch": {
+          "path": [
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl3_0_0_1_0_0_0_0_0": {
+          "path": [
+            3,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl3_0_0_1_0_0_0_0_1_3": {
+          "path": [
+            3,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 1
+          }
+        },
+        "ctl3_0_0_1_0_0_0_0_2": {
+          "path": [
+            3,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl3_0_0_1_0_1_0_0_0": {
+          "path": [
+            3,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl3_0_0_1_0_1_0_0_1_3": {
+          "path": [
+            3,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 1
+          }
+        },
+        "ctl3_0_0_1_0_1_0_0_2": {
+          "path": [
+            3,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl3_0_1_1_0_0_0_0_0_0_3": {
+          "path": [
+            3,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 1
+          }
+        },
+        "ctl3_0_1_1_0_1_0": {
+          "path": [
+            3,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "ctl3_0_1_1_1_0_0_0_0_3": {
+          "path": [
+            3,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 1
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "line1",
+          "mode": "opacity"
+        },
+        {
+          "node": "bob1",
+          "mode": "opacity"
+        },
+        {
+          "node": "line2",
+          "mode": "opacity"
+        },
+        {
+          "node": "bob2",
+          "mode": "opacity"
+        },
+        {
+          "node": "dragPlane",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "protractor",
+        "trace1",
+        "trace2",
+        "ruler",
+        "stopwatch"
+      ],
+      "pickYield": [
+        {
+          "node": "bob1",
+          "yieldTo": [
+            "ctl3_0_0_1_0_0_0_0_0",
+            "ctl3_0_0_1_0_0_0_0_1_3",
+            "ctl3_0_0_1_0_0_0_0_2",
+            "ctl3_0_0_1_0_1_0_0_0",
+            "ctl3_0_0_1_0_1_0_0_1_3",
+            "ctl3_0_0_1_0_1_0_0_2",
+            "ctl3_0_1_1_0_0_0_0_0_0_3",
+            "ctl3_0_1_1_0_1_0",
+            "ctl3_0_1_1_1_0_0_0_0_3"
+          ]
+        },
+        {
+          "node": "bob2",
+          "yieldTo": [
+            "ctl3_0_0_1_0_0_0_0_0",
+            "ctl3_0_0_1_0_0_0_0_1_3",
+            "ctl3_0_0_1_0_0_0_0_2",
+            "ctl3_0_0_1_0_1_0_0_0",
+            "ctl3_0_0_1_0_1_0_0_1_3",
+            "ctl3_0_0_1_0_1_0_0_2",
+            "ctl3_0_1_1_0_0_0_0_0_0_3",
+            "ctl3_0_1_1_0_1_0",
+            "ctl3_0_1_1_1_0_0_0_0_3"
+          ]
+        }
+      ],
+      "objects": [
+        {
+          "id": "bob1",
+          "node": "bob1",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "bob1On",
+          "node": "pend1",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "cord1",
+          "node": "line1",
+          "ref": "origin",
+          "tol": 2
+        },
+        {
+          "id": "bob2",
+          "node": "bob2",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "bob2On",
+          "node": "pend2",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "cord2",
+          "node": "line2",
+          "ref": "origin",
+          "tol": 2
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "playPause": "playPause",
+        "step": "stepButton",
+        "returnPendula": "returnButton",
+        "pendulumCount": "countRadio",
+        "speed": "speedRadio"
+      }
+    },
+    {
+      "index": 1,
+      "toggle": {
+        "corner": "bottom-right",
+        "dx": 0,
+        "dy": 0,
+        "anchor": {
+          "node": "countRadio",
+          "place": "left",
+          "gap": 12
+        },
+        "portrait": {
+          "corner": "bottom-left",
+          "dx": 0,
+          "dy": 66
+        },
+        "landscape": {
+          "corner": "bottom-right",
+          "dx": 0,
+          "dy": 0,
+          "size": "small",
+          "anchor": {
+            "node": "countRadio",
+            "place": "left",
+            "gap": 6
+          },
+          "collapse": true,
+          "orbit": {
+            "corner": "bottom-right",
+            "dx": 0,
+            "dy": 0,
+            "size": "small",
+            "anchor": {
+              "node": "countRadio",
+              "place": "left",
+              "gap": 6
+            },
+            "collapse": true,
+            "back": {
+              "corner": "top-left",
+              "dx": 12,
+              "dy": 0,
+              "fraction": {
+                "x": 0,
+                "y": 0.3
+              }
+            },
+            "caption": {
+              "corner": "top-left",
+              "dx": 12,
+              "dy": 0,
+              "fraction": {
+                "x": 0,
+                "y": 0.13
+              },
+              "maxWidth": 160
+            }
+          }
+        }
+      },
+      "orbit": "observe",
+      "orbitWhy": "owner policy: turning is for looking only. The bobs, cords, pivot and clamp stand are real solids, so turning shows the same apparatus from another side; the swing angle is read on the protractor, which (like the ruler, stopwatch, period trace and every readout) is flat 2D in the swing plane and is put away while turning. Each pendulum swings in its own vertical plane (its own depth lane), so turning never shows one bob passing through the other.",
+      "readPaths": {
+        "count": "numberOfPendulaProperty.value",
+        "playing": "isPlayingProperty.value",
+        "gravity": "gravityProperty.value",
+        "p1angle": "pendula[0].angleProperty.value",
+        "p1len": "pendula[0].lengthProperty.value",
+        "p1mass": "pendula[0].massProperty.value",
+        "p1on": "pendula[0].isVisibleProperty.value",
+        "p1color": "pendula[0].color",
+        "p2angle": "pendula[1].angleProperty.value",
+        "p2len": "pendula[1].lengthProperty.value",
+        "p2mass": "pendula[1].massProperty.value",
+        "p2on": "pendula[1].isVisibleProperty.value",
+        "p2color": "pendula[1].color"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 11
+          }
+        },
+        "dragPlane": {
+          "path": [
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "protractor": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 7
+          }
+        },
+        "toolsPanel": {
+          "path": [
+            2,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "rightPanels": {
+          "path": [
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "playback": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "returnButton": {
+          "path": [
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "countRadio": {
+          "path": [
+            4,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "playPause": {
+          "path": [
+            4,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "stepButton": {
+          "path": [
+            4,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "speedRadio": {
+          "path": [
+            4,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "trace1": {
+          "path": [
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "trace2": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "pendula": {
+          "path": [
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "pend1": {
+          "path": [
+            7,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "line1": {
+          "path": [
+            7,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "bob1": {
+          "path": [
+            7,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "pend2": {
+          "path": [
+            7,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "line2": {
+          "path": [
+            7,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "bob2": {
+          "path": [
+            7,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "ruler": {
+          "path": [
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 13
+          }
+        },
+        "stopwatch": {
+          "path": [
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "energyBox": {
+          "path": [
+            2,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "ctl3_0_0_1_0_0_0_0_0": {
+          "path": [
+            3,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl3_0_0_1_0_0_0_0_1_3": {
+          "path": [
+            3,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 1
+          }
+        },
+        "ctl3_0_0_1_0_0_0_0_2": {
+          "path": [
+            3,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl3_0_0_1_0_1_0_0_0": {
+          "path": [
+            3,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl3_0_0_1_0_1_0_0_1_3": {
+          "path": [
+            3,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 1
+          }
+        },
+        "ctl3_0_0_1_0_1_0_0_2": {
+          "path": [
+            3,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl3_0_1_1_0_0_0_0_0_0_3": {
+          "path": [
+            3,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 1
+          }
+        },
+        "ctl3_0_1_1_0_1_0": {
+          "path": [
+            3,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "ctl3_0_1_1_1_0_0_0_0_3": {
+          "path": [
+            3,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 1
+          }
+        },
+        "ctl2_0_0_0_0": {
+          "path": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "ctl2_0_0_0_2_0_0_0": {
+          "path": [
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "ctl2_0_0_0_2_0_1_1_1_4": {
+          "path": [
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            1,
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl2_0_0_0_2_0_2_0": {
+          "path": [
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl2_0_0_0_2_0_2_1_0": {
+          "path": [
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            2,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl2_0_0_0_2_0_2_1_1": {
+          "path": [
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            2,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl2_0_0_1_0": {
+          "path": [
+            2,
+            0,
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "ctl2_0_0_3": {
+          "path": [
+            2,
+            0,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "line1",
+          "mode": "opacity"
+        },
+        {
+          "node": "bob1",
+          "mode": "opacity"
+        },
+        {
+          "node": "line2",
+          "mode": "opacity"
+        },
+        {
+          "node": "bob2",
+          "mode": "opacity"
+        },
+        {
+          "node": "dragPlane",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "protractor",
+        "trace1",
+        "trace2",
+        "ruler",
+        "stopwatch",
+        "energyBox"
+      ],
+      "pickYield": [
+        {
+          "node": "bob1",
+          "yieldTo": [
+            "ctl3_0_0_1_0_0_0_0_0",
+            "ctl3_0_0_1_0_0_0_0_1_3",
+            "ctl3_0_0_1_0_0_0_0_2",
+            "ctl3_0_0_1_0_1_0_0_0",
+            "ctl3_0_0_1_0_1_0_0_1_3",
+            "ctl3_0_0_1_0_1_0_0_2",
+            "ctl3_0_1_1_0_0_0_0_0_0_3",
+            "ctl3_0_1_1_0_1_0",
+            "ctl3_0_1_1_1_0_0_0_0_3",
+            "ctl2_0_0_0_0",
+            "ctl2_0_0_0_2_0_0_0",
+            "ctl2_0_0_0_2_0_1_1_1_4",
+            "ctl2_0_0_0_2_0_2_0",
+            "ctl2_0_0_0_2_0_2_1_0",
+            "ctl2_0_0_0_2_0_2_1_1",
+            "ctl2_0_0_1_0",
+            "ctl2_0_0_3"
+          ]
+        },
+        {
+          "node": "bob2",
+          "yieldTo": [
+            "ctl3_0_0_1_0_0_0_0_0",
+            "ctl3_0_0_1_0_0_0_0_1_3",
+            "ctl3_0_0_1_0_0_0_0_2",
+            "ctl3_0_0_1_0_1_0_0_0",
+            "ctl3_0_0_1_0_1_0_0_1_3",
+            "ctl3_0_0_1_0_1_0_0_2",
+            "ctl3_0_1_1_0_0_0_0_0_0_3",
+            "ctl3_0_1_1_0_1_0",
+            "ctl3_0_1_1_1_0_0_0_0_3",
+            "ctl2_0_0_0_0",
+            "ctl2_0_0_0_2_0_0_0",
+            "ctl2_0_0_0_2_0_1_1_1_4",
+            "ctl2_0_0_0_2_0_2_0",
+            "ctl2_0_0_0_2_0_2_1_0",
+            "ctl2_0_0_0_2_0_2_1_1",
+            "ctl2_0_0_1_0",
+            "ctl2_0_0_3"
+          ]
+        }
+      ],
+      "objects": [
+        {
+          "id": "bob1",
+          "node": "bob1",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "bob1On",
+          "node": "pend1",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "cord1",
+          "node": "line1",
+          "ref": "origin",
+          "tol": 2
+        },
+        {
+          "id": "bob2",
+          "node": "bob2",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "bob2On",
+          "node": "pend2",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "cord2",
+          "node": "line2",
+          "ref": "origin",
+          "tol": 2
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "playPause": "playPause",
+        "step": "stepButton",
+        "returnPendula": "returnButton",
+        "pendulumCount": "countRadio",
+        "speed": "speedRadio"
+      }
+    },
+    {
+      "index": 2,
+      "toggle": {
+        "corner": "bottom-right",
+        "dx": 0,
+        "dy": 0,
+        "anchor": {
+          "node": "countRadio",
+          "place": "left",
+          "gap": 12
+        },
+        "portrait": {
+          "corner": "bottom-left",
+          "dx": 0,
+          "dy": 66
+        },
+        "landscape": {
+          "corner": "bottom-right",
+          "dx": 0,
+          "dy": 0,
+          "size": "small",
+          "anchor": {
+            "node": "countRadio",
+            "place": "left",
+            "gap": 6
+          },
+          "collapse": true,
+          "orbit": {
+            "corner": "bottom-right",
+            "dx": 0,
+            "dy": 0,
+            "size": "small",
+            "anchor": {
+              "node": "countRadio",
+              "place": "left",
+              "gap": 6
+            },
+            "collapse": true,
+            "back": {
+              "corner": "top-left",
+              "dx": 12,
+              "dy": 0,
+              "fraction": {
+                "x": 0,
+                "y": 0.3
+              }
+            },
+            "caption": {
+              "corner": "top-left",
+              "dx": 12,
+              "dy": 0,
+              "fraction": {
+                "x": 0,
+                "y": 0.13
+              },
+              "maxWidth": 160
+            }
+          }
+        }
+      },
+      "orbit": "observe",
+      "orbitWhy": "owner policy: turning is for looking only. The bobs, cords, pivot and clamp stand are real solids, so turning shows the same apparatus from another side; the swing angle is read on the protractor, which (like the ruler, stopwatch, period trace and every readout) is flat 2D in the swing plane and is put away while turning. Each pendulum swings in its own vertical plane (its own depth lane), so turning never shows one bob passing through the other.",
+      "readPaths": {
+        "count": "numberOfPendulaProperty.value",
+        "playing": "isPlayingProperty.value",
+        "gravity": "gravityProperty.value",
+        "p1angle": "pendula[0].angleProperty.value",
+        "p1len": "pendula[0].lengthProperty.value",
+        "p1mass": "pendula[0].massProperty.value",
+        "p1on": "pendula[0].isVisibleProperty.value",
+        "p1color": "pendula[0].color",
+        "p2angle": "pendula[1].angleProperty.value",
+        "p2len": "pendula[1].lengthProperty.value",
+        "p2mass": "pendula[1].massProperty.value",
+        "p2on": "pendula[1].isVisibleProperty.value",
+        "p2color": "pendula[1].color"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 11
+          }
+        },
+        "dragPlane": {
+          "path": [
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "protractor": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 7
+          }
+        },
+        "toolsPanel": {
+          "path": [
+            2,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "rightPanels": {
+          "path": [
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "playback": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "returnButton": {
+          "path": [
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "countRadio": {
+          "path": [
+            4,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "playPause": {
+          "path": [
+            4,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "stepButton": {
+          "path": [
+            4,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "speedRadio": {
+          "path": [
+            4,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "trace1": {
+          "path": [
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "trace2": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "pendula": {
+          "path": [
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "pend1": {
+          "path": [
+            7,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "line1": {
+          "path": [
+            7,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "bob1": {
+          "path": [
+            7,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "pend2": {
+          "path": [
+            7,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "line2": {
+          "path": [
+            7,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "bob2": {
+          "path": [
+            7,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "ruler": {
+          "path": [
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 13
+          }
+        },
+        "stopwatch": {
+          "path": [
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "energyBox": {
+          "path": [
+            2,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "arrowPanel": {
+          "path": [
+            2,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "velocity1": {
+          "path": [
+            7,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "velocity2": {
+          "path": [
+            7,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "acceleration1": {
+          "path": [
+            7,
+            4
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "acceleration2": {
+          "path": [
+            7,
+            5
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "periodTimer": {
+          "path": [
+            9,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl3_0_0_1_0_0_0_0_0": {
+          "path": [
+            3,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl3_0_0_1_0_0_0_0_1_3": {
+          "path": [
+            3,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 1
+          }
+        },
+        "ctl3_0_0_1_0_0_0_0_2": {
+          "path": [
+            3,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl3_0_0_1_0_1_0_0_0": {
+          "path": [
+            3,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl3_0_0_1_0_1_0_0_1_3": {
+          "path": [
+            3,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 1
+          }
+        },
+        "ctl3_0_0_1_0_1_0_0_2": {
+          "path": [
+            3,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl3_0_1_1_0_0_0_0_0_0": {
+          "path": [
+            3,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl3_0_1_1_0_0_0_0_0_1_3": {
+          "path": [
+            3,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 1
+          }
+        },
+        "ctl3_0_1_1_0_0_0_0_0_2": {
+          "path": [
+            3,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl3_0_1_1_0_1_0": {
+          "path": [
+            3,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "ctl3_0_1_1_1_0_0_0_0_3": {
+          "path": [
+            3,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 1
+          }
+        },
+        "ctl2_0_0_0_0": {
+          "path": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "ctl2_0_0_0_2_0_0_0": {
+          "path": [
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "ctl2_0_0_0_2_0_1_1_1_4": {
+          "path": [
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            1,
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl2_0_0_0_2_0_2_0": {
+          "path": [
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl2_0_0_0_2_0_2_1_0": {
+          "path": [
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            2,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl2_0_0_0_2_0_2_1_1": {
+          "path": [
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            2,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl2_0_0_1_0": {
+          "path": [
+            2,
+            0,
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "ctl2_0_0_3": {
+          "path": [
+            2,
+            0,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "ctl2_1_0_1_0": {
+          "path": [
+            2,
+            1,
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "ctl2_1_0_1_1": {
+          "path": [
+            2,
+            1,
+            0,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "line1",
+          "mode": "opacity"
+        },
+        {
+          "node": "bob1",
+          "mode": "opacity"
+        },
+        {
+          "node": "line2",
+          "mode": "opacity"
+        },
+        {
+          "node": "bob2",
+          "mode": "opacity"
+        },
+        {
+          "node": "dragPlane",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "protractor",
+        "trace1",
+        "trace2",
+        "ruler",
+        "stopwatch",
+        "energyBox",
+        "velocity1",
+        "velocity2",
+        "acceleration1",
+        "acceleration2",
+        "periodTimer"
+      ],
+      "pickYield": [
+        {
+          "node": "bob1",
+          "yieldTo": [
+            "ctl3_0_0_1_0_0_0_0_0",
+            "ctl3_0_0_1_0_0_0_0_1_3",
+            "ctl3_0_0_1_0_0_0_0_2",
+            "ctl3_0_0_1_0_1_0_0_0",
+            "ctl3_0_0_1_0_1_0_0_1_3",
+            "ctl3_0_0_1_0_1_0_0_2",
+            "ctl3_0_1_1_0_0_0_0_0_0",
+            "ctl3_0_1_1_0_0_0_0_0_1_3",
+            "ctl3_0_1_1_0_0_0_0_0_2",
+            "ctl3_0_1_1_0_1_0",
+            "ctl3_0_1_1_1_0_0_0_0_3",
+            "ctl2_0_0_0_0",
+            "ctl2_0_0_0_2_0_0_0",
+            "ctl2_0_0_0_2_0_1_1_1_4",
+            "ctl2_0_0_0_2_0_2_0",
+            "ctl2_0_0_0_2_0_2_1_0",
+            "ctl2_0_0_0_2_0_2_1_1",
+            "ctl2_0_0_1_0",
+            "ctl2_0_0_3",
+            "ctl2_1_0_1_0",
+            "ctl2_1_0_1_1"
+          ]
+        },
+        {
+          "node": "bob2",
+          "yieldTo": [
+            "ctl3_0_0_1_0_0_0_0_0",
+            "ctl3_0_0_1_0_0_0_0_1_3",
+            "ctl3_0_0_1_0_0_0_0_2",
+            "ctl3_0_0_1_0_1_0_0_0",
+            "ctl3_0_0_1_0_1_0_0_1_3",
+            "ctl3_0_0_1_0_1_0_0_2",
+            "ctl3_0_1_1_0_0_0_0_0_0",
+            "ctl3_0_1_1_0_0_0_0_0_1_3",
+            "ctl3_0_1_1_0_0_0_0_0_2",
+            "ctl3_0_1_1_0_1_0",
+            "ctl3_0_1_1_1_0_0_0_0_3",
+            "ctl2_0_0_0_0",
+            "ctl2_0_0_0_2_0_0_0",
+            "ctl2_0_0_0_2_0_1_1_1_4",
+            "ctl2_0_0_0_2_0_2_0",
+            "ctl2_0_0_0_2_0_2_1_0",
+            "ctl2_0_0_0_2_0_2_1_1",
+            "ctl2_0_0_1_0",
+            "ctl2_0_0_3",
+            "ctl2_1_0_1_0",
+            "ctl2_1_0_1_1"
+          ]
+        }
+      ],
+      "objects": [
+        {
+          "id": "bob1",
+          "node": "bob1",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "bob1On",
+          "node": "pend1",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "cord1",
+          "node": "line1",
+          "ref": "origin",
+          "tol": 2
+        },
+        {
+          "id": "bob2",
+          "node": "bob2",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "bob2On",
+          "node": "pend2",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "cord2",
+          "node": "line2",
+          "ref": "origin",
+          "tol": 2
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "playPause": "playPause",
+        "step": "stepButton",
+        "returnPendula": "returnButton",
+        "pendulumCount": "countRadio",
+        "speed": "speedRadio"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "swing-right",
+      "set": {
+        "isPlayingProperty": false,
+        "pendula.0.angleProperty": 0.6
+      }
+    },
+    {
+      "name": "long-left",
+      "set": {
+        "isPlayingProperty": false,
+        "pendula.0.lengthProperty": 1,
+        "pendula.0.angleProperty": -0.9
+      }
+    },
+    {
+      "name": "short-heavy",
+      "set": {
+        "isPlayingProperty": false,
+        "pendula.0.lengthProperty": 0.3,
+        "pendula.0.massProperty": 1.5,
+        "pendula.0.angleProperty": 0.3
+      }
+    },
+    {
+      "name": "two-pendula",
+      "set": {
+        "isPlayingProperty": false,
+        "numberOfPendulaProperty": 2,
+        "pendula.0.angleProperty": 0.35,
+        "pendula.1.lengthProperty": 0.8,
+        "pendula.1.angleProperty": -0.5
+      }
+    },
+    {
+      "name": "over-the-top",
+      "set": {
+        "isPlayingProperty": false,
+        "pendula.0.lengthProperty": 0.5,
+        "pendula.0.angleProperty": 2.5,
+        "pendula.1.angleProperty": -2,
+        "pendula.1.massProperty": 1.5
+      }
+    },
+    {
+      "name": "light-long",
+      "set": {
+        "isPlayingProperty": false,
+        "pendula.0.lengthProperty": 0.9,
+        "pendula.0.massProperty": 0.1,
+        "pendula.0.angleProperty": -0.2,
+        "numberOfPendulaProperty": 1
+      }
+    },
+    {
+      "name": "stopwatch-on",
+      "set": {
+        "stopwatch.isVisibleProperty": true,
+        "isPeriodTraceVisibleProperty": true
+      }
+    },
+    {
+      "name": "tools-on-s2",
+      "screen": 2,
+      "set": {
+        "ruler.isVisibleProperty": true,
+        "isEnergyBoxExpandedProperty": true,
+        "isVelocityVisibleProperty": true,
+        "isAccelerationVisibleProperty": true
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "bobCentre",
+      "test": "tests/scenes/pendulum-lab/derive.test.mjs",
+      "trend": {
+        "read": "p1angle",
+        "scene": "bob1",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "toLayout",
+      "test": "tests/scenes/pendulum-lab/derive.test.mjs",
+      "trend": {
+        "read": "p1len",
+        "scene": "cord1",
+        "relation": "increasing"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "node": "bob1",
+      "dx": -150,
+      "dy": 0,
+      "set": {
+        "isPlayingProperty": false
+      },
+      "read": [
+        "p1angle"
+      ]
+    },
+    {
+      "op": "touch",
+      "node": "bob1",
+      "dx": -60,
+      "dy": 0,
+      "set": {
+        "isPlayingProperty": false
+      },
+      "read": [
+        "p1angle"
+      ]
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order",
+      "na": "the pinned pendulum-lab 1.0.34 (2016-17 RequireJS build) has no keyboard navigation: the 2D sim has no Tab stops either (V15 run 2026-11-08: 3D [] vs 2D [])"
+    },
+    {
+      "op": "focus-highlight",
+      "na": "no Tab stops in the 2D sim (build without keyboard navigation), so there is no focus highlight to place or cover"
+    },
+    {
+      "op": "home-back"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "na": "this sim has no zoom"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover",
+      "states": [
+        "stopwatch-on",
+        "tools-on-s2",
+        "two-pendula"
+      ]
+    },
+    {
+      "op": "hitbox",
+      "step": 6,
+      "tolPx": 4,
+      "maxShare": 0.04,
+      "views": [
+        {
+          "mode": "fixed"
+        }
+      ],
+      "poses": [
+        {
+          "name": "start"
+        },
+        {
+          "name": "swing-right",
+          "set": {
+            "isPlayingProperty": false,
+            "pendula.0.angleProperty": 0.6
+          }
+        },
+        {
+          "name": "over-right-panel",
+          "set": {
+            "isPlayingProperty": false,
+            "pendula.0.lengthProperty": 1,
+            "pendula.0.angleProperty": 1.2
+          }
+        },
+        {
+          "name": "over-tools-panel",
+          "set": {
+            "isPlayingProperty": false,
+            "pendula.0.lengthProperty": 1,
+            "pendula.0.angleProperty": -0.75
+          }
+        },
+        {
+          "name": "short-heavy-high",
+          "set": {
+            "isPlayingProperty": false,
+            "pendula.0.lengthProperty": 0.1,
+            "pendula.0.massProperty": 1.5,
+            "pendula.0.angleProperty": 2.8
+          }
+        },
+        {
+          "name": "two-pendula",
+          "set": {
+            "isPlayingProperty": false,
+            "numberOfPendulaProperty": 2,
+            "pendula.0.angleProperty": 0.5,
+            "pendula.1.lengthProperty": 0.9,
+            "pendula.1.angleProperty": -0.6,
+            "pendula.1.massProperty": 1.5
+          }
+        }
+      ]
+    }
+  ]
+}

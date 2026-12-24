@@ -1,0 +1,31 @@
+{
+  "simId": "generator",
+  "schemaVersion": 1,
+  "groups": [
+    { "id": "rotation", "name": "회전" },
+    { "id": "coil", "name": "검출 코일" },
+    { "id": "result", "name": "유도 결과" },
+    { "id": "basic", "name": "기본" }
+  ],
+  "measurements": [
+    { "key": "time", "name": "시간", "unit": "s", "group": "basic" },
+    { "key": "waterFlow", "name": "물 흐름", "short": "물 흐름", "unit": "%", "primary": true, "order": 1, "hint": "많을수록 터빈이 빨리 돎", "group": "rotation" },
+    { "key": "angularSpeed", "name": "자석의 각속도 (회전 속력)", "short": "자석의 각속도", "unit": "rpm", "classUnit": { "unit": "rad/s", "factor": 0.10471975511965977 }, "primary": true, "order": 2, "hint": "1분에 도는 횟수(rpm)와 초당 각(rad/s)", "group": "rotation" },
+    { "key": "rotationFrequency", "name": "1초당 회전수", "unit": "Hz", "group": "rotation" },
+    { "key": "rpmGauge", "name": "화면 rpm 계기 값", "unit": "rpm", "group": "rotation" },
+    { "key": "magneticField", "name": "자석의 세기 (자석 안쪽 자기장, 코일 위치의 B가 아님)", "short": "자석의 세기", "unit": "G", "classUnit": { "unit": "T", "factor": 0.0001 }, "primary": true, "order": 3, "hint": "클수록 유도 기전력이 커짐", "group": "coil" },
+    { "key": "coilTurns", "name": "검출 코일의 감은 수", "unit": "", "group": "coil" },
+    { "key": "loopArea", "name": "검출 코일 한 바퀴의 면적 (최대의 %)", "unit": "%", "group": "coil" },
+    { "key": "magneticFlux", "name": "검출 코일 한 바퀴의 자기 선속 (모델 값)", "unit": "", "group": "result", "kind": "model" },
+    { "key": "fluxChangeRate", "name": "자기 선속의 변화율 ΔΦ/Δt (모델 값)", "unit": "1/s", "group": "result", "kind": "model" },
+    { "key": "emf", "name": "유도 기전력 (모델 값)", "short": "유도 기전력", "unit": "", "primary": true, "order": 4, "precision": 3, "hint": "상대값. 크기는 세기, 부호는 전류 방향", "group": "result", "kind": "model" },
+    { "key": "emfPerFluxRate", "name": "기전력 ÷ 선속 변화율", "unit": "", "group": "result", "kind": "model" },
+    { "key": "peakEmf", "name": "최대 기전력 크기 (모델 값)", "unit": "", "group": "result", "kind": "model" }
+  ],
+  "graphs": [
+    { "id": "speed-vs-flow", "title": "물 흐름과 자석의 회전 속력", "x": "waterFlow", "y": "angularSpeed", "fit": "linear" },
+    { "id": "peak-emf-vs-speed", "title": "회전 속력과 최대 기전력", "x": "angularSpeed", "y": "peakEmf", "fit": "linear" },
+    { "id": "peak-emf-vs-turns", "title": "검출 코일의 감은 수와 최대 기전력", "x": "coilTurns", "y": "peakEmf", "fit": "linear" },
+    { "id": "emf-and-flux-vs-time", "title": "시간에 따른 기전력과 자기 선속", "x": "time", "y": [ "emf", "magneticFlux" ], "fit": null }
+  ]
+}

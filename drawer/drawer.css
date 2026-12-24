@@ -1,0 +1,515 @@
+/* Class drawer styles. Lives inside the drawer's shadow root, so nothing leaks into the sim and the
+   sim's CSS does not leak in. Every design value is a --bsshs-* variable from theme/tokens.json;
+   double-underscore placeholders are filled from drawer/config.mjs (layout defaults) by drawer/inject.mjs.
+   Look: BSS Drive (white cards on a light grey ground, hairline borders, one blue accent, generous space).
+   While the drawer is open the runtime lays the sim out in the space that is left (drawer/runtime.js, applyLayout),
+   so the drawer never covers the experiment; closed, nothing of the sim is touched. */
+
+:host {
+  all: initial;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  z-index: __zIndex__;
+}
+
+[hidden] { display: none !important; }
+
+.root, .panel, .open-btn {
+  --tt: __touchTarget__;
+  --fs-body: var(--bsshs-font-size-base);
+  --fs-small: var(--bsshs-font-size-sm);
+  --fs-title: var(--bsshs-font-size-xl);
+  --fs-value: var(--bsshs-font-size-display);
+  font: var(--fs-body) var(--bsshs-font-sans);
+  line-height: __leadingBody__;
+  letter-spacing: var(--bsshs-tracking-tight);
+  color: var(--bsshs-color-text);
+  box-sizing: border-box;
+}
+* { box-sizing: border-box; }
+
+button, select, input, summary { font: inherit; letter-spacing: inherit; color: inherit; }
+
+button, select {
+  min-height: var(--tt);
+  min-width: var(--tt);
+  border-radius: var(--bsshs-radius-lg);
+  border: __hairline__ solid var(--bsshs-color-border);
+  background: var(--bsshs-color-surface);
+  padding: 0 var(--bsshs-space-4);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+button:hover, select:hover { background: var(--bsshs-color-surface-alt); }
+button:focus-visible, select:focus-visible, input:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
+  outline: __strongBorder__ solid var(--bsshs-color-focus);
+  outline-offset: __strongBorder__;
+}
+
+.primary {
+  background: var(--bsshs-color-accent);
+  color: var(--bsshs-color-accent-text);
+  border-color: var(--bsshs-color-accent);
+  font-weight: 600;
+}
+.primary:hover { background: var(--bsshs-color-accent-soft-text); }
+.accent-outline {
+  color: var(--bsshs-color-accent-soft-text);
+  border: __strongBorder__ solid var(--bsshs-color-accent);
+  background: var(--bsshs-color-accent-soft);
+  font-weight: 600;
+}
+.accent-outline:hover { background: var(--bsshs-color-accent-soft); }
+.danger { color: var(--bsshs-color-accent-text); background: var(--bsshs-color-danger); border-color: var(--bsshs-color-danger); }
+.danger:hover { background: var(--bsshs-color-danger); }
+
+/* ---- open button at the screen edge ---- */
+.open-btn {
+  position: fixed;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  min-width: var(--tt);
+  min-height: calc(var(--tt) * 2);
+  padding: var(--bsshs-space-3) var(--bsshs-space-2);
+  writing-mode: vertical-rl;
+  background: var(--bsshs-color-accent);
+  color: var(--bsshs-color-accent-text);
+  border: 0;
+  border-radius: var(--bsshs-radius-lg) 0 0 var(--bsshs-radius-lg);
+  /* No shadow: the button must paint only inside its own box (compare-layout excludes exactly that). */
+  font-weight: 600;
+  /* Its own compositing layer: the closed button (and every move of it) never enters the raster of the page below, so outside its
+     box the page is drawn exactly as without the drawer (V9). Painted into the page's layer, it shifted one anti-aliased corner
+     pixel of the 3D kit's toggle by 1/255 (geometric-optics and faradays-electromagnetic-lab at 390, 2026-11-12 gate). */
+  will-change: transform;
+}
+.open-btn:hover { background: var(--bsshs-color-accent-soft-text); }
+/* The runtime moves the closed button off the sim's controls and texts (drawer/runtime.js placeOpenButton); its round corners
+   face away from the window edge it sits on (right: the default above). */
+.open-btn[data-edge="left"] { border-radius: 0 var(--bsshs-radius-lg) var(--bsshs-radius-lg) 0; }
+.open-btn[data-edge="top"] { border-radius: 0 0 var(--bsshs-radius-lg) var(--bsshs-radius-lg); }
+.open-btn[data-edge="bottom"] { border-radius: var(--bsshs-radius-lg) var(--bsshs-radius-lg) 0 0; }
+.open-btn[data-edge="none"] { border-radius: var(--bsshs-radius-lg); }
+/* The panel has its own close button, and the opened panel owns the edge. */
+.root[data-open] .open-btn { visibility: hidden; }
+
+/* ---- panel: side drawer (default). The sim is laid out to its left while this is open. ---- */
+.panel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: __sideWidth__;
+  max-width: __sideShare__;
+  display: flex;
+  flex-direction: column;
+  background: var(--bsshs-color-bg);
+  border-left: __hairline__ solid var(--bsshs-color-border);
+  box-shadow: var(--bsshs-shadow-card);
+  transform: translateX(100%);
+  visibility: hidden;
+  transition: transform __motion__ ease, visibility 0s linear __motion__;
+  user-select: text;
+  -webkit-user-select: text;
+}
+.panel.open {
+  transform: none;
+  visibility: visible;
+  transition: transform __motion__ ease;
+}
+
+/* ---- bottom sheet on portrait phones: opens at half height, drag the header to make it taller ---- */
+@media (max-width: __sheetMaxWidthPx__px) and (orientation: portrait) {
+  /* The top-right corner is free space (PhET letterboxes the sim vertically); the right edge's middle is where sims put panels. */
+  .open-btn {
+    top: var(--bsshs-space-3);
+    transform: none;
+    writing-mode: horizontal-tb;
+    min-height: var(--tt);
+    /* A fixed width keeps the box on whole pixels (text width depends on the device font). */
+    width: calc(var(--tt) * 2 + var(--bsshs-space-4));
+    padding: 0;
+    white-space: nowrap;
+  }
+  .panel {
+    top: auto;
+    left: 0;
+    width: auto;
+    max-width: none;
+    height: __sheetHeight__;
+    border-left: 0;
+    border-top: __hairline__ solid var(--bsshs-color-border);
+    border-radius: var(--bsshs-radius-2xl) var(--bsshs-radius-2xl) 0 0;
+    transform: translateY(100%);
+    transition: transform __motion__ ease, height __motion__ ease, visibility 0s linear __motion__;
+  }
+  .panel.open { transition: transform __motion__ ease, height __motion__ ease; }
+  .panel[data-snap="full"] { height: __sheetFullHeight__; }
+  .panel.dragging { transition: none; }
+  .head { touch-action: none; cursor: grab; }
+  .panel .head-grip { display: block; }
+  .panel .head [data-act="size"] { display: inline-flex; }
+  /* Half height is tight: one line per card, the hints come back when the sheet is made taller. */
+  .panel[data-snap="half"] .mcard-hint, .panel[data-snap="half"] .now > .card-title { display: none; }
+  .head { padding-top: var(--bsshs-space-2); padding-bottom: var(--bsshs-space-1); }
+  .tabs { margin-bottom: var(--bsshs-space-2); }
+  .body { padding: var(--bsshs-space-3); gap: var(--bsshs-space-2); }
+  .toolbar { position: static; margin: 0; padding: 0; }
+  .record-bar { bottom: calc(var(--bsshs-space-3) * -1); margin: 0 calc(var(--bsshs-space-3) * -1); padding: var(--bsshs-space-2) var(--bsshs-space-3); }
+  .mcard { padding: var(--bsshs-space-2) var(--bsshs-space-3); }
+  .card { padding: var(--bsshs-space-3); }
+  /* At half height the cards are the content: no card around the card tiles. */
+  .panel[data-snap="half"] .now { padding: 0; border: 0; background: transparent; box-shadow: none; }
+}
+
+/* ---- short windows held sideways (landscape phones): the sims' panels fill the right edge, so the button is a one-touch-target
+   square (two short lines) that finds a free spot between them (QA round 17/18: the tall tab covered sliders and radio buttons) ---- */
+@media (max-height: __sheetMaxWidthPx__px) and (orientation: landscape) {
+  .open-btn {
+    width: var(--tt);
+    height: var(--tt);
+    min-height: var(--tt);
+    padding: 0;
+    writing-mode: horizontal-tb;
+    font-size: var(--fs-small);
+    line-height: __leadingTight__;
+    white-space: normal;
+    word-break: keep-all;
+  }
+}
+
+/* Lengths the runtime measures (hidden probes, never painted). */
+.probe { position: fixed; left: 0; top: 0; width: 0; visibility: hidden; pointer-events: none; }
+
+/* ---- wide screens / whiteboards: larger body text and numbers ---- */
+@media (min-width: __wideMinWidthPx__px) {
+  .root, .panel, .open-btn {
+    --fs-body: var(--bsshs-font-size-large-screen-body);
+    --fs-small: var(--bsshs-font-size-large-screen-body);
+    --fs-title: var(--bsshs-font-size-2xl);
+    --fs-value: var(--bsshs-font-size-display-large);
+  }
+  .panel { width: __sideWidthWide__; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panel, .panel.open, details.more > summary::before { transition: none; }
+}
+
+/* ---- header: title, status, close (sticky: it is outside the scrolling body) ---- */
+.head {
+  flex: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--bsshs-space-2);
+  padding: var(--bsshs-space-3) var(--bsshs-space-4) var(--bsshs-space-2);
+  background: var(--bsshs-color-surface);
+}
+.head-grip { display: none; flex: 0 0 100%; height: var(--bsshs-space-1); }
+.head-grip::before {
+  content: '';
+  display: block;
+  width: var(--bsshs-space-10);
+  height: var(--bsshs-space-1);
+  margin: 0 auto;
+  border-radius: var(--bsshs-radius-full);
+  background: var(--bsshs-color-border-strong);
+  opacity: __dimOpacity__;
+}
+.title { margin: 0; font-size: var(--fs-title); font-weight: 700; line-height: __leadingTight__; }
+.head-gap { flex: 1; }
+.status {
+  font-size: var(--fs-small);
+  padding: var(--bsshs-space-1) var(--bsshs-space-3);
+  border-radius: var(--bsshs-radius-full);
+  background: var(--bsshs-color-surface-alt);
+  color: var(--bsshs-color-text-muted);
+  white-space: nowrap;
+}
+.status[data-state="확인 완료"] { color: var(--bsshs-color-success); }
+.status[data-state="수정 중"] { color: var(--bsshs-color-warning); }
+.head [data-act="close"], .head [data-act="size"] {
+  padding: 0;
+  border-radius: var(--bsshs-radius-full);
+  background: var(--bsshs-color-surface-alt);
+  border-color: transparent;
+  font-size: var(--fs-title);
+  line-height: 1;
+}
+.head [data-act="size"] { display: none; align-items: center; justify-content: center; font-size: var(--fs-small); color: var(--bsshs-color-text-muted); }
+.head [data-act="close"]:hover, .head [data-act="size"]:hover { background: var(--bsshs-color-border); }
+
+/* ---- tabs: one segmented control ---- */
+.tabs {
+  flex: none;
+  display: flex;
+  gap: var(--bsshs-space-1);
+  margin: 0 var(--bsshs-space-4) var(--bsshs-space-3);
+  padding: var(--bsshs-space-1);
+  background: var(--bsshs-color-surface-alt);
+  border-radius: var(--bsshs-radius-xl);
+}
+.tabs-wrap { flex: none; background: var(--bsshs-color-surface); border-bottom: __hairline__ solid var(--bsshs-color-border); }
+.tabs [role="tab"] {
+  flex: 1;
+  border: 0;
+  border-radius: var(--bsshs-radius-lg);
+  background: transparent;
+  color: var(--bsshs-color-text-muted);
+  font-weight: 600;
+}
+.tabs [role="tab"]:hover { color: var(--bsshs-color-text); background: transparent; }
+.tabs [role="tab"][aria-selected="true"] {
+  background: var(--bsshs-color-surface);
+  color: var(--bsshs-color-accent-soft-text);
+  box-shadow: var(--bsshs-shadow-card);
+}
+
+.body {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: var(--bsshs-space-4);
+}
+.tabpanel { display: flex; flex-direction: column; gap: var(--bsshs-space-3); }
+
+/* ---- cards (BSS Drive .content-card) ---- */
+.card {
+  background: var(--bsshs-color-surface);
+  border: __hairline__ solid var(--bsshs-color-border);
+  border-radius: var(--bsshs-radius-xl);
+  padding: var(--bsshs-space-4);
+  box-shadow: var(--bsshs-shadow-card);
+}
+.card-title { margin: 0 0 var(--bsshs-space-3); font-size: var(--fs-body); font-weight: 700; line-height: __leadingTight__; }
+.card-head { display: flex; align-items: center; gap: var(--bsshs-space-2); margin-bottom: var(--bsshs-space-3); }
+.card-head .card-title { margin: 0; flex: 1; }
+.muted { color: var(--bsshs-color-text-muted); }
+.subtle { color: var(--bsshs-color-text-subtle); }
+.sr { position: absolute; width: __hairline__; height: __hairline__; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---- measure tab ---- */
+.toolbar {
+  position: sticky;
+  top: calc(var(--bsshs-space-4) * -1);
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: var(--bsshs-space-3);
+  margin: calc(var(--bsshs-space-4) * -1) calc(var(--bsshs-space-4) * -1) 0;
+  padding: var(--bsshs-space-3) var(--bsshs-space-4);
+  background: var(--bsshs-color-bg);
+}
+.screen-pill {
+  flex: 1;
+  min-width: 0;
+  text-align: right;
+  font-size: var(--fs-small);
+  color: var(--bsshs-color-text-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.notice, .confirm, .legacy {
+  padding: var(--bsshs-space-3) var(--bsshs-space-4);
+  border-radius: var(--bsshs-radius-xl);
+  background: var(--bsshs-color-surface);
+  border: __hairline__ solid var(--bsshs-color-border);
+}
+.confirm { border-color: var(--bsshs-color-danger); }
+.legacy { border-color: var(--bsshs-color-warning); }
+.actions { display: flex; flex-wrap: wrap; gap: var(--bsshs-space-2); margin-top: var(--bsshs-space-3); }
+.notice p, .confirm p, .legacy p { margin: 0; }
+
+.live { display: grid; grid-template-columns: repeat(auto-fit, minmax(max(__cardMin__, calc(var(--fs-value) * 4)), 1fr)); gap: var(--bsshs-space-3); }
+.mcard {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--bsshs-space-1);
+  padding: var(--bsshs-space-3) var(--bsshs-space-4);
+  border-radius: var(--bsshs-radius-lg);
+  background: var(--bsshs-color-surface-alt);
+}
+.mcard[data-wide] { grid-column: 1 / -1; }
+.mcard[data-empty] { opacity: __dimOpacity__; }
+.mcard-head { display: flex; align-items: center; gap: var(--bsshs-space-2); flex-wrap: wrap; color: var(--bsshs-color-text-muted); font-size: var(--fs-small); font-weight: 600; }
+.mcard-value { display: flex; align-items: baseline; flex-wrap: wrap; gap: var(--bsshs-space-2); line-height: __leadingTight__; }
+.num { font-size: var(--fs-value); font-weight: 700; letter-spacing: var(--bsshs-tracking-tight); font-variant-numeric: tabular-nums; overflow-wrap: break-word; }
+.unit { font-size: var(--fs-body); font-weight: 600; color: var(--bsshs-color-text-muted); }
+.mcard-alt { font-size: var(--fs-small); color: var(--bsshs-color-text-muted); font-variant-numeric: tabular-nums; }
+.mcard-hint { margin: 0; font-size: var(--fs-small); color: var(--bsshs-color-text-subtle); }
+.chip {
+  font-size: var(--fs-small);
+  font-weight: 500;
+  padding: 0 var(--bsshs-space-2);
+  border-radius: var(--bsshs-radius-full);
+  background: var(--bsshs-color-surface);
+  border: __hairline__ solid var(--bsshs-color-border);
+  color: var(--bsshs-color-text-muted);
+  white-space: nowrap;
+}
+.empty-note { margin: 0 0 var(--bsshs-space-3); color: var(--bsshs-color-text-muted); font-size: var(--fs-small); }
+
+details.more { margin-top: var(--bsshs-space-3); }
+details.more > summary {
+  display: flex;
+  align-items: center;
+  gap: var(--bsshs-space-2);
+  min-height: var(--tt);
+  padding: 0 var(--bsshs-space-3);
+  border-radius: var(--bsshs-radius-lg);
+  background: var(--bsshs-color-surface-alt);
+  color: var(--bsshs-color-text-muted);
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+details.more > summary::-webkit-details-marker { display: none; }
+details.more > summary::before {
+  content: '';
+  width: var(--bsshs-space-2);
+  height: var(--bsshs-space-2);
+  border-right: __strongBorder__ solid currentColor;
+  border-bottom: __strongBorder__ solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform __motion__ ease;
+}
+details.more[open] > summary::before { transform: rotate(45deg); }
+.more-body { padding: var(--bsshs-space-2) var(--bsshs-space-1) 0; }
+.more-group { margin: var(--bsshs-space-3) 0 var(--bsshs-space-1); font-size: var(--fs-small); font-weight: 700; color: var(--bsshs-color-text-muted); }
+.drow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--bsshs-space-3);
+  padding: var(--bsshs-space-2) 0;
+  border-bottom: __hairline__ solid var(--bsshs-color-border);
+}
+.drow-name { min-width: 0; color: var(--bsshs-color-text-muted); }
+.drow-val { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+.drow-val small { display: block; font-weight: 400; font-size: var(--fs-small); color: var(--bsshs-color-text-muted); }
+.more-note { margin: var(--bsshs-space-3) 0 0; font-size: var(--fs-small); color: var(--bsshs-color-text-subtle); }
+
+/* The record button stays reachable while the table below scrolls. */
+.record-bar {
+  position: sticky;
+  bottom: calc(var(--bsshs-space-4) * -1);
+  z-index: 1;
+  margin: 0 calc(var(--bsshs-space-4) * -1);
+  padding: var(--bsshs-space-3) var(--bsshs-space-4);
+  background: var(--bsshs-color-bg);
+}
+.record-btn {
+  width: 100%;
+  min-height: calc(var(--tt) + var(--bsshs-space-3));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--bsshs-space-3);
+  font-size: var(--fs-title);
+  border-radius: var(--bsshs-radius-xl);
+}
+.record-btn::before { content: ''; width: var(--bsshs-space-3); height: var(--bsshs-space-3); border-radius: var(--bsshs-radius-full); background: currentColor; }
+
+.table-wrap {
+  overflow: auto;
+  max-height: __tableMaxHeight__;
+  border: __hairline__ solid var(--bsshs-color-border);
+  border-radius: var(--bsshs-radius-lg);
+}
+table { border-collapse: separate; border-spacing: 0; width: max-content; min-width: 100%; font-variant-numeric: tabular-nums; }
+th, td { padding: var(--bsshs-space-2) var(--bsshs-space-3); border-bottom: __hairline__ solid var(--bsshs-color-border); text-align: right; white-space: nowrap; background: var(--bsshs-color-surface); }
+th { position: sticky; top: 0; z-index: 1; background: var(--bsshs-color-surface-alt); font-weight: 600; color: var(--bsshs-color-text-muted); }
+th:nth-child(-n+3), td:nth-child(-n+3) { text-align: left; }
+/* The row number and the time stay in view while the measurement columns scroll sideways. */
+th:nth-child(1), td:nth-child(1) { position: sticky; left: 0; z-index: 1; min-width: __tableIndexWidth__; text-align: center; }
+th:nth-child(2), td:nth-child(2) { position: sticky; left: __tableIndexWidth__; z-index: 1; border-right: __hairline__ solid var(--bsshs-color-border); }
+th:nth-child(1), th:nth-child(2) { z-index: 2; }
+tbody tr:last-child td { border-bottom: 0; }
+tr.fresh td { background: var(--bsshs-color-accent-soft); }
+.empty-state { padding: var(--bsshs-space-5) var(--bsshs-space-3); text-align: center; color: var(--bsshs-color-text-muted); }
+.empty-state strong { display: block; margin-bottom: var(--bsshs-space-1); color: var(--bsshs-color-text); }
+
+/* ---- graphs tab ---- */
+.controls { display: flex; flex-wrap: wrap; gap: var(--bsshs-space-2); align-items: center; margin-bottom: var(--bsshs-space-3); }
+.controls select { flex: 1 1 40%; max-width: 100%; }
+.controls.free { margin-top: calc(var(--bsshs-space-1) * -1); }
+label.check { display: inline-flex; align-items: center; gap: var(--bsshs-space-2); min-height: var(--tt); min-width: var(--tt); cursor: pointer; }
+label.check input { width: var(--bsshs-space-5); height: var(--bsshs-space-5); accent-color: var(--bsshs-color-accent); }
+canvas { display: block; width: 100%; background: var(--bsshs-color-surface); border-radius: var(--bsshs-radius-lg); }
+.fit-hint { margin: var(--bsshs-space-2) 0 0; font-size: var(--fs-small); color: var(--bsshs-color-text-muted); }
+.fit-hint:empty { display: none; }
+
+/* ---- formulas tab ---- */
+.lesson-title { margin: 0; font-size: var(--fs-title); font-weight: 700; line-height: __leadingTight__; }
+.formula h3 { margin: 0 0 var(--bsshs-space-2); font-size: var(--fs-body); font-weight: 700; }
+.badges { display: flex; flex-wrap: wrap; gap: var(--bsshs-space-1); margin-bottom: var(--bsshs-space-2); }
+.badge { font-size: var(--fs-small); font-weight: 600; padding: 0 var(--bsshs-space-2); border-radius: var(--bsshs-radius-full); }
+.badge.emph { background: var(--bsshs-color-accent-soft); color: var(--bsshs-color-accent-soft-text); }
+.badge.oos { background: var(--bsshs-color-surface-alt); color: var(--bsshs-color-text-muted); border: __hairline__ solid var(--bsshs-color-border); }
+.expr {
+  margin: 0 0 var(--bsshs-space-3);
+  padding: var(--bsshs-space-3) var(--bsshs-space-4);
+  border-radius: var(--bsshs-radius-lg);
+  background: var(--bsshs-color-surface-alt);
+  overflow-x: auto;
+  font: var(--bsshs-font-size-2xl) var(--bsshs-font-serif);
+  line-height: __leadingBody__;
+  letter-spacing: var(--bsshs-tracking-normal);
+}
+.expr i, .mv { font-style: italic; }
+.mv.up { font-style: normal; }
+.mo, .mtxt { font-style: normal; }
+.mo { margin-left: var(--bsshs-space-1); }
+.mrel { margin: 0 var(--bsshs-space-2); }
+.sp-thin { display: inline-block; width: var(--bsshs-space-1); }
+.sp-space { display: inline-block; width: var(--bsshs-space-2); }
+.sp-quad { display: inline-block; width: var(--bsshs-space-4); }
+.sp-qquad { display: inline-block; width: var(--bsshs-space-8); }
+.mfrac { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; margin: 0 var(--bsshs-space-1); text-align: center; }
+.mfrac > .mnum { padding: 0 var(--bsshs-space-1); border-bottom: __hairline__ solid currentColor; }
+.mfrac > .mden { padding: 0 var(--bsshs-space-1); }
+.msqrt { display: inline-flex; align-items: stretch; }
+.msqrt > .mrad { padding-right: calc(var(--bsshs-space-1) / 2); }
+.msqrt > .mrad-body { border-top: __hairline__ solid currentColor; padding-left: var(--bsshs-space-1); }
+.mss { display: inline-flex; flex-direction: column; vertical-align: middle; font-size: smaller; line-height: __leadingTight__; }
+.mdelim { font-size: larger; vertical-align: middle; }
+.mcases { display: inline-flex; align-items: center; vertical-align: middle; }
+.mcases > .mrows { display: flex; flex-direction: column; padding-left: var(--bsshs-space-2); border-left: __strongBorder__ solid currentColor; border-radius: var(--bsshs-radius-sm); }
+.mcases .mrow { display: flex; gap: var(--bsshs-space-4); }
+.vars { display: grid; grid-template-columns: auto 1fr; gap: var(--bsshs-space-1) var(--bsshs-space-3); margin: 0; font-size: var(--fs-small); color: var(--bsshs-color-text-muted); }
+.vars dt { font: italic var(--fs-small) var(--bsshs-font-serif); color: var(--bsshs-color-text); text-align: right; }
+.vars dd { margin: 0; }
+.note { margin: var(--bsshs-space-3) 0 0; font-size: var(--fs-small); color: var(--bsshs-color-text-muted); }
+.subst {
+  margin: var(--bsshs-space-3) 0 0;
+  padding: var(--bsshs-space-3);
+  border-radius: var(--bsshs-radius-lg);
+  background: var(--bsshs-color-accent-soft);
+  color: var(--bsshs-color-accent-soft-text);
+  font-variant-numeric: tabular-nums;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--bsshs-space-1) var(--bsshs-space-4);
+  align-items: baseline;
+}
+.subst-label { flex: 0 0 100%; font-size: var(--fs-small); font-weight: 700; }
+.sv { white-space: nowrap; }
+.sv b { font-weight: 700; }
+.sv .sym { font: italic var(--fs-body) var(--bsshs-font-serif); }
+.sv small { font-size: var(--fs-small); opacity: __dimOpacity__; }
+.conv { margin: 0; padding: 0; list-style: none; }
+.conv li { display: flex; justify-content: space-between; gap: var(--bsshs-space-3); padding: var(--bsshs-space-2) 0; border-bottom: __hairline__ solid var(--bsshs-color-border); font-variant-numeric: tabular-nums; }
+dl.terms { margin: 0; }
+dl.terms > div { padding: var(--bsshs-space-3) 0; border-bottom: __hairline__ solid var(--bsshs-color-border); }
+dl.terms > div:last-child { border-bottom: 0; }
+dl.terms dt { font-weight: 700; }
+dl.terms dd { margin: var(--bsshs-space-1) 0 0; color: var(--bsshs-color-text-muted); }
+.status-note { margin: 0; text-align: center; font-size: var(--fs-small); color: var(--bsshs-color-text-subtle); }

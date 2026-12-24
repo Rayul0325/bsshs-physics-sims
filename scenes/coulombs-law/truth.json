@@ -1,0 +1,1275 @@
+{
+  "schemaVersion": 1,
+  "simId": "coulombs-law",
+  "orbitReason": "거시 단위(screen 0): observe. Turning the camera round the rail is observation only: the ruler (its distance reading is in the plane of the charges), the force readouts, the q labels, the dashed marker lines and the 1 cm legend are 2D and hidden while turning. 원자 단위(screen 1): none. The ruler in pm is the reading of this screen, the charges are 10 px points and the apparatus is a concept drawing (개념도), so a second viewpoint adds nothing and would detach the readouts from what they measure.",
+  "orbit": "observe",
+  "genuine3d": false,
+  "orbitView": {
+    "yaw": -0.5,
+    "pitch": 0.3,
+    "zoom": 1.05,
+    "portraitZoom": 0.9,
+    "targetX": 0,
+    "targetY": 20
+  },
+  "toggle": {
+    "corner": "top-left",
+    "dx": 0,
+    "dy": 0,
+    "concepts": { "corner": "top-left", "dx": 108, "dy": 0, "maxWidth": 520 },
+    "portrait": { "corner": "top-left", "dx": 0, "dy": 0 },
+    "landscape": {
+      "corner": "top-left",
+      "dx": 0,
+      "dy": 0,
+      "size": "small",
+      "maxWidth": 150,
+      "concepts": { "corner": "top-left", "dx": 0, "dy": 226, "maxWidth": 276 },
+      "small": {
+        "corner": "bottom-left",
+        "dx": 0,
+        "dy": 60,
+        "size": "small",
+        "maxWidth": 150,
+        "compact": true,
+        "info": "toggle",
+        "concepts": { "corner": "top-left", "dx": 0, "dy": 0, "maxWidth": 128, "fold": true },
+        "orbit": {
+          "corner": "bottom-left",
+          "dx": 0,
+          "dy": 60,
+          "size": "small",
+          "back": { "corner": "top-left", "dx": 0, "dy": 0 },
+          "caption": { "corner": "top-right", "dx": 0, "dy": 0, "maxWidth": 240 }
+        }
+      }
+    }
+  },
+  "screenNotes": {
+    "0": "거시 단위: 3D = metal spheres (PhET radius, PhET charge colour) on insulating posts, push-pull force gauges where PhET draws the puller figures (their grab rectangle; needle = PhET effort level), carriages on an aluminium rail, force arrows from the model. 2D on top: force readouts, q labels, marker lines, ruler, legend, controls.",
+    "1": "원자 단위: same apparatus as a concept drawing: two ions (radius 0.95 pm = 4.75 px, PhET colour) held by insulating rods of the gauges; no ion sits on a post. 2D on top: force readouts, labels, ruler (pm), legend, controls."
+  },
+  "screens": [
+    {
+      "index": 0,
+      "readPaths": {
+        "force": "forceProperty.value",
+        "q1": "object1.valueProperty.value",
+        "q2": "object2.valueProperty.value",
+        "x1": "object1.positionProperty.value",
+        "x2": "object2.positionProperty.value",
+        "qMax": "object1.valueRange.max",
+        "radius": "object1.radiusProperty.value",
+        "minSep": "minSeparationBetweenObjects",
+        "k": "forceConstant"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "charge2": {
+          "path": [
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "drag2": {
+          "path": [
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "puller2": {
+          "path": [
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "circle2": {
+          "path": [
+            0,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "dot2": {
+          "path": [
+            0,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "labelShadow2": {
+          "path": [
+            0,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "label2": {
+          "path": [
+            0,
+            0,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "markerShadow2": {
+          "path": [
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "marker2": {
+          "path": [
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "arrowGroup2": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "arrowText2": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "arrow2": {
+          "path": [
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "arrowGroup1": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "arrowText1": {
+          "path": [
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "arrow1": {
+          "path": [
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "charge1": {
+          "path": [
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "drag1": {
+          "path": [
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "puller1": {
+          "path": [
+            3,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "circle1": {
+          "path": [
+            3,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "dot1": {
+          "path": [
+            3,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "labelShadow1": {
+          "path": [
+            3,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "label1": {
+          "path": [
+            3,
+            0,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "markerShadow1": {
+          "path": [
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "marker1": {
+          "path": [
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "ruler": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "checkboxPanel": {
+          "path": [
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "charge1Control": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "charge2Control": {
+          "path": [
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "legend": {
+          "path": [
+            9
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "puller1",
+          "mode": "opacity"
+        },
+        {
+          "node": "circle1",
+          "mode": "opacity"
+        },
+        {
+          "node": "arrow1",
+          "mode": "opacity"
+        },
+        {
+          "node": "puller2",
+          "mode": "opacity"
+        },
+        {
+          "node": "circle2",
+          "mode": "opacity"
+        },
+        {
+          "node": "arrow2",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "ruler",
+        "legend",
+        "arrowText1",
+        "label1",
+        "labelShadow1",
+        "dot1",
+        "marker1",
+        "markerShadow1",
+        "arrowText2",
+        "label2",
+        "labelShadow2",
+        "dot2",
+        "marker2",
+        "markerShadow2"
+      ],
+      "objects": [
+        {
+          "id": "charge1",
+          "node": "charge1",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "sphere1",
+          "node": "circle1",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "sphere1Size",
+          "node": "circle1",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "gauge1",
+          "node": "puller1",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "stand1",
+          "node": "circle1",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "arrow1",
+          "node": "arrow1",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "arrow1Len",
+          "node": "arrow1",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "charge2",
+          "node": "charge2",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "sphere2",
+          "node": "circle2",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "sphere2Size",
+          "node": "circle2",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "gauge2",
+          "node": "puller2",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "stand2",
+          "node": "circle2",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "arrow2",
+          "node": "arrow2",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "arrow2Len",
+          "node": "arrow2",
+          "prop": "width",
+          "tol": 1.5
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "charge1": "circle1",
+        "charge2": "circle2",
+        "ruler": "ruler",
+        "charge1Control": "charge1Control",
+        "charge2Control": "charge2Control",
+        "checkboxes": "checkboxPanel"
+      }
+    },
+    {
+      "index": 1,
+      "orbit": "none",
+      "readPaths": {
+        "force": "forceProperty.value",
+        "q1": "object1.valueProperty.value",
+        "q2": "object2.valueProperty.value",
+        "x1": "object1.positionProperty.value",
+        "x2": "object2.positionProperty.value",
+        "qMax": "object1.valueRange.max",
+        "radius": "object1.radiusProperty.value",
+        "minSep": "minSeparationBetweenObjects",
+        "k": "forceConstant"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 11
+          }
+        },
+        "charge2": {
+          "path": [
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "drag2": {
+          "path": [
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "puller2": {
+          "path": [
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "circle2": {
+          "path": [
+            0,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "dot2": {
+          "path": [
+            0,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "labelShadow2": {
+          "path": [
+            0,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "label2": {
+          "path": [
+            0,
+            0,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "markerShadow2": {
+          "path": [
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "marker2": {
+          "path": [
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "arrowGroup2": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "arrowText2": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "arrow2": {
+          "path": [
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "arrowGroup1": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "arrowText1": {
+          "path": [
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "arrow1": {
+          "path": [
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "charge1": {
+          "path": [
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "drag1": {
+          "path": [
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "puller1": {
+          "path": [
+            3,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "circle1": {
+          "path": [
+            3,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "dot1": {
+          "path": [
+            3,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "labelShadow1": {
+          "path": [
+            3,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "label1": {
+          "path": [
+            3,
+            0,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "markerShadow1": {
+          "path": [
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "marker1": {
+          "path": [
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "ruler": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "checkboxPanel": {
+          "path": [
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "charge1Control": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "charge2Control": {
+          "path": [
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "legend": {
+          "path": [
+            9
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "pmScale": {
+          "path": [
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "puller1",
+          "mode": "opacity"
+        },
+        {
+          "node": "circle1",
+          "mode": "opacity"
+        },
+        {
+          "node": "arrow1",
+          "mode": "opacity"
+        },
+        {
+          "node": "puller2",
+          "mode": "opacity"
+        },
+        {
+          "node": "circle2",
+          "mode": "opacity"
+        },
+        {
+          "node": "arrow2",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "ruler",
+        "legend",
+        "pmScale",
+        "arrowText1",
+        "label1",
+        "labelShadow1",
+        "dot1",
+        "marker1",
+        "markerShadow1",
+        "arrowText2",
+        "label2",
+        "labelShadow2",
+        "dot2",
+        "marker2",
+        "markerShadow2"
+      ],
+      "objects": [
+        {
+          "id": "charge1",
+          "node": "charge1",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "sphere1",
+          "node": "circle1",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "sphere1Size",
+          "node": "circle1",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "gauge1",
+          "node": "puller1",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "stand1",
+          "node": "circle1",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "arrow1",
+          "node": "arrow1",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "arrow1Len",
+          "node": "arrow1",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "charge2",
+          "node": "charge2",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "sphere2",
+          "node": "circle2",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "sphere2Size",
+          "node": "circle2",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "gauge2",
+          "node": "puller2",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "stand2",
+          "node": "circle2",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "arrow2",
+          "node": "arrow2",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "arrow2Len",
+          "node": "arrow2",
+          "prop": "width",
+          "tol": 1.5
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "charge1": "circle1",
+        "charge2": "circle2",
+        "ruler": "ruler",
+        "charge1Control": "charge1Control",
+        "charge2Control": "charge2Control",
+        "checkboxes": "checkboxPanel"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "macro-q2-small",
+      "screen": 0,
+      "set": {
+        "object2.valueProperty": 0.000002
+      }
+    },
+    {
+      "name": "macro-repel",
+      "screen": 0,
+      "set": {
+        "object1.valueProperty": 0.000006
+      }
+    },
+    {
+      "name": "macro-far",
+      "screen": 0,
+      "set": {
+        "object1.positionProperty": -0.03,
+        "object2.positionProperty": 0.04
+      }
+    },
+    {
+      "name": "macro-strong-close",
+      "screen": 0,
+      "set": {
+        "object1.valueProperty": -0.00001,
+        "object2.valueProperty": 0.000009,
+        "object2.positionProperty": 0,
+        "object1.positionProperty": -0.015
+      }
+    },
+    {
+      "name": "macro-left-end",
+      "screen": 0,
+      "set": {
+        "object1.positionProperty": -0.05,
+        "object2.positionProperty": -0.035
+      }
+    },
+    {
+      "name": "macro-right-end",
+      "screen": 0,
+      "set": {
+        "object2.positionProperty": 0.05,
+        "object1.positionProperty": 0.03,
+        "object1.valueProperty": 0.000003
+      }
+    },
+    {
+      "name": "atomic-q2-small",
+      "screen": 1,
+      "set": {
+        "object2.valueProperty": 1.6021766208e-19
+      }
+    },
+    {
+      "name": "atomic-repel",
+      "screen": 1,
+      "set": {
+        "object1.valueProperty": 4.806529862400001e-19
+      }
+    },
+    {
+      "name": "atomic-far",
+      "screen": 1,
+      "set": {
+        "object1.positionProperty": -3e-11,
+        "object2.positionProperty": 4e-11
+      }
+    },
+    {
+      "name": "atomic-strong-close",
+      "screen": 1,
+      "set": {
+        "object1.valueProperty": -1.6021766208e-18,
+        "object2.valueProperty": 1.4419589587200002e-18,
+        "object2.positionProperty": 0,
+        "object1.positionProperty": -1.5e-11
+      }
+    },
+    {
+      "name": "atomic-left-end",
+      "screen": 1,
+      "set": {
+        "object1.positionProperty": -5e-11,
+        "object2.positionProperty": -3.5e-11
+      }
+    },
+    {
+      "name": "atomic-right-end",
+      "screen": 1,
+      "set": {
+        "object2.positionProperty": 5e-11,
+        "object1.positionProperty": 3e-11,
+        "object1.valueProperty": 3.2043532416e-19
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "maxArrowForce",
+      "test": "tests/scenes/coulombs-law/derive.test.mjs",
+      "trend": {
+        "read": "force",
+        "scene": "arrow2",
+        "relation": "monotone"
+      }
+    },
+    {
+      "export": "forceArrowTip",
+      "test": "tests/scenes/coulombs-law/derive.test.mjs",
+      "trend": {
+        "read": "force",
+        "scene": "arrow2",
+        "relation": "monotone"
+      }
+    },
+    {
+      "export": "gaugeReading",
+      "test": "tests/scenes/coulombs-law/derive.test.mjs",
+      "trend": {
+        "read": "force",
+        "scene": "gauge1",
+        "relation": "monotone"
+      }
+    },
+    {
+      "export": "gaugeReading",
+      "screen": 1,
+      "concept": "원자 규모에서 이온을 붙잡는 장치는 없습니다. 힘 측정기와 막대는 두 전하를 제자리에 붙잡아 두는 바깥 힘을 나타낸 그림입니다"
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "node": "circle1",
+      "dx": -60,
+      "dy": 0,
+      "read": [
+        "x1",
+        "x2",
+        "force"
+      ]
+    },
+    {
+      "op": "drag",
+      "node": "circle2",
+      "dx": 80,
+      "dy": 0,
+      "read": [
+        "x1",
+        "x2",
+        "force"
+      ]
+    },
+    {
+      "op": "drag",
+      "screen": 1,
+      "node": "circle2",
+      "dx": 60,
+      "dy": 0,
+      "read": [
+        "x1",
+        "x2",
+        "force"
+      ]
+    },
+    {
+      "op": "drag",
+      "node": "ruler",
+      "dx": 40,
+      "dy": 60,
+      "read": [
+        "x1",
+        "x2"
+      ]
+    },
+    {
+      "op": "touch",
+      "node": "circle2",
+      "dx": 40,
+      "dy": 0,
+      "read": [
+        "x1",
+        "x2",
+        "force"
+      ]
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order"
+    },
+    {
+      "op": "focus-highlight"
+    },
+    {
+      "op": "home-back"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "na": "this sim has no zoom control"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover",
+      "states": [ "macro-strong-close", "atomic-strong-close", "atomic-right-end" ]
+    },
+    {
+      "op": "hitbox",
+      "step": 6,
+      "tolPx": 4,
+      "maxShare": 0.04,
+      "views": [
+        {
+          "mode": "fixed"
+        }
+      ],
+      "poses": [
+        {
+          "name": "start"
+        },
+        {
+          "name": "macro-close",
+          "screen": 0,
+          "set": {
+            "object2.positionProperty": 0,
+            "object1.positionProperty": -0.015
+          }
+        },
+        {
+          "name": "macro-left-end",
+          "screen": 0,
+          "set": {
+            "object1.positionProperty": -0.05,
+            "object2.positionProperty": -0.035
+          }
+        },
+        {
+          "name": "macro-right-end",
+          "screen": 0,
+          "set": {
+            "object2.positionProperty": 0.05,
+            "object1.positionProperty": 0.035
+          }
+        },
+        {
+          "name": "macro-repel-strong",
+          "screen": 0,
+          "set": {
+            "object1.valueProperty": 0.00001,
+            "object2.valueProperty": 0.00001
+          }
+        },
+        {
+          "name": "atomic-close",
+          "screen": 1,
+          "set": {
+            "object2.positionProperty": 0,
+            "object1.positionProperty": -1e-11
+          }
+        },
+        {
+          "name": "atomic-ends",
+          "screen": 1,
+          "set": {
+            "object1.positionProperty": -5e-11,
+            "object2.positionProperty": 5e-11
+          }
+        }
+      ]
+    }
+  ]
+}

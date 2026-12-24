@@ -1,0 +1,636 @@
+{
+  "schemaVersion": 1,
+  "simId": "magnets-and-electromagnets",
+  "orbit": "observe",
+  "genuine3d": false,
+  "projection": "ortho",
+  "orbitView": {
+    "portraitZoom": 0.9,
+    "targetX": -60
+  },
+  "toggle": {
+    "corner": "bottom-left",
+    "dx": 0,
+    "dy": 66
+  },
+  "screens": [
+    {
+      "index": 0,
+      "readPaths": {
+        "compassPos": "compass.positionProperty.value",
+        "compassVisible": "compass.visibleProperty.value",
+        "compassAngle": "compass.needleAngleProperty.value",
+        "fieldOn": "barMagnet.fieldVisibleProperty.value",
+        "magnetPos": "barMagnet.positionProperty.value",
+        "magnetRot": "barMagnet.rotationProperty.value",
+        "magnetStrength": "barMagnet.strengthProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "field": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "compassNode": {
+          "path": [
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "magnetNode": {
+          "path": [
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "insideField": {
+          "path": [
+            1,
+            2,
+            3
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "panels": {
+          "path": [
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "fieldMeter": {
+          "path": [
+            1,
+            5
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "resetAll": {
+          "path": [
+            1,
+            6
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "field",
+          "mode": "opacity"
+        },
+        {
+          "node": "compassNode",
+          "mode": "opacity"
+        },
+        {
+          "node": "magnetNode",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "fieldMeter"
+      ],
+      "objects": [
+        {
+          "id": "needleField",
+          "node": "field",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "compass",
+          "node": "compassNode",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "compassVisible",
+          "node": "compassNode",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "magnet",
+          "node": "magnetNode",
+          "ref": "center",
+          "tol": 3
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "panels": "panels"
+      }
+    },
+    {
+      "index": 1,
+      "toggle": {
+        "corner": "bottom-left",
+        "dx": 0,
+        "dy": 66,
+        "landscape": {
+          "corner": "bottom-left", "dx": 0, "dy": 66, "size": "small",
+          "concepts": { "corner": "top-right", "dx": 0, "dy": 0, "anchor": { "node": "panels", "place": "left", "gap": 12 }, "maxWidth": 280 }
+        }
+      },
+      "readPaths": {
+        "compassPos": "compass.positionProperty.value",
+        "compassVisible": "compass.visibleProperty.value",
+        "compassAngle": "compass.needleAngleProperty.value",
+        "fieldOn": "electromagnet.fieldVisibleProperty.value",
+        "eLoops": "electromagnet.coil.numberOfLoopsProperty.value",
+        "eRadius": "electromagnet.coil.loopRadiusProperty.value",
+        "eWire": "electromagnet.coil.wireWidth",
+        "eSpacing": "electromagnet.coil.loopSpacing",
+        "eCharges": "electromagnet.coil.currentVisibleProperty.value",
+        "eFlow": "electromagnet.coil.currentFlowProperty.value",
+        "ePos": "electromagnet.positionProperty.value",
+        "eVoltage": "electromagnet.dcPowerSupply.voltageProperty.value",
+        "eCurrent": "electromagnet.coil.normalizedCurrentProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "emBg": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "field": {
+          "path": [
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "compassNode": {
+          "path": [
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "emFg": {
+          "path": [
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "emCharges": {
+          "path": [
+            1,
+            3,
+            0,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "dcNode": {
+          "path": [
+            1,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "acNode": {
+          "path": [
+            1,
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "dcPanel": {
+          "path": [
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "acPanel": {
+          "path": [
+            1,
+            5
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "panels": {
+          "path": [
+            1,
+            6
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "fieldMeter": {
+          "path": [
+            1,
+            7
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "timeControl": {
+          "path": [
+            1,
+            8
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "resetAll": {
+          "path": [
+            1,
+            9
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "emBg",
+          "mode": "opacity"
+        },
+        {
+          "node": "field",
+          "mode": "opacity"
+        },
+        {
+          "node": "compassNode",
+          "mode": "opacity"
+        },
+        {
+          "node": "emFg",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "fieldMeter"
+      ],
+      "objects": [
+        {
+          "id": "needleField",
+          "node": "field",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "compass",
+          "node": "compassNode",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "compassVisible",
+          "node": "compassNode",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "eCoil",
+          "node": [
+            "emBg",
+            "emFg"
+          ],
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "eDc",
+          "node": "dcNode",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "eAc",
+          "node": "acNode",
+          "prop": "visible",
+          "tol": 0
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "panels": "panels",
+        "timeControl": "timeControl"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "bar-magnet-moves",
+      "screen": 0,
+      "set": {
+        "barMagnet.positionProperty": {
+          "x": 250,
+          "y": 200
+        }
+      }
+    },
+    {
+      "name": "bar-magnet-compass-moves",
+      "screen": 0,
+      "set": {
+        "compass.positionProperty": {
+          "x": 520,
+          "y": 250
+        }
+      }
+    },
+    {
+      "name": "bar-magnet-turned",
+      "screen": 0,
+      "set": {
+        "barMagnet.rotationProperty": 1.2
+      }
+    },
+    {
+      "name": "bar-magnet-weak",
+      "screen": 0,
+      "set": {
+        "barMagnet.strengthPercentProperty": 25
+      }
+    },
+    {
+      "name": "bar-magnet-compass-hidden",
+      "screen": 0,
+      "set": {
+        "compass.visibleProperty": false
+      }
+    },
+    {
+      "name": "em-coil-moves",
+      "screen": 1,
+      "set": {
+        "electromagnet.positionProperty": {
+          "x": 300,
+          "y": 330
+        }
+      }
+    },
+    {
+      "name": "em-1-loop",
+      "screen": 1,
+      "set": {
+        "electromagnet.coil.numberOfLoopsProperty": 1
+      }
+    },
+    {
+      "name": "em-2-loops",
+      "screen": 1,
+      "set": {
+        "electromagnet.coil.numberOfLoopsProperty": 2
+      }
+    },
+    {
+      "name": "em-3-loops",
+      "screen": 1,
+      "set": {
+        "electromagnet.coil.numberOfLoopsProperty": 3
+      }
+    },
+    {
+      "name": "em-voltage-reversed",
+      "screen": 1,
+      "set": {
+        "electromagnet.dcPowerSupply.voltageProperty": -6
+      }
+    },
+    {
+      "name": "em-compass-moves",
+      "screen": 1,
+      "set": {
+        "compass.positionProperty": {
+          "x": 700,
+          "y": 300
+        }
+      }
+    },
+    {
+      "name": "em-field-off",
+      "screen": 1,
+      "set": {
+        "electromagnet.fieldVisibleProperty": false
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "coilLoopCenters",
+      "test": "tests/scenes/magnets-and-electromagnets/derive.test.mjs",
+      "trend": {
+        "read": "eLoops",
+        "scene": "eCoil",
+        "relation": "increasing"
+      },
+      "screen": 1
+    },
+    {
+      "export": "electronOnWire",
+      "concept": "전자의 앞뒤 깊이는 그림용이고, 위치·속도·방향은 모델 값입니다",
+      "screen": 1
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "screen": 0,
+      "node": "magnetNode",
+      "dx": -120,
+      "dy": 60,
+      "read": [
+        "magnetPos"
+      ]
+    },
+    {
+      "op": "drag",
+      "screen": 0,
+      "node": "compassNode",
+      "dx": 60,
+      "dy": -50,
+      "read": [
+        "compassPos"
+      ]
+    },
+    {
+      "op": "drag",
+      "screen": 1,
+      "node": "emFg",
+      "dx": -100,
+      "dy": 50,
+      "read": [
+        "ePos"
+      ]
+    },
+    {
+      "op": "drag",
+      "screen": 1,
+      "node": "compassNode",
+      "dx": 60,
+      "dy": -60,
+      "read": [
+        "compassPos"
+      ]
+    },
+    {
+      "op": "touch",
+      "screen": 0,
+      "node": "magnetNode",
+      "dx": -60,
+      "dy": 30,
+      "read": [
+        "magnetPos"
+      ]
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order"
+    },
+    {
+      "op": "focus-highlight"
+    },
+    {
+      "op": "home-back"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "na": "this sim has no zoom control"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover"
+    },
+    {
+      "op": "hitbox",
+      "step": 6,
+      "tolPx": 4,
+      "maxShare": 0.04,
+      "views": [
+        {
+          "mode": "fixed"
+        }
+      ],
+      "poses": [
+        {
+          "name": "start",
+          "screen": 0
+        },
+        {
+          "name": "turned",
+          "screen": 0,
+          "set": {
+            "barMagnet.rotationProperty": 0.8
+          }
+        },
+        {
+          "name": "compass-moved",
+          "screen": 0,
+          "set": {
+            "compass.positionProperty": {
+              "x": 640,
+              "y": 260
+            }
+          }
+        },
+        {
+          "name": "start",
+          "screen": 1
+        },
+        {
+          "name": "two-loops",
+          "screen": 1,
+          "set": {
+            "electromagnet.coil.numberOfLoopsProperty": 2
+          }
+        },
+        {
+          "name": "reversed",
+          "screen": 1,
+          "set": {
+            "electromagnet.dcPowerSupply.voltageProperty": -6
+          }
+        },
+        {
+          "name": "compass-on-coil",
+          "screen": 1,
+          "set": {
+            "compass.positionProperty": {
+              "x": 420,
+              "y": 330
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,755 @@
+{
+ "schemaVersion": 1,
+ "simId": "bsshs-compton",
+ "orbit": "observe",
+ "genuine3d": false,
+ "quality": {
+  "minPixelRatio": 0.75
+ },
+ "orbitView": {
+  "yaw": -0.38,
+  "pitch": 0.62,
+  "zoom": 1.3,
+  "portraitZoom": 0.95,
+  "targetX": 0,
+  "targetY": 0,
+  "portrait": {
+   "yaw": 1.35,
+   "pitch": 0.5,
+   "zoom": 2.4,
+   "targetX": -10,
+   "targetY": -600,
+   "pitchMin": 0.45,
+   "pitchMax": 0.55,
+   "zoomMin": 2.38,
+   "zoomMax": 2.4
+  }
+ },
+ "toggle": {
+  "corner": "bottom-right",
+  "dx": 6,
+  "dy": 152,
+  "portrait": {
+   "corner": "bottom-left",
+   "dx": -4,
+   "dy": 559
+  }
+ },
+ "screens": [
+  {
+   "index": 0,
+   "toggle": {
+    "corner": "bottom-right",
+    "dx": -36,
+    "dy": 0,
+    "size": "small",
+    "maxWidth": 136,
+    "anchor": {
+     "node": "buttons",
+     "place": "above",
+     "gap": 2
+    },
+    "portrait": {
+     "corner": "bottom-left",
+     "dx": -6,
+     "dy": 0,
+     "size": "small",
+     "anchor": {
+      "node": "panelRow",
+      "place": "above",
+      "gap": 2
+     }
+    },
+    "landscape": {
+     "corner": "bottom-right",
+     "dx": 0,
+     "dy": 63,
+     "size": "small",
+     "orbit": {
+      "corner": "top-left",
+      "dx": -8,
+      "dy": 34,
+      "compact": true,
+      "size": "small",
+      "maxWidth": 96
+     },
+     "small": {
+      "corner": "top-left",
+      "dx": -8,
+      "dy": 26,
+      "size": "small",
+      "orbit": {
+       "corner": "top-left",
+       "dx": -8,
+       "dy": 26,
+       "compact": true,
+       "info": "toggle",
+       "size": "small",
+       "maxWidth": 200,
+       "back": {
+        "corner": "top-left",
+        "dx": 192,
+        "dy": -12
+       }
+      }
+     }
+    }
+   },
+   "readPaths": {
+    "lambda": "incidentWavelengthProperty.value",
+    "energy": "incidentEnergyProperty.value",
+    "theta": "scatteringAngleProperty.value",
+    "lambdaPrime": "scatteredWavelengthProperty.value",
+    "shift": "wavelengthShiftProperty.value",
+    "p": "incidentMomentumProperty.value",
+    "pPrime": "scatteredMomentumProperty.value",
+    "pe": "electronMomentumProperty.value",
+    "phi": "recoilAngleProperty.value",
+    "ke": "electronKineticEnergyProperty.value",
+    "speed": "electronSpeedProperty.value"
+   },
+   "nodes": {
+    "stage": {
+     "path": [
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 18
+     }
+    },
+    "track2d": {
+     "path": [
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "axisGuide": {
+     "path": [
+      1,
+      2
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "tube2d": {
+     "path": [
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "tubeLabel": {
+     "path": [
+      1,
+      4
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 0
+     }
+    },
+    "incidentWave2d": {
+     "path": [
+      1,
+      5
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "scatteredWave2d": {
+     "path": [
+      1,
+      6
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "thetaArc": {
+     "path": [
+      1,
+      7
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "phiArc": {
+     "path": [
+      1,
+      8
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "thetaLabel": {
+     "path": [
+      1,
+      9
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 0
+     }
+    },
+    "phiLabel": {
+     "path": [
+      1,
+      10
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 0
+     }
+    },
+    "recoilArrow2d": {
+     "path": [
+      1,
+      11
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "movingElectron2d": {
+     "path": [
+      1,
+      12
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "recoilLabel": {
+     "path": [
+      1,
+      13
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 0
+     }
+    },
+    "electron2d": {
+     "path": [
+      1,
+      14
+     ],
+     "sig": {
+      "children": 0
+     }
+    },
+    "restLabel": {
+     "path": [
+      1,
+      15
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 0
+     }
+    },
+    "detector": {
+     "path": [
+      1,
+      16
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "detectorLabel": {
+     "path": [
+      1,
+      17
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 0
+     }
+    },
+    "note": {
+     "path": [
+      2
+     ],
+     "sig": {
+      "kind": "text"
+     }
+    },
+    "wavelengthSlider": {
+     "path": [
+      4,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "wavelengthLeft": {
+     "path": [
+      4,
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "wavelengthRight": {
+     "path": [
+      4,
+      1,
+      1,
+      0,
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "energySlider": {
+     "path": [
+      4,
+      1,
+      2,
+      0,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "angleSlider": {
+     "path": [
+      4,
+      1,
+      3,
+      0,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "angleThumb": {
+     "path": [
+      4,
+      1,
+      3,
+      0,
+      1,
+      1,
+      0,
+      4
+     ],
+     "sig": {
+      "kind": "shape"
+     }
+    },
+    "angleLeft": {
+     "path": [
+      4,
+      1,
+      3,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "angleRight": {
+     "path": [
+      4,
+      1,
+      3,
+      0,
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "buttons": {
+     "path": [
+      6
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "wavelengthThumb": {
+     "path": [
+      4,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      4
+     ],
+     "sig": {
+      "kind": "shape"
+     }
+    },
+    "panelRow": {
+     "path": [
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    }
+   },
+   "hide": [
+    {
+     "node": "track2d",
+     "mode": "opacity"
+    },
+    {
+     "node": "tube2d",
+     "mode": "opacity"
+    },
+    {
+     "node": "incidentWave2d",
+     "mode": "opacity"
+    },
+    {
+     "node": "scatteredWave2d",
+     "mode": "opacity"
+    },
+    {
+     "node": "recoilArrow2d",
+     "mode": "opacity"
+    },
+    {
+     "node": "movingElectron2d",
+     "mode": "opacity",
+     "enforce": true
+    },
+    {
+     "node": "electron2d",
+     "mode": "opacity"
+    },
+    {
+     "node": "detector",
+     "mode": "opacity"
+    }
+   ],
+   "orbitHide": [
+    "axisGuide",
+    "tubeLabel",
+    "thetaArc",
+    "phiArc",
+    "thetaLabel",
+    "phiLabel",
+    "recoilLabel",
+    "restLabel",
+    "detectorLabel",
+    "note"
+   ],
+   "pickYield": [],
+   "objects": [
+    {
+     "id": "detector",
+     "node": "detector",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "arm",
+     "node": "detector",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "tube",
+     "node": "tube2d",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "electron",
+     "node": "electron2d",
+     "ref": "center",
+     "tol": 2
+    },
+    {
+     "id": "incidentWave",
+     "node": "incidentWave2d",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "scatteredWave",
+     "node": "scatteredWave2d",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "recoilArrow",
+     "node": "recoilArrow2d",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "recoilArrowOn",
+     "node": "recoilArrow2d",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "recoilElectron",
+     "node": "movingElectron2d",
+     "ref": "center",
+     "tol": 2
+    },
+    {
+     "id": "recoilElectronOn",
+     "node": "movingElectron2d",
+     "prop": "visible",
+     "tol": 0
+    }
+   ],
+   "controls": {
+    "resetAll": "buttons",
+    "detector": "detector",
+    "wavelengthSlider": "wavelengthSlider",
+    "wavelengthLeft": "wavelengthLeft",
+    "wavelengthRight": "wavelengthRight",
+    "energySlider": "energySlider",
+    "angleSlider": "angleSlider",
+    "angleLeft": "angleLeft",
+    "angleRight": "angleRight"
+   }
+  }
+ ],
+ "states": [
+  {
+   "name": "c0",
+   "case": "경계: 산란각 0° (71 pm) — 파장 변화 0, 반동 에너지 0"
+  },
+  {
+   "name": "c1",
+   "case": "경계: 산란각 180° (71 pm) — 파장 변화 4.852 pm, 전자는 정면으로"
+  },
+  {
+   "name": "c2",
+   "case": "산란각 90° (71 pm) — 파장 변화 = 콤프턴 파장"
+  },
+  {
+   "name": "c3",
+   "case": "20 pm, 45° — 에너지·운동량 보존"
+  },
+  {
+   "name": "c4",
+   "case": "에너지로 입력: 100 keV, 60°"
+  },
+  {
+   "name": "c5",
+   "case": "가장 짧은 파장 5 pm, 180° — 반동 전자가 빠름(상대론)"
+  },
+  {
+   "name": "c6",
+   "case": "가장 긴 파장 100 pm, 120°"
+  },
+  {
+   "name": "c7",
+   "case": "50 pm, 30° — 앞쪽 산란"
+  },
+  {
+   "name": "theta-150",
+   "set": {
+    "scatteringAngleProperty": 150
+   }
+  },
+  {
+   "name": "theta-10",
+   "set": {
+    "scatteringAngleProperty": 10
+   }
+  }
+ ],
+ "derived": [
+  {
+   "export": "waveCurve",
+   "test": "tests/scenes/bsshs-compton/derive.test.mjs",
+   "trend": {
+    "read": "lambdaPrime",
+    "scene": "scatteredWave",
+    "relation": "increasing"
+   }
+  },
+  {
+   "export": "recoilArrow",
+   "test": "tests/scenes/bsshs-compton/derive.test.mjs",
+   "trend": {
+    "read": "phi",
+    "scene": "recoilArrow",
+    "relation": "increasing"
+   }
+  }
+ ],
+ "operations": [
+  {
+   "op": "drag",
+   "node": "detector",
+   "dx": -90,
+   "dy": 40,
+   "read": [
+    "theta",
+    "lambdaPrime",
+    "phi"
+   ]
+  },
+  {
+   "op": "drag",
+   "node": "angleThumb",
+   "dx": 60,
+   "dy": 0,
+   "read": [
+    "theta",
+    "lambdaPrime"
+   ]
+  },
+  {
+   "op": "drag",
+   "node": "wavelengthThumb",
+   "dx": -40,
+   "dy": 0,
+   "read": [
+    "lambda",
+    "energy",
+    "lambdaPrime"
+   ]
+  },
+  {
+   "op": "touch",
+   "node": "detector",
+   "dx": -30,
+   "dy": 20,
+   "read": [
+    "theta",
+    "lambdaPrime"
+   ]
+  },
+  {
+   "op": "pinch"
+  },
+  {
+   "op": "tab-order",
+   "na": "V15 measured: the 2D build exposes no Tab stop (Tab order 2D [] and 3D []), so there is no sequence to compare"
+  },
+  {
+   "op": "focus-highlight",
+   "na": "the 2D build has no focusable element (see tab-order), so no focus highlight exists to compare"
+  },
+  {
+   "op": "home-back",
+   "na": "single-screen sim, no home screen"
+  },
+  {
+   "op": "screens"
+  },
+  {
+   "op": "reset-all"
+  },
+  {
+   "op": "pause"
+  },
+  {
+   "op": "zoom",
+   "na": "this sim has no zoom control"
+  },
+  {
+   "op": "resize"
+  },
+  {
+   "op": "view-switch"
+  },
+  {
+   "op": "no-cover"
+  },
+  {
+   "op": "hitbox",
+   "step": 6,
+   "tolPx": 4,
+   "maxShare": 0.04,
+   "views": [
+    {
+     "mode": "fixed"
+    }
+   ],
+   "poses": [
+    {
+     "name": "start"
+    },
+    {
+     "name": "theta-0",
+     "set": {
+      "scatteringAngleProperty": 0
+     }
+    },
+    {
+     "name": "theta-90",
+     "set": {
+      "scatteringAngleProperty": 90
+     }
+    },
+    {
+     "name": "theta-150",
+     "set": {
+      "scatteringAngleProperty": 150
+     }
+    },
+    {
+     "name": "theta-180",
+     "set": {
+      "scatteringAngleProperty": 180
+     }
+    },
+    {
+     "name": "theta-30-short",
+     "set": {
+      "incidentWavelengthProperty": 5,
+      "scatteringAngleProperty": 30
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Accepted limit (owner rule: PhET physics and layout unchanged): for θ above about 168° (pose sweep: 17 of 273 poses) the sim's own layout puts the detector on the incident beam line, so the 3D beam passes through the detector's shield, cable and preamp there, as the 2D drawing overlaps the beam too."
+ ]
+}

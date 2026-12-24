@@ -1,0 +1,30 @@
+{
+  "simId": "faradays-electromagnetic-lab",
+  "schemaVersion": 1,
+  "groups": [
+    { "id": "magnet", "name": "자석과 전자석" },
+    { "id": "coil", "name": "검출 코일" },
+    { "id": "result", "name": "유도 결과" },
+    { "id": "basic", "name": "기본" }
+  ],
+  "measurements": [
+    { "key": "time", "name": "시간", "unit": "s", "group": "basic" },
+    { "key": "magneticField", "name": "자석의 세기 (자석 안쪽 자기장, 모델의 눈금)", "short": "자석의 세기", "unit": "G", "classUnit": { "unit": "T", "factor": 0.0001 }, "primary": true, "order": 1, "hint": "자석 안쪽의 자기장. 클수록 강한 자석", "group": "magnet" },
+    { "key": "electromagnetTurns", "name": "전자석 코일의 감은 수", "unit": "", "group": "magnet" },
+    { "key": "sourceVoltage", "name": "전자석 전원의 전압", "short": "전원 전압", "unit": "V", "primary": true, "order": 2, "hint": "전자석에 거는 전압", "group": "magnet" },
+    { "key": "coilCurrent", "name": "전자석 전류 (모델 값, 최대 = 1)", "unit": "", "group": "magnet", "kind": "model" },
+    { "key": "coilTurns", "name": "검출 코일의 감은 수", "short": "검출 코일 감은 수", "unit": "", "primary": true, "order": 3, "hint": "많을수록 유도 기전력이 커짐", "group": "coil" },
+    { "key": "loopArea", "name": "검출 코일 한 바퀴의 면적 (최대의 %)", "unit": "%", "group": "coil" },
+    { "key": "magneticFlux", "name": "검출 코일 한 바퀴의 자기 선속 (모델 값)", "unit": "", "group": "result", "kind": "model" },
+    { "key": "fluxChangeRate", "name": "자기 선속의 변화율 ΔΦ/Δt (모델 값)", "unit": "1/s", "group": "result", "kind": "model" },
+    { "key": "emf", "name": "유도 기전력 (모델 값)", "short": "유도 기전력", "unit": "", "primary": true, "order": 4, "precision": 3, "hint": "상대값. 크기는 세기, 부호는 전류 방향", "group": "result", "kind": "model" },
+    { "key": "emfPerFluxRate", "name": "기전력 ÷ 선속 변화율", "unit": "", "group": "result", "kind": "model" },
+    { "key": "inducedCurrent", "name": "유도 전류 (모델 값, 기전력에 비례하다가 ±1에서 잘림)", "unit": "", "group": "result", "kind": "model" },
+    { "key": "peakEmf", "name": "최근 최대 기전력 크기 (모델 값)", "unit": "", "group": "result", "kind": "model" }
+  ],
+  "graphs": [
+    { "id": "field-vs-current", "title": "전자석 전류의 크기와 자석의 세기 (자석의 세기는 크기만 기록되므로 전류 방향을 한쪽으로 두고 기록)", "x": "coilCurrent", "y": "magneticField", "fit": "linear" },
+    { "id": "emf-vs-flux-rate", "title": "자기 선속의 변화율과 유도 기전력", "x": "fluxChangeRate", "y": "emf", "fit": "linear" },
+    { "id": "peak-emf-vs-turns", "title": "검출 코일의 감은 수와 최대 기전력", "x": "coilTurns", "y": "peakEmf", "fit": "linear" }
+  ]
+}

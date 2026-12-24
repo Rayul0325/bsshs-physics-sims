@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "simId": "rutherford-scattering",
+  "orbit": "none",
+  "orbitReason": "orbit none on both screens (decided per screen). The scattering happens in the plane of the observation window: the alpha tracks are the model's own positions in that plane and the deflection angle is the reading of this sim. A turned camera foreshortens the plane, so a 90 degree deflection would no longer look like 90 degrees and the tracks would leave the 2D scale bar they are read against. The fixed view is orthographic and square to the plane, so every track, angle and position is exactly PhET's; 3D adds real objects (lead source, brass collimator, gold foil, vacuum chamber, a nucleus ball to the scale bar). Because of that, depth only orders things: the drawn nucleus, the dashed energy-level circles and the plum pudding sit behind the alpha-particle plane by their own size, so a track that comes closer than the drawn nucleus radius (the model is a point-charge Coulomb force) passes in front of it, as in the 2D picture, instead of through it.",
+  "genuine3d": false,
+  "projection": "ortho",
+  "toggle": {
+    "corner": "bottom-left",
+    "dx": 0,
+    "dy": 66,
+    "landscape": { "corner": "bottom-left", "dx": 0, "dy": 30, "concepts": { "corner": "top-left", "dx": 0, "dy": 0, "maxWidth": 100 } }
+  },
+  "screens": [
+    {
+      "index": 0,
+      "toggle": {
+        "corner": "bottom-left",
+        "dx": 0,
+        "dy": 66,
+        "landscape": {
+          "corner": "bottom-left",
+          "fraction": { "x": 0.6, "y": 1 },
+          "dx": 0,
+          "dy": 0,
+          "concepts": { "corner": "bottom-left", "dx": -6, "dy": 0, "maxWidth": 140 }
+        }
+      },
+      "readPaths": {
+        "gunOn": "gun.onProperty.value",
+        "running": "runningProperty.value",
+        "energy": "alphaParticleEnergyProperty.value",
+        "scene": "sceneProperty.value",
+        "protons": "protonCountProperty.value",
+        "neutrons": "neutronCountProperty.value",
+        "particles": "particles",
+        "atoms": "atomSpace.atoms",
+        "boundsMinX": "bounds.minX",
+        "boundsMaxX": "bounds.maxX"
+      },
+      "nodes": {
+        "view": { "path": [], "sig": { "kind": "node", "children": 17 } },
+        "gunNozzle": { "path": [ 2, 0 ], "sig": { "kind": "shape", "children": 0 } },
+        "gunBody": { "path": [ 2, 1 ], "sig": { "kind": "shape", "children": 0 } },
+        "gunButton": { "path": [ 2, 2 ], "sig": { "kind": "node", "children": 1 } },
+        "beam": { "path": [ 4 ], "sig": { "kind": "shape", "children": 0 } },
+        "target": { "path": [ 5 ], "sig": { "kind": "node", "children": 1 } },
+        "tinyBox": { "path": [ 6 ], "sig": { "kind": "node", "children": 1 } },
+        "spaceGroup": { "path": [ 7 ], "sig": { "kind": "node", "children": 2 } },
+        "nucleusSpace": { "path": [ 7, 0 ], "sig": { "kind": "node", "children": 0 } },
+        "atomSpace": { "path": [ 7, 1 ], "sig": { "kind": "node", "children": 0 } },
+        "dashed": { "path": [ 8 ], "sig": { "kind": "shape", "children": 0 } },
+        "playPause": { "path": [ 10 ], "sig": { "kind": "node", "children": 2 } },
+        "step": { "path": [ 11 ], "sig": { "kind": "node", "children": 2 } },
+        "resetAll": { "path": [ 12 ], "sig": { "kind": "node", "children": 2 } }
+      },
+      "hide": [
+        { "node": "gunNozzle", "mode": "opacity" },
+        { "node": "gunBody", "mode": "opacity" },
+        { "node": "beam", "mode": "opacity" },
+        { "node": "target", "mode": "opacity" },
+        { "node": "nucleusSpace", "mode": "opacity" },
+        { "node": "atomSpace", "mode": "opacity" }
+      ],
+      "orbitHide": [],
+      "objects": [
+        { "id": "source", "node": "gunBody", "ref": "center", "tol": 1.5 },
+        { "id": "collimator", "node": "gunNozzle", "ref": "center", "tol": 1.5 },
+        { "id": "beam", "node": "beam", "prop": "visible", "tol": 0 },
+        { "id": "foil", "node": "target", "ref": "center", "tol": 2 },
+        { "id": "chamber", "node": "spaceGroup", "ref": "center", "tol": 1 },
+        { "id": "atomView", "node": "atomSpace", "prop": "visible", "tol": 0 },
+        { "id": "nucleusView", "node": "nucleusSpace", "prop": "visible", "tol": 0 },
+        { "id": "nucleus", "node": "nucleusSpace", "ref": "center", "tol": 1 },
+        { "id": "nucleons", "node": "nucleusSpace", "ref": "center", "tol": 1 },
+        { "id": "alphaParticles", "node": "spaceGroup", "ref": "center", "tol": 1 }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "playPause": "playPause",
+        "step": "step",
+        "gun": "gunButton"
+      }
+    },
+    {
+      "index": 1,
+      "toggle": {
+        "corner": "bottom-left",
+        "dx": 0,
+        "dy": 66,
+        "concepts": {
+          "corner": "bottom-right",
+          "anchor": { "node": "resetAll", "place": "above", "gap": 12 },
+          "maxWidth": 250
+        },
+        "portrait": { "corner": "bottom-left", "dx": 0, "dy": 66 },
+        "landscape": {
+          "corner": "bottom-left",
+          "fraction": { "x": 0.6, "y": 1 },
+          "dx": 0,
+          "dy": 0,
+          "concepts": {
+            "corner": "bottom-right",
+            "fraction": { "x": 1, "y": 0.8 },
+            "dx": 2,
+            "dy": 0,
+            "maxWidth": 176
+          }
+        }
+      },
+      "readPaths": {
+        "gunOn": "gun.onProperty.value",
+        "running": "runningProperty.value",
+        "energy": "alphaParticleEnergyProperty.value",
+        "particles": "particles",
+        "boundsMinX": "bounds.minX",
+        "boundsMaxX": "bounds.maxX"
+      },
+      "nodes": {
+        "view": { "path": [], "sig": { "kind": "node", "children": 15 } },
+        "gunNozzle": { "path": [ 2, 0 ], "sig": { "kind": "shape", "children": 0 } },
+        "gunBody": { "path": [ 2, 1 ], "sig": { "kind": "shape", "children": 0 } },
+        "gunButton": { "path": [ 2, 2 ], "sig": { "kind": "node", "children": 1 } },
+        "beam": { "path": [ 4 ], "sig": { "kind": "shape", "children": 0 } },
+        "target": { "path": [ 5 ], "sig": { "kind": "node", "children": 1 } },
+        "tinyBox": { "path": [ 6 ], "sig": { "kind": "node", "children": 1 } },
+        "plumSpace": { "path": [ 7 ], "sig": { "kind": "node", "children": 0 } },
+        "dashed": { "path": [ 8 ], "sig": { "kind": "shape", "children": 0 } },
+        "playPause": { "path": [ 10 ], "sig": { "kind": "node", "children": 2 } },
+        "step": { "path": [ 11 ], "sig": { "kind": "node", "children": 2 } },
+        "resetAll": { "path": [ 12 ], "sig": { "kind": "node", "children": 2 } }
+      },
+      "hide": [
+        { "node": "gunNozzle", "mode": "opacity" },
+        { "node": "gunBody", "mode": "opacity" },
+        { "node": "beam", "mode": "opacity" },
+        { "node": "target", "mode": "opacity" },
+        { "node": "plumSpace", "mode": "opacity" }
+      ],
+      "orbitHide": [],
+      "objects": [
+        { "id": "source", "node": "gunBody", "ref": "center", "tol": 1.5 },
+        { "id": "collimator", "node": "gunNozzle", "ref": "center", "tol": 1.5 },
+        { "id": "beam", "node": "beam", "prop": "visible", "tol": 0 },
+        { "id": "foil", "node": "target", "ref": "center", "tol": 2 },
+        { "id": "chamber", "node": "plumSpace", "ref": "center", "tol": 1 },
+        { "id": "pudding", "node": "plumSpace", "ref": "center", "tol": 2 },
+        { "id": "alphaParticles", "node": "plumSpace", "ref": "center", "tol": 1 }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "playPause": "playPause",
+        "step": "step",
+        "gun": "gunButton"
+      }
+    }
+  ],
+  "states": [
+    { "name": "gun-on", "set": { "gun.onProperty": true } },
+    { "name": "nucleus-scene", "screen": 0, "set": { "sceneProperty": "nucleus" } },
+    { "name": "protons-20", "screen": 0, "set": { "protonCountProperty": 20 } },
+    { "name": "protons-100", "screen": 0, "set": { "protonCountProperty": 100 } },
+    { "name": "energy-min", "set": { "alphaParticleEnergyProperty": 50 } },
+    { "name": "atom-scene", "screen": 0, "set": { "sceneProperty": "atom" } },
+    { "name": "gun-off", "set": { "gun.onProperty": false } }
+  ],
+  "derived": [
+    {
+      "export": "nuclearRadius",
+      "screen": 0,
+      "test": "tests/scenes/rutherford-scattering/derive.test.mjs",
+      "trend": { "read": "protons", "scene": "nucleus", "relation": "increasing" }
+    },
+    {
+      "export": "nucleonLattice",
+      "screen": 0,
+      "test": "tests/scenes/rutherford-scattering/derive.test.mjs",
+      "trend": { "read": "protons", "scene": "nucleons", "relation": "increasing" },
+      "concept": "원자핵 규모의 핵자 자리는 그림입니다",
+      "when": { "read": "scene", "equals": "nucleus" }
+    },
+    {
+      "export": "energyLevelRadii",
+      "screen": 0,
+      "concept": "원자 규모의 점·준위 원 크기는 그림입니다",
+      "when": { "read": "scene", "equals": "atom" }
+    },
+    {
+      "export": "puddingElectrons",
+      "screen": 1,
+      "concept": "자두 푸딩 원자(톰슨 모형) 그림: 양전하 구름, 전자, 알파입자의 크기와 전자 자리는 실제 비율이 아닙니다"
+    }
+  ],
+  "operations": [
+    { "op": "drag", "node": "gunButton", "dx": 0, "dy": 0, "read": [ "gunOn" ] },
+    { "op": "click", "node": "playPause", "dx": 0, "dy": 0, "read": [ "running" ] },
+    { "op": "touch", "node": "gunButton", "dx": 0, "dy": 0, "read": [ "gunOn" ] },
+    { "op": "pinch", "na": "orbit is none on both screens (the fixed, square-on view is the experiment view: deflection angles are read in the plane), so there is no camera to pinch" },
+    { "op": "tab-order", "na": "this PhET build (1.1.28) has no keyboard focus targets: V15 measured 0 Tab stops on the 2D page as well as the 3D page (3D [] vs 2D []), so there is no order or highlight to compare" },
+    { "op": "focus-highlight", "na": "this PhET build (1.1.28) has no keyboard focus targets: V15 measured 0 Tab stops on the 2D page as well as the 3D page (3D [] vs 2D []), so there is no order or highlight to compare" },
+    { "op": "home-back" },
+    { "op": "screens" },
+    { "op": "reset-all" },
+    { "op": "pause" },
+    { "op": "zoom", "na": "this sim has no zoom control" },
+    { "op": "resize" },
+    { "op": "view-switch" },
+    { "op": "no-cover" },
+    { "op": "hitbox", "na": "no grabbable scene object: every press goes to a PhET control that stays 2D (alpha source button, play/pause, step, scene radio buttons, sliders); the 3D source, foil, chamber, nucleus and particles are not dragged in this sim" }
+  ]
+}

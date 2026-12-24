@@ -1,0 +1,364 @@
+{
+ "schemaVersion": 1,
+ "simId": "magnet-and-compass",
+ "orbit": "observe",
+ "genuine3d": false,
+ "projection": "ortho",
+ "orbitView": {
+  "portraitZoom": 0.9,
+  "targetX": -60
+ },
+ "toggle": {
+  "corner": "bottom-left",
+  "dx": 0,
+  "dy": 66
+ },
+ "notes": {
+  "screens": "The sim has one screen (막대자석, BarMagnetScreen of faradays-electromagnetic-lab). It is 3D: bar magnet, compass, needle grid.",
+  "depth": "Depth (z) is a drawing choice: the PhET model is planar. Lanes, back to front: wall -122, needle sheet -105, compass -50 (half depth 8: bezel torus tube 5, glass cover to +7.8), bar magnet |z| <= 25 (250 x 50 x 50). The model lets the magnet and the compass be dragged anywhere in the plane, also over each other; with these lanes the compass front (-42) stays 17 px behind the magnet back (-25) in every pose, in both views. Same order as PhET draws them (needles, compass, magnet). The camera is orthographic, so the 「고정」 picture does not change with depth.",
+  "physics": "Needle grid = PhET FieldNode sprite instances (position, angle, alpha = FieldNode.normalizeMagnitude of Magnet.getFieldVector), the in-plane field of the model; 「돌려 보기」 shows the kit caption 「이 시뮬레이션의 계산은 평면 기준입니다」. Compass needle angle, position, visibility; magnet position, rotation, strength: model readouts. Inner needles: positions read from PhET FieldInsideBarMagnetNode, shade = insideNeedleShare(strength) = the node opacity (V13 row insideNeedles).",
+  "kept2d": [
+   "Field meter (자기장 측정기): a measuring tool with text readouts, kept as PhET 2D over the scene and hidden in 「돌려 보기」 (orbitHide).",
+   "Earth picture (지구 보기): a translucent drawing (opacity 0.6, diameter 360 px) over the magnet, kept as PhET 2D in 「고정」 and hidden in 「돌려 보기」. A 3D globe of that size centred on the magnet would reach 180 px in depth and cut the compass and the needle sheet; a flattened globe would be a wrong shape. The Earth is an illustration of the magnet direction, not a model quantity."
+  ]
+ },
+ "screens": [
+  {
+   "index": 0,
+   "readPaths": {
+    "compassPos": "compass.positionProperty.value",
+    "compassVisible": "compass.visibleProperty.value",
+    "compassAngle": "compass.needleAngleProperty.value",
+    "fieldOn": "barMagnet.fieldVisibleProperty.value",
+    "magnetPos": "barMagnet.positionProperty.value",
+    "magnetRot": "barMagnet.rotationProperty.value",
+    "magnetStrength": "barMagnet.strengthProperty.value"
+   },
+   "nodes": {
+    "view": {
+     "path": [],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "field": {
+     "path": [
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "compassNode": {
+     "path": [
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "magnetNode": {
+     "path": [
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 4
+     }
+    },
+    "insideField": {
+     "path": [
+      1,
+      2,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 14
+     }
+    },
+    "earth": {
+     "path": [
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "panels": {
+     "path": [
+      1,
+      4
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "fieldMeter": {
+     "path": [
+      1,
+      5
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 4
+     }
+    },
+    "resetAll": {
+     "path": [
+      1,
+      6
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    }
+   },
+   "hide": [
+    {
+     "node": "field",
+     "mode": "opacity"
+    },
+    {
+     "node": "compassNode",
+     "mode": "opacity"
+    },
+    {
+     "node": "magnetNode",
+     "mode": "opacity"
+    }
+   ],
+   "orbitHide": [
+    "fieldMeter",
+    "earth"
+   ],
+   "objects": [
+    {
+     "id": "needleField",
+     "node": "field",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "compass",
+     "node": "compassNode",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "compassVisible",
+     "node": "compassNode",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "magnet",
+     "node": "magnetNode",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "insideNeedles",
+     "node": "insideField",
+     "prop": "opacity",
+     "relation": "equal",
+     "tol": 0.005
+    }
+   ],
+   "controls": {
+    "resetAll": "resetAll",
+    "panels": "panels"
+   }
+  }
+ ],
+ "states": [
+  {
+   "name": "magnet-moves",
+   "set": {
+    "barMagnet.positionProperty": {
+     "x": 250,
+     "y": 200
+    }
+   }
+  },
+  {
+   "name": "compass-moves",
+   "set": {
+    "compass.positionProperty": {
+     "x": 520,
+     "y": 250
+    }
+   }
+  },
+  {
+   "name": "magnet-turned",
+   "set": {
+    "barMagnet.rotationProperty": 1.2
+   }
+  },
+  {
+   "name": "magnet-weak",
+   "set": {
+    "barMagnet.strengthPercentProperty": 25
+   }
+  },
+  {
+   "name": "magnet-half",
+   "set": {
+    "barMagnet.strengthPercentProperty": 50
+   }
+  },
+  {
+   "name": "magnet-full",
+   "set": {
+    "barMagnet.strengthPercentProperty": 100
+   }
+  },
+  {
+   "name": "magnet-over-compass",
+   "set": {
+    "barMagnet.positionProperty": {
+     "x": 540,
+     "y": 270
+    }
+   }
+  },
+  {
+   "name": "field-off",
+   "set": {
+    "barMagnet.fieldVisibleProperty": false
+   }
+  },
+  {
+   "name": "compass-hidden",
+   "set": {
+    "compass.visibleProperty": false
+   }
+  }
+ ],
+ "derived": [
+  {
+   "export": "insideNeedleShare",
+   "test": "tests/scenes/magnet-and-compass/derive.test.mjs",
+   "trend": {
+    "read": "magnetStrength",
+    "scene": "insideNeedles",
+    "relation": "increasing"
+   }
+  }
+ ],
+ "operations": [
+  {
+   "op": "drag",
+   "node": "magnetNode",
+   "dx": -120,
+   "dy": 60,
+   "read": [
+    "magnetPos"
+   ]
+  },
+  {
+   "op": "drag",
+   "node": "compassNode",
+   "dx": 60,
+   "dy": -50,
+   "read": [
+    "compassPos"
+   ]
+  },
+  {
+   "op": "touch",
+   "node": "magnetNode",
+   "dx": -60,
+   "dy": 30,
+   "read": [
+    "magnetPos"
+   ]
+  },
+  {
+   "op": "pinch"
+  },
+  {
+   "op": "tab-order"
+  },
+  {
+   "op": "focus-highlight"
+  },
+  {
+   "op": "home-back",
+   "na": "single-screen sim, no home screen"
+  },
+  {
+   "op": "screens"
+  },
+  {
+   "op": "reset-all"
+  },
+  {
+   "op": "pause"
+  },
+  {
+   "op": "zoom",
+   "na": "this sim has no zoom control"
+  },
+  {
+   "op": "resize"
+  },
+  {
+   "op": "view-switch"
+  },
+  {
+   "op": "no-cover"
+  },
+  {
+   "op": "hitbox",
+   "step": 6,
+   "tolPx": 4,
+   "maxShare": 0.04,
+   "views": [
+    {
+     "mode": "fixed"
+    }
+   ],
+   "poses": [
+    {
+     "name": "start"
+    },
+    {
+     "name": "turned",
+     "set": {
+      "barMagnet.rotationProperty": 0.8
+     }
+    },
+    {
+     "name": "compass-under-magnet",
+     "set": {
+      "compass.positionProperty": {
+       "x": 470,
+       "y": 300
+      }
+     }
+    },
+    {
+     "name": "compass-moved",
+     "set": {
+      "compass.positionProperty": {
+       "x": 640,
+       "y": 260
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

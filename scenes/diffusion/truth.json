@@ -1,0 +1,472 @@
+{
+  "schemaVersion": 1,
+  "simId": "diffusion",
+  "orbit": "none",
+  "orbitReason": "orbit none (owner decision: fixed 3D only). The particle model is two-dimensional: positions and velocities live in the plane of the box front and nothing moves along the depth. The fixed view shows the real box depth (the model's container.depth, 4000 pm) with the particles in one layer at half depth; turning the camera would reveal that flat sheet and suggest depth motion the model does not compute. The fixed view keeps every horizontal position exactly PhET's at the front plane (the oblique depth cue is vertical only), so the 2D scale, centre-of-mass markers, flow-rate arrows and the dashed divider line still line up with the 3D box.",
+  "genuine3d": false,
+  "toggle": {
+    "corner": "bottom-left",
+    "dx": 108,
+    "dy": 60,
+    "landscape": {
+      "corner": "top-left",
+      "dx": 0,
+      "dy": 0,
+      "concepts": {
+        "corner": "bottom-left",
+        "dx": 0,
+        "dy": 20
+      }
+    }
+  },
+  "toggleNote": "bottom-left, 108 px in and 52 px up: right of the scale tool's label (layout x 38..62) and below its ticks, left of the flow-rate arrows (layout x >= 312), above the navigation bar; measured at 1280x800 and 390x844",
+  "screens": [
+    {
+      "index": 0,
+      "orbit": "none",
+      "toggle": {"corner": "bottom-left", "dx": 108, "dy": 60, "concepts": {"corner": "top-left", "anchor": {"node": "dataBox", "place": "right", "gap": 6}, "maxWidth": 190}, "portrait": {"corner": "bottom-left", "dx": 108, "dy": 60}, "landscape": {"corner": "top-left", "dx": 0, "dy": 0, "concepts": {"corner": "bottom-left", "dx": 0, "dy": 20}, "small": {"corner": "top-right", "dx": 0, "dy": 0, "collapse": true, "concepts": {"corner": "top-left", "dy": -8, "anchor": {"node": "dataBox", "place": "right", "gap": 4}, "maxWidth": 94}}}},
+      "readPaths": {
+        "mvt": "modelViewTransform.matrix.entries",
+        "containerWidth": "container.widthProperty.value",
+        "containerHeight": "container.height",
+        "containerDepth": "container.depth",
+        "wallThickness": "container.wallThickness",
+        "containerPos": "container.position",
+        "dividerX": "container.dividerX",
+        "dividerThickness": "container.dividerThickness",
+        "divided": "container.isDividedProperty.value",
+        "p1": "particleSystem.particles1",
+        "p2": "particleSystem.particles2",
+        "radius1": "particleSystem.particle1Settings.radiusProperty.value",
+        "radius2": "particleSystem.particle2Settings.radiusProperty.value",
+        "radiusMax1": "particleSystem.particle1Settings.radiusProperty.range.max",
+        "radiusMax2": "particleSystem.particle2Settings.radiusProperty.range.max",
+        "playing": "isPlayingProperty.value",
+        "count1": "particleSystem.particle1Settings.numberOfParticlesProperty.value",
+        "count2": "particleSystem.particle2Settings.numberOfParticlesProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 13
+          }
+        },
+        "flowRate1": {
+          "path": [
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "timeControls": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "playPause": {
+          "path": [
+            2,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "dataBox": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "settings": {
+          "path": [
+            5,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "count1Up": {
+          "path": [
+            5,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "dividerButton": {
+          "path": [
+            5,
+            0,
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "tools": {
+          "path": [
+            5,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "scale": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "container": {
+          "path": [
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "divider": {
+          "path": [
+            7,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "dividerDashed": {
+          "path": [
+            7,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "dividerSolid": {
+          "path": [
+            7,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "walls": {
+          "path": [
+            7,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "particleSystem": {
+          "path": [
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "centerOfMass1": {
+          "path": [
+            9
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "centerOfMass2": {
+          "path": [
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "flowRate2": {
+          "path": [
+            11
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "stopwatch": {
+          "path": [
+            12
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "walls",
+          "mode": "opacity"
+        },
+        {
+          "node": "dividerSolid",
+          "mode": "opacity"
+        },
+        {
+          "node": "particleSystem",
+          "mode": "visible"
+        }
+      ],
+      "orbitHide": [],
+      "objects": [
+        {
+          "id": "container",
+          "node": "walls",
+          "prop": "width",
+          "tol": 1.5,
+          "coverOk": true
+        },
+        {
+          "id": "divider",
+          "node": "dividerSolid",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "dividerFace",
+          "node": "dividerSolid",
+          "tol": 1.5
+        },
+        {
+          "id": "dividerHandle",
+          "node": "divider",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "particles",
+          "node": "particleSystem",
+          "prop": "visible",
+          "tol": 0
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "playPause": "playPause",
+        "dividerButton": "dividerButton",
+        "count1Up": "count1Up"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "filled",
+      "set": {
+        "isPlayingProperty": false,
+        "particleSystem.particle1Settings.numberOfParticlesProperty": 40,
+        "particleSystem.particle2Settings.numberOfParticlesProperty": 30
+      }
+    },
+    {
+      "name": "radius-75",
+      "set": {
+        "isPlayingProperty": false,
+        "particleSystem.particle1Settings.radiusProperty": 75,
+        "particleSystem.particle2Settings.radiusProperty": 100
+      }
+    },
+    {
+      "name": "radius-175",
+      "set": {
+        "isPlayingProperty": false,
+        "particleSystem.particle1Settings.radiusProperty": 175,
+        "particleSystem.particle2Settings.radiusProperty": 200
+      }
+    },
+    {
+      "name": "divider-out",
+      "set": {
+        "isPlayingProperty": false,
+        "container.isDividedProperty": false
+      }
+    },
+    {
+      "name": "radius-250",
+      "set": {
+        "isPlayingProperty": false,
+        "particleSystem.particle1Settings.radiusProperty": 250,
+        "particleSystem.particle2Settings.radiusProperty": 250
+      }
+    },
+    {
+      "name": "divider-in",
+      "set": {
+        "isPlayingProperty": false,
+        "container.isDividedProperty": true
+      }
+    },
+    {
+      "name": "flow-scale-on",
+      "set": {
+        "isPlayingProperty": false,
+        "particleSystem.particle1Settings.numberOfParticlesProperty": 60,
+        "particleSystem.particle2Settings.numberOfParticlesProperty": 60,
+        "container.isDividedProperty": false
+      },
+      "viewSet": {
+        "viewProperties.dataExpandedProperty": true,
+        "viewProperties.particleFlowRateVisibleProperty": true,
+        "viewProperties.centerOfMassVisibleProperty": true,
+        "viewProperties.scaleVisibleProperty": true
+      }
+    },
+    {
+      "name": "stopwatch-flow-scale-on",
+      "set": {
+        "isPlayingProperty": false,
+        "particleSystem.particle1Settings.numberOfParticlesProperty": 60,
+        "particleSystem.particle2Settings.numberOfParticlesProperty": 60,
+        "container.isDividedProperty": false,
+        "stopwatch.isVisibleProperty": true
+      },
+      "viewSet": {
+        "viewProperties.dataExpandedProperty": true,
+        "viewProperties.particleFlowRateVisibleProperty": true,
+        "viewProperties.centerOfMassVisibleProperty": true,
+        "viewProperties.scaleVisibleProperty": true
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "particleViewRadius",
+      "test": "tests/scenes/diffusion/derive.test.mjs",
+      "trend": {
+        "read": "radius1",
+        "scene": "particles",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "particleDepth",
+      "concept": "입자 앞뒤 깊이만 그림용(평면 모형)"
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "node": "dividerButton",
+      "dx": 0,
+      "dy": 0,
+      "read": [
+        "divided"
+      ],
+      "readNote": "no play-area object is dragged in this sim (the box and the divider are moved only by the divider button; the stopwatch is a 2D tool hidden at start), so the drag row presses the divider button: same end state as 2D"
+    },
+    {
+      "op": "click",
+      "node": "playPause",
+      "read": [
+        "playing"
+      ],
+      "readNote": "the play/pause button, not a spinner arrow: a spinner arrow fires again while held, and under machine load the press lasts long enough to repeat (measured: count 90 on the 3D page vs 10 on the 2D page for one press), so its end state depends on timing, not on the scene"
+    },
+    {
+      "op": "touch",
+      "node": "dividerButton",
+      "dx": 0,
+      "dy": 0,
+      "read": [
+        "divided"
+      ]
+    },
+    {
+      "op": "pinch",
+      "na": "orbit is none (fixed experiment view only, the particle model is two-dimensional), so there is no camera to pinch"
+    },
+    {
+      "op": "tab-order"
+    },
+    {
+      "op": "focus-highlight"
+    },
+    {
+      "op": "home-back"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "na": "this sim has no zoom control"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover",
+      "states": [ "flow-scale-on", "stopwatch-flow-scale-on" ]
+    }
+  ]
+}

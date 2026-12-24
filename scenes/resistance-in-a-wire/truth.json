@@ -1,0 +1,656 @@
+{
+  "schemaVersion": 1,
+  "simId": "resistance-in-a-wire",
+  "orbit": "observe",
+  "genuine3d": true,
+  "projection": "ortho",
+  "orbitView": {
+    "yaw": -0.5,
+    "pitch": 0.2,
+    "zoom": 1,
+    "targetX": 0,
+    "targetY": -132,
+    "portrait": {
+      "yaw": -0.8,
+      "pitch": 0.28,
+      "zoom": 0.75,
+      "targetX": -85,
+      "targetY": -24
+    }
+  },
+  "toggle": {
+    "corner": "top-left",
+    "dx": 0,
+    "dy": 0,
+    "landscape": {
+      "corner": "top-left",
+      "dx": -12,
+      "dy": -12,
+      "size": "small",
+      "orbit": {
+        "corner": "top-left",
+        "dx": -12,
+        "dy": -12,
+        "size": "small",
+        "back": {
+          "corner": "bottom-left",
+          "dx": 0,
+          "dy": 22
+        }
+      }
+    }
+  },
+  "notes": {
+    "screens": "The sim has one screen (저항: 도선의 저항, ResistanceInAWireScreen, no home screen). It is 3D: the wire.",
+    "geometry": "The wire is a real cylinder in the WireNode frame. Length = PhET WireShapeConstants.lengthToWidth(L) (15..500 layout px), diameter = areaToHeight(A) (180 px at 15 cm², the face area is proportional to A). The 「고정」 view is orthographic with the oblique shear x' = x + 0.4 z (PhET PERSPECTIVE_FACTOR 0.4), which turns the circular end face into PhET's end ellipse and keeps the length, so the 3D outline is PhET's 2D outline (V13 width/height rows). 「돌려 보기」 removes the shear: true circular cross-section.",
+    "rotation": "observe: rotating shows the real circular cross-section and the impurities through the depth of the wire; it does not mislead because nothing in this sim is an in-plane measurement (no ruler, no angle). The white arrow under the wire is a 2D annotation tied to the 2D layout, hidden in 「돌려 보기」.",
+    "genuine3d": "true: the model quantities are those of a 3D wire (length L and cross-sectional area A of R = ρL/A); nothing is computed in a plane, so the kit caption 「계산은 평면 기준」 would be wrong here.",
+    "physics": "Wire length and end-face diameter: PhET's own mapping of the model L and A (derive.mjs wireView, tested against the source constants); R read back from the drawn geometry equals ρL/A of the model (resistanceFromView, V14 trend against resistanceProperty). Impurity dots: PhET's own centres (DotsCanvasNode.dotCenters, view data read at start) and count rule (impurityDotCount = resistivityToNumberOfDots, tested by replaying PhET's loop); each dot gets a depth inside the cylinder chosen so its 「고정」 projection is exactly PhET's dot (placeDots, tested). The depth of a dot is a drawing choice: PhET's dots are an illustration of impurity density, not positions of real atoms.",
+    "colours": "Conductor: PhET's own end-face fill read at run time from the wireEnd node. Dots: PhET paints them with the canvas colour black; drawn with the text token (near black). Contacts and posts: kit metal/rubber tokens.",
+    "depth": "Static scene, nothing is draggable: the wire (|z| <= 92.8 incl. contacts) stands on two insulating posts in the z = 0 plane down to the bench top at layout y 600; studio wall at z -140.",
+    "kept2d": [
+      "Formula letters ρ and L, the equals sign and the dividing line (PhET 2D). R and A are redrawn behind the wire (see letters).",
+      "Slider panel, value readouts and reset button: PhET controls.",
+      "White arrow under the wire: 2D annotation, kept in 「고정」, hidden in 「돌려 보기」 (orbitHide)."
+    ],
+    "orbitView": "Start views chosen by projecting the wire's corners for the largest, default, thinnest and shortest wire (scene-work orbitfit.mjs): the whole wire and its posts stay inside the display above the navigation bar (margin >= 43 px at 1280x800, >= 59 px at 390x844) and the left end face (the cross-section) faces the camera.",
+    "letters": "PhET draws the wire over the formula; the 3D canvas lies under all 2D. The letters that can reach the wire (R: no size cap, 7/R0·R+1 up to 21001 at 2000 Ω; A: up to 15× at 15 cm², reaches the wire top) are hidden in 2D (hide opacity, restored by the kit in 2D) and redrawn as screen-space layers behind the 3D wire from PhET's own glyph, font, fill and matrices; their size comes from the model through derive letterScale (V13 width/height/centre rows against the hidden nodes, V14 trend). ρ and L (largest scale 15, bottom 280 px at 1280 vs the wire top >= 441 px) never reach the wire and stay PhET 2D. Same-colour overlaps (A over ρ/L, all blue) look the same in either order; R stays under ρ, L, A as in PhET. The see-through conductor would let the letters show through it (돌려 보기, QA round 4): a colourless depth mask of the wire's silhouette around the letter pass hides them wherever the wire is, as PhET's opaque wire does.",
+    "toggle": "Top-left corner of the display: the bottom-left place covered the foot of the left post at the largest wire (QA round 4); the top-left is empty at every L, A, ρ (the formula starts right of it). Round 17: the toggle keeps one spot in 고정 and 돌려 보기 at every size (QA flagged the landscape jump top-left → bottom-left); on the low landscape phones (landscape.small, screen toggle) it sits left of the reset button, because the top-left covered the largest wire in 돌려 보기 at 568x320; the 「고정 시점으로」 row has its own bottom-left spot."
+  },
+  "screens": [
+    {
+      "index": 0,
+      "toggle": {
+        "corner": "top-left",
+        "dx": 0,
+        "dy": 0,
+        "landscape": {
+          "corner": "top-left",
+          "dx": -12,
+          "dy": -12,
+          "size": "small",
+          "orbit": {
+            "corner": "top-left",
+            "dx": -12,
+            "dy": -12,
+            "size": "small",
+            "back": {
+              "corner": "bottom-left",
+              "dx": 0,
+              "dy": 22
+            }
+          },
+          "small": {
+            "corner": "bottom-right",
+            "dx": 0,
+            "dy": 0,
+            "size": "small",
+            "anchor": {
+              "node": "resetAll",
+              "place": "left",
+              "gap": 14
+            },
+            "orbit": {
+              "corner": "bottom-right",
+              "dx": 0,
+              "dy": 0,
+              "size": "small",
+              "anchor": {
+                "node": "resetAll",
+                "place": "left",
+                "gap": 14
+              },
+              "back": {
+                "corner": "bottom-left",
+                "dx": 0,
+                "dy": 22
+              }
+            }
+          }
+        }
+      },
+      "readPaths": {
+        "resistivity": "resistivityProperty.value",
+        "length": "lengthProperty.value",
+        "area": "areaProperty.value",
+        "resistance": "resistanceProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "formula": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "wireNode": {
+          "path": [
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "wireBody": {
+          "path": [
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "wireEnd": {
+          "path": [
+            1,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "dots": {
+          "path": [
+            1,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "arrow": {
+          "path": [
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "controlPanel": {
+          "path": [
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "rhoSlider": {
+          "path": [
+            1,
+            3,
+            1,
+            1,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "rhoThumb": {
+          "path": [
+            1,
+            3,
+            1,
+            1,
+            0,
+            2,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 2
+          }
+        },
+        "lengthSlider": {
+          "path": [
+            1,
+            3,
+            1,
+            1,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "lengthThumb": {
+          "path": [
+            1,
+            3,
+            1,
+            1,
+            1,
+            2,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 2
+          }
+        },
+        "areaSlider": {
+          "path": [
+            1,
+            3,
+            1,
+            1,
+            2,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "areaThumb": {
+          "path": [
+            1,
+            3,
+            1,
+            1,
+            2,
+            2,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "letters": {
+          "path": [
+            1,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "letterR": {
+          "path": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "textR": {
+          "path": [
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "letterA": {
+          "path": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "textA": {
+          "path": [
+            1,
+            0,
+            0,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "wireBody",
+          "mode": "opacity"
+        },
+        {
+          "node": "wireEnd",
+          "mode": "opacity"
+        },
+        {
+          "node": "dots",
+          "mode": "opacity"
+        },
+        {
+          "node": "letterR",
+          "mode": "opacity"
+        },
+        {
+          "node": "letterA",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "arrow"
+      ],
+      "objects": [
+        {
+          "id": "wire",
+          "node": "wireNode",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "wireBodyWidth",
+          "node": "wireBody",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "wireBodyHeight",
+          "node": "wireBody",
+          "prop": "height",
+          "tol": 2
+        },
+        {
+          "id": "endFace",
+          "node": "wireEnd",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "endFaceHeight",
+          "node": "wireEnd",
+          "prop": "height",
+          "tol": 2
+        },
+        {
+          "id": "endFaceWidth",
+          "node": "wireEnd",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "dots",
+          "node": "dots",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "dotCandidates",
+          "node": "dots",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "letterR",
+          "node": "letterR",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "letterRAt",
+          "node": "letterR",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "letterRHeight",
+          "node": "letterR",
+          "prop": "height",
+          "tol": 2
+        },
+        {
+          "id": "letterA",
+          "node": "letterA",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "letterAAt",
+          "node": "letterA",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "letterAHeight",
+          "node": "letterA",
+          "prop": "height",
+          "tol": 2
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "resistivity": "rhoSlider",
+        "length": "lengthSlider",
+        "area": "areaSlider"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "tiny",
+      "set": {
+        "resistivityProperty": 0.01,
+        "lengthProperty": 0.1,
+        "areaProperty": 0.01
+      }
+    },
+    {
+      "name": "high-R",
+      "set": {
+        "resistivityProperty": 0.02,
+        "lengthProperty": 20,
+        "areaProperty": 0.01
+      }
+    },
+    {
+      "name": "thin-short",
+      "set": {
+        "resistivityProperty": 0.1,
+        "lengthProperty": 3,
+        "areaProperty": 1
+      }
+    },
+    {
+      "name": "medium",
+      "set": {
+        "resistivityProperty": 0.3,
+        "lengthProperty": 8,
+        "areaProperty": 4
+      }
+    },
+    {
+      "name": "thick-long",
+      "set": {
+        "resistivityProperty": 0.8,
+        "lengthProperty": 16,
+        "areaProperty": 12
+      }
+    },
+    {
+      "name": "largest",
+      "set": {
+        "resistivityProperty": 1,
+        "lengthProperty": 20,
+        "areaProperty": 15
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "wireView",
+      "test": "tests/scenes/resistance-in-a-wire/derive.test.mjs",
+      "trend": {
+        "read": "length",
+        "scene": "wireBodyWidth",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "resistanceFromView",
+      "test": "tests/scenes/resistance-in-a-wire/derive.test.mjs",
+      "trend": {
+        "read": "resistance",
+        "scene": "wire",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "impurityDotCount",
+      "test": "tests/scenes/resistance-in-a-wire/derive.test.mjs",
+      "trend": {
+        "read": "resistivity",
+        "scene": "dotCandidates",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "placeDots",
+      "test": "tests/scenes/resistance-in-a-wire/derive.test.mjs",
+      "trend": {
+        "read": "resistivity",
+        "scene": "dots",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "letterScale",
+      "test": "tests/scenes/resistance-in-a-wire/derive.test.mjs",
+      "trend": {
+        "read": "resistance",
+        "scene": "letterR",
+        "relation": "increasing"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "node": "rhoThumb",
+      "dx": 0,
+      "dy": -60,
+      "read": [
+        "resistivity",
+        "resistance"
+      ]
+    },
+    {
+      "op": "drag",
+      "node": "lengthThumb",
+      "dx": 0,
+      "dy": 50,
+      "read": [
+        "length",
+        "resistance"
+      ]
+    },
+    {
+      "op": "drag",
+      "node": "areaThumb",
+      "dx": 0,
+      "dy": -40,
+      "read": [
+        "area",
+        "resistance"
+      ]
+    },
+    {
+      "op": "touch",
+      "node": "areaThumb",
+      "dx": 0,
+      "dy": 40,
+      "read": [
+        "area"
+      ]
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order"
+    },
+    {
+      "op": "focus-highlight"
+    },
+    {
+      "op": "home-back",
+      "na": "single-screen sim, no home screen"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "na": "this sim has no zoom control"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover",
+      "states": [
+        "largest"
+      ]
+    }
+  ]
+}

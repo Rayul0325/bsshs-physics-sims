@@ -1,0 +1,653 @@
+{
+  "schemaVersion": 1,
+  "simId": "bending-light",
+  "orbitReason": "orbit none on all three screens (decided per screen): every screen is read against the protractor / intensity meter / speed-time-wave sensors, and the rays (model rays, drawn by PhET in 2D on top of this scene) only make sense in the plane of the experiment. A turning camera would make the beam lie off its protractor and sensors and mislead the angle reading, and PhET's wave view is a 2D canvas that cannot turn. The fixed view is the experiment view; 3D adds real objects (laser, glass, water), not a second viewpoint.",
+  "orbit": "none",
+  "genuine3d": false,
+  "toggle": {
+    "corner": "bottom-right",
+    "dx": 0,
+    "dy": 130,
+    "landscape": {
+      "corner": "top-right",
+      "dx": 0,
+      "dy": 0
+    }
+  },
+  "screens": [
+    {
+      "index": 0,
+      "toggle": {
+        "corner": "bottom-right",
+        "dx": 0,
+        "dy": 0,
+        "anchor": { "node": "resetAll", "place": "above", "gap": 8 },
+        "portrait": { "corner": "bottom-left", "dx": 0, "dy": 0, "anchor": { "node": "toolbox", "place": "above", "gap": 12 } },
+        "landscape": { "corner": "top-right", "dx": 0, "dy": 0 }
+      },
+      "readPaths": {
+        "topR": "topMediumProperty.value.color.r",
+        "topG": "topMediumProperty.value.color.g",
+        "topB": "topMediumProperty.value.color.b",
+        "bottomR": "bottomMediumProperty.value.color.r",
+        "bottomG": "bottomMediumProperty.value.color.g",
+        "bottomB": "bottomMediumProperty.value.color.b",
+        "laserOn": "laser.onProperty.value",
+        "laserDir": "laser.directionUnitVector",
+        "emission": "laser.emissionPointProperty.value",
+        "bottomIndex": "indexOfRefractionOfBottomMediumProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "topMedium": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "bottomMedium": {
+          "path": [
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "interface": {
+          "path": [
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "shape"
+          }
+        },
+        "laser": {
+          "path": [
+            10
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "laserBody": {
+          "path": [
+            10,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "toolbox": {
+          "path": [
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "topPanel": {
+          "path": [
+            12,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "bottomPanel": {
+          "path": [
+            12,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "resetAll": {
+          "path": [
+            11,
+            2
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "topMedium",
+          "mode": "opacity"
+        },
+        {
+          "node": "bottomMedium",
+          "mode": "opacity"
+        },
+        {
+          "node": "laser",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [],
+      "objects": [
+        {
+          "id": "laser",
+          "node": "laserBody",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "interface",
+          "node": "interface",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "topMedium",
+          "node": "topMedium",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "bottomMedium",
+          "node": "bottomMedium",
+          "prop": "visible",
+          "tol": 0
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "topPanel": "topPanel",
+        "bottomPanel": "bottomPanel"
+      }
+    },
+    {
+      "index": 1,
+      "toggle": {
+        "corner": "bottom-right",
+        "dx": 0,
+        "dy": 0,
+        "anchor": { "node": "resetAll", "place": "above", "gap": 8 },
+        "portrait": { "corner": "bottom-right", "dx": 0, "dy": 130 },
+        "landscape": { "corner": "top-left", "dx": 0, "dy": 0 }
+      },
+      "readPaths": {
+        "envR": "environmentMediumProperty.value.color.r",
+        "envG": "environmentMediumProperty.value.color.g",
+        "envB": "environmentMediumProperty.value.color.b",
+        "prismR": "prismMediumProperty.value.color.r",
+        "prismG": "prismMediumProperty.value.color.g",
+        "prismB": "prismMediumProperty.value.color.b",
+        "prismCount": "prisms.length",
+        "laserOn": "laser.onProperty.value",
+        "laserDir": "laser.directionUnitVector",
+        "emission": "laser.emissionPointProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "environment": {
+          "path": [
+            0
+          ],
+          "sig": {
+            "kind": "shape"
+          }
+        },
+        "prismLayer": {
+          "path": [
+            7,
+            2
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "laser": {
+          "path": [
+            13
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "laserBody": {
+          "path": [
+            13,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "toolbox": {
+          "path": [
+            7,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "envPanel": {
+          "path": [
+            14,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "laserPanel": {
+          "path": [
+            14,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "resetAll": {
+          "path": [
+            14,
+            3
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "environment",
+          "mode": "opacity"
+        },
+        {
+          "node": "prismLayer",
+          "mode": "layer"
+        },
+        {
+          "node": "laser",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [],
+      "objects": [
+        {
+          "id": "laser",
+          "node": "laserBody",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "environment",
+          "node": "environment",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "prisms",
+          "node": "prismLayer",
+          "prop": "visible",
+          "tol": 0
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "envPanel": "envPanel",
+        "laserPanel": "laserPanel"
+      }
+    },
+    {
+      "index": 2,
+      "toggle": {
+        "corner": "bottom-right",
+        "dx": 0,
+        "dy": 0,
+        "anchor": { "node": "resetAll", "place": "above", "gap": 8 },
+        "portrait": { "corner": "bottom-left", "dx": 0, "dy": 0, "anchor": { "node": "toolbox", "place": "above", "gap": 12 } },
+        "landscape": { "corner": "top-right", "dx": 0, "dy": 0 }
+      },
+      "readPaths": {
+        "topR": "topMediumProperty.value.color.r",
+        "topG": "topMediumProperty.value.color.g",
+        "topB": "topMediumProperty.value.color.b",
+        "bottomR": "bottomMediumProperty.value.color.r",
+        "bottomG": "bottomMediumProperty.value.color.g",
+        "bottomB": "bottomMediumProperty.value.color.b",
+        "laserOn": "laser.onProperty.value",
+        "laserDir": "laser.directionUnitVector",
+        "emission": "laser.emissionPointProperty.value",
+        "bottomIndex": "indexOfRefractionOfBottomMediumProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "topMedium": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "bottomMedium": {
+          "path": [
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "interface": {
+          "path": [
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "shape"
+          }
+        },
+        "laser": {
+          "path": [
+            10
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "laserBody": {
+          "path": [
+            10,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "toolbox": {
+          "path": [
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "topPanel": {
+          "path": [
+            12,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "bottomPanel": {
+          "path": [
+            12,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "resetAll": {
+          "path": [
+            11,
+            4
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "topMedium",
+          "mode": "opacity"
+        },
+        {
+          "node": "bottomMedium",
+          "mode": "opacity"
+        },
+        {
+          "node": "laser",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [],
+      "objects": [
+        {
+          "id": "laser",
+          "node": "laserBody",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "interface",
+          "node": "interface",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "topMedium",
+          "node": "topMedium",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "bottomMedium",
+          "node": "bottomMedium",
+          "prop": "visible",
+          "tol": 0
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "topPanel": "topPanel",
+        "bottomPanel": "bottomPanel"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "intro-air-water-45",
+      "case": "공기 → 물, 입사각 45° → 굴절각 32.05°, v = c/1.333, λₙ = 650/1.333 nm",
+      "screen": 0
+    },
+    {
+      "name": "intro-air-glass-60",
+      "case": "공기 → 유리, 입사각 60° → 굴절각 35.28°",
+      "screen": 0
+    },
+    {
+      "name": "intro-glass-air-total-reflection",
+      "case": "경계: 유리 → 공기, 입사각 43° (임계각보다 큼) → 전반사, 굴절 빛 0 %",
+      "screen": 0
+    },
+    {
+      "name": "more-laser-moved",
+      "set": {
+        "laser.emissionPointProperty": {
+          "x": -1.2e-05,
+          "y": 6e-06
+        }
+      },
+      "screen": 2
+    },
+    {
+      "name": "more-laser-on",
+      "set": {
+        "laser.onProperty": true
+      },
+      "screen": 2
+    },
+    {
+      "name": "more-laser-moved-again",
+      "set": {
+        "laser.emissionPointProperty": {
+          "x": -7e-06,
+          "y": 9e-06
+        }
+      },
+      "screen": 2
+    },
+    {
+      "name": "prism-1",
+      "case": "프리즘 화면: 공기 → 유리 사각 프리즘 면, 입사각 30° → 굴절각 19.48°",
+      "screen": 1
+    },
+    {
+      "name": "prism-2",
+      "case": "프리즘 화면: 공기 → 유리 사각 프리즘 면, 입사각 30° → 굴절각 19.48°",
+      "screen": 1
+    },
+    {
+      "name": "prism-3",
+      "case": "프리즘 화면: 공기 → 유리 사각 프리즘 면, 입사각 30° → 굴절각 19.48°",
+      "screen": 1
+    },
+    {
+      "name": "prism-laser-moved",
+      "set": {
+        "laser.emissionPointProperty": {
+          "x": -9e-06,
+          "y": -4e-06
+        }
+      },
+      "screen": 1
+    }
+  ],
+  "derived": [
+    {
+      "export": "prismOutline",
+      "test": "tests/scenes/bending-light/derive.test.mjs",
+      "screen": 1,
+      "trend": {
+        "read": "prismCount",
+        "scene": "prisms",
+        "relation": "increasing"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "node": "laserBody",
+      "dx": -60,
+      "dy": 40,
+      "read": [
+        "laserDir",
+        "emission"
+      ]
+    },
+    {
+      "op": "touch",
+      "node": "laserBody",
+      "dx": -40,
+      "dy": 30,
+      "read": [
+        "laserDir",
+        "emission"
+      ]
+    },
+    {
+      "op": "pinch",
+      "na": "orbit is none on every screen (fixed experiment view only), so there is no camera to pinch"
+    },
+    {
+      "op": "tab-order",
+      "na": "this PhET build has no keyboard focus targets (no PDOM): the 2D page has 0 Tab stops on every screen (measured: Tab never leaves the body), so there is no order or highlight to compare"
+    },
+    {
+      "op": "focus-highlight",
+      "na": "this PhET build has no keyboard focus targets (no PDOM): the 2D page has 0 Tab stops on every screen (measured: Tab never leaves the body), so there is no order or highlight to compare"
+    },
+    {
+      "op": "home-back"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "na": "this sim has no zoom control"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover"
+    },
+    {
+      "op": "hitbox",
+      "step": 6,
+      "tolPx": 4,
+      "maxShare": 0.04,
+      "views": [
+        {
+          "mode": "fixed"
+        }
+      ],
+      "poses": [
+        {
+          "name": "start"
+        },
+        {
+          "name": "laser-low",
+          "set": {
+            "laser.emissionPointProperty": {
+              "x": -1.4e-05,
+              "y": 4e-06
+            }
+          }
+        },
+        {
+          "name": "laser-steep",
+          "set": {
+            "laser.emissionPointProperty": {
+              "x": -3e-06,
+              "y": 1.2e-05
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "screenNotes": {
+    "0": "안내 (Intro): 3D = laser pointer, water/glass media (model colour); rays, wave fronts, normal, protractor, intensity meter stay PhET 2D on top",
+    "1": "프리즘 (Prisms): 3D = laser pointer with knob, glass prisms (outline from the model prism shapes, depth lane per prism), environment medium; rays and tools stay 2D on top",
+    "2": "더 많은 도구 (More Tools): same as Intro; speed / time (wave) sensors, protractor and intensity meter stay PhET 2D (measuring tools)"
+  }
+}

@@ -1,0 +1,921 @@
+{
+  "schemaVersion": 1,
+  "simId": "charges-and-fields",
+  "orbit": "none",
+  "orbitReason": "orbit none (the sim has one screen). Every quantity on this screen is a value in the plane of the charges, read with 2D tools in that plane: the field arrows and the potential colour map are the field of the charges in that plane only (the sim computes nothing off it), the E-field sensor values, the voltage sensor, the equipotential lines and their labels, the 1 m grid and the measuring tape. A turned camera would detach every reading from what it measures. The PhET panels stay where they are with their controls in 2D; their backgrounds are drawn in 3D behind the charge plane so that, as in PhET, a charge dragged over a panel is seen on top of it. The fixed view is orthographic and square to the plane, so every charge, sensor, arrow and line is exactly where PhET draws it; depth only orders things (charges and sensors in PhET's own paint order, one lane each, so two of them never cut into each other).",
+  "genuine3d": false,
+  "projection": "ortho",
+  "toggle": {
+    "corner": "top-left",
+    "dx": 0,
+    "dy": 0
+  },
+  "screens": [
+    {
+      "index": 0,
+      "readPaths": {
+        "charges": "chargedParticles._array",
+        "sensorField": "electricFieldSensors._array[0].electricFieldProperty.value",
+        "firstCharge": "chargedParticles._array[0].positionProperty.value",
+        "fieldOn": "isElectricFieldVisibleProperty.value",
+        "directionOnly": "isElectricFieldDirectionOnlyProperty.value",
+        "potentialOn": "isElectricPotentialVisibleProperty.value",
+        "gridOn": "isGridVisibleProperty.value",
+        "playAreaCharged": "isPlayAreaChargedProperty.value",
+        "probePos": "electricPotentialSensor.positionProperty.value",
+        "probeV": "electricPotentialSensor.electricPotentialProperty.value",
+        "lineCount": "electricPotentialLines._array.length",
+        "lines": "electricPotentialLines._array"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 11
+          }
+        },
+        "potentialMap": {
+          "path": [
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "grid": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "gridLines": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "gridMinor": {
+          "path": [
+            1,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "fieldArrows": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "linePaths": {
+          "path": [
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "toolboxBg": {
+          "path": [
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "toolboxProbe": {
+          "path": [
+            4,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "toolboxTape": {
+          "path": [
+            4,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "controlBg": {
+          "path": [
+            5,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "cbField": {
+          "path": [
+            5,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "cbDirection": {
+          "path": [
+            5,
+            1,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "cbPotential": {
+          "path": [
+            5,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "cbValues": {
+          "path": [
+            5,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "cbGrid": {
+          "path": [
+            5,
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "resetAll": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "bin": {
+          "path": [
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "binBg": {
+          "path": [
+            7,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "binPositive": {
+          "path": [
+            7,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "binPositiveIcon": {
+          "path": [
+            7,
+            1,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "binNegative": {
+          "path": [
+            7,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "binNegativeIcon": {
+          "path": [
+            7,
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "binSensor": {
+          "path": [
+            7,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "binSensorIcon": {
+          "path": [
+            7,
+            1,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "dragLayer": {
+          "path": [
+            8
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "potentialSensor": {
+          "path": [
+            9
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "potentialMap",
+          "mode": "visible"
+        },
+        {
+          "node": "fieldArrows",
+          "mode": "opacity"
+        },
+        {
+          "node": "gridLines",
+          "mode": "opacity"
+        },
+        {
+          "node": "linePaths",
+          "mode": "layer"
+        },
+        {
+          "node": "toolboxBg",
+          "mode": "opacity"
+        },
+        {
+          "node": "controlBg",
+          "mode": "opacity"
+        },
+        {
+          "node": "bin",
+          "mode": "art"
+        },
+        {
+          "node": "dragLayer",
+          "mode": "art"
+        }
+      ],
+      "orbitHide": [],
+      "pickYield": [
+        {
+          "node": "dragLayer",
+          "perChild": true,
+          "yieldTo": [
+            "cbField",
+            "cbDirection",
+            "cbPotential",
+            "cbValues",
+            "cbGrid",
+            "resetAll",
+            "toolboxProbe",
+            "toolboxTape",
+            "binPositive",
+            "binNegative",
+            "binSensor"
+          ]
+        }
+      ],
+      "pools": [
+        {
+          "id": "charges",
+          "list": "chargedParticles._array",
+          "parent": "dragLayer",
+          "match": "modelElement"
+        },
+        {
+          "id": "sensors",
+          "list": "electricFieldSensors._array",
+          "parent": "dragLayer",
+          "match": "modelElement"
+        }
+      ],
+      "objects": [
+        {
+          "id": "charges",
+          "pool": "charges",
+          "ref": "origin",
+          "tol": 1
+        },
+        {
+          "id": "charge-set",
+          "pool": "charges",
+          "prop": "points",
+          "ref": "origin",
+          "tol": 1
+        },
+        {
+          "id": "sensors",
+          "pool": "sensors",
+          "ref": "origin",
+          "tol": 1
+        },
+        {
+          "id": "fieldArrows",
+          "node": "fieldArrows",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "gridLines",
+          "node": "grid",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "equipotentials",
+          "node": "linePaths",
+          "prop": "points",
+          "tol": 2
+        },
+        {
+          "id": "potentialProbe",
+          "node": "potentialSensor",
+          "ref": "origin",
+          "tol": 1
+        },
+        {
+          "id": "controlBoard",
+          "node": "controlBg",
+          "tol": 1
+        },
+        {
+          "id": "controlBoardWidth",
+          "node": "controlBg",
+          "prop": "width",
+          "tol": 1
+        },
+        {
+          "id": "toolboxBoard",
+          "node": "toolboxBg",
+          "tol": 1
+        },
+        {
+          "id": "binBoard",
+          "node": "binBg",
+          "tol": 1
+        },
+        {
+          "id": "binBoardWidth",
+          "node": "binBg",
+          "prop": "width",
+          "tol": 1
+        },
+        {
+          "id": "binPositiveBall",
+          "node": "binPositiveIcon",
+          "tol": 1
+        },
+        {
+          "id": "binNegativeBall",
+          "node": "binNegativeIcon",
+          "tol": 1
+        },
+        {
+          "id": "binSensorBall",
+          "node": "binSensorIcon",
+          "tol": 1
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "fieldCheckbox": "cbField",
+        "potentialCheckbox": "cbPotential",
+        "gridCheckbox": "cbGrid",
+        "positiveBin": "binPositive"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "pair",
+      "add": [
+        {
+          "factory": "addPositiveCharge",
+          "tandem": "chargedParticleGroupTandem",
+          "set": {
+            "positionProperty": {
+              "x": -1,
+              "y": 0.5
+            },
+            "isActiveProperty": true
+          }
+        },
+        {
+          "factory": "addNegativeCharge",
+          "tandem": "chargedParticleGroupTandem",
+          "set": {
+            "positionProperty": {
+              "x": 1.2,
+              "y": -0.3
+            },
+            "isActiveProperty": true
+          }
+        },
+        {
+          "factory": "addElectricFieldSensor",
+          "tandem": "electricFieldSensorGroupTandem",
+          "set": {
+            "positionProperty": {
+              "x": 0,
+              "y": 1
+            },
+            "isActiveProperty": true
+          }
+        },
+        {
+          "factory": "addElectricPotentialLine",
+          "args": [
+            {
+              "$vector": [
+                -0.4,
+                0.2
+              ]
+            }
+          ]
+        },
+        {
+          "factory": "addElectricPotentialLine",
+          "args": [
+            {
+              "$vector": [
+                1.5,
+                -0.9
+              ]
+            }
+          ]
+        }
+      ],
+      "set": {
+        "isElectricPotentialVisibleProperty": true,
+        "isGridVisibleProperty": true,
+        "areValuesVisibleProperty": true,
+        "electricPotentialSensor.isActiveProperty": true,
+        "electricPotentialSensor.positionProperty": {
+          "x": -2,
+          "y": -1
+        }
+      }
+    },
+    {
+      "name": "interleaved",
+      "add": [
+        {
+          "factory": "addPositiveCharge",
+          "tandem": "chargedParticleGroupTandem",
+          "set": {
+            "positionProperty": {
+              "x": -1.5,
+              "y": 0
+            },
+            "isActiveProperty": true
+          }
+        },
+        {
+          "factory": "addElectricFieldSensor",
+          "tandem": "electricFieldSensorGroupTandem",
+          "set": {
+            "positionProperty": {
+              "x": 0,
+              "y": 1
+            },
+            "isActiveProperty": true
+          }
+        },
+        {
+          "factory": "addNegativeCharge",
+          "tandem": "chargedParticleGroupTandem",
+          "set": {
+            "positionProperty": {
+              "x": 1,
+              "y": 0.8
+            },
+            "isActiveProperty": true
+          }
+        },
+        {
+          "factory": "addElectricPotentialLine",
+          "args": [
+            {
+              "$vector": [
+                0.3,
+                -0.6
+              ]
+            }
+          ]
+        }
+      ],
+      "set": {
+        "isElectricFieldVisibleProperty": false,
+        "isElectricFieldDirectionOnlyProperty": true,
+        "electricPotentialSensor.isActiveProperty": true,
+        "electricPotentialSensor.positionProperty": {
+          "x": -1,
+          "y": -1.5
+        }
+      }
+    },
+    {
+      "name": "far",
+      "add": [
+        {
+          "factory": "addElectricFieldSensor",
+          "tandem": "electricFieldSensorGroupTandem",
+          "set": {
+            "positionProperty": {
+              "x": 0,
+              "y": 1
+            },
+            "isActiveProperty": true
+          }
+        },
+        {
+          "factory": "addPositiveCharge",
+          "tandem": "chargedParticleGroupTandem",
+          "set": {
+            "positionProperty": {
+              "x": -1.6,
+              "y": 1
+            },
+            "isActiveProperty": true
+          }
+        }
+      ],
+      "set": {
+        "electricPotentialSensor.isActiveProperty": true,
+        "electricPotentialSensor.positionProperty": {
+          "x": -0.2,
+          "y": 0.4
+        }
+      }
+    },
+    {
+      "name": "middle",
+      "add": [
+        {
+          "factory": "addElectricFieldSensor",
+          "tandem": "electricFieldSensorGroupTandem",
+          "set": {
+            "positionProperty": {
+              "x": 0,
+              "y": 1
+            },
+            "isActiveProperty": true
+          }
+        },
+        {
+          "factory": "addPositiveCharge",
+          "tandem": "chargedParticleGroupTandem",
+          "set": {
+            "positionProperty": {
+              "x": -1.1,
+              "y": 1
+            },
+            "isActiveProperty": true
+          }
+        }
+      ],
+      "set": {
+        "electricPotentialSensor.isActiveProperty": true,
+        "electricPotentialSensor.positionProperty": {
+          "x": -0.2,
+          "y": 0.4
+        }
+      }
+    },
+    {
+      "name": "near",
+      "add": [
+        {
+          "factory": "addElectricFieldSensor",
+          "tandem": "electricFieldSensorGroupTandem",
+          "set": {
+            "positionProperty": {
+              "x": 0,
+              "y": 1
+            },
+            "isActiveProperty": true
+          }
+        },
+        {
+          "factory": "addPositiveCharge",
+          "tandem": "chargedParticleGroupTandem",
+          "set": {
+            "positionProperty": {
+              "x": -0.7,
+              "y": 1
+            },
+            "isActiveProperty": true
+          }
+        }
+      ],
+      "set": {
+        "electricPotentialSensor.isActiveProperty": true,
+        "electricPotentialSensor.positionProperty": {
+          "x": -0.2,
+          "y": 0.4
+        }
+      }
+    },
+    {
+      "name": "over-panel",
+      "add": [
+        {
+          "factory": "addPositiveCharge",
+          "tandem": "chargedParticleGroupTandem",
+          "set": {
+            "positionProperty": {
+              "x": 3.95,
+              "y": 0.85
+            },
+            "isActiveProperty": true
+          }
+        },
+        {
+          "factory": "addNegativeCharge",
+          "tandem": "chargedParticleGroupTandem",
+          "set": {
+            "positionProperty": {
+              "x": -2.5,
+              "y": 1.2
+            },
+            "isActiveProperty": true
+          }
+        }
+      ],
+      "set": {
+        "isElectricPotentialVisibleProperty": true
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "fieldAt",
+      "test": "tests/scenes/charges-and-fields/derive.test.mjs",
+      "trend": {
+        "read": "sensorField",
+        "scene": "sensors[0]",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "potentialAt",
+      "test": "tests/scenes/charges-and-fields/derive.test.mjs",
+      "trend": {
+        "read": "probeV",
+        "scene": "potentialProbe",
+        "relation": "increasing"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "node": "binPositive",
+      "dx": -260,
+      "dy": -250,
+      "read": [
+        "firstCharge"
+      ]
+    },
+    {
+      "op": "touch",
+      "node": "binNegative",
+      "dx": -60,
+      "dy": -90,
+      "read": [
+        "firstCharge"
+      ]
+    },
+    {
+      "op": "pinch",
+      "na": "orbit is none (the sim's only screen is read in its plane, see orbitReason): no 돌려 보기 to pinch"
+    },
+    {
+      "op": "tab-order",
+      "na": "the pinned 2016 build has no keyboard navigation: Tab never leaves the page body in the 2D sim either (measured, ~/.cache/bsshs-physics-sims/scene-work/charges-and-fields/qa/tabs2d.mjs), so there is no Tab order to compare"
+    },
+    {
+      "op": "focus-highlight",
+      "na": "no Tab stops in the 2D sim (2016 build without keyboard navigation), so there is no focus highlight to place or cover"
+    },
+    {
+      "op": "home-back",
+      "na": "single-screen sim, no home screen"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "na": "this sim has no zoom"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover"
+    },
+    {
+      "op": "hitbox",
+      "step": 4,
+      "tolPx": 4,
+      "maxShare": 0.04,
+      "views": [
+        {
+          "mode": "fixed"
+        }
+      ],
+      "poses": [
+        {
+          "name": "pair",
+          "add": [
+            {
+              "factory": "addPositiveCharge",
+              "tandem": "chargedParticleGroupTandem",
+              "set": {
+                "positionProperty": {
+                  "x": -1,
+                  "y": 0.5
+                },
+                "isActiveProperty": true
+              }
+            },
+            {
+              "factory": "addNegativeCharge",
+              "tandem": "chargedParticleGroupTandem",
+              "set": {
+                "positionProperty": {
+                  "x": 1.2,
+                  "y": -0.3
+                },
+                "isActiveProperty": true
+              }
+            },
+            {
+              "factory": "addElectricFieldSensor",
+              "tandem": "electricFieldSensorGroupTandem",
+              "set": {
+                "positionProperty": {
+                  "x": 0,
+                  "y": 1
+                },
+                "isActiveProperty": true
+              }
+            }
+          ]
+        },
+        {
+          "name": "sensor-near-charge",
+          "add": [
+            {
+              "factory": "addElectricFieldSensor",
+              "tandem": "electricFieldSensorGroupTandem",
+              "set": {
+                "positionProperty": {
+                  "x": 0,
+                  "y": 1
+                },
+                "isActiveProperty": true
+              }
+            },
+            {
+              "factory": "addPositiveCharge",
+              "tandem": "chargedParticleGroupTandem",
+              "set": {
+                "positionProperty": {
+                  "x": -0.6,
+                  "y": 1
+                },
+                "isActiveProperty": true
+              }
+            }
+          ],
+          "set": {
+            "isElectricPotentialVisibleProperty": true,
+            "areValuesVisibleProperty": true
+          }
+        },
+        {
+          "name": "over-panel",
+          "add": [
+            {
+              "factory": "addPositiveCharge",
+              "tandem": "chargedParticleGroupTandem",
+              "set": {
+                "positionProperty": {
+                  "x": 3.95,
+                  "y": 0.85
+                },
+                "isActiveProperty": true
+              }
+            },
+            {
+              "factory": "addNegativeCharge",
+              "tandem": "chargedParticleGroupTandem",
+              "set": {
+                "positionProperty": {
+                  "x": -3.6,
+                  "y": -1.4
+                },
+                "isActiveProperty": true
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

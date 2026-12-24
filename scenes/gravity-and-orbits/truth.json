@@ -1,0 +1,3449 @@
+{
+ "schemaVersion": 1,
+ "simId": "gravity-and-orbits",
+ "orbit": "observe",
+ "genuine3d": false,
+ "grabMarginNote": "objects[].grabMargin of every body row is PhET's intentional BodyNode grab circle (radius viewDiameter / 2 + Body.touchDilation, gravity-and-orbits 1.6 BodyNode.ts, measured live per body: 15 px by default, 2 px for the Earth and 5 px for the Moon in the Sun-Earth-Moon scene, 0 for the Earth in the Earth-space-station scene). The scene gives the hidden BodyNode exactly that circle as its press area in fixed view (kit.pickArea). The space-station row on the model screen is 35 px: the circle is centred on a craft only about 0.58 as tall as it is wide (picture 147 x 85 px), so it reaches the image half-width + 15 px beyond the craft's top and bottom.",
+ "projection": "ortho",
+ "orbitView": {
+  "yaw": -0.35,
+  "pitch": 0.55,
+  "zoom": 1,
+  "portraitZoom": 0.9,
+  "targetX": -110
+ },
+ "toggle": {
+  "corner": "top-left",
+  "dx": 60,
+  "dy": 0,
+  "portrait": {
+   "corner": "top-left",
+   "dx": 0,
+   "dy": 0
+  },
+  "landscape": {
+   "corner": "top-left",
+   "fraction": {
+    "x": 0,
+    "y": 0.23
+   },
+   "dx": 8,
+   "dy": 0,
+   "size": "small",
+   "compact": true,
+   "maxWidth": 390,
+   "orbit": {
+    "corner": "top-left",
+    "fraction": {
+     "x": 0,
+     "y": 0.23
+    },
+    "dx": 8,
+    "dy": 0,
+    "size": "small",
+    "compact": true,
+    "maxWidth": 206,
+    "concepts": {
+     "corner": "top-left",
+     "dx": 136,
+     "dy": 0,
+     "maxWidth": 188,
+     "fold": true
+    }
+   }
+  }
+ },
+ "screens": [
+  {
+   "index": 0,
+   "toggle": {
+    "corner": "top-left",
+    "dx": 0,
+    "dy": 0,
+    "anchor": {
+     "node": "zoom0",
+     "place": "right",
+     "gap": 8
+    }
+   },
+   "readPaths": {
+    "showPath": "showPathProperty.value",
+    "playing": "isPlayingProperty.value",
+    "m0": "sceneList.scenes[0].transformProperty.value.matrix.entries",
+    "zoom0": "sceneList.scenes[0].zoomLevelProperty.value",
+    "bodies0": "sceneList.scenes[0].physicsEngine.bodies",
+    "p00": "sceneList.scenes[0].physicsEngine.bodies[0].positionProperty.value",
+    "d00": "sceneList.scenes[0].physicsEngine.bodies[0].diameterProperty.value",
+    "r00": "sceneList.scenes[0].physicsEngine.bodies[0].rotationProperty.value",
+    "x00": "sceneList.scenes[0].physicsEngine.bodies[0].isCollidedProperty.value",
+    "mass00": "sceneList.scenes[0].physicsEngine.bodies[0].massProperty.value",
+    "path00": "sceneList.scenes[0].physicsEngine.bodies[0].path",
+    "p01": "sceneList.scenes[0].physicsEngine.bodies[1].positionProperty.value",
+    "d01": "sceneList.scenes[0].physicsEngine.bodies[1].diameterProperty.value",
+    "r01": "sceneList.scenes[0].physicsEngine.bodies[1].rotationProperty.value",
+    "x01": "sceneList.scenes[0].physicsEngine.bodies[1].isCollidedProperty.value",
+    "mass01": "sceneList.scenes[0].physicsEngine.bodies[1].massProperty.value",
+    "path01": "sceneList.scenes[0].physicsEngine.bodies[1].path",
+    "m1": "sceneList.scenes[1].transformProperty.value.matrix.entries",
+    "zoom1": "sceneList.scenes[1].zoomLevelProperty.value",
+    "bodies1": "sceneList.scenes[1].physicsEngine.bodies",
+    "p10": "sceneList.scenes[1].physicsEngine.bodies[0].positionProperty.value",
+    "d10": "sceneList.scenes[1].physicsEngine.bodies[0].diameterProperty.value",
+    "r10": "sceneList.scenes[1].physicsEngine.bodies[0].rotationProperty.value",
+    "x10": "sceneList.scenes[1].physicsEngine.bodies[0].isCollidedProperty.value",
+    "mass10": "sceneList.scenes[1].physicsEngine.bodies[0].massProperty.value",
+    "path10": "sceneList.scenes[1].physicsEngine.bodies[0].path",
+    "p11": "sceneList.scenes[1].physicsEngine.bodies[1].positionProperty.value",
+    "d11": "sceneList.scenes[1].physicsEngine.bodies[1].diameterProperty.value",
+    "r11": "sceneList.scenes[1].physicsEngine.bodies[1].rotationProperty.value",
+    "x11": "sceneList.scenes[1].physicsEngine.bodies[1].isCollidedProperty.value",
+    "mass11": "sceneList.scenes[1].physicsEngine.bodies[1].massProperty.value",
+    "path11": "sceneList.scenes[1].physicsEngine.bodies[1].path",
+    "p12": "sceneList.scenes[1].physicsEngine.bodies[2].positionProperty.value",
+    "d12": "sceneList.scenes[1].physicsEngine.bodies[2].diameterProperty.value",
+    "r12": "sceneList.scenes[1].physicsEngine.bodies[2].rotationProperty.value",
+    "x12": "sceneList.scenes[1].physicsEngine.bodies[2].isCollidedProperty.value",
+    "mass12": "sceneList.scenes[1].physicsEngine.bodies[2].massProperty.value",
+    "path12": "sceneList.scenes[1].physicsEngine.bodies[2].path",
+    "m2": "sceneList.scenes[2].transformProperty.value.matrix.entries",
+    "zoom2": "sceneList.scenes[2].zoomLevelProperty.value",
+    "bodies2": "sceneList.scenes[2].physicsEngine.bodies",
+    "p20": "sceneList.scenes[2].physicsEngine.bodies[0].positionProperty.value",
+    "d20": "sceneList.scenes[2].physicsEngine.bodies[0].diameterProperty.value",
+    "r20": "sceneList.scenes[2].physicsEngine.bodies[0].rotationProperty.value",
+    "x20": "sceneList.scenes[2].physicsEngine.bodies[0].isCollidedProperty.value",
+    "mass20": "sceneList.scenes[2].physicsEngine.bodies[0].massProperty.value",
+    "path20": "sceneList.scenes[2].physicsEngine.bodies[0].path",
+    "p21": "sceneList.scenes[2].physicsEngine.bodies[1].positionProperty.value",
+    "d21": "sceneList.scenes[2].physicsEngine.bodies[1].diameterProperty.value",
+    "r21": "sceneList.scenes[2].physicsEngine.bodies[1].rotationProperty.value",
+    "x21": "sceneList.scenes[2].physicsEngine.bodies[1].isCollidedProperty.value",
+    "mass21": "sceneList.scenes[2].physicsEngine.bodies[1].massProperty.value",
+    "path21": "sceneList.scenes[2].physicsEngine.bodies[1].path",
+    "m3": "sceneList.scenes[3].transformProperty.value.matrix.entries",
+    "zoom3": "sceneList.scenes[3].zoomLevelProperty.value",
+    "bodies3": "sceneList.scenes[3].physicsEngine.bodies",
+    "p30": "sceneList.scenes[3].physicsEngine.bodies[0].positionProperty.value",
+    "d30": "sceneList.scenes[3].physicsEngine.bodies[0].diameterProperty.value",
+    "r30": "sceneList.scenes[3].physicsEngine.bodies[0].rotationProperty.value",
+    "x30": "sceneList.scenes[3].physicsEngine.bodies[0].isCollidedProperty.value",
+    "mass30": "sceneList.scenes[3].physicsEngine.bodies[0].massProperty.value",
+    "path30": "sceneList.scenes[3].physicsEngine.bodies[0].path",
+    "p31": "sceneList.scenes[3].physicsEngine.bodies[1].positionProperty.value",
+    "d31": "sceneList.scenes[3].physicsEngine.bodies[1].diameterProperty.value",
+    "r31": "sceneList.scenes[3].physicsEngine.bodies[1].rotationProperty.value",
+    "x31": "sceneList.scenes[3].physicsEngine.bodies[1].isCollidedProperty.value",
+    "mass31": "sceneList.scenes[3].physicsEngine.bodies[1].massProperty.value",
+    "path31": "sceneList.scenes[3].physicsEngine.bodies[1].path"
+   },
+   "nodes": {
+    "view": {
+     "path": [],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "sv0": {
+     "path": [
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 12
+     }
+    },
+    "paths0": {
+     "path": [
+      1,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "b00": {
+     "path": [
+      1,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "art00": {
+     "path": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "tag00": {
+     "path": [
+      1,
+      0,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "mass00": {
+     "path": [
+      1,
+      0,
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 2
+     }
+    },
+    "b01": {
+     "path": [
+      1,
+      0,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "art01": {
+     "path": [
+      1,
+      0,
+      2,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "tag01": {
+     "path": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "mass01": {
+     "path": [
+      1,
+      0,
+      2,
+      2
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 2
+     }
+    },
+    "real01": {
+     "path": [
+      1,
+      0,
+      2,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "vec00": {
+     "path": [
+      1,
+      0,
+      3
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec01": {
+     "path": [
+      1,
+      0,
+      4
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec02": {
+     "path": [
+      1,
+      0,
+      5
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "grid0": {
+     "path": [
+      1,
+      0,
+      8
+     ],
+     "sig": {
+      "kind": "shape"
+     }
+    },
+    "timer0": {
+     "path": [
+      1,
+      0,
+      9
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "ret0": {
+     "path": [
+      1,
+      0,
+      10
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "zoom0": {
+     "path": [
+      1,
+      0,
+      11
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "zoomIn0": {
+     "path": [
+      1,
+      0,
+      11,
+      1
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "zoomOut0": {
+     "path": [
+      1,
+      0,
+      11,
+      2
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "sv1": {
+     "path": [
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 16
+     }
+    },
+    "paths1": {
+     "path": [
+      1,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "b10": {
+     "path": [
+      1,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "art10": {
+     "path": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "tag10": {
+     "path": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "mass10": {
+     "path": [
+      1,
+      1,
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 2
+     }
+    },
+    "b11": {
+     "path": [
+      1,
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "art11": {
+     "path": [
+      1,
+      1,
+      2,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "tag11": {
+     "path": [
+      1,
+      1,
+      2,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "mass11": {
+     "path": [
+      1,
+      1,
+      2,
+      2
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 2
+     }
+    },
+    "real11": {
+     "path": [
+      1,
+      1,
+      2,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "b12": {
+     "path": [
+      1,
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "art12": {
+     "path": [
+      1,
+      1,
+      3,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "tag12": {
+     "path": [
+      1,
+      1,
+      3,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "mass12": {
+     "path": [
+      1,
+      1,
+      3,
+      2
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 2
+     }
+    },
+    "real12": {
+     "path": [
+      1,
+      1,
+      3,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "vec10": {
+     "path": [
+      1,
+      1,
+      4
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec11": {
+     "path": [
+      1,
+      1,
+      5
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec12": {
+     "path": [
+      1,
+      1,
+      6
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec13": {
+     "path": [
+      1,
+      1,
+      7
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec14": {
+     "path": [
+      1,
+      1,
+      8
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "grid1": {
+     "path": [
+      1,
+      1,
+      12
+     ],
+     "sig": {
+      "kind": "shape"
+     }
+    },
+    "timer1": {
+     "path": [
+      1,
+      1,
+      13
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "ret1": {
+     "path": [
+      1,
+      1,
+      14
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "zoom1": {
+     "path": [
+      1,
+      1,
+      15
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "zoomIn1": {
+     "path": [
+      1,
+      1,
+      15,
+      1
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "zoomOut1": {
+     "path": [
+      1,
+      1,
+      15,
+      2
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "sv2": {
+     "path": [
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 13
+     }
+    },
+    "paths2": {
+     "path": [
+      1,
+      2,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "b20": {
+     "path": [
+      1,
+      2,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "art20": {
+     "path": [
+      1,
+      2,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "tag20": {
+     "path": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "mass20": {
+     "path": [
+      1,
+      2,
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 2
+     }
+    },
+    "real20": {
+     "path": [
+      1,
+      2,
+      1,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "b21": {
+     "path": [
+      1,
+      2,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "art21": {
+     "path": [
+      1,
+      2,
+      2,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "tag21": {
+     "path": [
+      1,
+      2,
+      2,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "mass21": {
+     "path": [
+      1,
+      2,
+      2,
+      2
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 2
+     }
+    },
+    "real21": {
+     "path": [
+      1,
+      2,
+      2,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "vec20": {
+     "path": [
+      1,
+      2,
+      3
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec21": {
+     "path": [
+      1,
+      2,
+      4
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec22": {
+     "path": [
+      1,
+      2,
+      5
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec23": {
+     "path": [
+      1,
+      2,
+      6
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "grid2": {
+     "path": [
+      1,
+      2,
+      9
+     ],
+     "sig": {
+      "kind": "shape"
+     }
+    },
+    "timer2": {
+     "path": [
+      1,
+      2,
+      10
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "ret2": {
+     "path": [
+      1,
+      2,
+      11
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "zoom2": {
+     "path": [
+      1,
+      2,
+      12
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "zoomIn2": {
+     "path": [
+      1,
+      2,
+      12,
+      1
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "zoomOut2": {
+     "path": [
+      1,
+      2,
+      12,
+      2
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "sv3": {
+     "path": [
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 13
+     }
+    },
+    "paths3": {
+     "path": [
+      1,
+      3,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "b30": {
+     "path": [
+      1,
+      3,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "art30": {
+     "path": [
+      1,
+      3,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "tag30": {
+     "path": [
+      1,
+      3,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "mass30": {
+     "path": [
+      1,
+      3,
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 2
+     }
+    },
+    "real30": {
+     "path": [
+      1,
+      3,
+      1,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "b31": {
+     "path": [
+      1,
+      3,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "art31": {
+     "path": [
+      1,
+      3,
+      2,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "tag31": {
+     "path": [
+      1,
+      3,
+      2,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "mass31": {
+     "path": [
+      1,
+      3,
+      2,
+      2
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 2
+     }
+    },
+    "vec30": {
+     "path": [
+      1,
+      3,
+      3
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec31": {
+     "path": [
+      1,
+      3,
+      4
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec32": {
+     "path": [
+      1,
+      3,
+      5
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec33": {
+     "path": [
+      1,
+      3,
+      6
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "grid3": {
+     "path": [
+      1,
+      3,
+      9
+     ],
+     "sig": {
+      "kind": "shape"
+     }
+    },
+    "timer3": {
+     "path": [
+      1,
+      3,
+      10
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "ret3": {
+     "path": [
+      1,
+      3,
+      11
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "zoom3": {
+     "path": [
+      1,
+      3,
+      12
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "zoomIn3": {
+     "path": [
+      1,
+      3,
+      12,
+      1
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "zoomOut3": {
+     "path": [
+      1,
+      3,
+      12,
+      2
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "panel": {
+     "path": [
+      2
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "sceneRadio": {
+     "path": [
+      2,
+      0,
+      1,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "checks": {
+     "path": [
+      2,
+      0,
+      1,
+      4
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "massPanel": {
+     "path": [
+      2,
+      1
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "timeControl": {
+     "path": [
+      3
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "play": {
+     "path": [
+      3,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "step": {
+     "path": [
+      3,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "restart": {
+     "path": [
+      3,
+      2
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "resetAll": {
+     "path": [
+      4
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    }
+   },
+   "hide": [
+    {
+     "node": "paths0",
+     "mode": "opacity"
+    },
+    {
+     "node": "art00",
+     "mode": "opacity"
+    },
+    {
+     "node": "art01",
+     "mode": "opacity"
+    },
+    {
+     "node": "paths1",
+     "mode": "opacity"
+    },
+    {
+     "node": "art10",
+     "mode": "opacity"
+    },
+    {
+     "node": "art11",
+     "mode": "opacity"
+    },
+    {
+     "node": "art12",
+     "mode": "opacity"
+    },
+    {
+     "node": "paths2",
+     "mode": "opacity"
+    },
+    {
+     "node": "art20",
+     "mode": "opacity"
+    },
+    {
+     "node": "art21",
+     "mode": "opacity"
+    },
+    {
+     "node": "paths3",
+     "mode": "opacity"
+    },
+    {
+     "node": "art30",
+     "mode": "opacity"
+    },
+    {
+     "node": "art31",
+     "mode": "opacity"
+    }
+   ],
+   "orbitHide": [
+    "tag00",
+    "mass00",
+    "tag01",
+    "mass01",
+    "vec00",
+    "vec01",
+    "vec02",
+    "grid0",
+    "tag10",
+    "mass10",
+    "tag11",
+    "mass11",
+    "tag12",
+    "mass12",
+    "vec10",
+    "vec11",
+    "vec12",
+    "vec13",
+    "vec14",
+    "grid1",
+    "tag20",
+    "mass20",
+    "tag21",
+    "mass21",
+    "vec20",
+    "vec21",
+    "vec22",
+    "vec23",
+    "grid2",
+    "tag30",
+    "mass30",
+    "tag31",
+    "mass31",
+    "vec30",
+    "vec31",
+    "vec32",
+    "vec33",
+    "grid3"
+   ],
+   "objects": [
+    {
+     "id": "paths0",
+     "node": "paths0",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b00",
+     "node": "b00",
+     "ref": "origin",
+     "tol": 2,
+     "grabMargin": 15
+    },
+    {
+     "id": "b00Size",
+     "node": "art00",
+     "prop": "width",
+     "tol": 1.5
+    },
+    {
+     "id": "b00On",
+     "node": "b00",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b01",
+     "node": "b01",
+     "ref": "origin",
+     "tol": 2,
+     "grabMargin": 15
+    },
+    {
+     "id": "b01Size",
+     "node": "art01",
+     "prop": "width",
+     "tol": 1.5
+    },
+    {
+     "id": "b01On",
+     "node": "b01",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b01Real",
+     "node": "real01",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "paths1",
+     "node": "paths1",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b10",
+     "node": "b10",
+     "ref": "origin",
+     "tol": 2,
+     "grabMargin": 15
+    },
+    {
+     "id": "b10Size",
+     "node": "art10",
+     "prop": "width",
+     "tol": 1.5
+    },
+    {
+     "id": "b10On",
+     "node": "b10",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b11",
+     "node": "b11",
+     "ref": "origin",
+     "tol": 2,
+     "grabMargin": 2
+    },
+    {
+     "id": "b11Size",
+     "node": "art11",
+     "prop": "width",
+     "tol": 1.5
+    },
+    {
+     "id": "b11On",
+     "node": "b11",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b11Real",
+     "node": "real11",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b12",
+     "node": "b12",
+     "ref": "origin",
+     "tol": 2,
+     "grabMargin": 5
+    },
+    {
+     "id": "b12Size",
+     "node": "art12",
+     "prop": "width",
+     "tol": 1.5
+    },
+    {
+     "id": "b12On",
+     "node": "b12",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b12Real",
+     "node": "real12",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "paths2",
+     "node": "paths2",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b20",
+     "node": "b20",
+     "ref": "origin",
+     "tol": 2,
+     "grabMargin": 15
+    },
+    {
+     "id": "b20Size",
+     "node": "art20",
+     "prop": "width",
+     "tol": 1.5
+    },
+    {
+     "id": "b20On",
+     "node": "b20",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b20Real",
+     "node": "real20",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b21",
+     "node": "b21",
+     "ref": "origin",
+     "tol": 2,
+     "grabMargin": 15
+    },
+    {
+     "id": "b21Size",
+     "node": "art21",
+     "prop": "width",
+     "tol": 1.5
+    },
+    {
+     "id": "b21On",
+     "node": "b21",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b21Real",
+     "node": "real21",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "paths3",
+     "node": "paths3",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b30",
+     "node": "b30",
+     "ref": "origin",
+     "tol": 2,
+     "grabMargin": 0
+    },
+    {
+     "id": "b30Size",
+     "node": "art30",
+     "prop": "width",
+     "tol": 1.5
+    },
+    {
+     "id": "b30On",
+     "node": "b30",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b30Real",
+     "node": "real30",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b31",
+     "node": "b31",
+     "ref": "origin",
+     "tol": 2,
+     "grabMargin": 35
+    },
+    {
+     "id": "b31Size",
+     "node": "art31",
+     "prop": "width",
+     "tol": 1.5
+    },
+    {
+     "id": "b31On",
+     "node": "b31",
+     "prop": "visible",
+     "tol": 0
+    }
+   ],
+   "controls": {
+    "resetAll": "resetAll",
+    "play": "play",
+    "step": "step",
+    "restart": "restart",
+    "sceneRadio": "sceneRadio",
+    "checkboxes": "checks",
+    "massPanel": "massPanel",
+    "zoomIn": "zoomIn0",
+    "zoomOut": "zoomOut0"
+   }
+  },
+  {
+   "index": 1,
+   "toggle": {
+    "corner": "top-left",
+    "dx": 0,
+    "dy": 0,
+    "anchor": {
+     "node": "zoom0",
+     "place": "right",
+     "gap": 8
+    }
+   },
+   "readPaths": {
+    "showPath": "showPathProperty.value",
+    "playing": "isPlayingProperty.value",
+    "m0": "sceneList.scenes[0].transformProperty.value.matrix.entries",
+    "zoom0": "sceneList.scenes[0].zoomLevelProperty.value",
+    "bodies0": "sceneList.scenes[0].physicsEngine.bodies",
+    "p00": "sceneList.scenes[0].physicsEngine.bodies[0].positionProperty.value",
+    "d00": "sceneList.scenes[0].physicsEngine.bodies[0].diameterProperty.value",
+    "r00": "sceneList.scenes[0].physicsEngine.bodies[0].rotationProperty.value",
+    "x00": "sceneList.scenes[0].physicsEngine.bodies[0].isCollidedProperty.value",
+    "mass00": "sceneList.scenes[0].physicsEngine.bodies[0].massProperty.value",
+    "path00": "sceneList.scenes[0].physicsEngine.bodies[0].path",
+    "p01": "sceneList.scenes[0].physicsEngine.bodies[1].positionProperty.value",
+    "d01": "sceneList.scenes[0].physicsEngine.bodies[1].diameterProperty.value",
+    "r01": "sceneList.scenes[0].physicsEngine.bodies[1].rotationProperty.value",
+    "x01": "sceneList.scenes[0].physicsEngine.bodies[1].isCollidedProperty.value",
+    "mass01": "sceneList.scenes[0].physicsEngine.bodies[1].massProperty.value",
+    "path01": "sceneList.scenes[0].physicsEngine.bodies[1].path",
+    "m1": "sceneList.scenes[1].transformProperty.value.matrix.entries",
+    "zoom1": "sceneList.scenes[1].zoomLevelProperty.value",
+    "bodies1": "sceneList.scenes[1].physicsEngine.bodies",
+    "p10": "sceneList.scenes[1].physicsEngine.bodies[0].positionProperty.value",
+    "d10": "sceneList.scenes[1].physicsEngine.bodies[0].diameterProperty.value",
+    "r10": "sceneList.scenes[1].physicsEngine.bodies[0].rotationProperty.value",
+    "x10": "sceneList.scenes[1].physicsEngine.bodies[0].isCollidedProperty.value",
+    "mass10": "sceneList.scenes[1].physicsEngine.bodies[0].massProperty.value",
+    "path10": "sceneList.scenes[1].physicsEngine.bodies[0].path",
+    "p11": "sceneList.scenes[1].physicsEngine.bodies[1].positionProperty.value",
+    "d11": "sceneList.scenes[1].physicsEngine.bodies[1].diameterProperty.value",
+    "r11": "sceneList.scenes[1].physicsEngine.bodies[1].rotationProperty.value",
+    "x11": "sceneList.scenes[1].physicsEngine.bodies[1].isCollidedProperty.value",
+    "mass11": "sceneList.scenes[1].physicsEngine.bodies[1].massProperty.value",
+    "path11": "sceneList.scenes[1].physicsEngine.bodies[1].path",
+    "p12": "sceneList.scenes[1].physicsEngine.bodies[2].positionProperty.value",
+    "d12": "sceneList.scenes[1].physicsEngine.bodies[2].diameterProperty.value",
+    "r12": "sceneList.scenes[1].physicsEngine.bodies[2].rotationProperty.value",
+    "x12": "sceneList.scenes[1].physicsEngine.bodies[2].isCollidedProperty.value",
+    "mass12": "sceneList.scenes[1].physicsEngine.bodies[2].massProperty.value",
+    "path12": "sceneList.scenes[1].physicsEngine.bodies[2].path",
+    "m2": "sceneList.scenes[2].transformProperty.value.matrix.entries",
+    "zoom2": "sceneList.scenes[2].zoomLevelProperty.value",
+    "bodies2": "sceneList.scenes[2].physicsEngine.bodies",
+    "p20": "sceneList.scenes[2].physicsEngine.bodies[0].positionProperty.value",
+    "d20": "sceneList.scenes[2].physicsEngine.bodies[0].diameterProperty.value",
+    "r20": "sceneList.scenes[2].physicsEngine.bodies[0].rotationProperty.value",
+    "x20": "sceneList.scenes[2].physicsEngine.bodies[0].isCollidedProperty.value",
+    "mass20": "sceneList.scenes[2].physicsEngine.bodies[0].massProperty.value",
+    "path20": "sceneList.scenes[2].physicsEngine.bodies[0].path",
+    "p21": "sceneList.scenes[2].physicsEngine.bodies[1].positionProperty.value",
+    "d21": "sceneList.scenes[2].physicsEngine.bodies[1].diameterProperty.value",
+    "r21": "sceneList.scenes[2].physicsEngine.bodies[1].rotationProperty.value",
+    "x21": "sceneList.scenes[2].physicsEngine.bodies[1].isCollidedProperty.value",
+    "mass21": "sceneList.scenes[2].physicsEngine.bodies[1].massProperty.value",
+    "path21": "sceneList.scenes[2].physicsEngine.bodies[1].path",
+    "m3": "sceneList.scenes[3].transformProperty.value.matrix.entries",
+    "zoom3": "sceneList.scenes[3].zoomLevelProperty.value",
+    "bodies3": "sceneList.scenes[3].physicsEngine.bodies",
+    "p30": "sceneList.scenes[3].physicsEngine.bodies[0].positionProperty.value",
+    "d30": "sceneList.scenes[3].physicsEngine.bodies[0].diameterProperty.value",
+    "r30": "sceneList.scenes[3].physicsEngine.bodies[0].rotationProperty.value",
+    "x30": "sceneList.scenes[3].physicsEngine.bodies[0].isCollidedProperty.value",
+    "mass30": "sceneList.scenes[3].physicsEngine.bodies[0].massProperty.value",
+    "path30": "sceneList.scenes[3].physicsEngine.bodies[0].path",
+    "p31": "sceneList.scenes[3].physicsEngine.bodies[1].positionProperty.value",
+    "d31": "sceneList.scenes[3].physicsEngine.bodies[1].diameterProperty.value",
+    "r31": "sceneList.scenes[3].physicsEngine.bodies[1].rotationProperty.value",
+    "x31": "sceneList.scenes[3].physicsEngine.bodies[1].isCollidedProperty.value",
+    "mass31": "sceneList.scenes[3].physicsEngine.bodies[1].massProperty.value",
+    "path31": "sceneList.scenes[3].physicsEngine.bodies[1].path"
+   },
+   "nodes": {
+    "view": {
+     "path": [],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "sv0": {
+     "path": [
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 14
+     }
+    },
+    "paths0": {
+     "path": [
+      1,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "b00": {
+     "path": [
+      1,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "art00": {
+     "path": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "tag00": {
+     "path": [
+      1,
+      0,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "mass00": {
+     "path": [
+      1,
+      0,
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 2
+     }
+    },
+    "b01": {
+     "path": [
+      1,
+      0,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "art01": {
+     "path": [
+      1,
+      0,
+      2,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "tag01": {
+     "path": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "mass01": {
+     "path": [
+      1,
+      0,
+      2,
+      2
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 2
+     }
+    },
+    "real01": {
+     "path": [
+      1,
+      0,
+      2,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "vec00": {
+     "path": [
+      1,
+      0,
+      3
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec01": {
+     "path": [
+      1,
+      0,
+      4
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec02": {
+     "path": [
+      1,
+      0,
+      5
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec03": {
+     "path": [
+      1,
+      0,
+      6
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "grid0": {
+     "path": [
+      1,
+      0,
+      9
+     ],
+     "sig": {
+      "kind": "shape"
+     }
+    },
+    "timer0": {
+     "path": [
+      1,
+      0,
+      10
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "tape0": {
+     "path": [
+      1,
+      0,
+      11
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "ret0": {
+     "path": [
+      1,
+      0,
+      12
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "zoom0": {
+     "path": [
+      1,
+      0,
+      13
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "zoomIn0": {
+     "path": [
+      1,
+      0,
+      13,
+      1
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "zoomOut0": {
+     "path": [
+      1,
+      0,
+      13,
+      2
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "sv1": {
+     "path": [
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 18
+     }
+    },
+    "paths1": {
+     "path": [
+      1,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "b10": {
+     "path": [
+      1,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "art10": {
+     "path": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "tag10": {
+     "path": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "mass10": {
+     "path": [
+      1,
+      1,
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 2
+     }
+    },
+    "b11": {
+     "path": [
+      1,
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "art11": {
+     "path": [
+      1,
+      1,
+      2,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "tag11": {
+     "path": [
+      1,
+      1,
+      2,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "mass11": {
+     "path": [
+      1,
+      1,
+      2,
+      2
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 2
+     }
+    },
+    "real11": {
+     "path": [
+      1,
+      1,
+      2,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "b12": {
+     "path": [
+      1,
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "art12": {
+     "path": [
+      1,
+      1,
+      3,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "tag12": {
+     "path": [
+      1,
+      1,
+      3,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "mass12": {
+     "path": [
+      1,
+      1,
+      3,
+      2
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 2
+     }
+    },
+    "real12": {
+     "path": [
+      1,
+      1,
+      3,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "vec10": {
+     "path": [
+      1,
+      1,
+      4
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec11": {
+     "path": [
+      1,
+      1,
+      5
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec12": {
+     "path": [
+      1,
+      1,
+      6
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec13": {
+     "path": [
+      1,
+      1,
+      7
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec14": {
+     "path": [
+      1,
+      1,
+      8
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec15": {
+     "path": [
+      1,
+      1,
+      9
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "grid1": {
+     "path": [
+      1,
+      1,
+      13
+     ],
+     "sig": {
+      "kind": "shape"
+     }
+    },
+    "timer1": {
+     "path": [
+      1,
+      1,
+      14
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "tape1": {
+     "path": [
+      1,
+      1,
+      15
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "ret1": {
+     "path": [
+      1,
+      1,
+      16
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "zoom1": {
+     "path": [
+      1,
+      1,
+      17
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "zoomIn1": {
+     "path": [
+      1,
+      1,
+      17,
+      1
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "zoomOut1": {
+     "path": [
+      1,
+      1,
+      17,
+      2
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "sv2": {
+     "path": [
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 14
+     }
+    },
+    "paths2": {
+     "path": [
+      1,
+      2,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "b20": {
+     "path": [
+      1,
+      2,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "art20": {
+     "path": [
+      1,
+      2,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "tag20": {
+     "path": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "mass20": {
+     "path": [
+      1,
+      2,
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 2
+     }
+    },
+    "real20": {
+     "path": [
+      1,
+      2,
+      1,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "b21": {
+     "path": [
+      1,
+      2,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "art21": {
+     "path": [
+      1,
+      2,
+      2,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "tag21": {
+     "path": [
+      1,
+      2,
+      2,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "mass21": {
+     "path": [
+      1,
+      2,
+      2,
+      2
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 2
+     }
+    },
+    "real21": {
+     "path": [
+      1,
+      2,
+      2,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "vec20": {
+     "path": [
+      1,
+      2,
+      3
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec21": {
+     "path": [
+      1,
+      2,
+      4
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec22": {
+     "path": [
+      1,
+      2,
+      5
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec23": {
+     "path": [
+      1,
+      2,
+      6
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "grid2": {
+     "path": [
+      1,
+      2,
+      9
+     ],
+     "sig": {
+      "kind": "shape"
+     }
+    },
+    "timer2": {
+     "path": [
+      1,
+      2,
+      10
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "tape2": {
+     "path": [
+      1,
+      2,
+      11
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "ret2": {
+     "path": [
+      1,
+      2,
+      12
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "zoom2": {
+     "path": [
+      1,
+      2,
+      13
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "zoomIn2": {
+     "path": [
+      1,
+      2,
+      13,
+      1
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "zoomOut2": {
+     "path": [
+      1,
+      2,
+      13,
+      2
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "sv3": {
+     "path": [
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 14
+     }
+    },
+    "paths3": {
+     "path": [
+      1,
+      3,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "b30": {
+     "path": [
+      1,
+      3,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "art30": {
+     "path": [
+      1,
+      3,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "tag30": {
+     "path": [
+      1,
+      3,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "mass30": {
+     "path": [
+      1,
+      3,
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 2
+     }
+    },
+    "real30": {
+     "path": [
+      1,
+      3,
+      1,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "b31": {
+     "path": [
+      1,
+      3,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "art31": {
+     "path": [
+      1,
+      3,
+      2,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 1
+     }
+    },
+    "tag31": {
+     "path": [
+      1,
+      3,
+      2,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "mass31": {
+     "path": [
+      1,
+      3,
+      2,
+      2
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 2
+     }
+    },
+    "vec30": {
+     "path": [
+      1,
+      3,
+      3
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec31": {
+     "path": [
+      1,
+      3,
+      4
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec32": {
+     "path": [
+      1,
+      3,
+      5
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "vec33": {
+     "path": [
+      1,
+      3,
+      6
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "grid3": {
+     "path": [
+      1,
+      3,
+      9
+     ],
+     "sig": {
+      "kind": "shape"
+     }
+    },
+    "timer3": {
+     "path": [
+      1,
+      3,
+      10
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "tape3": {
+     "path": [
+      1,
+      3,
+      11
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "ret3": {
+     "path": [
+      1,
+      3,
+      12
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "zoom3": {
+     "path": [
+      1,
+      3,
+      13
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "zoomIn3": {
+     "path": [
+      1,
+      3,
+      13,
+      1
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "zoomOut3": {
+     "path": [
+      1,
+      3,
+      13,
+      2
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "panel": {
+     "path": [
+      2
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "sceneRadio": {
+     "path": [
+      2,
+      0,
+      1,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "checks": {
+     "path": [
+      2,
+      0,
+      1,
+      4
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "massPanel": {
+     "path": [
+      2,
+      1
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "timeControl": {
+     "path": [
+      3
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "play": {
+     "path": [
+      3,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "step": {
+     "path": [
+      3,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "restart": {
+     "path": [
+      3,
+      2
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "resetAll": {
+     "path": [
+      4
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    }
+   },
+   "hide": [
+    {
+     "node": "paths0",
+     "mode": "opacity"
+    },
+    {
+     "node": "art00",
+     "mode": "opacity"
+    },
+    {
+     "node": "art01",
+     "mode": "opacity"
+    },
+    {
+     "node": "paths1",
+     "mode": "opacity"
+    },
+    {
+     "node": "art10",
+     "mode": "opacity"
+    },
+    {
+     "node": "art11",
+     "mode": "opacity"
+    },
+    {
+     "node": "art12",
+     "mode": "opacity"
+    },
+    {
+     "node": "paths2",
+     "mode": "opacity"
+    },
+    {
+     "node": "art20",
+     "mode": "opacity"
+    },
+    {
+     "node": "art21",
+     "mode": "opacity"
+    },
+    {
+     "node": "paths3",
+     "mode": "opacity"
+    },
+    {
+     "node": "art30",
+     "mode": "opacity"
+    },
+    {
+     "node": "art31",
+     "mode": "opacity"
+    }
+   ],
+   "orbitHide": [
+    "tag00",
+    "mass00",
+    "tag01",
+    "mass01",
+    "vec00",
+    "vec01",
+    "vec02",
+    "vec03",
+    "grid0",
+    "tape0",
+    "tag10",
+    "mass10",
+    "tag11",
+    "mass11",
+    "tag12",
+    "mass12",
+    "vec10",
+    "vec11",
+    "vec12",
+    "vec13",
+    "vec14",
+    "vec15",
+    "grid1",
+    "tape1",
+    "tag20",
+    "mass20",
+    "tag21",
+    "mass21",
+    "vec20",
+    "vec21",
+    "vec22",
+    "vec23",
+    "grid2",
+    "tape2",
+    "tag30",
+    "mass30",
+    "tag31",
+    "mass31",
+    "vec30",
+    "vec31",
+    "vec32",
+    "vec33",
+    "grid3",
+    "tape3"
+   ],
+   "objects": [
+    {
+     "id": "paths0",
+     "node": "paths0",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b00",
+     "node": "b00",
+     "ref": "origin",
+     "tol": 2,
+     "grabMargin": 15
+    },
+    {
+     "id": "b00Size",
+     "node": "art00",
+     "prop": "width",
+     "tol": 1.5
+    },
+    {
+     "id": "b00On",
+     "node": "b00",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b01",
+     "node": "b01",
+     "ref": "origin",
+     "tol": 2,
+     "grabMargin": 15
+    },
+    {
+     "id": "b01Size",
+     "node": "art01",
+     "prop": "width",
+     "tol": 1.5
+    },
+    {
+     "id": "b01On",
+     "node": "b01",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b01Real",
+     "node": "real01",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "paths1",
+     "node": "paths1",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b10",
+     "node": "b10",
+     "ref": "origin",
+     "tol": 2,
+     "grabMargin": 15
+    },
+    {
+     "id": "b10Size",
+     "node": "art10",
+     "prop": "width",
+     "tol": 1.5
+    },
+    {
+     "id": "b10On",
+     "node": "b10",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b11",
+     "node": "b11",
+     "ref": "origin",
+     "tol": 2,
+     "grabMargin": 2
+    },
+    {
+     "id": "b11Size",
+     "node": "art11",
+     "prop": "width",
+     "tol": 1.5
+    },
+    {
+     "id": "b11On",
+     "node": "b11",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b11Real",
+     "node": "real11",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b12",
+     "node": "b12",
+     "ref": "origin",
+     "tol": 2,
+     "grabMargin": 5
+    },
+    {
+     "id": "b12Size",
+     "node": "art12",
+     "prop": "width",
+     "tol": 1.5
+    },
+    {
+     "id": "b12On",
+     "node": "b12",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b12Real",
+     "node": "real12",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "paths2",
+     "node": "paths2",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b20",
+     "node": "b20",
+     "ref": "origin",
+     "tol": 2,
+     "grabMargin": 15
+    },
+    {
+     "id": "b20Size",
+     "node": "art20",
+     "prop": "width",
+     "tol": 1.5
+    },
+    {
+     "id": "b20On",
+     "node": "b20",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b20Real",
+     "node": "real20",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b21",
+     "node": "b21",
+     "ref": "origin",
+     "tol": 2,
+     "grabMargin": 15
+    },
+    {
+     "id": "b21Size",
+     "node": "art21",
+     "prop": "width",
+     "tol": 1.5
+    },
+    {
+     "id": "b21On",
+     "node": "b21",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b21Real",
+     "node": "real21",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "paths3",
+     "node": "paths3",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b30",
+     "node": "b30",
+     "ref": "origin",
+     "tol": 2,
+     "grabMargin": 0
+    },
+    {
+     "id": "b30Size",
+     "node": "art30",
+     "prop": "width",
+     "tol": 1.5
+    },
+    {
+     "id": "b30On",
+     "node": "b30",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b30Real",
+     "node": "real30",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "b31",
+     "node": "b31",
+     "ref": "origin",
+     "tol": 2,
+     "grabMargin": 15
+    },
+    {
+     "id": "b31Size",
+     "node": "art31",
+     "prop": "width",
+     "tol": 1.5
+    },
+    {
+     "id": "b31On",
+     "node": "b31",
+     "prop": "visible",
+     "tol": 0
+    }
+   ],
+   "controls": {
+    "resetAll": "resetAll",
+    "play": "play",
+    "step": "step",
+    "restart": "restart",
+    "sceneRadio": "sceneRadio",
+    "checkboxes": "checks",
+    "massPanel": "massPanel",
+    "zoomIn": "zoomIn0",
+    "zoomOut": "zoomOut0"
+   }
+  }
+ ],
+ "states": [
+  {
+   "name": "planet-moved",
+   "set": {
+    "sceneList.scenes[0].physicsEngine.bodies[1].positionProperty": {
+     "x": 100000000000,
+     "y": 60000000000
+    }
+   }
+  },
+  {
+   "name": "planet-moved-far",
+   "set": {
+    "sceneList.scenes[0].physicsEngine.bodies[1].positionProperty": {
+     "x": 200000000000,
+     "y": -40000000000
+    }
+   }
+  },
+  {
+   "name": "planet-heavy",
+   "set": {
+    "sceneList.scenes[0].physicsEngine.bodies[1].massProperty": 1.19448e+25
+   }
+  },
+  {
+   "name": "planet-light",
+   "set": {
+    "sceneList.scenes[0].physicsEngine.bodies[1].massProperty": 2.9862e+24
+   }
+  },
+  {
+   "name": "paths-on",
+   "set": {
+    "showPathProperty": true
+   }
+  },
+  {
+   "name": "zoom-in",
+   "set": {
+    "sceneList.scenes[0].zoomLevelProperty": 1.25
+   },
+   "screen": 1
+  },
+  {
+   "name": "zoom-out",
+   "set": {
+    "sceneList.scenes[0].zoomLevelProperty": 0.6
+   },
+   "screen": 1
+  },
+  {
+   "name": "zoom-back",
+   "screen": 1,
+   "set": {
+    "sceneList.scenes[0].zoomLevelProperty": 1
+   }
+  },
+  {
+   "name": "scene-sun-earth-moon",
+   "set": {
+    "sceneProperty": {
+     "$ref": "sceneList.scenes[1]"
+    }
+   }
+  },
+  {
+   "name": "scene-earth-moon",
+   "set": {
+    "sceneProperty": {
+     "$ref": "sceneList.scenes[2]"
+    }
+   }
+  },
+  {
+   "name": "moon-heavy",
+   "set": {
+    "sceneList.scenes[2].physicsEngine.bodies[1].massProperty": 1.4692e+23
+   }
+  },
+  {
+   "name": "scene-earth-station",
+   "set": {
+    "sceneProperty": {
+     "$ref": "sceneList.scenes[3]"
+    }
+   }
+  },
+  {
+   "name": "station-touching-earth",
+   "set": {
+    "sceneList.scenes[3].physicsEngine.bodies[1].positionProperty": {
+     "x": 5500000,
+     "y": 0
+    }
+   }
+  },
+  {
+   "name": "station-collided",
+   "set": {
+    "sceneList.scenes[3].physicsEngine.bodies[1].isCollidedProperty": true
+   }
+  },
+  {
+   "name": "half-orbit-paths",
+   "reset": true,
+   "call": [
+    {
+     "on": "showPathProperty",
+     "fn": "set",
+     "args": [
+      true
+     ]
+    },
+    {
+     "on": "sceneList.scenes.0.physicsEngine.clock",
+     "fn": "step",
+     "args": [
+      14.6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "mid-orbit-paths",
+   "reset": true,
+   "call": [
+    {
+     "on": "showPathProperty",
+     "fn": "set",
+     "args": [
+      true
+     ]
+    },
+    {
+     "on": "sceneList.scenes.0.physicsEngine.clock",
+     "fn": "step",
+     "args": [
+      10
+     ]
+    }
+   ]
+  }
+ ],
+ "derived": [
+  {
+   "export": "modelToView",
+   "test": "tests/scenes/gravity-and-orbits/derive.test.mjs",
+   "trend": {
+    "read": "p01",
+    "scene": "b01",
+    "relation": "increasing"
+   },
+   "screen": 0
+  },
+  {
+   "export": "viewDiameter",
+   "test": "tests/scenes/gravity-and-orbits/derive.test.mjs",
+   "trend": {
+    "read": "d01",
+    "scene": "b01Size",
+    "relation": "increasing"
+   },
+   "screen": 0
+  },
+  {
+   "export": "pathFade",
+   "test": "tests/scenes/gravity-and-orbits/derive.test.mjs",
+   "trend": {
+    "read": "zoom0",
+    "scene": "paths0",
+    "relation": "increasing"
+   },
+   "screen": 1
+  },
+  {
+   "export": "sizeExaggeration",
+   "test": "tests/scenes/gravity-and-orbits/derive.test.mjs",
+   "concept": "모형 화면의 천체 크기는 실제보다 크게 그렸습니다(태양 50배, 지구·달 800배, 지구와 달 장면 15배, 우주선 20000배). 위치와 궤도는 모델 값입니다",
+   "screen": 0
+  }
+ ],
+ "operations": [
+  {
+   "op": "drag",
+   "screen": 0,
+   "node": "b01",
+   "dx": -60,
+   "dy": 40,
+   "read": [
+    "p01"
+   ]
+  },
+  {
+   "op": "touch",
+   "screen": 0,
+   "node": "b00",
+   "dx": 40,
+   "dy": 30,
+   "read": [
+    "p00"
+   ]
+  },
+  {
+   "op": "pinch"
+  },
+  {
+   "op": "tab-order",
+   "na": "this PhET build (gravity-and-orbits 1.6.27) has no keyboard focus targets without ?supportsInteractiveDescription: V15 measured 0 Tab stops on the 2D page as well as on the 3D page (3D [] vs 2D []), so there is no order to compare"
+  },
+  {
+   "op": "focus-highlight",
+   "na": "no Tab stops in this build (see tab-order): there is no focus highlight to compare or to cover"
+  },
+  {
+   "op": "home-back"
+  },
+  {
+   "op": "screens"
+  },
+  {
+   "op": "reset-all"
+  },
+  {
+   "op": "pause"
+  },
+  {
+   "op": "zoom"
+  },
+  {
+   "op": "resize"
+  },
+  {
+   "op": "view-switch"
+  },
+  {
+   "op": "no-cover",
+   "states": [
+    "half-orbit-paths"
+   ]
+  },
+  {
+   "op": "hitbox",
+   "step": 6,
+   "tolPx": 4,
+   "maxShare": 0.04,
+   "views": [
+    {
+     "mode": "fixed"
+    }
+   ],
+   "poses": [
+    {
+     "name": "start"
+    },
+    {
+     "name": "sun-earth-moon",
+     "set": {
+      "sceneProperty": {
+       "$ref": "sceneList.scenes[1]"
+      }
+     }
+    },
+    {
+     "name": "earth-moon",
+     "set": {
+      "sceneProperty": {
+       "$ref": "sceneList.scenes[2]"
+      }
+     }
+    },
+    {
+     "name": "earth-station",
+     "set": {
+      "sceneProperty": {
+       "$ref": "sceneList.scenes[3]"
+      }
+     }
+    },
+    {
+     "name": "planet-over-sun",
+     "set": {
+      "sceneList.scenes[0].physicsEngine.bodies[1].positionProperty": {
+       "x": 30000000000,
+       "y": 10000000000
+      }
+     }
+    },
+    {
+     "name": "station-over-earth",
+     "set": {
+      "sceneProperty": {
+       "$ref": "sceneList.scenes[3]"
+      },
+      "sceneList.scenes[3].physicsEngine.bodies[1].positionProperty": {
+       "x": 3000000,
+       "y": 1500000
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

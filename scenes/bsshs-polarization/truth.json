@@ -1,0 +1,1470 @@
+{
+  "schemaVersion": 1,
+  "simId": "bsshs-polarization",
+  "orbit": "observe",
+  "genuine3d": true,
+  "orbitView": {
+    "yaw": -0.55,
+    "pitch": 0.32,
+    "zoom": 0.8,
+    "portraitZoom": 0.8,
+    "targetX": -60,
+    "targetY": 170
+  },
+  "toggle": {
+    "corner": "top-left",
+    "dx": 0,
+    "dy": -12
+  },
+  "screens": [
+    {
+      "index": 0,
+      "orbitView": { "portrait": { "yaw": -0.45, "pitch": 0.18, "zoom": 1.1, "targetX": -65, "targetY": 8 } },
+      "toggle": {
+        "corner": "top-left",
+        "dx": 0,
+        "dy": -12,
+        "concepts": { "corner": "top-left", "dx": 184, "dy": -2 },
+        "portrait": {
+          "corner": "top-left",
+          "dx": 0,
+          "dy": -12,
+          "concepts": { "corner": "bottom-left", "dx": -40, "anchor": { "node": "measurementPanel", "place": "below", "gap": 6 } }
+        },
+        "landscape": {
+          "corner": "top-left",
+          "dx": 0,
+          "dy": 4,
+          "size": "small",
+          "anchor": { "node": "measurementPanel", "place": "right", "gap": 2 },
+          "concepts": { "corner": "top-left", "fraction": { "x": 0, "y": 0.31 }, "dx": 4, "maxWidth": 150 },
+          "orbit": { "corner": "top-left", "dx": -12, "dy": -12, "size": "small" }
+        }
+      },
+      "readPaths": {
+        "segments": "segmentsProperty.value",
+        "p1Angle": "polarizers[0].angleProperty.value",
+        "p1In": "polarizers[0].insertedProperty.value",
+        "p2Angle": "polarizers[1].angleProperty.value",
+        "p2In": "polarizers[1].insertedProperty.value",
+        "p3Angle": "polarizers[2].angleProperty.value",
+        "p3In": "polarizers[2].insertedProperty.value",
+        "sourceIntensity": "sourceIntensityProperty.value",
+        "lightType": "lightTypeProperty.value",
+        "fieldOn": "fieldIndicatorsVisibleProperty.value",
+        "detectorI": "transmittedIntensityProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "bench": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 12
+          }
+        },
+        "beam0": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "beam1": {
+          "path": [
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "beam2": {
+          "path": [
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "beam3": {
+          "path": [
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "lamp": {
+          "path": [
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "lampLabel": {
+          "path": [
+            1,
+            5
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "detector": {
+          "path": [
+            1,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "detectorWindow": {
+          "path": [
+            1,
+            6,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "detectorLabel": {
+          "path": [
+            1,
+            7
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "disc1": {
+          "path": [
+            1,
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "rim1": {
+          "path": [
+            1,
+            8,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "film1": {
+          "path": [
+            1,
+            8,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "knob1": {
+          "path": [
+            1,
+            8,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "label1": {
+          "path": [
+            1,
+            8,
+            2
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "disc2": {
+          "path": [
+            1,
+            9
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "rim2": {
+          "path": [
+            1,
+            9,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "film2": {
+          "path": [
+            1,
+            9,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "knob2": {
+          "path": [
+            1,
+            9,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "label2": {
+          "path": [
+            1,
+            9,
+            2
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "disc3": {
+          "path": [
+            1,
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "rim3": {
+          "path": [
+            1,
+            10,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "film3": {
+          "path": [
+            1,
+            10,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "knob3": {
+          "path": [
+            1,
+            10,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "label3": {
+          "path": [
+            1,
+            10,
+            2
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "indicators": {
+          "path": [
+            1,
+            11
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "measurementPanel": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "lightPanel": {
+          "path": [
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "polarizerPanel": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "lightRadio": {
+          "path": [
+            3,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "sourceAngleControl": {
+          "path": [
+            3,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "sourceIntensityControl": {
+          "path": [
+            3,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "p1Control": {
+          "path": [
+            4,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "p2Control": {
+          "path": [
+            4,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "p3Control": {
+          "path": [
+            4,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "fieldCheckbox": {
+          "path": [
+            4,
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "beam0",
+          "mode": "visible"
+        },
+        {
+          "node": "beam1",
+          "mode": "visible"
+        },
+        {
+          "node": "beam2",
+          "mode": "visible"
+        },
+        {
+          "node": "beam3",
+          "mode": "visible"
+        },
+        {
+          "node": "film1",
+          "mode": "visible"
+        },
+        {
+          "node": "film2",
+          "mode": "visible"
+        },
+        {
+          "node": "film3",
+          "mode": "visible"
+        },
+        {
+          "node": "lamp",
+          "mode": "opacity"
+        },
+        {
+          "node": "detector",
+          "mode": "opacity"
+        },
+        {
+          "node": "rim1",
+          "mode": "opacity"
+        },
+        {
+          "node": "rim2",
+          "mode": "opacity"
+        },
+        {
+          "node": "rim3",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "lampLabel",
+        "detectorLabel",
+        "label1",
+        "label2",
+        "label3",
+        "indicators"
+      ],
+      "objects": [
+        {
+          "id": "polarizer1",
+          "node": "rim1",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "axis1",
+          "node": "knob1",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "film1",
+          "node": "film1",
+          "prop": "opacity",
+          "tol": 0.01
+        },
+        {
+          "id": "polarizer2",
+          "node": "rim2",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "axis2",
+          "node": "knob2",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "film2",
+          "node": "film2",
+          "prop": "opacity",
+          "tol": 0.01
+        },
+        {
+          "id": "polarizer3",
+          "node": "rim3",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "axis3",
+          "node": "knob3",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "film3",
+          "node": "film3",
+          "prop": "opacity",
+          "tol": 0.01
+        },
+        {
+          "id": "beam0",
+          "node": "beam0",
+          "prop": "opacity",
+          "tol": 0.005
+        },
+        {
+          "id": "beam1",
+          "node": "beam1",
+          "prop": "opacity",
+          "tol": 0.005
+        },
+        {
+          "id": "beam2",
+          "node": "beam2",
+          "prop": "opacity",
+          "tol": 0.005
+        },
+        {
+          "id": "beam3",
+          "node": "beam3",
+          "prop": "opacity",
+          "tol": 0.005
+        },
+        {
+          "id": "detectorGlow",
+          "node": "detectorWindow",
+          "prop": "opacity",
+          "tol": 0.005
+        },
+        {
+          "id": "fieldLast",
+          "node": "detectorWindow",
+          "prop": "opacity",
+          "relation": "monotone",
+          "tol": 0
+        },
+        {
+          "id": "wave",
+          "node": "indicators",
+          "prop": "visible",
+          "tol": 0
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "lightRadio": "lightRadio",
+        "sourceAngle": "sourceAngleControl",
+        "sourceIntensity": "sourceIntensityControl",
+        "polarizer1Control": "p1Control",
+        "polarizer2Control": "p2Control",
+        "polarizer3Control": "p3Control",
+        "fieldCheckbox": "fieldCheckbox",
+        "polarizer1": "rim1"
+      }
+    },
+    {
+      "index": 1,
+      "orbitView": { "portrait": { "zoom": 1.5, "targetX": 20, "targetY": -110 } },
+      "toggle": {
+        "corner": "top-left",
+        "dx": 0,
+        "dy": 0,
+        "fraction": {
+          "x": 0.37,
+          "y": 0
+        },
+        "portrait": {
+          "corner": "top-left",
+          "dx": 0,
+          "dy": -12
+        },
+        "landscape": {
+          "corner": "top-left",
+          "dx": -12,
+          "dy": 28,
+          "size": "small",
+          "orbit": { "corner": "top-left", "dx": 0, "dy": 0, "fraction": { "x": 0.37, "y": 0 }, "size": "small" }
+        }
+      },
+      "readPaths": {
+        "theta1": "incidentAngleProperty.value",
+        "theta2": "refractionAngleProperty.value",
+        "Rs": "reflectanceSProperty.value",
+        "Rp": "reflectancePProperty.value",
+        "R": "reflectanceProperty.value",
+        "n2": "refractiveIndex2Property.value",
+        "light": "lightTypeProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "diagram": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 19
+          }
+        },
+        "mediumRect": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "frame": {
+          "path": [
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "surface": {
+          "path": [
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "normal": {
+          "path": [
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "normalLabel": {
+          "path": [
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "airLabel": {
+          "path": [
+            1,
+            5
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "mediumLabel": {
+          "path": [
+            1,
+            6
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "arc1": {
+          "path": [
+            1,
+            7
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "arc2": {
+          "path": [
+            1,
+            8
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "angleLabel1": {
+          "path": [
+            1,
+            9
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "angleLabel2": {
+          "path": [
+            1,
+            10
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "refractedRay": {
+          "path": [
+            1,
+            11
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "refractedLine": {
+          "path": [
+            1,
+            11,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "reflectedRay": {
+          "path": [
+            1,
+            12
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "reflectedLine": {
+          "path": [
+            1,
+            12,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "incidentRay": {
+          "path": [
+            1,
+            13
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "incidentLine": {
+          "path": [
+            1,
+            13,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "rightAngle": {
+          "path": [
+            1,
+            14
+          ],
+          "sig": {
+            "children": 0
+          }
+        },
+        "perpendicularLabel": {
+          "path": [
+            1,
+            15
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "reflectedLabel": {
+          "path": [
+            1,
+            16
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "refractedLabel": {
+          "path": [
+            1,
+            17
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "lamp": {
+          "path": [
+            1,
+            18
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "lampLens": {
+          "path": [
+            1,
+            18,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "chart": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 18
+          }
+        },
+        "controlPanel": {
+          "path": [
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "measurementPanel": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "angleControl": {
+          "path": [
+            3,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "indexControl": {
+          "path": [
+            3,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "presetButtons": {
+          "path": [
+            3,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "lightRadio": {
+          "path": [
+            3,
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "mediumRect",
+          "mode": "visible"
+        },
+        {
+          "node": "frame",
+          "mode": "opacity"
+        },
+        {
+          "node": "surface",
+          "mode": "opacity"
+        },
+        {
+          "node": "normal",
+          "mode": "opacity"
+        },
+        {
+          "node": "refractedRay",
+          "mode": "opacity"
+        },
+        {
+          "node": "reflectedRay",
+          "mode": "opacity"
+        },
+        {
+          "node": "incidentRay",
+          "mode": "opacity"
+        },
+        {
+          "node": "lamp",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "normalLabel",
+        "airLabel",
+        "mediumLabel",
+        "arc1",
+        "arc2",
+        "angleLabel1",
+        "angleLabel2",
+        "rightAngle",
+        "perpendicularLabel",
+        "reflectedLabel",
+        "refractedLabel"
+      ],
+      "objects": [
+        {
+          "id": "lamp",
+          "node": "lampLens",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "lampArm",
+          "node": "lampLens",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "incident",
+          "node": "incidentLine",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "incidentShade",
+          "node": "incidentLine",
+          "prop": "opacity",
+          "tol": 0.005
+        },
+        {
+          "id": "reflected",
+          "node": "reflectedLine",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "reflectedShade",
+          "node": "reflectedLine",
+          "prop": "opacity",
+          "tol": 0.005
+        },
+        {
+          "id": "refracted",
+          "node": "refractedLine",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "refractedShade",
+          "node": "refractedLine",
+          "prop": "opacity",
+          "tol": 0.005
+        },
+        {
+          "id": "reflectedPower",
+          "node": "reflectedLine",
+          "prop": "opacity",
+          "relation": "monotone",
+          "tol": 0
+        },
+        {
+          "id": "reflectedAngle",
+          "node": "reflectedLine",
+          "prop": "width",
+          "relation": "monotone",
+          "tol": 0
+        },
+        {
+          "id": "medium",
+          "node": "mediumRect",
+          "prop": "opacity",
+          "relation": "monotone",
+          "tol": 0
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "angle": "angleControl",
+        "index": "indexControl",
+        "presets": "presetButtons",
+        "lightRadio": "lightRadio",
+        "lamp": "lamp"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "crossed",
+      "screen": 0,
+      "set": {
+        "lightTypeProperty": "unpolarized",
+        "sourceAngleProperty": 0,
+        "sourceIntensityProperty": 100,
+        "polarizers.0.insertedProperty": true,
+        "polarizers.0.angleProperty": 0,
+        "polarizers.1.insertedProperty": false,
+        "polarizers.2.insertedProperty": true,
+        "polarizers.2.angleProperty": 90
+      }
+    },
+    {
+      "name": "three-45",
+      "screen": 0,
+      "set": {
+        "lightTypeProperty": "unpolarized",
+        "sourceAngleProperty": 0,
+        "sourceIntensityProperty": 100,
+        "polarizers.0.insertedProperty": true,
+        "polarizers.0.angleProperty": 0,
+        "polarizers.1.insertedProperty": true,
+        "polarizers.1.angleProperty": 45,
+        "polarizers.2.insertedProperty": true,
+        "polarizers.2.angleProperty": 90
+      }
+    },
+    {
+      "name": "three-0-30-60",
+      "screen": 0,
+      "set": {
+        "lightTypeProperty": "unpolarized",
+        "sourceAngleProperty": 0,
+        "sourceIntensityProperty": 100,
+        "polarizers.0.insertedProperty": true,
+        "polarizers.0.angleProperty": 0,
+        "polarizers.1.insertedProperty": true,
+        "polarizers.1.angleProperty": 30,
+        "polarizers.2.insertedProperty": true,
+        "polarizers.2.angleProperty": 60
+      }
+    },
+    {
+      "name": "rotate-90",
+      "screen": 0,
+      "set": {
+        "lightTypeProperty": "polarized",
+        "sourceAngleProperty": 0,
+        "sourceIntensityProperty": 100,
+        "polarizers.0.insertedProperty": true,
+        "polarizers.0.angleProperty": 30,
+        "polarizers.1.insertedProperty": true,
+        "polarizers.1.angleProperty": 60,
+        "polarizers.2.insertedProperty": true,
+        "polarizers.2.angleProperty": 90
+      }
+    },
+    {
+      "name": "malus-20-50",
+      "screen": 0,
+      "set": {
+        "lightTypeProperty": "polarized",
+        "sourceAngleProperty": 20,
+        "sourceIntensityProperty": 80,
+        "polarizers.0.insertedProperty": true,
+        "polarizers.0.angleProperty": 50,
+        "polarizers.1.insertedProperty": false,
+        "polarizers.2.insertedProperty": false
+      }
+    },
+    {
+      "name": "parallel",
+      "screen": 0,
+      "set": {
+        "lightTypeProperty": "polarized",
+        "sourceAngleProperty": 35,
+        "sourceIntensityProperty": 90,
+        "polarizers.0.insertedProperty": true,
+        "polarizers.0.angleProperty": 35,
+        "polarizers.1.insertedProperty": false,
+        "polarizers.2.insertedProperty": false
+      }
+    },
+    {
+      "name": "none",
+      "screen": 0,
+      "set": {
+        "lightTypeProperty": "polarized",
+        "sourceAngleProperty": 0,
+        "sourceIntensityProperty": 70,
+        "polarizers.0.insertedProperty": false,
+        "polarizers.1.insertedProperty": false,
+        "polarizers.2.insertedProperty": false
+      }
+    },
+    {
+      "name": "dim-unpolarized-73",
+      "screen": 0,
+      "set": {
+        "lightTypeProperty": "unpolarized",
+        "sourceAngleProperty": 0,
+        "sourceIntensityProperty": 64,
+        "polarizers.0.insertedProperty": true,
+        "polarizers.0.angleProperty": 73,
+        "polarizers.1.insertedProperty": false,
+        "polarizers.2.insertedProperty": false
+      }
+    },
+    {
+      "name": "field-off",
+      "screen": 0,
+      "set": {
+        "fieldIndicatorsVisibleProperty": false
+      }
+    },
+    {
+      "name": "normal-incidence",
+      "screen": 1,
+      "set": {
+        "lightTypeProperty": "unpolarized",
+        "incidentAngleProperty": 0,
+        "refractiveIndex2Property": 1.5
+      }
+    },
+    {
+      "name": "brewster",
+      "screen": 1,
+      "set": {
+        "lightTypeProperty": "unpolarized",
+        "incidentAngleProperty": 56.309932474020215,
+        "refractiveIndex2Property": 1.5
+      }
+    },
+    {
+      "name": "brewster-p",
+      "screen": 1,
+      "set": {
+        "lightTypeProperty": "p",
+        "incidentAngleProperty": 56.309932474020215,
+        "refractiveIndex2Property": 1.5
+      }
+    },
+    {
+      "name": "s-60",
+      "screen": 1,
+      "set": {
+        "lightTypeProperty": "s",
+        "incidentAngleProperty": 60,
+        "refractiveIndex2Property": 1.5
+      }
+    },
+    {
+      "name": "fresnel-70",
+      "screen": 1,
+      "set": {
+        "lightTypeProperty": "unpolarized",
+        "incidentAngleProperty": 70,
+        "refractiveIndex2Property": 1.5
+      }
+    },
+    {
+      "name": "water-45",
+      "screen": 1,
+      "set": {
+        "lightTypeProperty": "unpolarized",
+        "incidentAngleProperty": 45,
+        "refractiveIndex2Property": 1.33
+      }
+    },
+    {
+      "name": "diamond",
+      "screen": 1,
+      "set": {
+        "lightTypeProperty": "unpolarized",
+        "incidentAngleProperty": 67.54845354399613,
+        "refractiveIndex2Property": 2.42
+      }
+    },
+    {
+      "name": "no-boundary",
+      "screen": 1,
+      "set": {
+        "lightTypeProperty": "unpolarized",
+        "incidentAngleProperty": 40,
+        "refractiveIndex2Property": 1
+      }
+    },
+    {
+      "name": "grazing",
+      "screen": 1,
+      "set": {
+        "lightTypeProperty": "unpolarized",
+        "incidentAngleProperty": 89,
+        "refractiveIndex2Property": 1.5
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "fieldVector",
+      "screen": 0,
+      "test": "tests/scenes/bsshs-polarization/derive.test.mjs",
+      "trend": {
+        "read": "detectorI",
+        "scene": "fieldLast",
+        "relation": "monotone"
+      },
+      "concept": "전기장 파동의 파장·속도는 그림용"
+    },
+    {
+      "export": "rayGeometry",
+      "screen": 1,
+      "test": "tests/scenes/bsshs-polarization/derive.test.mjs",
+      "trend": {
+        "read": "theta1",
+        "scene": "reflectedAngle",
+        "relation": "monotone"
+      }
+    },
+    {
+      "export": "rayFields",
+      "screen": 1,
+      "test": "tests/scenes/bsshs-polarization/derive.test.mjs",
+      "trend": {
+        "read": "R",
+        "scene": "reflectedPower",
+        "relation": "monotone"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "screen": 0,
+      "node": "rim1",
+      "dx": 40,
+      "dy": -30,
+      "read": [
+        "p1Angle"
+      ]
+    },
+    {
+      "op": "touch",
+      "screen": 0,
+      "node": "rim3",
+      "dx": -30,
+      "dy": -40,
+      "read": [
+        "p3Angle"
+      ]
+    },
+    {
+      "op": "drag",
+      "screen": 1,
+      "node": "lamp",
+      "dx": -40,
+      "dy": 30,
+      "read": [
+        "theta1"
+      ]
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order",
+      "na": "the published build exposes no Tab stops without ?accessibility: V15 measured 0 stops in the 2D page and 0 in the 3D page (3D [] vs 2D []); the scene adds no focusable element besides the kit view buttons"
+    },
+    {
+      "op": "focus-highlight",
+      "na": "no Tab stop, so no focus highlight to compare in the default build (see tab-order)"
+    },
+    {
+      "op": "home-back"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "na": "this sim has no zoom control"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover"
+    },
+    {
+      "op": "hitbox",
+      "step": 6,
+      "tolPx": 4,
+      "maxShare": 0.04,
+      "views": [
+        {
+          "mode": "fixed"
+        }
+      ],
+      "poses": [
+        {
+          "name": "start"
+        },
+        {
+          "name": "all-in-turned",
+          "screen": 0,
+          "set": {
+            "polarizers.1.insertedProperty": true,
+            "polarizers.0.angleProperty": 37,
+            "polarizers.1.angleProperty": 128,
+            "polarizers.2.angleProperty": 90
+          }
+        },
+        {
+          "name": "all-out",
+          "screen": 0,
+          "set": {
+            "polarizers.0.insertedProperty": false,
+            "polarizers.1.insertedProperty": false,
+            "polarizers.2.insertedProperty": false
+          }
+        },
+        {
+          "name": "lamp-normal",
+          "screen": 1,
+          "set": {
+            "incidentAngleProperty": 0
+          }
+        },
+        {
+          "name": "lamp-60",
+          "screen": 1,
+          "set": {
+            "incidentAngleProperty": 60
+          }
+        },
+        {
+          "name": "lamp-grazing",
+          "screen": 1,
+          "set": {
+            "incidentAngleProperty": 89
+          }
+        }
+      ]
+    }
+  ]
+}

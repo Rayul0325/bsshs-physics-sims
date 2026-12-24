@@ -1,0 +1,2844 @@
+{
+ "schemaVersion": 1,
+ "simId": "projectile-motion",
+ "orbit": "none",
+ "genuine3d": false,
+ "projection": "ortho",
+ "orbitReason": "돌려 보기 없음(모든 화면): 궤적·수평 도달 거리·높이는 발사면 안에서 줄자와 과녁으로 읽는 양이라, 장면을 돌리면 평면 측정과 어긋나 오해를 부른다. 고정 3D(비스듬히 내려다본 보기, 발사면 z = 0은 2D 배치와 같은 자리)만 쓴다",
+ "toggle": {
+  "corner": "bottom-right",
+  "dx": 220,
+  "dy": -6,
+  "landscape": { "corner": "bottom-right", "dx": 64, "dy": 30 },
+  "portrait": {
+   "corner": "top-left",
+   "dx": 0,
+   "dy": 44
+  }
+ },
+ "screens": [
+  {
+   "index": 0,
+   "toggle": {
+    "corner": "bottom-right",
+    "dx": 0,
+    "dy": 0,
+    "anchor": { "node": "resetAll", "place": "left", "gap": 16 },
+    "landscape": { "corner": "bottom-right", "dx": 0, "dy": -7, "size": "small", "anchor": { "node": "resetAll", "place": "left", "gap": 8 } },
+    "portrait": { "corner": "top-left", "dx": 0, "dy": 44 }
+   },
+   "orbit": "none",
+   "readPaths": {
+    "height": "cannonHeightProperty.value",
+    "angle": "cannonAngleProperty.value",
+    "targetX": "score.targetXProperty.value",
+    "trajCount": "trajectories._array.length",
+    "playing": "isPlayingProperty.value",
+    "p0x": "trajectories._array[0].projectileObjects._array[0].dataPointProperty.value.position.x",
+    "d0": "trajectories._array[0].diameter",
+    "cd0": "trajectories._array[0].dragCoefficient",
+    "t0len": "trajectories._array[0].dataPoints._array.length",
+    "t0pts": "trajectories._array[0].dataPoints._array",
+    "t0obj": "trajectories._array[0].projectileObjects._array",
+    "t0type": "trajectories._array[0].projectileObjectType.benchmark",
+    "t0d": "trajectories._array[0].diameter",
+    "t0cd": "trajectories._array[0].dragCoefficient",
+    "t0rank": "trajectories._array[0].rankProperty.value",
+    "t1len": "trajectories._array[1].dataPoints._array.length",
+    "t1pts": "trajectories._array[1].dataPoints._array",
+    "t1obj": "trajectories._array[1].projectileObjects._array",
+    "t1type": "trajectories._array[1].projectileObjectType.benchmark",
+    "t1d": "trajectories._array[1].diameter",
+    "t1cd": "trajectories._array[1].dragCoefficient",
+    "t1rank": "trajectories._array[1].rankProperty.value",
+    "t2len": "trajectories._array[2].dataPoints._array.length",
+    "t2pts": "trajectories._array[2].dataPoints._array",
+    "t2obj": "trajectories._array[2].projectileObjects._array",
+    "t2type": "trajectories._array[2].projectileObjectType.benchmark",
+    "t2d": "trajectories._array[2].diameter",
+    "t2cd": "trajectories._array[2].dragCoefficient",
+    "t2rank": "trajectories._array[2].rankProperty.value",
+    "t3len": "trajectories._array[3].dataPoints._array.length",
+    "t3pts": "trajectories._array[3].dataPoints._array",
+    "t3obj": "trajectories._array[3].projectileObjects._array",
+    "t3type": "trajectories._array[3].projectileObjectType.benchmark",
+    "t3d": "trajectories._array[3].diameter",
+    "t3cd": "trajectories._array[3].dragCoefficient",
+    "t3rank": "trajectories._array[3].rankProperty.value",
+    "t4len": "trajectories._array[4].dataPoints._array.length",
+    "t4pts": "trajectories._array[4].dataPoints._array",
+    "t4obj": "trajectories._array[4].projectileObjects._array",
+    "t4type": "trajectories._array[4].projectileObjectType.benchmark",
+    "t4d": "trajectories._array[4].diameter",
+    "t4cd": "trajectories._array[4].dragCoefficient",
+    "t4rank": "trajectories._array[4].rankProperty.value"
+   },
+   "optional": [
+    "t0type",
+    "t1type",
+    "t2type",
+    "t3type",
+    "t4type"
+   ],
+   "nodes": {
+    "view": {
+     "path": [],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "background": {
+     "path": [
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 5
+     }
+    },
+    "target": {
+     "path": [
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "targetArt": {
+     "path": [
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "targetLabel": {
+     "path": [
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "david": {
+     "path": [
+      2
+     ],
+     "sig": {
+      "kind": "image",
+      "children": 0
+     }
+    },
+    "cannon": {
+     "path": [
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 10
+     }
+    },
+    "groundCircle": {
+     "path": [
+      3,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "cannonClip": {
+     "path": [
+      3,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 4
+     }
+    },
+    "side": {
+     "path": [
+      3,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "top": {
+     "path": [
+      3,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "barrelNode": {
+     "path": [
+      3,
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "barrelBase": {
+     "path": [
+      3,
+      1,
+      2,
+      0
+     ],
+     "sig": {
+      "kind": "image",
+      "children": 0
+     }
+    },
+    "barrelTop": {
+     "path": [
+      3,
+      1,
+      2,
+      1
+     ],
+     "sig": {
+      "kind": "image",
+      "children": 0
+     }
+    },
+    "flash": {
+     "path": [
+      3,
+      1,
+      2,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "base": {
+     "path": [
+      3,
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "baseBottom": {
+     "path": [
+      3,
+      1,
+      3,
+      0
+     ],
+     "sig": {
+      "kind": "image",
+      "children": 0
+     }
+    },
+    "baseTop": {
+     "path": [
+      3,
+      1,
+      3,
+      1
+     ],
+     "sig": {
+      "kind": "image",
+      "children": 0
+     }
+    },
+    "heightLabel": {
+     "path": [
+      3,
+      7
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "heightCue": {
+     "path": [
+      3,
+      8
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "angleIndicator": {
+     "path": [
+      3,
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 5
+     }
+    },
+    "trajLayer": {
+     "path": [
+      4
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "speedPanel": {
+     "path": [
+      5
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "vectorsPanel": {
+     "path": [
+      6
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "projectilePanel": {
+     "path": [
+      7
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "comboLayer": {
+     "path": [
+      8
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "toolbox": {
+     "path": [
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "fire": {
+     "path": [
+      10
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "eraser": {
+     "path": [
+      11
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "speedRadio": {
+     "path": [
+      12
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "step": {
+     "path": [
+      13
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "play": {
+     "path": [
+      14
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "zoom": {
+     "path": [
+      15
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "resetAll": {
+     "path": [
+      16
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "tape": {
+     "path": [
+      17
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 6
+     }
+    },
+    "tracer": {
+     "path": [
+      18
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 6
+     }
+    },
+    "zoomOut": {
+     "path": [
+      15,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "zoomIn": {
+     "path": [
+      15,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    }
+   },
+   "hide": [
+    {
+     "node": "background",
+     "mode": "visible"
+    },
+    {
+     "node": "groundCircle",
+     "mode": "visible"
+    },
+    {
+     "node": "david",
+     "mode": "visible"
+    },
+    {
+     "node": "cannonClip",
+     "mode": "opacity"
+    },
+    {
+     "node": "targetArt",
+     "mode": "opacity"
+    },
+    {
+     "node": "trajLayer",
+     "mode": "opacity",
+     "each": [
+      [
+       0
+      ],
+      [
+       1
+      ]
+     ]
+    }
+   ],
+   "orbitHide": [
+    "tape",
+    "tracer",
+    "heightLabel",
+    "heightCue",
+    "angleIndicator",
+    "targetLabel"
+   ],
+   "objects": [
+    {
+     "id": "cannon",
+     "node": "baseTop",
+     "ref": "center",
+     "tol": 1.5
+    },
+    {
+     "id": "barrel",
+     "node": "barrelTop",
+     "ref": "center",
+     "tol": 1.5
+    },
+    {
+     "id": "target",
+     "node": "targetArt",
+     "ref": "center",
+     "tol": 1
+    },
+    {
+     "id": "david",
+     "node": "david",
+     "ref": "center",
+     "tol": 1.5
+    },
+    {
+     "id": "pit",
+     "node": "groundCircle",
+     "ref": "origin",
+     "tol": 1
+    },
+    {
+     "id": "flight",
+     "node": "trajLayer",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "trace",
+     "node": "trajLayer",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "flightSize",
+     "node": "trajLayer",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "customShape",
+     "node": "trajLayer",
+     "prop": "visible",
+     "tol": 0
+    }
+   ],
+   "controls": {
+    "resetAll": "resetAll",
+    "zoomIn": "zoomIn",
+    "fire": "fire"
+   }
+  },
+  {
+   "index": 1,
+   "toggle": {
+    "corner": "bottom-right",
+    "dx": 0,
+    "dy": 0,
+    "anchor": { "node": "resetAll", "place": "left", "gap": 16 },
+    "landscape": { "corner": "bottom-right", "dx": 0, "dy": -7, "size": "small", "anchor": { "node": "resetAll", "place": "left", "gap": 8 } },
+    "portrait": { "corner": "top-left", "dx": 0, "dy": 44 }
+   },
+   "orbit": "none",
+   "readPaths": {
+    "height": "cannonHeightProperty.value",
+    "angle": "cannonAngleProperty.value",
+    "targetX": "score.targetXProperty.value",
+    "trajCount": "trajectories._array.length",
+    "playing": "isPlayingProperty.value",
+    "p0x": "trajectories._array[0].projectileObjects._array[0].dataPointProperty.value.position.x",
+    "d0": "trajectories._array[0].diameter",
+    "cd0": "trajectories._array[0].dragCoefficient",
+    "t0len": "trajectories._array[0].dataPoints._array.length",
+    "t0pts": "trajectories._array[0].dataPoints._array",
+    "t0obj": "trajectories._array[0].projectileObjects._array",
+    "t0type": "trajectories._array[0].projectileObjectType.benchmark",
+    "t0d": "trajectories._array[0].diameter",
+    "t0cd": "trajectories._array[0].dragCoefficient",
+    "t0rank": "trajectories._array[0].rankProperty.value",
+    "t1len": "trajectories._array[1].dataPoints._array.length",
+    "t1pts": "trajectories._array[1].dataPoints._array",
+    "t1obj": "trajectories._array[1].projectileObjects._array",
+    "t1type": "trajectories._array[1].projectileObjectType.benchmark",
+    "t1d": "trajectories._array[1].diameter",
+    "t1cd": "trajectories._array[1].dragCoefficient",
+    "t1rank": "trajectories._array[1].rankProperty.value",
+    "t2len": "trajectories._array[2].dataPoints._array.length",
+    "t2pts": "trajectories._array[2].dataPoints._array",
+    "t2obj": "trajectories._array[2].projectileObjects._array",
+    "t2type": "trajectories._array[2].projectileObjectType.benchmark",
+    "t2d": "trajectories._array[2].diameter",
+    "t2cd": "trajectories._array[2].dragCoefficient",
+    "t2rank": "trajectories._array[2].rankProperty.value",
+    "t3len": "trajectories._array[3].dataPoints._array.length",
+    "t3pts": "trajectories._array[3].dataPoints._array",
+    "t3obj": "trajectories._array[3].projectileObjects._array",
+    "t3type": "trajectories._array[3].projectileObjectType.benchmark",
+    "t3d": "trajectories._array[3].diameter",
+    "t3cd": "trajectories._array[3].dragCoefficient",
+    "t3rank": "trajectories._array[3].rankProperty.value",
+    "t4len": "trajectories._array[4].dataPoints._array.length",
+    "t4pts": "trajectories._array[4].dataPoints._array",
+    "t4obj": "trajectories._array[4].projectileObjects._array",
+    "t4type": "trajectories._array[4].projectileObjectType.benchmark",
+    "t4d": "trajectories._array[4].diameter",
+    "t4cd": "trajectories._array[4].dragCoefficient",
+    "t4rank": "trajectories._array[4].rankProperty.value"
+   },
+   "optional": [
+    "t0type",
+    "t1type",
+    "t2type",
+    "t3type",
+    "t4type"
+   ],
+   "nodes": {
+    "view": {
+     "path": [],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "background": {
+     "path": [
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 5
+     }
+    },
+    "target": {
+     "path": [
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "targetArt": {
+     "path": [
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "targetLabel": {
+     "path": [
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "david": {
+     "path": [
+      2
+     ],
+     "sig": {
+      "kind": "image",
+      "children": 0
+     }
+    },
+    "cannon": {
+     "path": [
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 10
+     }
+    },
+    "groundCircle": {
+     "path": [
+      3,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "cannonClip": {
+     "path": [
+      3,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 4
+     }
+    },
+    "side": {
+     "path": [
+      3,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "top": {
+     "path": [
+      3,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "barrelNode": {
+     "path": [
+      3,
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "barrelBase": {
+     "path": [
+      3,
+      1,
+      2,
+      0
+     ],
+     "sig": {
+      "kind": "image",
+      "children": 0
+     }
+    },
+    "barrelTop": {
+     "path": [
+      3,
+      1,
+      2,
+      1
+     ],
+     "sig": {
+      "kind": "image",
+      "children": 0
+     }
+    },
+    "flash": {
+     "path": [
+      3,
+      1,
+      2,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "base": {
+     "path": [
+      3,
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "baseBottom": {
+     "path": [
+      3,
+      1,
+      3,
+      0
+     ],
+     "sig": {
+      "kind": "image",
+      "children": 0
+     }
+    },
+    "baseTop": {
+     "path": [
+      3,
+      1,
+      3,
+      1
+     ],
+     "sig": {
+      "kind": "image",
+      "children": 0
+     }
+    },
+    "heightLabel": {
+     "path": [
+      3,
+      7
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "heightCue": {
+     "path": [
+      3,
+      8
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "angleIndicator": {
+     "path": [
+      3,
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 5
+     }
+    },
+    "trajLayer": {
+     "path": [
+      4
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "speedPanel": {
+     "path": [
+      5
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "vectorsPanel": {
+     "path": [
+      6
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "projectilePanel": {
+     "path": [
+      7
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "toolbox": {
+     "path": [
+      8
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "fire": {
+     "path": [
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "eraser": {
+     "path": [
+      10
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "speedRadio": {
+     "path": [
+      11
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "step": {
+     "path": [
+      12
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "play": {
+     "path": [
+      13
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "zoom": {
+     "path": [
+      14
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "resetAll": {
+     "path": [
+      15
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "tape": {
+     "path": [
+      16
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 6
+     }
+    },
+    "tracer": {
+     "path": [
+      17
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 6
+     }
+    },
+    "zoomOut": {
+     "path": [
+      14,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "zoomIn": {
+     "path": [
+      14,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    }
+   },
+   "hide": [
+    {
+     "node": "background",
+     "mode": "visible"
+    },
+    {
+     "node": "groundCircle",
+     "mode": "visible"
+    },
+    {
+     "node": "david",
+     "mode": "visible"
+    },
+    {
+     "node": "cannonClip",
+     "mode": "opacity"
+    },
+    {
+     "node": "targetArt",
+     "mode": "opacity"
+    },
+    {
+     "node": "trajLayer",
+     "mode": "opacity",
+     "each": [
+      [
+       0
+      ],
+      [
+       1
+      ]
+     ]
+    }
+   ],
+   "orbitHide": [
+    "tape",
+    "tracer",
+    "heightLabel",
+    "heightCue",
+    "angleIndicator",
+    "targetLabel"
+   ],
+   "objects": [
+    {
+     "id": "cannon",
+     "node": "baseTop",
+     "ref": "center",
+     "tol": 1.5
+    },
+    {
+     "id": "barrel",
+     "node": "barrelTop",
+     "ref": "center",
+     "tol": 1.5
+    },
+    {
+     "id": "target",
+     "node": "targetArt",
+     "ref": "center",
+     "tol": 1
+    },
+    {
+     "id": "david",
+     "node": "david",
+     "ref": "center",
+     "tol": 1.5
+    },
+    {
+     "id": "pit",
+     "node": "groundCircle",
+     "ref": "origin",
+     "tol": 1
+    },
+    {
+     "id": "flight",
+     "node": "trajLayer",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "trace",
+     "node": "trajLayer",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "flightSize",
+     "node": "trajLayer",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "customShape",
+     "node": "trajLayer",
+     "prop": "visible",
+     "tol": 0
+    }
+   ],
+   "controls": {
+    "resetAll": "resetAll",
+    "zoomIn": "zoomIn",
+    "fire": "fire"
+   }
+  },
+  {
+   "index": 2,
+   "toggle": {
+    "corner": "bottom-right",
+    "dx": 0,
+    "dy": 0,
+    "anchor": { "node": "resetAll", "place": "left", "gap": 16 },
+    "landscape": { "corner": "bottom-right", "dx": 0, "dy": -7, "size": "small", "anchor": { "node": "resetAll", "place": "left", "gap": 8 } },
+    "portrait": { "corner": "top-left", "dx": 0, "dy": 44 }
+   },
+   "orbit": "none",
+   "readPaths": {
+    "height": "cannonHeightProperty.value",
+    "angle": "cannonAngleProperty.value",
+    "targetX": "score.targetXProperty.value",
+    "trajCount": "trajectories._array.length",
+    "playing": "isPlayingProperty.value",
+    "p0x": "trajectories._array[0].projectileObjects._array[0].dataPointProperty.value.position.x",
+    "d0": "trajectories._array[0].diameter",
+    "cd0": "trajectories._array[0].dragCoefficient",
+    "t0len": "trajectories._array[0].dataPoints._array.length",
+    "t0pts": "trajectories._array[0].dataPoints._array",
+    "t0obj": "trajectories._array[0].projectileObjects._array",
+    "t0type": "trajectories._array[0].projectileObjectType.benchmark",
+    "t0d": "trajectories._array[0].diameter",
+    "t0cd": "trajectories._array[0].dragCoefficient",
+    "t0rank": "trajectories._array[0].rankProperty.value",
+    "t1len": "trajectories._array[1].dataPoints._array.length",
+    "t1pts": "trajectories._array[1].dataPoints._array",
+    "t1obj": "trajectories._array[1].projectileObjects._array",
+    "t1type": "trajectories._array[1].projectileObjectType.benchmark",
+    "t1d": "trajectories._array[1].diameter",
+    "t1cd": "trajectories._array[1].dragCoefficient",
+    "t1rank": "trajectories._array[1].rankProperty.value",
+    "t2len": "trajectories._array[2].dataPoints._array.length",
+    "t2pts": "trajectories._array[2].dataPoints._array",
+    "t2obj": "trajectories._array[2].projectileObjects._array",
+    "t2type": "trajectories._array[2].projectileObjectType.benchmark",
+    "t2d": "trajectories._array[2].diameter",
+    "t2cd": "trajectories._array[2].dragCoefficient",
+    "t2rank": "trajectories._array[2].rankProperty.value",
+    "t3len": "trajectories._array[3].dataPoints._array.length",
+    "t3pts": "trajectories._array[3].dataPoints._array",
+    "t3obj": "trajectories._array[3].projectileObjects._array",
+    "t3type": "trajectories._array[3].projectileObjectType.benchmark",
+    "t3d": "trajectories._array[3].diameter",
+    "t3cd": "trajectories._array[3].dragCoefficient",
+    "t3rank": "trajectories._array[3].rankProperty.value",
+    "t4len": "trajectories._array[4].dataPoints._array.length",
+    "t4pts": "trajectories._array[4].dataPoints._array",
+    "t4obj": "trajectories._array[4].projectileObjects._array",
+    "t4type": "trajectories._array[4].projectileObjectType.benchmark",
+    "t4d": "trajectories._array[4].diameter",
+    "t4cd": "trajectories._array[4].dragCoefficient",
+    "t4rank": "trajectories._array[4].rankProperty.value"
+   },
+   "optional": [
+    "t0type",
+    "t1type",
+    "t2type",
+    "t3type",
+    "t4type"
+   ],
+   "nodes": {
+    "view": {
+     "path": [],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "background": {
+     "path": [
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 5
+     }
+    },
+    "target": {
+     "path": [
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "targetArt": {
+     "path": [
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "targetLabel": {
+     "path": [
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "david": {
+     "path": [
+      2
+     ],
+     "sig": {
+      "kind": "image",
+      "children": 0
+     }
+    },
+    "cannon": {
+     "path": [
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 10
+     }
+    },
+    "groundCircle": {
+     "path": [
+      3,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "cannonClip": {
+     "path": [
+      3,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 4
+     }
+    },
+    "side": {
+     "path": [
+      3,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "top": {
+     "path": [
+      3,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "barrelNode": {
+     "path": [
+      3,
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "barrelBase": {
+     "path": [
+      3,
+      1,
+      2,
+      0
+     ],
+     "sig": {
+      "kind": "image",
+      "children": 0
+     }
+    },
+    "barrelTop": {
+     "path": [
+      3,
+      1,
+      2,
+      1
+     ],
+     "sig": {
+      "kind": "image",
+      "children": 0
+     }
+    },
+    "flash": {
+     "path": [
+      3,
+      1,
+      2,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "base": {
+     "path": [
+      3,
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "baseBottom": {
+     "path": [
+      3,
+      1,
+      3,
+      0
+     ],
+     "sig": {
+      "kind": "image",
+      "children": 0
+     }
+    },
+    "baseTop": {
+     "path": [
+      3,
+      1,
+      3,
+      1
+     ],
+     "sig": {
+      "kind": "image",
+      "children": 0
+     }
+    },
+    "heightLabel": {
+     "path": [
+      3,
+      7
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "heightCue": {
+     "path": [
+      3,
+      8
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "angleIndicator": {
+     "path": [
+      3,
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 5
+     }
+    },
+    "trajLayer": {
+     "path": [
+      4
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "speedPanel": {
+     "path": [
+      5
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "vectorsPanel": {
+     "path": [
+      6
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "projectilePanel": {
+     "path": [
+      7
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "toolbox": {
+     "path": [
+      8
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "fire": {
+     "path": [
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "eraser": {
+     "path": [
+      10
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "speedRadio": {
+     "path": [
+      11
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "step": {
+     "path": [
+      12
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "play": {
+     "path": [
+      13
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "zoom": {
+     "path": [
+      14
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "resetAll": {
+     "path": [
+      15
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "tape": {
+     "path": [
+      16
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 6
+     }
+    },
+    "tracer": {
+     "path": [
+      17
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 6
+     }
+    },
+    "zoomOut": {
+     "path": [
+      14,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "zoomIn": {
+     "path": [
+      14,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    }
+   },
+   "hide": [
+    {
+     "node": "background",
+     "mode": "visible"
+    },
+    {
+     "node": "groundCircle",
+     "mode": "visible"
+    },
+    {
+     "node": "david",
+     "mode": "visible"
+    },
+    {
+     "node": "cannonClip",
+     "mode": "opacity"
+    },
+    {
+     "node": "targetArt",
+     "mode": "opacity"
+    },
+    {
+     "node": "trajLayer",
+     "mode": "opacity",
+     "each": [
+      [
+       0
+      ],
+      [
+       1
+      ]
+     ]
+    }
+   ],
+   "orbitHide": [
+    "tape",
+    "tracer",
+    "heightLabel",
+    "heightCue",
+    "angleIndicator",
+    "targetLabel"
+   ],
+   "objects": [
+    {
+     "id": "cannon",
+     "node": "baseTop",
+     "ref": "center",
+     "tol": 1.5
+    },
+    {
+     "id": "barrel",
+     "node": "barrelTop",
+     "ref": "center",
+     "tol": 1.5
+    },
+    {
+     "id": "target",
+     "node": "targetArt",
+     "ref": "center",
+     "tol": 1
+    },
+    {
+     "id": "david",
+     "node": "david",
+     "ref": "center",
+     "tol": 1.5
+    },
+    {
+     "id": "pit",
+     "node": "groundCircle",
+     "ref": "origin",
+     "tol": 1
+    },
+    {
+     "id": "flight",
+     "node": "trajLayer",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "trace",
+     "node": "trajLayer",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "flightSize",
+     "node": "trajLayer",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "customShape",
+     "node": "trajLayer",
+     "prop": "visible",
+     "tol": 0
+    }
+   ],
+   "controls": {
+    "resetAll": "resetAll",
+    "zoomIn": "zoomIn",
+    "fire": "fire"
+   }
+  },
+  {
+   "index": 3,
+   "toggle": {
+    "corner": "bottom-right",
+    "dx": 0,
+    "dy": 0,
+    "anchor": { "node": "resetAll", "place": "left", "gap": 16 },
+    "portrait": { "corner": "top-left", "dx": 0, "dy": 44 },
+    "landscape": {
+     "corner": "bottom-right",
+     "dx": 0,
+     "dy": 6,
+     "anchor": {
+      "node": "projectilePanel",
+      "place": "left",
+      "gap": 4
+     }
+    }
+   },
+   "orbit": "none",
+   "readPaths": {
+    "height": "cannonHeightProperty.value",
+    "angle": "cannonAngleProperty.value",
+    "targetX": "score.targetXProperty.value",
+    "trajCount": "trajectories._array.length",
+    "playing": "isPlayingProperty.value",
+    "p0x": "trajectories._array[0].projectileObjects._array[0].dataPointProperty.value.position.x",
+    "d0": "trajectories._array[0].diameter",
+    "cd0": "trajectories._array[0].dragCoefficient",
+    "t0len": "trajectories._array[0].dataPoints._array.length",
+    "t0pts": "trajectories._array[0].dataPoints._array",
+    "t0obj": "trajectories._array[0].projectileObjects._array",
+    "t0type": "trajectories._array[0].projectileObjectType.benchmark",
+    "t0d": "trajectories._array[0].diameter",
+    "t0cd": "trajectories._array[0].dragCoefficient",
+    "t0rank": "trajectories._array[0].rankProperty.value",
+    "t1len": "trajectories._array[1].dataPoints._array.length",
+    "t1pts": "trajectories._array[1].dataPoints._array",
+    "t1obj": "trajectories._array[1].projectileObjects._array",
+    "t1type": "trajectories._array[1].projectileObjectType.benchmark",
+    "t1d": "trajectories._array[1].diameter",
+    "t1cd": "trajectories._array[1].dragCoefficient",
+    "t1rank": "trajectories._array[1].rankProperty.value",
+    "t2len": "trajectories._array[2].dataPoints._array.length",
+    "t2pts": "trajectories._array[2].dataPoints._array",
+    "t2obj": "trajectories._array[2].projectileObjects._array",
+    "t2type": "trajectories._array[2].projectileObjectType.benchmark",
+    "t2d": "trajectories._array[2].diameter",
+    "t2cd": "trajectories._array[2].dragCoefficient",
+    "t2rank": "trajectories._array[2].rankProperty.value",
+    "t3len": "trajectories._array[3].dataPoints._array.length",
+    "t3pts": "trajectories._array[3].dataPoints._array",
+    "t3obj": "trajectories._array[3].projectileObjects._array",
+    "t3type": "trajectories._array[3].projectileObjectType.benchmark",
+    "t3d": "trajectories._array[3].diameter",
+    "t3cd": "trajectories._array[3].dragCoefficient",
+    "t3rank": "trajectories._array[3].rankProperty.value",
+    "t4len": "trajectories._array[4].dataPoints._array.length",
+    "t4pts": "trajectories._array[4].dataPoints._array",
+    "t4obj": "trajectories._array[4].projectileObjects._array",
+    "t4type": "trajectories._array[4].projectileObjectType.benchmark",
+    "t4d": "trajectories._array[4].diameter",
+    "t4cd": "trajectories._array[4].dragCoefficient",
+    "t4rank": "trajectories._array[4].rankProperty.value"
+   },
+   "optional": [
+    "t0type",
+    "t1type",
+    "t2type",
+    "t3type",
+    "t4type"
+   ],
+   "nodes": {
+    "view": {
+     "path": [],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "background": {
+     "path": [
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 5
+     }
+    },
+    "target": {
+     "path": [
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "targetArt": {
+     "path": [
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "targetLabel": {
+     "path": [
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "david": {
+     "path": [
+      2
+     ],
+     "sig": {
+      "kind": "image",
+      "children": 0
+     }
+    },
+    "cannon": {
+     "path": [
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 10
+     }
+    },
+    "groundCircle": {
+     "path": [
+      3,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "cannonClip": {
+     "path": [
+      3,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 4
+     }
+    },
+    "side": {
+     "path": [
+      3,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "top": {
+     "path": [
+      3,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "barrelNode": {
+     "path": [
+      3,
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 3
+     }
+    },
+    "barrelBase": {
+     "path": [
+      3,
+      1,
+      2,
+      0
+     ],
+     "sig": {
+      "kind": "image",
+      "children": 0
+     }
+    },
+    "barrelTop": {
+     "path": [
+      3,
+      1,
+      2,
+      1
+     ],
+     "sig": {
+      "kind": "image",
+      "children": 0
+     }
+    },
+    "flash": {
+     "path": [
+      3,
+      1,
+      2,
+      2
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "base": {
+     "path": [
+      3,
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "baseBottom": {
+     "path": [
+      3,
+      1,
+      3,
+      0
+     ],
+     "sig": {
+      "kind": "image",
+      "children": 0
+     }
+    },
+    "baseTop": {
+     "path": [
+      3,
+      1,
+      3,
+      1
+     ],
+     "sig": {
+      "kind": "image",
+      "children": 0
+     }
+    },
+    "heightLabel": {
+     "path": [
+      3,
+      7
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "heightCue": {
+     "path": [
+      3,
+      8
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "angleIndicator": {
+     "path": [
+      3,
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 5
+     }
+    },
+    "trajLayer": {
+     "path": [
+      4
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "speedPanel": {
+     "path": [
+      5
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "projectilePanel": {
+     "path": [
+      6
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "comboLayer": {
+     "path": [
+      7
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "initialPanel": {
+     "path": [
+      8
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "toolbox": {
+     "path": [
+      9
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "fire": {
+     "path": [
+      10
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "eraser": {
+     "path": [
+      11
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "speedRadio": {
+     "path": [
+      12
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "step": {
+     "path": [
+      13
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "play": {
+     "path": [
+      14
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "zoom": {
+     "path": [
+      15
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "resetAll": {
+     "path": [
+      16
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "tape": {
+     "path": [
+      17
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 6
+     }
+    },
+    "tracer": {
+     "path": [
+      18
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 6
+     }
+    },
+    "zoomOut": {
+     "path": [
+      15,
+      0
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "zoomIn": {
+     "path": [
+      15,
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    }
+   },
+   "hide": [
+    {
+     "node": "background",
+     "mode": "visible"
+    },
+    {
+     "node": "groundCircle",
+     "mode": "visible"
+    },
+    {
+     "node": "david",
+     "mode": "visible"
+    },
+    {
+     "node": "cannonClip",
+     "mode": "opacity"
+    },
+    {
+     "node": "targetArt",
+     "mode": "opacity"
+    },
+    {
+     "node": "trajLayer",
+     "mode": "opacity",
+     "each": [
+      [
+       0
+      ],
+      [
+       1
+      ]
+     ]
+    }
+   ],
+   "orbitHide": [
+    "tape",
+    "tracer",
+    "heightLabel",
+    "heightCue",
+    "angleIndicator",
+    "targetLabel"
+   ],
+   "objects": [
+    {
+     "id": "cannon",
+     "node": "baseTop",
+     "ref": "center",
+     "tol": 1.5
+    },
+    {
+     "id": "barrel",
+     "node": "barrelTop",
+     "ref": "center",
+     "tol": 1.5
+    },
+    {
+     "id": "target",
+     "node": "targetArt",
+     "ref": "center",
+     "tol": 1
+    },
+    {
+     "id": "david",
+     "node": "david",
+     "ref": "center",
+     "tol": 1.5
+    },
+    {
+     "id": "pit",
+     "node": "groundCircle",
+     "ref": "origin",
+     "tol": 1
+    },
+    {
+     "id": "flight",
+     "node": "trajLayer",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "trace",
+     "node": "trajLayer",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "flightSize",
+     "node": "trajLayer",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "customShape",
+     "node": "trajLayer",
+     "prop": "visible",
+     "tol": 0
+    }
+   ],
+   "controls": {
+    "resetAll": "resetAll",
+    "zoomIn": "zoomIn",
+    "fire": "fire"
+   }
+  }
+ ],
+ "states": [
+  {
+   "name": "h15-a45",
+   "screen": 0,
+   "set": {
+    "cannonHeightProperty": 15,
+    "cannonAngleProperty": 45
+   }
+  },
+  {
+   "name": "h3-a-30-target8",
+   "screen": 0,
+   "set": {
+    "cannonHeightProperty": 3,
+    "cannonAngleProperty": -30,
+    "score.targetXProperty": 8
+   }
+  },
+  {
+   "name": "h0-a60",
+   "screen": 0,
+   "set": {
+    "cannonHeightProperty": 0,
+    "cannonAngleProperty": 60,
+    "score.targetXProperty": 22
+   }
+  },
+  {
+   "name": "fire-car-t0.4",
+   "screen": 0,
+   "add": [
+    {
+     "factory": "objectTypes.at",
+     "args": [
+      8
+     ],
+     "as": "car"
+    },
+    {
+     "factory": "selectedProjectileObjectTypeProperty.set",
+     "args": [
+      {
+       "$ref": "car"
+      }
+     ]
+    },
+    {
+     "factory": "cannonFired"
+    },
+    {
+     "factory": "step",
+     "args": [
+      0.4
+     ]
+    },
+    {
+     "factory": "isPlayingProperty.set",
+     "args": [
+      false
+     ]
+    }
+   ]
+  },
+  {
+   "name": "fire-human-t0.8",
+   "screen": 0,
+   "add": [
+    {
+     "factory": "objectTypes.at",
+     "args": [
+      6
+     ],
+     "as": "human"
+    },
+    {
+     "factory": "selectedProjectileObjectTypeProperty.set",
+     "args": [
+      {
+       "$ref": "human"
+      }
+     ]
+    },
+    {
+     "factory": "cannonFired"
+    },
+    {
+     "factory": "step",
+     "args": [
+      0.8
+     ]
+    },
+    {
+     "factory": "isPlayingProperty.set",
+     "args": [
+      false
+     ]
+    }
+   ]
+  },
+  {
+   "name": "fire-piano-t1.2",
+   "screen": 0,
+   "add": [
+    {
+     "factory": "objectTypes.at",
+     "args": [
+      7
+     ],
+     "as": "piano"
+    },
+    {
+     "factory": "selectedProjectileObjectTypeProperty.set",
+     "args": [
+      {
+       "$ref": "piano"
+      }
+     ]
+    },
+    {
+     "factory": "cannonFired"
+    },
+    {
+     "factory": "step",
+     "args": [
+      1.2
+     ]
+    },
+    {
+     "factory": "isPlayingProperty.set",
+     "args": [
+      false
+     ]
+    }
+   ]
+  },
+  {
+   "name": "fire-pumpkin-t1.6",
+   "screen": 0,
+   "add": [
+    {
+     "factory": "objectTypes.at",
+     "args": [
+      5
+     ],
+     "as": "pumpkin"
+    },
+    {
+     "factory": "selectedProjectileObjectTypeProperty.set",
+     "args": [
+      {
+       "$ref": "pumpkin"
+      }
+     ]
+    },
+    {
+     "factory": "cannonFired"
+    },
+    {
+     "factory": "step",
+     "args": [
+      1.6
+     ]
+    },
+    {
+     "factory": "isPlayingProperty.set",
+     "args": [
+      false
+     ]
+    }
+   ]
+  },
+  {
+   "name": "fire-car-landed",
+   "screen": 0,
+   "add": [
+    {
+     "factory": "objectTypes.at",
+     "args": [
+      8
+     ],
+     "as": "car"
+    },
+    {
+     "factory": "selectedProjectileObjectTypeProperty.set",
+     "args": [
+      {
+       "$ref": "car"
+      }
+     ]
+    },
+    {
+     "factory": "cannonFired"
+    },
+    {
+     "factory": "step",
+     "args": [
+      4.0
+     ]
+    },
+    {
+     "factory": "isPlayingProperty.set",
+     "args": [
+      false
+     ]
+    }
+   ]
+  },
+  {
+   "name": "default-landed-s0",
+   "screen": 0,
+   "add": [
+    {
+     "factory": "cannonFired"
+    },
+    {
+     "factory": "step",
+     "args": [
+      4
+     ]
+    },
+    {
+     "factory": "isPlayingProperty.set",
+     "args": [
+      false
+     ]
+    }
+   ]
+  },
+  {
+   "name": "fast19-landed-s0",
+   "screen": 0,
+   "add": [
+    {
+     "factory": "launchVelocityProperty.set",
+     "args": [
+      19
+     ]
+    },
+    {
+     "factory": "cannonFired"
+    },
+    {
+     "factory": "step",
+     "args": [
+      4
+     ]
+    },
+    {
+     "factory": "isPlayingProperty.set",
+     "args": [
+      false
+     ]
+    }
+   ]
+  },
+  {
+   "name": "fast22-landed-s0",
+   "screen": 0,
+   "add": [
+    {
+     "factory": "launchVelocityProperty.set",
+     "args": [
+      22
+     ]
+    },
+    {
+     "factory": "cannonFired"
+    },
+    {
+     "factory": "step",
+     "args": [
+      4
+     ]
+    },
+    {
+     "factory": "isPlayingProperty.set",
+     "args": [
+      false
+     ]
+    }
+   ]
+  },
+  {
+   "name": "default-landed-s1",
+   "screen": 1,
+   "add": [
+    {
+     "factory": "cannonFired"
+    },
+    {
+     "factory": "step",
+     "args": [
+      4
+     ]
+    },
+    {
+     "factory": "isPlayingProperty.set",
+     "args": [
+      false
+     ]
+    }
+   ]
+  },
+  {
+   "name": "v-h6-a20",
+   "screen": 1,
+   "set": {
+    "cannonHeightProperty": 6,
+    "cannonAngleProperty": 20
+   }
+  },
+  {
+   "name": "v-h12-a70",
+   "screen": 1,
+   "set": {
+    "cannonHeightProperty": 12,
+    "cannonAngleProperty": 70
+   }
+  },
+  {
+   "name": "drag-cd0.1",
+   "screen": 2,
+   "add": [
+    {
+     "factory": "projectileDragCoefficientProperty.set",
+     "args": [
+      0.1
+     ]
+    },
+    {
+     "factory": "cannonFired"
+    },
+    {
+     "factory": "step",
+     "args": [
+      0.8
+     ]
+    },
+    {
+     "factory": "isPlayingProperty.set",
+     "args": [
+      false
+     ]
+    }
+   ]
+  },
+  {
+   "name": "drag-cd0.47",
+   "screen": 2,
+   "add": [
+    {
+     "factory": "projectileDragCoefficientProperty.set",
+     "args": [
+      0.47
+     ]
+    },
+    {
+     "factory": "cannonFired"
+    },
+    {
+     "factory": "step",
+     "args": [
+      0.8
+     ]
+    },
+    {
+     "factory": "isPlayingProperty.set",
+     "args": [
+      false
+     ]
+    }
+   ]
+  },
+  {
+   "name": "drag-cd0.9",
+   "screen": 2,
+   "add": [
+    {
+     "factory": "projectileDragCoefficientProperty.set",
+     "args": [
+      0.9
+     ]
+    },
+    {
+     "factory": "cannonFired"
+    },
+    {
+     "factory": "step",
+     "args": [
+      0.8
+     ]
+    },
+    {
+     "factory": "isPlayingProperty.set",
+     "args": [
+      false
+     ]
+    }
+   ]
+  },
+  {
+   "name": "lab-d0.2",
+   "screen": 3,
+   "add": [
+    {
+     "factory": "projectileDiameterProperty.set",
+     "args": [
+      0.2
+     ]
+    },
+    {
+     "factory": "cannonFired"
+    },
+    {
+     "factory": "step",
+     "args": [
+      1.0
+     ]
+    },
+    {
+     "factory": "isPlayingProperty.set",
+     "args": [
+      false
+     ]
+    }
+   ]
+  },
+  {
+   "name": "lab-d0.5",
+   "screen": 3,
+   "add": [
+    {
+     "factory": "projectileDiameterProperty.set",
+     "args": [
+      0.5
+     ]
+    },
+    {
+     "factory": "cannonFired"
+    },
+    {
+     "factory": "step",
+     "args": [
+      1.0
+     ]
+    },
+    {
+     "factory": "isPlayingProperty.set",
+     "args": [
+      false
+     ]
+    }
+   ]
+  },
+  {
+   "name": "lab-d0.9",
+   "screen": 3,
+   "add": [
+    {
+     "factory": "projectileDiameterProperty.set",
+     "args": [
+      0.9
+     ]
+    },
+    {
+     "factory": "cannonFired"
+    },
+    {
+     "factory": "step",
+     "args": [
+      1.0
+     ]
+    },
+    {
+     "factory": "isPlayingProperty.set",
+     "args": [
+      false
+     ]
+    }
+   ]
+  }
+ ],
+ "derived": [
+  {
+   "export": "modelToLayout",
+   "screen": 0,
+   "test": "tests/scenes/projectile-motion/derive.test.mjs",
+   "trend": {
+    "read": "p0x",
+    "scene": "flight",
+    "relation": "increasing"
+   }
+  },
+  {
+   "export": "projectileSize",
+   "screen": 3,
+   "test": "tests/scenes/projectile-motion/derive.test.mjs",
+   "trend": {
+    "read": "d0",
+    "scene": "flightSize",
+    "relation": "increasing"
+   }
+  },
+  {
+   "export": "customProfile",
+   "screen": 2,
+   "test": "tests/scenes/projectile-motion/derive.test.mjs",
+   "trend": {
+    "read": "cd0",
+    "scene": "customShape",
+    "relation": "decreasing"
+   }
+  },
+  {
+   "export": "customAspect",
+   "screen": 2,
+   "test": "tests/scenes/projectile-motion/derive.test.mjs",
+   "trend": {
+    "read": "cd0",
+    "scene": "customShape",
+    "relation": "decreasing"
+   }
+  }
+ ],
+ "operations": [
+  {
+   "op": "drag",
+   "screen": 0,
+   "node": "barrelTop",
+   "dx": 0,
+   "dy": -40,
+   "read": [
+    "angle"
+   ]
+  },
+  {
+   "op": "drag",
+   "screen": 0,
+   "node": "baseTop",
+   "dx": 0,
+   "dy": 60,
+   "read": [
+    "height"
+   ]
+  },
+  {
+   "op": "touch",
+   "screen": 0,
+   "node": "targetArt",
+   "dx": 60,
+   "dy": 0,
+   "read": [
+    "targetX"
+   ]
+  },
+  {
+   "op": "pinch",
+   "na": "rotation is off on every screen (orbit none): the trajectory, range and height are read in the launch plane with the tape measure and the target"
+  },
+  {
+   "op": "tab-order",
+   "na": "the pinned 2017 build (projectile-motion 1.0.33) has no keyboard navigation: V15 measured 0 Tab stops on the 2D page as well as the 3D page (3D [] vs 2D []), so there is no order to compare"
+  },
+  {
+   "op": "focus-highlight",
+   "na": "no Tab stops in the 2D sim (2017 build without keyboard navigation), so there is no focus highlight to place or cover"
+  },
+  {
+   "op": "home-back"
+  },
+  {
+   "op": "screens"
+  },
+  {
+   "op": "reset-all"
+  },
+  {
+   "op": "pause"
+  },
+  {
+   "op": "zoom"
+  },
+  {
+   "op": "resize"
+  },
+  {
+   "op": "view-switch"
+  },
+  {
+   "op": "no-cover",
+   "states": [ "default-landed-s0", "fast19-landed-s0", "fast22-landed-s0", "default-landed-s1" ],
+   "statesNote": "QA round 19: the default cannon (10 m, 15 m/s, pumpkin) fired and landed on screens 1 and 2, and 19 and 22 m/s shots on screen 1: on 568x320 the old landscape toggle stood on the ground where these land (the 19 m/s one under it). The landscape toggle now sits in the control strip below the ground, left of 「초기화」"
+  },
+  {
+   "op": "hitbox",
+   "step": 6,
+   "tolPx": 4,
+   "maxShare": 0.04,
+   "views": [
+    {
+     "mode": "fixed"
+    }
+   ],
+   "poses": [
+    {
+     "name": "intro-start",
+     "screen": 0
+    },
+    {
+     "name": "intro-h15-a-60",
+     "screen": 0,
+     "reset": true,
+     "set": {
+      "cannonHeightProperty": 15,
+      "cannonAngleProperty": -60
+     }
+    },
+    {
+     "name": "intro-h2-a30",
+     "screen": 0,
+     "reset": true,
+     "set": {
+      "cannonHeightProperty": 2,
+      "cannonAngleProperty": 30
+     }
+    },
+    {
+     "name": "intro-h0-a45",
+     "screen": 0,
+     "reset": true,
+     "set": {
+      "cannonHeightProperty": 0,
+      "cannonAngleProperty": 45
+     }
+    },
+    {
+     "name": "intro-h4-a-90",
+     "screen": 0,
+     "reset": true,
+     "set": {
+      "cannonHeightProperty": 4,
+      "cannonAngleProperty": -90
+     }
+    },
+    {
+     "name": "intro-target-under-cannon",
+     "screen": 0,
+     "reset": true,
+     "set": {
+      "score.targetXProperty": 1
+     }
+    },
+    {
+     "name": "vectors-start",
+     "screen": 1
+    },
+    {
+     "name": "drag-start",
+     "screen": 2
+    },
+    {
+     "name": "lab-start",
+     "screen": 3
+    },
+    {
+     "name": "lab-h8-a10",
+     "screen": 3,
+     "reset": true,
+     "set": {
+      "cannonHeightProperty": 8,
+      "cannonAngleProperty": 10
+     }
+    }
+   ]
+  }
+ ]
+}

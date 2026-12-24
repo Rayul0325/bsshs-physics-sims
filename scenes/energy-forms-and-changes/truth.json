@@ -1,0 +1,3398 @@
+{
+  "schemaVersion": 1,
+  "simId": "energy-forms-and-changes",
+  "orbit": "observe",
+  "orbitReason": "돌려 보기는 관찰만 합니다(observe, 두 화면). 소개 화면: 실험대, 철·벽돌 블록, 물·올리브 기름 비커, 철사 받침대 위의 가열·냉각기를 여러 방향에서 봅니다. 온도계(읽는 값)와 온도계 보관함, 3D 이름판(철·벽돌·물·올리브 기름)은 그대로 두고, 김과 PhET 2D 이름 글자는 평면 위치라 숨깁니다. 가열·냉각기 슬라이더(sliderL·sliderR)는 읽는 값이 아니라 조작 손잡이이고, 돌려 보기는 관찰만이라 쓸 수도 없으며, 2D 슬라이더는 돌아간 3D 통에서 떨어져 허공에 뜨므로(390에서 받침대 아래 약 60px, 1280에서 통 바닥에 반쯤 걸침) 도는 동안 숨깁니다. 조작은 「고정」에서 PhET 그대로 합니다. 시스템 화면: 주전자 슬라이더·수도꼭지·온도계·광선(2D 평면 그림)을 같은 이유로 숨깁니다.",
+  "genuine3d": false,
+  "projection": "ortho",
+  "orbitView": {
+    "yaw": -0.45,
+    "pitch": 0.3,
+    "zoom": 1.1,
+    "portraitZoom": 0.78,
+    "targetY": -40,
+    "portrait": {
+      "targetY": -70,
+      "zoom": 0.86
+    }
+  },
+  "toggle": {
+    "corner": "top-left",
+    "dx": 164,
+    "dy": 0,
+    "landscape": {
+      "corner": "top-left",
+      "dx": 190,
+      "dy": 0,
+      "concepts": {
+        "corner": "top-right",
+        "dx": 0,
+        "dy": 44,
+        "maxWidth": 240
+      }
+    }
+  },
+  "screens": [
+    {
+      "index": 0,
+      "toggle": {
+        "corner": "top-left",
+        "dx": 0,
+        "dy": 0,
+        "anchor": {
+          "node": "thermoBox",
+          "place": "right",
+          "gap": 8
+        },
+        "landscape": {
+          "corner": "top-left",
+          "dx": 0,
+          "dy": 0,
+          "anchor": {
+            "node": "thermoBox",
+            "place": "right",
+            "gap": 8
+          },
+          "concepts": {
+            "corner": "top-right",
+            "dx": 0,
+            "dy": 0,
+            "anchor": {
+              "node": "panel",
+              "place": "below",
+              "gap": 6
+            },
+            "maxWidth": 230
+          },
+          "orbit": {
+            "corner": "top-left",
+            "dx": 0,
+            "dy": 0,
+            "anchor": {
+              "node": "thermoBox",
+              "place": "right",
+              "gap": 8
+            },
+            "maxWidth": 200,
+            "concepts": {
+              "corner": "top-right",
+              "dx": 0,
+              "dy": 0,
+              "anchor": {
+                "node": "panel",
+                "place": "below",
+                "gap": 6
+              },
+              "maxWidth": 230
+            }
+          }
+        },
+        "portrait": {
+          "corner": "top-left",
+          "dx": 164,
+          "dy": 0
+        }
+      },
+      "orbit": "observe",
+      "readPaths": {
+        "ironPos": "blockGroup._array[0].positionProperty.value",
+        "brickPos": "blockGroup._array[1].positionProperty.value",
+        "ironWidth": "blockGroup._array[0].width",
+        "brickWidth": "blockGroup._array[1].width",
+        "waterPos": "beakerGroup._array[0].positionProperty.value",
+        "oilPos": "beakerGroup._array[1].positionProperty.value",
+        "waterWidth": "beakerGroup._array[0].width",
+        "waterHeight": "beakerGroup._array[0].height",
+        "oilWidth": "beakerGroup._array[1].width",
+        "oilHeight": "beakerGroup._array[1].height",
+        "waterFluid": "beakerGroup._array[0].fluidProportionProperty.value",
+        "oilFluid": "beakerGroup._array[1].fluidProportionProperty.value",
+        "waterFluidR": "beakerGroup._array[0].fluidColor.r",
+        "waterFluidG": "beakerGroup._array[0].fluidColor.g",
+        "waterFluidB": "beakerGroup._array[0].fluidColor.b",
+        "waterFluidA": "beakerGroup._array[0].fluidColor.a",
+        "oilFluidR": "beakerGroup._array[1].fluidColor.r",
+        "oilFluidG": "beakerGroup._array[1].fluidColor.g",
+        "oilFluidB": "beakerGroup._array[1].fluidColor.b",
+        "oilFluidA": "beakerGroup._array[1].fluidColor.a",
+        "burnerLMinX": "leftBurner.bounds.minX",
+        "burnerLMaxX": "leftBurner.bounds.maxX",
+        "burnerLTop": "leftBurner.bounds.maxY",
+        "burnerRMinX": "rightBurner.bounds.minX",
+        "burnerRMaxX": "rightBurner.bounds.maxX",
+        "burnerRTop": "rightBurner.bounds.maxY",
+        "leftHeat": "leftBurner.heatCoolLevelProperty.value",
+        "rightHeat": "rightBurner.heatCoolLevelProperty.value",
+        "ironTemp": "blockGroup._array[0].temperatureProperty.value",
+        "burnerLLoad": "leftBurner.topSurface.elementOnSurfaceProperty.value.id",
+        "burnerRLoad": "rightBurner.topSurface.elementOnSurfaceProperty.value.id",
+        "symbolsOn": "energyChunksVisibleProperty.value",
+        "playing": "isPlayingProperty.value",
+        "chunks": "energyChunkGroup._array"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 13
+          }
+        },
+        "thermoBox": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "ground": {
+          "path": [
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "shelf": {
+          "path": [
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "timeControl": {
+          "path": [
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "backL": {
+          "path": [
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "rimL": {
+          "path": [
+            1,
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "flameL": {
+          "path": [
+            1,
+            4,
+            1
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "iceL": {
+          "path": [
+            1,
+            4,
+            2
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "standL": {
+          "path": [
+            1,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "hoseL": {
+          "path": [
+            1,
+            6
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "backR": {
+          "path": [
+            1,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "rimR": {
+          "path": [
+            1,
+            7,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "flameR": {
+          "path": [
+            1,
+            7,
+            1
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "iceR": {
+          "path": [
+            1,
+            7,
+            2
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "standR": {
+          "path": [
+            1,
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "hoseR": {
+          "path": [
+            1,
+            9
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "thermo1": {
+          "path": [
+            1,
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "thermo2": {
+          "path": [
+            1,
+            11
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "thermo3": {
+          "path": [
+            1,
+            12
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "thermo4": {
+          "path": [
+            1,
+            13
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "panel": {
+          "path": [
+            1,
+            14
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "symbolsBox": {
+          "path": [
+            1,
+            14,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "linkBox": {
+          "path": [
+            1,
+            14,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "symbolIcon": {
+          "path": [
+            1,
+            14,
+            1,
+            0,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "beakerABack": {
+          "path": [
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "beakerBBack": {
+          "path": [
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "blockALabel": {
+          "path": [
+            4,
+            0,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "blockBLabel": {
+          "path": [
+            4,
+            1,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "chunkLayerA": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "chunkLayerB": {
+          "path": [
+            7
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "frontL": {
+          "path": [
+            8,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "pailFrontL": {
+          "path": [
+            8,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "sliderL": {
+          "path": [
+            8,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "frontR": {
+          "path": [
+            8,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "pailFrontR": {
+          "path": [
+            8,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "sliderR": {
+          "path": [
+            8,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "beakerAFront": {
+          "path": [
+            9,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "beakerAFluid": {
+          "path": [
+            9,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "beakerAFluidTop": {
+          "path": [
+            9,
+            0,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "beakerASteam": {
+          "path": [
+            9,
+            0,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "beakerAOutline": {
+          "path": [
+            9,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "beakerAShine": {
+          "path": [
+            9,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "beakerALabel": {
+          "path": [
+            9,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "beakerBFront": {
+          "path": [
+            9,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "beakerBFluid": {
+          "path": [
+            9,
+            1,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "beakerBFluidTop": {
+          "path": [
+            9,
+            1,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "beakerBSteam": {
+          "path": [
+            9,
+            1,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "beakerBOutline": {
+          "path": [
+            9,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "beakerBShine": {
+          "path": [
+            9,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "beakerBLabel": {
+          "path": [
+            9,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "resetAll": {
+          "path": [
+            11
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "sky": {
+          "path": [
+            12
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "blockASlices": {
+          "path": [
+            4,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "blockATop": {
+          "path": [
+            4,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "blockASide": {
+          "path": [
+            4,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "blockAFront": {
+          "path": [
+            4,
+            0,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "blockAOutline": {
+          "path": [
+            4,
+            0,
+            5
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "blockBSlices": {
+          "path": [
+            4,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "blockBTop": {
+          "path": [
+            4,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "blockBSide": {
+          "path": [
+            4,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "blockBFront": {
+          "path": [
+            4,
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "blockBOutline": {
+          "path": [
+            4,
+            1,
+            5
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "blockLayer": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "beakerLayer": {
+          "path": [
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "blockA": {
+          "path": [
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 7
+          }
+        },
+        "blockB": {
+          "path": [
+            4,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 7
+          }
+        },
+        "beakerA": {
+          "path": [
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "beakerB": {
+          "path": [
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "beakerAEllipse": {
+          "path": [
+            2,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "blockAEdges": {
+          "path": [
+            4,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "blockBEdges": {
+          "path": [
+            4,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "ground",
+          "mode": "opacity"
+        },
+        {
+          "node": "shelf",
+          "mode": "opacity"
+        },
+        {
+          "node": "backL",
+          "mode": "opacity"
+        },
+        {
+          "node": "standL",
+          "mode": "opacity"
+        },
+        {
+          "node": "hoseL",
+          "mode": "opacity"
+        },
+        {
+          "node": "backR",
+          "mode": "opacity"
+        },
+        {
+          "node": "standR",
+          "mode": "opacity"
+        },
+        {
+          "node": "hoseR",
+          "mode": "opacity"
+        },
+        {
+          "node": "beakerABack",
+          "mode": "opacity"
+        },
+        {
+          "node": "beakerBBack",
+          "mode": "opacity"
+        },
+        {
+          "node": "beakerA",
+          "mode": "opacity"
+        },
+        {
+          "node": "beakerB",
+          "mode": "opacity"
+        },
+        {
+          "node": "pailFrontL",
+          "mode": "opacity"
+        },
+        {
+          "node": "pailFrontR",
+          "mode": "opacity"
+        },
+        {
+          "node": "beakerAFluid",
+          "mode": "opacity"
+        },
+        {
+          "node": "beakerAFluidTop",
+          "mode": "opacity"
+        },
+        {
+          "node": "beakerAOutline",
+          "mode": "opacity"
+        },
+        {
+          "node": "beakerAShine",
+          "mode": "opacity"
+        },
+        {
+          "node": "beakerBFluid",
+          "mode": "opacity"
+        },
+        {
+          "node": "beakerBFluidTop",
+          "mode": "opacity"
+        },
+        {
+          "node": "beakerBOutline",
+          "mode": "opacity"
+        },
+        {
+          "node": "beakerBShine",
+          "mode": "opacity"
+        },
+        {
+          "node": "sky",
+          "mode": "opacity"
+        },
+        {
+          "node": "blockAEdges",
+          "mode": "opacity"
+        },
+        {
+          "node": "blockBEdges",
+          "mode": "opacity"
+        },
+        {
+          "node": "blockASlices",
+          "mode": "opacity"
+        },
+        {
+          "node": "blockATop",
+          "mode": "opacity"
+        },
+        {
+          "node": "blockASide",
+          "mode": "opacity"
+        },
+        {
+          "node": "blockAFront",
+          "mode": "opacity"
+        },
+        {
+          "node": "blockAOutline",
+          "mode": "opacity"
+        },
+        {
+          "node": "blockBSlices",
+          "mode": "opacity"
+        },
+        {
+          "node": "blockBTop",
+          "mode": "opacity"
+        },
+        {
+          "node": "blockBSide",
+          "mode": "opacity"
+        },
+        {
+          "node": "blockBFront",
+          "mode": "opacity"
+        },
+        {
+          "node": "blockBOutline",
+          "mode": "opacity"
+        },
+        {
+          "node": "chunkLayerA",
+          "mode": "layer"
+        },
+        {
+          "node": "chunkLayerB",
+          "mode": "layer"
+        }
+      ],
+      "orbitHide": [
+        "beakerASteam",
+        "beakerBSteam",
+        "beakerALabel",
+        "beakerBLabel",
+        "blockALabel",
+        "blockBLabel",
+        "sliderL",
+        "sliderR"
+      ],
+      "pickYield": [
+        {
+          "node": "blockA",
+          "yieldTo": [
+            "panel",
+            "resetAll",
+            "timeControl",
+            "sliderL",
+            "sliderR",
+            "thermo1",
+            "thermo2",
+            "thermo3",
+            "thermo4"
+          ]
+        },
+        {
+          "node": "blockB",
+          "yieldTo": [
+            "panel",
+            "resetAll",
+            "timeControl",
+            "sliderL",
+            "sliderR",
+            "thermo1",
+            "thermo2",
+            "thermo3",
+            "thermo4"
+          ]
+        },
+        {
+          "node": "beakerA",
+          "yieldTo": [
+            "panel",
+            "resetAll",
+            "timeControl",
+            "sliderL",
+            "sliderR",
+            "thermo1",
+            "thermo2",
+            "thermo3",
+            "thermo4"
+          ]
+        },
+        {
+          "node": "beakerB",
+          "yieldTo": [
+            "panel",
+            "resetAll",
+            "timeControl",
+            "sliderL",
+            "sliderR",
+            "thermo1",
+            "thermo2",
+            "thermo3",
+            "thermo4"
+          ]
+        }
+      ],
+      "objects": [
+        {
+          "id": "blockA",
+          "node": "blockA",
+          "ref": "origin",
+          "tol": 2
+        },
+        {
+          "id": "blockB",
+          "node": "blockB",
+          "ref": "origin",
+          "tol": 2
+        },
+        {
+          "id": "beakerA",
+          "node": "beakerA",
+          "ref": "origin",
+          "tol": 2
+        },
+        {
+          "id": "beakerB",
+          "node": "beakerB",
+          "ref": "origin",
+          "tol": 2
+        },
+        {
+          "id": "flameL",
+          "node": "flameL",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "iceL",
+          "node": "iceL",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "flameR",
+          "node": "flameR",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "iceR",
+          "node": "iceR",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "beakerALevel",
+          "node": "beakerAFluid",
+          "prop": "height",
+          "relation": "monotone",
+          "tol": 0
+        },
+        {
+          "id": "beakerBLevel",
+          "node": "beakerBFluid",
+          "prop": "height",
+          "relation": "monotone",
+          "tol": 0
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "symbols": "symbolsBox",
+        "linkHeaters": "linkBox",
+        "heaterL": "sliderL",
+        "heaterR": "sliderR",
+        "timeControl": "timeControl"
+      }
+    },
+    {
+      "index": 1,
+      "orbitView": {
+        "targetX": 30,
+        "targetY": -20
+      },
+      "orbit": "observe",
+      "toggle": {
+        "corner": "bottom-left",
+        "dx": 0,
+        "dy": 0,
+        "anchor": {
+          "node": "timeControl",
+          "place": "left",
+          "gap": 16
+        },
+        "extras": "beside",
+        "maxWidth": 140,
+        "concepts": {
+          "corner": "top-right",
+          "dx": 0,
+          "dy": 228,
+          "anchor": {
+            "node": "symbolsPanel",
+            "place": "below",
+            "gap": 8
+          },
+          "maxWidth": 228
+        },
+        "orbit": {
+          "corner": "bottom-left",
+          "dx": 0,
+          "dy": 0,
+          "anchor": {
+            "node": "timeControl",
+            "place": "left",
+            "gap": 16
+          },
+          "extras": "beside",
+          "maxWidth": 140,
+          "concepts": {
+            "corner": "top-right",
+            "dx": 0,
+            "dy": 228,
+            "anchor": {
+              "node": "symbolsPanel",
+              "place": "below",
+              "gap": 8
+            },
+            "maxWidth": 228
+          }
+        },
+        "portrait": {
+          "corner": "top-left",
+          "dx": 0,
+          "dy": 0
+        },
+        "landscape": {
+          "corner": "bottom-left",
+          "fraction": {
+            "x": 0,
+            "y": 0.715
+          },
+          "dx": 12,
+          "dy": 0,
+          "size": "small",
+          "concepts": {
+            "corner": "top-right",
+            "fraction": {
+              "x": 1,
+              "y": 0.325
+            },
+            "dx": 12,
+            "maxWidth": 242
+          },
+          "orbit": {
+            "corner": "bottom-left",
+            "fraction": {
+              "x": 0,
+              "y": 0.715
+            },
+            "dx": 12,
+            "dy": 0,
+            "size": "small",
+            "maxWidth": 138,
+            "concepts": {
+              "corner": "top-right",
+              "fraction": {
+                "x": 1,
+                "y": 0.325
+              },
+              "dx": 12,
+              "maxWidth": 242
+            }
+          },
+          "small": {
+            "corner": "bottom-right",
+            "fraction": {
+              "x": 0.7606,
+              "y": 0.715
+            },
+            "dx": 0,
+            "dy": -4,
+            "size": "small",
+            "compact": true,
+            "info": "toggle",
+            "maxWidth": 136,
+            "collapse": true,
+            "back": {
+              "corner": "bottom-right",
+              "fraction": {
+                "x": 0.7606,
+                "y": 0.715
+              },
+              "dx": 106,
+              "dy": -4
+            },
+            "concepts": {
+              "corner": "top-right",
+              "fraction": {
+                "x": 1,
+                "y": 0.33
+              },
+              "dx": 0,
+              "maxWidth": 150,
+              "fold": true,
+              "page": true
+            },
+            "caption": { "page": true },
+            "orbit": {
+              "corner": "bottom-right",
+              "fraction": {
+                "x": 0.7606,
+                "y": 0.715
+              },
+              "dx": 0,
+              "dy": -4,
+              "size": "small",
+              "compact": true,
+              "info": "toggle",
+              "maxWidth": 136,
+              "collapse": true,
+              "back": {
+                "corner": "bottom-right",
+                "fraction": {
+                  "x": 0.7606,
+                  "y": 0.715
+                },
+                "dx": -6,
+                "dy": 40
+              },
+              "concepts": {
+                "corner": "top-right",
+                "fraction": {
+                  "x": 1,
+                  "y": 0.33
+                },
+                "dx": 0,
+                "maxWidth": 150,
+                "fold": true,
+                "page": true
+              },
+              "caption": { "page": true }
+            }
+          }
+        }
+      },
+      "readPaths": {
+        "bikerPos": "biker.positionProperty.value",
+        "genPos": "generator.positionProperty.value",
+        "crank": "biker.crankAngleProperty.value",
+        "rearWheel": "biker.rearWheelAngleProperty.value",
+        "genAngle": "generator.wheelRotationalAngleProperty.value",
+        "directCoupling": "generator.directCouplingModeProperty.value",
+        "beltOn": "belt.isVisibleProperty.value",
+        "srcHome": "energySourcesCarousel.selectedElementPosition",
+        "convHome": "energyConvertersCarousel.selectedElementPosition",
+        "ecBiker": "biker.energyChunkList._array",
+        "ecFaucet": "faucetAndWater.energyChunkList._array",
+        "ecSun": "sun.energyChunkList._array",
+        "ecKettle": "teaKettle.energyChunkList._array",
+        "ecGenElec": "generator.electricalEnergyChunks._array",
+        "ecGenHidden": "generator.hiddenEnergyChunks._array",
+        "ecSolar": "solarPanel.energyChunkList._array",
+        "ecHeater": "beakerHeater.energyChunkList._array",
+        "ecHeaterRad": "beakerHeater.radiatedEnergyChunkList._array",
+        "ecWater0": "beakerHeater.beaker.slices._array[0].energyChunkList._array",
+        "ecWater1": "beakerHeater.beaker.slices._array[1].energyChunkList._array",
+        "ecWater2": "beakerHeater.beaker.slices._array[2].energyChunkList._array",
+        "ecWater3": "beakerHeater.beaker.slices._array[3].energyChunkList._array",
+        "ecWater4": "beakerHeater.beaker.slices._array[4].energyChunkList._array",
+        "ecWater5": "beakerHeater.beaker.slices._array[5].energyChunkList._array",
+        "ecInc": "incandescentBulb.energyChunkList._array",
+        "ecFlu": "fluorescentBulb.energyChunkList._array",
+        "ecFan": "fan.energyChunkList._array",
+        "waterDrops": "faucetAndWater.waterDrops",
+        "flow": "faucetAndWater.flowProportionProperty.value",
+        "heaterHeat": "beakerHeater.heatProportionProperty.value",
+        "hFluid": "beakerHeater.beaker.fluidProportionProperty.value",
+        "hBeakerWidth": "beakerHeater.beaker.width",
+        "hBeakerHeight": "beakerHeater.beaker.height",
+        "hFluidR": "beakerHeater.beaker.fluidColor.r",
+        "hFluidG": "beakerHeater.beaker.fluidColor.g",
+        "hFluidB": "beakerHeater.beaker.fluidColor.b",
+        "incLit": "incandescentBulb.litProportionProperty.value",
+        "fluLit": "fluorescentBulb.litProportionProperty.value",
+        "fanAngle": "fan.bladePositionProperty.value",
+        "kettleHeat": "teaKettle.heatProportionProperty.value",
+        "cloud1": "sun.clouds[0].existenceStrengthProperty.value",
+        "cloud2": "sun.clouds[1].existenceStrengthProperty.value",
+        "cloud3": "sun.clouds[2].existenceStrengthProperty.value",
+        "symbolsOn": "energyChunksVisibleProperty.value",
+        "chunks": "energyChunkGroup._array"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 24
+          }
+        },
+        "heater": {
+          "path": [
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 11
+          }
+        },
+        "hWire": {
+          "path": [
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "hRiser": {
+          "path": [
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "hBase": {
+          "path": [
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "hCoil": {
+          "path": [
+            3,
+            3
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "hHot": {
+          "path": [
+            3,
+            4
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "hChunksA": {
+          "path": [
+            3,
+            5
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "hBaseFront": {
+          "path": [
+            3,
+            6
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "hBeakerBack": {
+          "path": [
+            3,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "hBeakerEllipse": {
+          "path": [
+            3,
+            7,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "hChunksB": {
+          "path": [
+            3,
+            8
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "hBeakerFront": {
+          "path": [
+            3,
+            9
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "hFluid": {
+          "path": [
+            3,
+            9,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "hFluidTop": {
+          "path": [
+            3,
+            9,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "hSteam": {
+          "path": [
+            3,
+            9,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "hOutline": {
+          "path": [
+            3,
+            9,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "hShine": {
+          "path": [
+            3,
+            9,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "hLabel": {
+          "path": [
+            3,
+            9,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "hThermo": {
+          "path": [
+            3,
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "incBulb": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 8
+          }
+        },
+        "incRays": {
+          "path": [
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 20
+          }
+        },
+        "incWire": {
+          "path": [
+            4,
+            1
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "incRiser": {
+          "path": [
+            4,
+            2
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "incBase": {
+          "path": [
+            4,
+            3
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "incChunks": {
+          "path": [
+            4,
+            4
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "incBaseFront": {
+          "path": [
+            4,
+            5
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "incOff": {
+          "path": [
+            4,
+            6
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "incOn": {
+          "path": [
+            4,
+            7
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "fluBulb": {
+          "path": [
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "fluRays": {
+          "path": [
+            5,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 20
+          }
+        },
+        "fluWire": {
+          "path": [
+            5,
+            1
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "fluRiser": {
+          "path": [
+            5,
+            2
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "fluBase": {
+          "path": [
+            5,
+            3
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "fluChunks": {
+          "path": [
+            5,
+            4
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "fluBaseFront": {
+          "path": [
+            5,
+            5
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "fluOff": {
+          "path": [
+            5,
+            6
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "fluOn": {
+          "path": [
+            5,
+            7
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "fluBack": {
+          "path": [
+            5,
+            8
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "fluBackOn": {
+          "path": [
+            5,
+            9
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "fan": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "fanRiser": {
+          "path": [
+            6,
+            0
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "fanBladesImg": {
+          "path": [
+            6,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 10
+          }
+        },
+        "fanChunks": {
+          "path": [
+            6,
+            2
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "fanMotor": {
+          "path": [
+            6,
+            3
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "generator": {
+          "path": [
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 9
+          }
+        },
+        "genCable": {
+          "path": [
+            7,
+            0
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "genChunksA": {
+          "path": [
+            7,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "genHousing": {
+          "path": [
+            7,
+            2
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "genLabel": {
+          "path": [
+            7,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "genPlug": {
+          "path": [
+            7,
+            4
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "genWheel": {
+          "path": [
+            7,
+            5
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "genPaddles": {
+          "path": [
+            7,
+            6
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "genWheel2": {
+          "path": [
+            7,
+            7
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "genChunksB": {
+          "path": [
+            7,
+            8
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "belt": {
+          "path": [
+            8
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "solar": {
+          "path": [
+            9
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "solarCable": {
+          "path": [
+            9,
+            0
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "solarPost": {
+          "path": [
+            9,
+            1
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "solarPanel": {
+          "path": [
+            9,
+            2
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "solarChunks": {
+          "path": [
+            9,
+            3
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "solarBox": {
+          "path": [
+            9,
+            4
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "solarPlug": {
+          "path": [
+            9,
+            5
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "faucet": {
+          "path": [
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "faucetWater": {
+          "path": [
+            10,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "faucetChunks": {
+          "path": [
+            10,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "faucetNode": {
+          "path": [
+            10,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 7
+          }
+        },
+        "faucetTrack": {
+          "path": [
+            10,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "faucetPipe": {
+          "path": [
+            10,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "faucetSpout": {
+          "path": [
+            10,
+            2,
+            2
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "faucetNozzle": {
+          "path": [
+            10,
+            2,
+            3
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "faucetBody": {
+          "path": [
+            10,
+            2,
+            4
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "faucetHandle": {
+          "path": [
+            10,
+            2,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "faucetCap": {
+          "path": [
+            10,
+            2,
+            6
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "chunkLayer": {
+          "path": [
+            11
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "sun": {
+          "path": [
+            12
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 7
+          }
+        },
+        "sunRays": {
+          "path": [
+            12,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 40
+          }
+        },
+        "cloud1": {
+          "path": [
+            12,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "cloud2": {
+          "path": [
+            12,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "cloud3": {
+          "path": [
+            12,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "sunChunks": {
+          "path": [
+            12,
+            4
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "sunDisc": {
+          "path": [
+            12,
+            5
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "sunPanel": {
+          "path": [
+            12,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "biker": {
+          "path": [
+            13
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 9
+          }
+        },
+        "bikerButton": {
+          "path": [
+            13,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "bikerPanel": {
+          "path": [
+            13,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "bikerLegsBack": {
+          "path": [
+            13,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 18
+          }
+        },
+        "bikerWheelImg": {
+          "path": [
+            13,
+            3
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "bikerBody": {
+          "path": [
+            13,
+            4
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "bikerCrankImg": {
+          "path": [
+            13,
+            5
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "bikerUpper": {
+          "path": [
+            13,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "bikerLegsFront": {
+          "path": [
+            13,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 18
+          }
+        },
+        "bikerChunks": {
+          "path": [
+            13,
+            8
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "kettle": {
+          "path": [
+            14
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "kBack": {
+          "path": [
+            14,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "kRim": {
+          "path": [
+            14,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "kFlame": {
+          "path": [
+            14,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "kIce": {
+          "path": [
+            14,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "kChunks": {
+          "path": [
+            14,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "kHose": {
+          "path": [
+            14,
+            2
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "kGroup": {
+          "path": [
+            14,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "kStand": {
+          "path": [
+            14,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "kSteam": {
+          "path": [
+            14,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "kettleImg": {
+          "path": [
+            14,
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "kHose2": {
+          "path": [
+            14,
+            4
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "kFront": {
+          "path": [
+            14,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "kPailFront": {
+          "path": [
+            14,
+            5,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "kSlider": {
+          "path": [
+            14,
+            5,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "symbolsPanel": {
+          "path": [
+            15
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "symbolsBox": {
+          "path": [
+            15,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "legend": {
+          "path": [
+            16
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "legendMech": {
+          "path": [
+            16,
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "legendElec": {
+          "path": [
+            16,
+            1,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "legendTherm": {
+          "path": [
+            16,
+            1,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "legendLight": {
+          "path": [
+            16,
+            1,
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "legendChem": {
+          "path": [
+            16,
+            1,
+            5,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "ground": {
+          "path": [
+            17
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "resetAll": {
+          "path": [
+            18
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "timeControl": {
+          "path": [
+            19
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "sourceSel": {
+          "path": [
+            20
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "converterSel": {
+          "path": [
+            21
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "userSel": {
+          "path": [
+            22
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "sky": {
+          "path": [
+            23
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "sourceFaucetBtn": {
+          "path": [
+            20,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "converterSolarBtn": {
+          "path": [
+            21,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "userFanBtn": {
+          "path": [
+            22,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "hWire",
+          "mode": "visible"
+        },
+        {
+          "node": "hRiser",
+          "mode": "visible"
+        },
+        {
+          "node": "hBase",
+          "mode": "visible"
+        },
+        {
+          "node": "hCoil",
+          "mode": "visible"
+        },
+        {
+          "node": "hBaseFront",
+          "mode": "visible"
+        },
+        {
+          "node": "hBeakerBack",
+          "mode": "visible"
+        },
+        {
+          "node": "hFluid",
+          "mode": "visible"
+        },
+        {
+          "node": "hFluidTop",
+          "mode": "visible"
+        },
+        {
+          "node": "hOutline",
+          "mode": "visible"
+        },
+        {
+          "node": "hShine",
+          "mode": "visible"
+        },
+        {
+          "node": "incWire",
+          "mode": "visible"
+        },
+        {
+          "node": "incRiser",
+          "mode": "visible"
+        },
+        {
+          "node": "incBase",
+          "mode": "visible"
+        },
+        {
+          "node": "incBaseFront",
+          "mode": "visible"
+        },
+        {
+          "node": "incOff",
+          "mode": "visible"
+        },
+        {
+          "node": "fluWire",
+          "mode": "visible"
+        },
+        {
+          "node": "fluRiser",
+          "mode": "visible"
+        },
+        {
+          "node": "fluBase",
+          "mode": "visible"
+        },
+        {
+          "node": "fluBaseFront",
+          "mode": "visible"
+        },
+        {
+          "node": "fluOff",
+          "mode": "visible"
+        },
+        {
+          "node": "fluBack",
+          "mode": "visible"
+        },
+        {
+          "node": "fanRiser",
+          "mode": "visible"
+        },
+        {
+          "node": "fanBladesImg",
+          "mode": "visible"
+        },
+        {
+          "node": "fanMotor",
+          "mode": "visible"
+        },
+        {
+          "node": "genCable",
+          "mode": "visible"
+        },
+        {
+          "node": "genHousing",
+          "mode": "visible"
+        },
+        {
+          "node": "genPlug",
+          "mode": "visible"
+        },
+        {
+          "node": "genWheel",
+          "mode": "visible"
+        },
+        {
+          "node": "genPaddles",
+          "mode": "visible"
+        },
+        {
+          "node": "genWheel2",
+          "mode": "visible"
+        },
+        {
+          "node": "belt",
+          "mode": "visible"
+        },
+        {
+          "node": "solarCable",
+          "mode": "visible"
+        },
+        {
+          "node": "solarPost",
+          "mode": "visible"
+        },
+        {
+          "node": "solarPanel",
+          "mode": "visible"
+        },
+        {
+          "node": "solarBox",
+          "mode": "visible"
+        },
+        {
+          "node": "solarPlug",
+          "mode": "visible"
+        },
+        {
+          "node": "faucetWater",
+          "mode": "visible"
+        },
+        {
+          "node": "faucetPipe",
+          "mode": "visible"
+        },
+        {
+          "node": "faucetSpout",
+          "mode": "visible"
+        },
+        {
+          "node": "faucetNozzle",
+          "mode": "visible"
+        },
+        {
+          "node": "faucetBody",
+          "mode": "visible"
+        },
+        {
+          "node": "sunDisc",
+          "mode": "visible"
+        },
+        {
+          "node": "bikerLegsBack",
+          "mode": "visible"
+        },
+        {
+          "node": "bikerWheelImg",
+          "mode": "visible"
+        },
+        {
+          "node": "bikerBody",
+          "mode": "visible"
+        },
+        {
+          "node": "bikerCrankImg",
+          "mode": "visible"
+        },
+        {
+          "node": "bikerUpper",
+          "mode": "visible"
+        },
+        {
+          "node": "bikerLegsFront",
+          "mode": "visible"
+        },
+        {
+          "node": "kBack",
+          "mode": "visible"
+        },
+        {
+          "node": "kHose",
+          "mode": "visible"
+        },
+        {
+          "node": "kHose2",
+          "mode": "visible"
+        },
+        {
+          "node": "kStand",
+          "mode": "visible"
+        },
+        {
+          "node": "kettleImg",
+          "mode": "visible"
+        },
+        {
+          "node": "kPailFront",
+          "mode": "visible"
+        },
+        {
+          "node": "sky",
+          "mode": "visible"
+        },
+        {
+          "node": "hHot",
+          "mode": "visible"
+        },
+        {
+          "node": "incOn",
+          "mode": "visible"
+        },
+        {
+          "node": "fluOn",
+          "mode": "visible"
+        },
+        {
+          "node": "fluBackOn",
+          "mode": "visible"
+        },
+        {
+          "node": "cloud1",
+          "mode": "visible"
+        },
+        {
+          "node": "cloud2",
+          "mode": "visible"
+        },
+        {
+          "node": "cloud3",
+          "mode": "visible"
+        },
+        {
+          "node": "hChunksA",
+          "mode": "layer"
+        },
+        {
+          "node": "hChunksB",
+          "mode": "layer"
+        },
+        {
+          "node": "incChunks",
+          "mode": "layer"
+        },
+        {
+          "node": "fluChunks",
+          "mode": "layer"
+        },
+        {
+          "node": "fanChunks",
+          "mode": "layer"
+        },
+        {
+          "node": "genChunksA",
+          "mode": "layer"
+        },
+        {
+          "node": "genChunksB",
+          "mode": "layer"
+        },
+        {
+          "node": "solarChunks",
+          "mode": "layer"
+        },
+        {
+          "node": "faucetChunks",
+          "mode": "layer"
+        },
+        {
+          "node": "chunkLayer",
+          "mode": "layer"
+        },
+        {
+          "node": "sunChunks",
+          "mode": "layer"
+        },
+        {
+          "node": "bikerChunks",
+          "mode": "layer"
+        },
+        {
+          "node": "kChunks",
+          "mode": "layer"
+        }
+      ],
+      "orbitHide": [
+        "incRays",
+        "fluRays",
+        "sunRays",
+        "genLabel",
+        "hThermo",
+        "hLabel",
+        "hSteam",
+        "kSteam",
+        "kSlider",
+        "faucetTrack",
+        "faucetHandle",
+        "faucetCap"
+      ],
+      "objects": [
+        {
+          "id": "biker",
+          "node": "biker",
+          "ref": "origin",
+          "tol": 2
+        },
+        {
+          "id": "faucet",
+          "node": "faucet",
+          "ref": "origin",
+          "tol": 2
+        },
+        {
+          "id": "sun",
+          "node": "sun",
+          "ref": "origin",
+          "tol": 2
+        },
+        {
+          "id": "kettle",
+          "node": "kettle",
+          "ref": "origin",
+          "tol": 2
+        },
+        {
+          "id": "generator",
+          "node": "generator",
+          "ref": "origin",
+          "tol": 2
+        },
+        {
+          "id": "solar",
+          "node": "solar",
+          "ref": "origin",
+          "tol": 2
+        },
+        {
+          "id": "heater",
+          "node": "heater",
+          "ref": "origin",
+          "tol": 2
+        },
+        {
+          "id": "incBulb",
+          "node": "incBulb",
+          "ref": "origin",
+          "tol": 2
+        },
+        {
+          "id": "fluBulb",
+          "node": "fluBulb",
+          "ref": "origin",
+          "tol": 2
+        },
+        {
+          "id": "fan",
+          "node": "fan",
+          "ref": "origin",
+          "tol": 2
+        },
+        {
+          "id": "faucetBody",
+          "node": "faucetNode",
+          "ref": "origin",
+          "tol": 2
+        },
+        {
+          "id": "kettlePail",
+          "node": "kBack",
+          "ref": "origin",
+          "tol": 2
+        },
+        {
+          "id": "heaterBeaker",
+          "node": "hBeakerBack",
+          "ref": "origin",
+          "tol": 2
+        },
+        {
+          "id": "cloud1",
+          "node": "cloud1",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "cloud2",
+          "node": "cloud2",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "cloud3",
+          "node": "cloud3",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "belt",
+          "node": "belt",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "paddles",
+          "node": "genPaddles",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "kettleFlame",
+          "node": "kFlame",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "kettleIce",
+          "node": "kIce",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "heaterGlow",
+          "node": "hHot",
+          "prop": "opacity",
+          "tol": 0.02
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "symbols": "symbolsBox",
+        "faucetButton": "sourceFaucetBtn",
+        "solarButton": "converterSolarBtn",
+        "fanButton": "userFanBtn",
+        "timeControl": "timeControl"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "symbols-on",
+      "screen": 0,
+      "set": {
+        "energyChunksVisibleProperty": true
+      }
+    },
+    {
+      "name": "heat-left",
+      "screen": 0,
+      "set": {
+        "leftBurner.heatCoolLevelProperty": 1
+      }
+    },
+    {
+      "name": "cool-right",
+      "screen": 0,
+      "set": {
+        "rightBurner.heatCoolLevelProperty": -1
+      }
+    },
+    {
+      "name": "paused-levels-a",
+      "screen": 0,
+      "set": {
+        "isPlayingProperty": false,
+        "beakerGroup._array.0.fluidProportionProperty": 0.6,
+        "beakerGroup._array.1.fluidProportionProperty": 0.56
+      }
+    },
+    {
+      "name": "paused-levels-b",
+      "screen": 0,
+      "set": {
+        "beakerGroup._array.0.fluidProportionProperty": 0.7,
+        "beakerGroup._array.1.fluidProportionProperty": 0.64
+      }
+    },
+    {
+      "name": "iron-on-left-burner",
+      "screen": 0,
+      "set": {
+        "blockGroup._array.0.positionProperty": {
+          "x": -0.048,
+          "y": 0.075
+        }
+      }
+    },
+    {
+      "name": "brick-in-oil",
+      "screen": 0,
+      "set": {
+        "blockGroup._array.1.positionProperty": {
+          "x": 0.242,
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "sys-symbols",
+      "screen": 1,
+      "set": {
+        "energyChunksVisibleProperty": true
+      }
+    },
+    {
+      "name": "sys-values",
+      "screen": 1,
+      "set": {
+        "isPlayingProperty": false,
+        "beakerHeater.heatProportionProperty": 0.6,
+        "incandescentBulb.litProportionProperty": 0.7,
+        "fluorescentBulb.litProportionProperty": 0.4,
+        "sun.clouds.0.existenceStrengthProperty": 0.5,
+        "sun.clouds.1.existenceStrengthProperty": 0.25,
+        "teaKettle.heatProportionProperty": 0.8
+      }
+    },
+    {
+      "name": "sys-pedal",
+      "screen": 1,
+      "set": {
+        "biker.crankAngleProperty": 2,
+        "biker.rearWheelAngleProperty": 1,
+        "generator.wheelRotationalAngleProperty": 0.8,
+        "fan.bladePositionProperty": 0.5,
+        "beakerHeater.heatProportionProperty": 0.2,
+        "incandescentBulb.litProportionProperty": 0.3,
+        "fluorescentBulb.litProportionProperty": 0.9
+      }
+    },
+    {
+      "name": "water-on-right-burner",
+      "screen": 0,
+      "set": {
+        "beakerGroup._array.0.positionProperty": {
+          "x": 0.048,
+          "y": 0.075
+        },
+        "leftBurner.heatCoolLevelProperty": 0.4
+      }
+    },
+    {
+      "name": "sys-faucet",
+      "screen": 1,
+      "set": {
+        "energySourcesCarousel.targetElementNameProperty": {
+          "$ref": "energySourcesCarousel.elementNames.FAUCET"
+        },
+        "faucetAndWater.flowProportionProperty": 0.8
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "legPose",
+      "test": "tests/scenes/energy-forms-and-changes/derive.test.mjs",
+      "concept": "자전거 타는 사람은 단순한 관절 인형이며 다리 자세만 모델의 페달 각도를 따릅니다",
+      "screen": 1
+    },
+    {
+      "export": "chunkLayout",
+      "concept": "에너지 덩어리(E)는 에너지의 양과 흐름을 나타내는 그림 기호입니다(위치·개수는 모델 값)"
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "screen": 0,
+      "node": "blockA",
+      "dx": 70,
+      "dy": 0,
+      "read": [
+        "ironPos"
+      ]
+    },
+    {
+      "op": "touch",
+      "screen": 0,
+      "node": "blockB",
+      "dx": -40,
+      "dy": 0,
+      "read": [
+        "brickPos"
+      ]
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order",
+      "na": "this build has no keyboard navigation: the 2D page and the 3D page both expose 0 Tab stops (V15 run 2026-11-08: 3D [] vs 2D [])"
+    },
+    {
+      "op": "focus-highlight",
+      "na": "no Tab stops, so no focus highlight to compare (see tab-order)"
+    },
+    {
+      "op": "home-back"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "na": "this sim has no zoom control"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover",
+      "states": [
+        "sys-symbols",
+        "sys-faucet"
+      ]
+    },
+    {
+      "op": "hitbox",
+      "step": 6,
+      "tolPx": 4,
+      "maxShare": 0.04,
+      "views": [
+        {
+          "mode": "fixed"
+        }
+      ],
+      "poses": [
+        {
+          "screen": 0,
+          "name": "start"
+        },
+        {
+          "screen": 0,
+          "name": "iron-on-burner",
+          "set": {
+            "isPlayingProperty": false,
+            "blockGroup._array.0.positionProperty": {
+              "x": -0.048,
+              "y": 0.075
+            }
+          }
+        },
+        {
+          "screen": 0,
+          "name": "brick-on-right-burner",
+          "set": {
+            "isPlayingProperty": false,
+            "blockGroup._array.1.positionProperty": {
+              "x": 0.048,
+              "y": 0.075
+            }
+          }
+        },
+        {
+          "screen": 0,
+          "name": "water-on-burner",
+          "set": {
+            "isPlayingProperty": false,
+            "beakerGroup._array.0.positionProperty": {
+              "x": 0.048,
+              "y": 0.075
+            }
+          }
+        },
+        {
+          "screen": 0,
+          "name": "oil-on-left-burner",
+          "set": {
+            "isPlayingProperty": false,
+            "beakerGroup._array.1.positionProperty": {
+              "x": -0.048,
+              "y": 0.075
+            }
+          }
+        },
+        {
+          "screen": 0,
+          "name": "symbols-on",
+          "set": {
+            "isPlayingProperty": false,
+            "energyChunksVisibleProperty": true
+          }
+        },
+        {
+          "screen": 0,
+          "name": "brick-in-water",
+          "set": {
+            "isPlayingProperty": false,
+            "blockGroup._array.1.positionProperty": {
+              "x": 0.145,
+              "y": 0
+            }
+          }
+        },
+        {
+          "screen": 0,
+          "name": "stacked-blocks",
+          "set": {
+            "isPlayingProperty": false,
+            "blockGroup._array.0.positionProperty": {
+              "x": -0.17,
+              "y": 0
+            },
+            "blockGroup._array.1.positionProperty": {
+              "x": -0.17,
+              "y": 0.045
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "simId": "quantum-measurement",
+  "schemaVersion": 1,
+  "groups": [
+    { "id": "coin", "name": "동전·스핀 측정" },
+    { "id": "qubit", "name": "큐비트 상태" },
+    { "id": "photon", "name": "광자 검출기" }
+  ],
+  "measurements": [
+    { "key": "probabilityUp", "name": "위(↑)·앞면이 나올 확률 (블로흐 구 화면은 상태와 축에서 계산)", "short": "위(↑) 확률", "unit": "", "primary": true, "order": 3, "hint": "위(↑)가 나올 확률 (0~1). 스핀 슬라이더 |α|² 값과 다를 수 있음", "group": "coin" },
+    { "key": "probabilityDown", "name": "아래(↓)·뒷면이 나올 확률 (블로흐 구 화면은 상태와 축에서 계산)", "unit": "", "group": "coin" },
+    { "key": "upCount", "name": "위(↑)·앞면 측정 수 (스핀: 초당 평균)", "unit": "", "group": "coin" },
+    { "key": "downCount", "name": "아래(↓)·뒷면 측정 수 (스핀: 초당 평균)", "unit": "", "group": "coin" },
+    { "key": "measuredUpFraction", "name": "측정에서 위(↑)·앞면의 비율", "short": "측정된 위(↑) 비율", "unit": "", "primary": true, "order": 4, "hint": "실제로 위(↑)가 나온 비율 (0~1)", "group": "coin" },
+    { "key": "probabilityZero", "name": "|0⟩(업)이 나올 확률 P₀", "unit": "", "group": "qubit" },
+    { "key": "probabilityOne", "name": "|1⟩(다운)이 나올 확률 P₁", "unit": "", "group": "qubit" },
+    { "key": "amplitudeZero", "name": "진폭 α (크기)", "unit": "", "group": "qubit" },
+    { "key": "amplitudeOne", "name": "진폭 β (크기)", "unit": "", "group": "qubit" },
+    { "key": "measurementAngle", "name": "스핀 방향과 측정 축 사이 각", "short": "측정 축 각도", "unit": "°", "primary": true, "order": 1, "precision": 3, "hint": "스핀 방향과 측정 축 사이의 각", "group": "qubit" },
+    { "key": "polarizationAngle", "name": "광자의 편광 각 (수평에서)", "short": "편광 각도", "unit": "°", "primary": true, "order": 2, "precision": 3, "hint": "광자의 편광 방향 (수평 기준)", "group": "photon" },
+    { "key": "passProbability", "name": "수평 편광 검출기로 갈 확률", "short": "수평 통과 확률", "unit": "", "primary": true, "order": 5, "hint": "수평 편광 검출기로 갈 이론 확률 (0~1)", "group": "photon" },
+    { "key": "horizontalDetections", "name": "수평 편광 검출기 (개수 또는 초당 개수)", "unit": "", "group": "photon" },
+    { "key": "verticalDetections", "name": "수직 편광 검출기 (개수 또는 초당 개수)", "unit": "", "group": "photon" },
+    { "key": "measuredPassFraction", "name": "측정에서 수평 검출기로 간 비율", "short": "측정된 통과 비율", "unit": "", "primary": true, "order": 6, "hint": "실제로 수평 검출기로 간 비율 (0~1)", "group": "photon" }
+  ],
+  "graphs": [
+    { "id": "probability-up-vs-angle", "title": "측정 축과의 각과 위(↑) 확률", "x": "measurementAngle", "y": [ "probabilityUp", "measuredUpFraction" ], "fit": null },
+    { "id": "pass-probability-vs-polarization", "title": "편광 각과 수평 검출기로 갈 확률", "x": "polarizationAngle", "y": [ "passProbability", "measuredPassFraction" ], "fit": null },
+    { "id": "measured-vs-predicted-up", "title": "예상 확률과 측정 비율 (기울기 ≈ 1)", "x": "probabilityUp", "y": "measuredUpFraction", "fit": "linear" },
+    { "id": "measured-vs-predicted-pass", "title": "예상 통과 확률과 측정 비율 (기울기 ≈ 1)", "x": "passProbability", "y": "measuredPassFraction", "fit": "linear" }
+  ]
+}

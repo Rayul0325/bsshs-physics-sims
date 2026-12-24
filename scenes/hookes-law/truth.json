@@ -1,0 +1,2459 @@
+{
+  "schemaVersion": 1,
+  "simId": "hookes-law",
+  "orbit": "observe",
+  "genuine3d": false,
+  "orbitView": {
+    "yaw": -0.5,
+    "pitch": 0.24,
+    "zoom": 0.95,
+    "portraitZoom": 0.9,
+    "targetX": -190,
+    "targetY": -20
+  },
+  "toggle": {
+    "corner": "top-left",
+    "dx": 0,
+    "dy": 0,
+    "landscape": {
+      "corner": "top-left",
+      "dx": 0,
+      "dy": 0,
+      "orbit": {
+        "corner": "top-left",
+        "dx": 0,
+        "dy": 0,
+        "maxWidth": 196
+      }
+    }
+  },
+  "screens": [
+    {
+      "index": 0,
+      "readPaths": {
+        "len1": "system1.spring.lengthProperty.value",
+        "k1": "system1.spring.springConstantProperty.value",
+        "F1": "system1.spring.appliedForceProperty.value",
+        "x1": "system1.spring.displacementProperty.value",
+        "armLeft1": "system1.roboticArm.leftProperty.value",
+        "armRight1": "system1.roboticArm.right",
+        "len2": "system2.spring.lengthProperty.value",
+        "k2": "system2.spring.springConstantProperty.value",
+        "F2": "system2.spring.appliedForceProperty.value",
+        "x2": "system2.spring.displacementProperty.value",
+        "armLeft2": "system2.roboticArm.leftProperty.value",
+        "armRight2": "system2.roboticArm.right"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "panel": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "sys1": {
+          "path": [
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 9
+          }
+        },
+        "eq1": {
+          "path": [
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "arm1": {
+          "path": [
+            1,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "rod1": {
+          "path": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "collar1": {
+          "path": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "housing1": {
+          "path": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "hand1": {
+          "path": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "gripTopClosed1": {
+          "path": [
+            1,
+            1,
+            1,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "gripTopOpen1": {
+          "path": [
+            1,
+            1,
+            1,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "gripBotClosed1": {
+          "path": [
+            1,
+            1,
+            1,
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "gripBotOpen1": {
+          "path": [
+            1,
+            1,
+            1,
+            3,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "hinge1": {
+          "path": [
+            1,
+            1,
+            1,
+            3,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "spring1": {
+          "path": [
+            1,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "coil1": {
+          "path": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "wall1": {
+          "path": [
+            1,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "nib1": {
+          "path": [
+            1,
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "fA1": {
+          "path": [
+            1,
+            1,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "fS1": {
+          "path": [
+            1,
+            1,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "disp1": {
+          "path": [
+            1,
+            1,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "controls1": {
+          "path": [
+            1,
+            1,
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "sys2": {
+          "path": [
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 9
+          }
+        },
+        "eq2": {
+          "path": [
+            1,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "arm2": {
+          "path": [
+            1,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "rod2": {
+          "path": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "collar2": {
+          "path": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "housing2": {
+          "path": [
+            1,
+            2,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "hand2": {
+          "path": [
+            1,
+            2,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "gripTopClosed2": {
+          "path": [
+            1,
+            2,
+            1,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "gripTopOpen2": {
+          "path": [
+            1,
+            2,
+            1,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "gripBotClosed2": {
+          "path": [
+            1,
+            2,
+            1,
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "gripBotOpen2": {
+          "path": [
+            1,
+            2,
+            1,
+            3,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "hinge2": {
+          "path": [
+            1,
+            2,
+            1,
+            3,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "spring2": {
+          "path": [
+            1,
+            2,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "coil2": {
+          "path": [
+            1,
+            2,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "wall2": {
+          "path": [
+            1,
+            2,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "nib2": {
+          "path": [
+            1,
+            2,
+            4
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "fA2": {
+          "path": [
+            1,
+            2,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "fS2": {
+          "path": [
+            1,
+            2,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "disp2": {
+          "path": [
+            1,
+            2,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "controls2": {
+          "path": [
+            1,
+            2,
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "rod1",
+          "mode": "opacity"
+        },
+        {
+          "node": "collar1",
+          "mode": "opacity"
+        },
+        {
+          "node": "housing1",
+          "mode": "opacity"
+        },
+        {
+          "node": "hand1",
+          "mode": "opacity"
+        },
+        {
+          "node": "spring1",
+          "mode": "opacity"
+        },
+        {
+          "node": "wall1",
+          "mode": "opacity"
+        },
+        {
+          "node": "nib1",
+          "mode": "opacity"
+        },
+        {
+          "node": "rod2",
+          "mode": "opacity"
+        },
+        {
+          "node": "collar2",
+          "mode": "opacity"
+        },
+        {
+          "node": "housing2",
+          "mode": "opacity"
+        },
+        {
+          "node": "hand2",
+          "mode": "opacity"
+        },
+        {
+          "node": "spring2",
+          "mode": "opacity"
+        },
+        {
+          "node": "wall2",
+          "mode": "opacity"
+        },
+        {
+          "node": "nib2",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "eq1",
+        "fA1",
+        "fS1",
+        "disp1",
+        "eq2",
+        "fA2",
+        "fS2",
+        "disp2"
+      ],
+      "objects": [
+        {
+          "id": "hand1",
+          "node": "hand1",
+          "ref": "origin",
+          "tol": 1
+        },
+        {
+          "id": "rod1",
+          "node": "rod1",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "spring1",
+          "node": "spring1",
+          "ref": "origin",
+          "tol": 1
+        },
+        {
+          "id": "spring1Len",
+          "node": "spring1",
+          "prop": "width",
+          "tol": 3
+        },
+        {
+          "id": "spring1Thick",
+          "node": "spring1",
+          "prop": "height",
+          "tol": 1
+        },
+        {
+          "id": "sys1",
+          "node": "sys1",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "hand2",
+          "node": "hand2",
+          "ref": "origin",
+          "tol": 1
+        },
+        {
+          "id": "rod2",
+          "node": "rod2",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "spring2",
+          "node": "spring2",
+          "ref": "origin",
+          "tol": 1
+        },
+        {
+          "id": "spring2Len",
+          "node": "spring2",
+          "prop": "width",
+          "tol": 3
+        },
+        {
+          "id": "spring2Thick",
+          "node": "spring2",
+          "prop": "height",
+          "tol": 1
+        },
+        {
+          "id": "sys2",
+          "node": "sys2",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "armMount1",
+          "node": "arm1",
+          "ref": "origin",
+          "tol": 1
+        },
+        {
+          "id": "armMount2",
+          "node": "arm2",
+          "ref": "origin",
+          "tol": 1
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "hand": "hinge1"
+      }
+    },
+    {
+      "index": 1,
+      "toggle": {
+        "corner": "top-left",
+        "dx": 0,
+        "dy": 0,
+        "size": "small",
+        "orbit": {
+          "corner": "top-left",
+          "dx": 0,
+          "dy": 0,
+          "size": "small",
+          "maxWidth": 124
+        },
+        "portrait": {
+          "corner": "top-left",
+          "dx": 0,
+          "dy": 0
+        },
+        "landscape": {
+          "corner": "bottom-right",
+          "dx": -200,
+          "dy": 0,
+          "anchor": {
+            "node": "resetAll",
+            "place": "above",
+            "gap": 2
+          },
+          "size": "small",
+          "orbit": {
+            "corner": "bottom-right",
+            "dx": -200,
+            "dy": 0,
+            "anchor": {
+              "node": "resetAll",
+              "place": "above",
+              "gap": 2
+            },
+            "size": "small",
+            "back": {
+              "corner": "top-left",
+              "dx": 0,
+              "dy": 0
+            },
+            "caption": {
+              "corner": "top-left",
+              "dx": 0,
+              "dy": 54,
+              "maxWidth": 150
+            }
+          }
+        }
+      },
+      "readPaths": {
+        "sLen1": "seriesSystem.leftSpring.lengthProperty.value",
+        "sLen2": "seriesSystem.rightSpring.lengthProperty.value",
+        "sK1": "seriesSystem.leftSpring.springConstantProperty.value",
+        "sK2": "seriesSystem.rightSpring.springConstantProperty.value",
+        "sF": "seriesSystem.equivalentSpring.appliedForceProperty.value",
+        "sX": "seriesSystem.equivalentSpring.displacementProperty.value",
+        "sArmLeft": "seriesSystem.roboticArm.leftProperty.value",
+        "sArmRight": "seriesSystem.roboticArm.right",
+        "pLen1": "parallelSystem.topSpring.lengthProperty.value",
+        "pLen2": "parallelSystem.bottomSpring.lengthProperty.value",
+        "pK1": "parallelSystem.topSpring.springConstantProperty.value",
+        "pK2": "parallelSystem.bottomSpring.springConstantProperty.value",
+        "pF": "parallelSystem.equivalentSpring.appliedForceProperty.value",
+        "pX": "parallelSystem.equivalentSpring.displacementProperty.value",
+        "pArmLeft": "parallelSystem.roboticArm.leftProperty.value",
+        "pArmRight": "parallelSystem.roboticArm.right"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "panel": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "systemRadio": {
+          "path": [
+            1,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "parallelRadio": {
+          "path": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "seriesRadio": {
+          "path": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "seriesSys": {
+          "path": [
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 13
+          }
+        },
+        "sEq": {
+          "path": [
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "armS": {
+          "path": [
+            1,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "rodS": {
+          "path": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "collarS": {
+          "path": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "housingS": {
+          "path": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "handS": {
+          "path": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "gripTopClosedS": {
+          "path": [
+            1,
+            1,
+            1,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "gripTopOpenS": {
+          "path": [
+            1,
+            1,
+            1,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "gripBotClosedS": {
+          "path": [
+            1,
+            1,
+            1,
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "gripBotOpenS": {
+          "path": [
+            1,
+            1,
+            1,
+            3,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "hingeS": {
+          "path": [
+            1,
+            1,
+            1,
+            3,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "sLeft": {
+          "path": [
+            1,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "sLeftCoil": {
+          "path": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "sRight": {
+          "path": [
+            1,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "sRightCoil": {
+          "path": [
+            1,
+            1,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "sWall": {
+          "path": [
+            1,
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "sNib": {
+          "path": [
+            1,
+            1,
+            5
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "sV1": {
+          "path": [
+            1,
+            1,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "sV2": {
+          "path": [
+            1,
+            1,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "sV3": {
+          "path": [
+            1,
+            1,
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "sV4": {
+          "path": [
+            1,
+            1,
+            9
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "sV5": {
+          "path": [
+            1,
+            1,
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "sDisp": {
+          "path": [
+            1,
+            1,
+            11
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "sControls": {
+          "path": [
+            1,
+            1,
+            12
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "parallelSys": {
+          "path": [
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 13
+          }
+        },
+        "pEq": {
+          "path": [
+            1,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "armP": {
+          "path": [
+            1,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "rodP": {
+          "path": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "collarP": {
+          "path": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "housingP": {
+          "path": [
+            1,
+            2,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "handP": {
+          "path": [
+            1,
+            2,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "gripTopClosedP": {
+          "path": [
+            1,
+            2,
+            1,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "gripTopOpenP": {
+          "path": [
+            1,
+            2,
+            1,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "gripBotClosedP": {
+          "path": [
+            1,
+            2,
+            1,
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "gripBotOpenP": {
+          "path": [
+            1,
+            2,
+            1,
+            3,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "hingeP": {
+          "path": [
+            1,
+            2,
+            1,
+            3,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "pTop": {
+          "path": [
+            1,
+            2,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "pTopCoil": {
+          "path": [
+            1,
+            2,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "pBottom": {
+          "path": [
+            1,
+            2,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "pBottomCoil": {
+          "path": [
+            1,
+            2,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "pWall": {
+          "path": [
+            1,
+            2,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "pTruss": {
+          "path": [
+            1,
+            2,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "pNib": {
+          "path": [
+            1,
+            2,
+            6
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "pV1": {
+          "path": [
+            1,
+            2,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "pV2": {
+          "path": [
+            1,
+            2,
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "pV3": {
+          "path": [
+            1,
+            2,
+            9
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "pV4": {
+          "path": [
+            1,
+            2,
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "pDisp": {
+          "path": [
+            1,
+            2,
+            11
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "pControls": {
+          "path": [
+            1,
+            2,
+            12
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "rodS",
+          "mode": "opacity"
+        },
+        {
+          "node": "collarS",
+          "mode": "opacity"
+        },
+        {
+          "node": "housingS",
+          "mode": "opacity"
+        },
+        {
+          "node": "handS",
+          "mode": "opacity"
+        },
+        {
+          "node": "sLeft",
+          "mode": "opacity"
+        },
+        {
+          "node": "sRight",
+          "mode": "opacity"
+        },
+        {
+          "node": "sWall",
+          "mode": "opacity"
+        },
+        {
+          "node": "sNib",
+          "mode": "opacity"
+        },
+        {
+          "node": "rodP",
+          "mode": "opacity"
+        },
+        {
+          "node": "collarP",
+          "mode": "opacity"
+        },
+        {
+          "node": "housingP",
+          "mode": "opacity"
+        },
+        {
+          "node": "handP",
+          "mode": "opacity"
+        },
+        {
+          "node": "pTop",
+          "mode": "opacity"
+        },
+        {
+          "node": "pBottom",
+          "mode": "opacity"
+        },
+        {
+          "node": "pWall",
+          "mode": "opacity"
+        },
+        {
+          "node": "pTruss",
+          "mode": "opacity"
+        },
+        {
+          "node": "pNib",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "sEq",
+        "sV1",
+        "sV2",
+        "sV3",
+        "sV4",
+        "sV5",
+        "sDisp",
+        "pEq",
+        "pV1",
+        "pV2",
+        "pV3",
+        "pV4",
+        "pDisp"
+      ],
+      "objects": [
+        {
+          "id": "handS",
+          "node": "handS",
+          "ref": "origin",
+          "tol": 1
+        },
+        {
+          "id": "rodS",
+          "node": "rodS",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "sLeft",
+          "node": "sLeft",
+          "ref": "origin",
+          "tol": 1
+        },
+        {
+          "id": "sLeftLen",
+          "node": "sLeft",
+          "prop": "width",
+          "tol": 3
+        },
+        {
+          "id": "sLeftThick",
+          "node": "sLeft",
+          "prop": "height",
+          "tol": 1.5
+        },
+        {
+          "id": "sRight",
+          "node": "sRight",
+          "ref": "origin",
+          "tol": 1
+        },
+        {
+          "id": "sRightLen",
+          "node": "sRight",
+          "prop": "width",
+          "tol": 3
+        },
+        {
+          "id": "sRightThick",
+          "node": "sRight",
+          "prop": "height",
+          "tol": 1.5
+        },
+        {
+          "id": "seriesSys",
+          "node": "seriesSys",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "handP",
+          "node": "handP",
+          "ref": "origin",
+          "tol": 1
+        },
+        {
+          "id": "rodP",
+          "node": "rodP",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "pTop",
+          "node": "pTop",
+          "ref": "origin",
+          "tol": 1
+        },
+        {
+          "id": "pTopLen",
+          "node": "pTop",
+          "prop": "width",
+          "tol": 3
+        },
+        {
+          "id": "pTopThick",
+          "node": "pTop",
+          "prop": "height",
+          "tol": 1
+        },
+        {
+          "id": "pBottom",
+          "node": "pBottom",
+          "ref": "origin",
+          "tol": 1
+        },
+        {
+          "id": "pBottomLen",
+          "node": "pBottom",
+          "prop": "width",
+          "tol": 3
+        },
+        {
+          "id": "pBottomThick",
+          "node": "pBottom",
+          "prop": "height",
+          "tol": 1
+        },
+        {
+          "id": "truss",
+          "node": "pTruss",
+          "ref": "origin",
+          "tol": 1
+        },
+        {
+          "id": "parallelSys",
+          "node": "parallelSys",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "armMountS",
+          "node": "armS",
+          "ref": "origin",
+          "tol": 1
+        },
+        {
+          "id": "armMountP",
+          "node": "armP",
+          "ref": "origin",
+          "tol": 1
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "hand": "hingeP"
+      }
+    },
+    {
+      "index": 2,
+      "toggle": {
+        "corner": "top-left",
+        "dx": 0,
+        "dy": 0,
+        "landscape": {
+          "corner": "top-left",
+          "dx": 0,
+          "dy": 0,
+          "orbit": {
+            "corner": "top-left",
+            "dx": 0,
+            "dy": 0,
+            "maxWidth": 196
+          },
+          "small": {
+            "corner": "bottom-right",
+            "dx": 0,
+            "dy": 0,
+            "anchor": {
+              "node": "resetAll",
+              "place": "left",
+              "gap": 8
+            },
+            "size": "small",
+            "collapse": true,
+            "orbit": {
+              "corner": "bottom-right",
+              "dx": 0,
+              "dy": 0,
+              "anchor": {
+                "node": "resetAll",
+                "place": "left",
+                "gap": 8
+              },
+              "size": "small",
+              "collapse": true,
+              "back": {
+                "corner": "top-left",
+                "dx": 0,
+                "dy": 0
+              },
+              "caption": {
+                "corner": "top-left",
+                "dx": 0,
+                "dy": 54,
+                "maxWidth": 196
+              }
+            }
+          }
+        }
+      },
+      "readPaths": {
+        "lenE": "system.spring.lengthProperty.value",
+        "kE": "system.spring.springConstantProperty.value",
+        "xE": "system.spring.displacementProperty.value",
+        "FE": "system.spring.appliedForceProperty.value",
+        "energyE": "system.spring.potentialEnergyProperty.value",
+        "armLeftE": "system.roboticArm.leftProperty.value",
+        "armRightE": "system.roboticArm.right"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "panel": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "forcePlotRadio": {
+          "path": [
+            1,
+            0,
+            1,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "energyCheck": {
+          "path": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "appliedForceCheck": {
+          "path": [
+            1,
+            0,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "valuesCheck": {
+          "path": [
+            1,
+            0,
+            1,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "bar": {
+          "path": [
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "forcePlot": {
+          "path": [
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 13
+          }
+        },
+        "energyPlot": {
+          "path": [
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 12
+          }
+        },
+        "resetAll": {
+          "path": [
+            1,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "sysE": {
+          "path": [
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 8
+          }
+        },
+        "eqE": {
+          "path": [
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "armE": {
+          "path": [
+            1,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "rodE": {
+          "path": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "collarE": {
+          "path": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "housingE": {
+          "path": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "handE": {
+          "path": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "gripTopClosedE": {
+          "path": [
+            1,
+            1,
+            1,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "gripTopOpenE": {
+          "path": [
+            1,
+            1,
+            1,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "gripBotClosedE": {
+          "path": [
+            1,
+            1,
+            1,
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "gripBotOpenE": {
+          "path": [
+            1,
+            1,
+            1,
+            3,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "hingeE": {
+          "path": [
+            1,
+            1,
+            1,
+            3,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "springE": {
+          "path": [
+            1,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "coilE": {
+          "path": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "wallE": {
+          "path": [
+            1,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "nibE": {
+          "path": [
+            1,
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "fAE": {
+          "path": [
+            1,
+            1,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "dispE": {
+          "path": [
+            1,
+            1,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "controlsE": {
+          "path": [
+            1,
+            1,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "rodE",
+          "mode": "opacity"
+        },
+        {
+          "node": "collarE",
+          "mode": "opacity"
+        },
+        {
+          "node": "housingE",
+          "mode": "opacity"
+        },
+        {
+          "node": "handE",
+          "mode": "opacity"
+        },
+        {
+          "node": "springE",
+          "mode": "opacity"
+        },
+        {
+          "node": "wallE",
+          "mode": "opacity"
+        },
+        {
+          "node": "nibE",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "eqE",
+        "fAE",
+        "dispE",
+        "bar",
+        "forcePlot",
+        "energyPlot"
+      ],
+      "objects": [
+        {
+          "id": "handE",
+          "node": "handE",
+          "ref": "origin",
+          "tol": 1
+        },
+        {
+          "id": "rodE",
+          "node": "rodE",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "springE",
+          "node": "springE",
+          "ref": "origin",
+          "tol": 1
+        },
+        {
+          "id": "springELen",
+          "node": "springE",
+          "prop": "width",
+          "tol": 3
+        },
+        {
+          "id": "springEThick",
+          "node": "springE",
+          "prop": "height",
+          "tol": 1
+        },
+        {
+          "id": "armMountE",
+          "node": "armE",
+          "ref": "origin",
+          "tol": 1
+        },
+        {
+          "id": "sysE",
+          "node": "sysE",
+          "prop": "visible",
+          "tol": 0
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "hand": "hingeE"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "s0-pull-50N",
+      "screen": 0,
+      "set": {
+        "system1.spring.appliedForceProperty": 50
+      }
+    },
+    {
+      "name": "s0-push-60N",
+      "screen": 0,
+      "set": {
+        "system1.spring.appliedForceProperty": -60
+      }
+    },
+    {
+      "name": "s0-k600-pull-80N",
+      "screen": 0,
+      "set": {
+        "system1.spring.springConstantProperty": 600,
+        "system1.spring.appliedForceProperty": 80
+      }
+    },
+    {
+      "name": "s0-k100-push-100N",
+      "screen": 0,
+      "set": {
+        "system1.spring.springConstantProperty": 100,
+        "system1.spring.appliedForceProperty": -100
+      }
+    },
+    {
+      "name": "s0-k1000-rest",
+      "screen": 0,
+      "set": {
+        "system1.spring.springConstantProperty": 1000,
+        "system1.spring.appliedForceProperty": 0
+      }
+    },
+    {
+      "name": "s0-k350-pull-100N",
+      "screen": 0,
+      "set": {
+        "system1.spring.springConstantProperty": 350,
+        "system1.spring.appliedForceProperty": 100
+      }
+    },
+    {
+      "name": "s1-parallel-pull-60N",
+      "screen": 1,
+      "set": {
+        "parallelSystem.equivalentSpring.appliedForceProperty": 60,
+        "seriesSystem.equivalentSpring.appliedForceProperty": 60
+      }
+    },
+    {
+      "name": "s1-parallel-push-100N",
+      "screen": 1,
+      "set": {
+        "parallelSystem.equivalentSpring.appliedForceProperty": -100,
+        "seriesSystem.equivalentSpring.appliedForceProperty": -100
+      }
+    },
+    {
+      "name": "s1-k600-k400-pull-100N",
+      "screen": 1,
+      "set": {
+        "parallelSystem.topSpring.springConstantProperty": 600,
+        "parallelSystem.bottomSpring.springConstantProperty": 400,
+        "parallelSystem.equivalentSpring.appliedForceProperty": 100,
+        "seriesSystem.leftSpring.springConstantProperty": 600,
+        "seriesSystem.rightSpring.springConstantProperty": 400,
+        "seriesSystem.equivalentSpring.appliedForceProperty": 100
+      }
+    },
+    {
+      "name": "s1-k300-push-40N",
+      "screen": 1,
+      "set": {
+        "parallelSystem.topSpring.springConstantProperty": 300,
+        "parallelSystem.bottomSpring.springConstantProperty": 300,
+        "parallelSystem.equivalentSpring.appliedForceProperty": -40,
+        "seriesSystem.leftSpring.springConstantProperty": 300,
+        "seriesSystem.rightSpring.springConstantProperty": 300,
+        "seriesSystem.equivalentSpring.appliedForceProperty": -40
+      }
+    },
+    {
+      "name": "s1-series-pull-100N",
+      "screen": 1,
+      "set": {
+        "seriesSystem.leftSpring.springConstantProperty": 200,
+        "seriesSystem.rightSpring.springConstantProperty": 200,
+        "seriesSystem.equivalentSpring.appliedForceProperty": 100
+      },
+      "click": "seriesRadio"
+    },
+    {
+      "name": "s1-series-k600-k200-push-60N",
+      "screen": 1,
+      "set": {
+        "seriesSystem.leftSpring.springConstantProperty": 600,
+        "seriesSystem.rightSpring.springConstantProperty": 200,
+        "seriesSystem.equivalentSpring.appliedForceProperty": -60
+      },
+      "click": "seriesRadio"
+    },
+    {
+      "name": "s1-series-k150-k450-pull-40N",
+      "screen": 1,
+      "set": {
+        "seriesSystem.leftSpring.springConstantProperty": 150,
+        "seriesSystem.rightSpring.springConstantProperty": 450,
+        "seriesSystem.equivalentSpring.appliedForceProperty": 40
+      },
+      "click": "seriesRadio"
+    },
+    {
+      "name": "s1-parallel-back-k400-pull-80N",
+      "screen": 1,
+      "set": {
+        "parallelSystem.topSpring.springConstantProperty": 400,
+        "parallelSystem.bottomSpring.springConstantProperty": 400,
+        "parallelSystem.equivalentSpring.appliedForceProperty": 80
+      },
+      "click": "parallelRadio"
+    },
+    {
+      "name": "s2-stretch-0.5m",
+      "screen": 2,
+      "set": {
+        "system.spring.displacementProperty": 0.5
+      }
+    },
+    {
+      "name": "s2-k400-compress-1m",
+      "screen": 2,
+      "set": {
+        "system.spring.springConstantProperty": 400,
+        "system.spring.displacementProperty": -1
+      }
+    },
+    {
+      "name": "s2-k250-stretch-0.8m",
+      "screen": 2,
+      "set": {
+        "system.spring.springConstantProperty": 250,
+        "system.spring.displacementProperty": 0.8
+      }
+    },
+    {
+      "name": "s2-k150-compress-0.3m",
+      "screen": 2,
+      "set": {
+        "system.spring.springConstantProperty": 150,
+        "system.spring.displacementProperty": -0.3
+      }
+    },
+    {
+      "name": "s2-force-plot-energy",
+      "screen": 2,
+      "set": {
+        "system.spring.displacementProperty": 0.5
+      },
+      "click": [
+        "forcePlotRadio",
+        "energyCheck",
+        "appliedForceCheck",
+        "valuesCheck"
+      ]
+    }
+  ],
+  "derived": [
+    {
+      "export": "helixCoil",
+      "screen": 0,
+      "test": "tests/scenes/hookes-law/derive.test.mjs",
+      "trend": {
+        "read": "len1",
+        "scene": "spring1Len",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "helixCoil",
+      "screen": 1,
+      "test": "tests/scenes/hookes-law/derive.test.mjs",
+      "trend": {
+        "read": "pLen1",
+        "scene": "pTopLen",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "helixCoil",
+      "screen": 2,
+      "test": "tests/scenes/hookes-law/derive.test.mjs",
+      "trend": {
+        "read": "lenE",
+        "scene": "springELen",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "wireDiameter",
+      "screen": 0,
+      "test": "tests/scenes/hookes-law/derive.test.mjs",
+      "trend": {
+        "read": "k1",
+        "scene": "spring1Thick",
+        "relation": "increasing"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "node": "hinge1",
+      "dx": 90,
+      "dy": 0,
+      "read": [
+        "armLeft1",
+        "x1",
+        "F1"
+      ]
+    },
+    {
+      "op": "touch",
+      "node": "hinge1",
+      "dx": -60,
+      "dy": 0,
+      "read": [
+        "armLeft1",
+        "x1"
+      ]
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order"
+    },
+    {
+      "op": "focus-highlight"
+    },
+    {
+      "op": "home-back"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause",
+      "na": "hookes-law has no time controls on any screen (the springs are static: Hooke's law, no motion)"
+    },
+    {
+      "op": "zoom",
+      "na": "hookes-law has no zoom control on any screen"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover",
+      "states": [
+        "s2-force-plot-energy"
+      ]
+    },
+    {
+      "op": "hitbox",
+      "step": 6,
+      "tolPx": 4,
+      "maxShare": 0.04,
+      "views": [
+        {
+          "mode": "fixed"
+        }
+      ],
+      "poses": [
+        {
+          "name": "start"
+        },
+        {
+          "name": "s0-pull-100N",
+          "screen": 0,
+          "set": {
+            "system1.spring.appliedForceProperty": 100
+          }
+        },
+        {
+          "name": "s0-k100-push-100N",
+          "screen": 0,
+          "set": {
+            "system1.spring.springConstantProperty": 100,
+            "system1.spring.appliedForceProperty": -100
+          }
+        },
+        {
+          "name": "s0-k100-pull-100N",
+          "screen": 0,
+          "set": {
+            "system1.spring.springConstantProperty": 100,
+            "system1.spring.appliedForceProperty": 100
+          }
+        },
+        {
+          "name": "s1-pull-100N",
+          "screen": 1,
+          "set": {
+            "parallelSystem.equivalentSpring.appliedForceProperty": 100
+          }
+        },
+        {
+          "name": "s1-push-100N",
+          "screen": 1,
+          "set": {
+            "parallelSystem.equivalentSpring.appliedForceProperty": -100
+          }
+        },
+        {
+          "name": "s2-stretch-1m",
+          "screen": 2,
+          "set": {
+            "system.spring.displacementProperty": 1
+          }
+        },
+        {
+          "name": "s2-compress-1m",
+          "screen": 2,
+          "set": {
+            "system.spring.displacementProperty": -1
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1323 @@
+{
+  "schemaVersion": 1,
+  "simId": "my-solar-system",
+  "orbit": "observe",
+  "orbitReason": "",
+  "genuine3d": false,
+  "projection": "ortho",
+  "orbitView": {
+    "yaw": -0.5,
+    "pitch": 0.45,
+    "zoom": 0.95,
+    "portraitZoom": 0.85
+  },
+  "toggle": {
+    "corner": "top-left",
+    "dx": 0,
+    "dy": 64,
+    "portrait": {
+      "corner": "top-left",
+      "dx": 0,
+      "dy": 0,
+      "concepts": {
+        "corner": "bottom-left",
+        "dx": 0,
+        "dy": 0,
+        "maxWidth": 250
+      }
+    },
+    "landscape": {
+      "corner": "top-left",
+      "dx": 0,
+      "dy": 64,
+      "concepts": {
+        "corner": "top-left",
+        "dx": 0,
+        "dy": 122,
+        "maxWidth": 230
+      },
+      "orbit": {
+        "corner": "top-left",
+        "dx": 0,
+        "dy": 64,
+        "extras": "beside",
+        "concepts": {
+          "corner": "top-left",
+          "dx": 0,
+          "dy": 122,
+          "maxWidth": 230
+        },
+        "caption": {
+          "corner": "top-left",
+          "dx": 50,
+          "dy": -8,
+          "maxWidth": 250
+        }
+      },
+      "small": {
+        "corner": "bottom-right",
+        "dx": 118,
+        "dy": 22,
+        "size": "small",
+        "concepts": {
+          "corner": "top-left",
+          "dx": -6,
+          "dy": 16,
+          "maxWidth": 116
+        },
+        "orbit": {
+          "corner": "bottom-right",
+          "dx": 118,
+          "dy": 22,
+          "size": "small",
+          "concepts": {
+            "corner": "top-left",
+            "dx": -6,
+            "dy": 16,
+            "maxWidth": 180
+          },
+          "back": {
+            "corner": "top-left",
+            "dx": -6,
+            "dy": 116
+          },
+          "caption": {
+            "corner": "top-left",
+            "dx": 190,
+            "dy": -8,
+            "maxWidth": 200
+          }
+        }
+      }
+    }
+  },
+  "screenNotes": {},
+  "screens": [
+    {
+      "index": 0,
+      "toggle": {
+        "corner": "top-left",
+        "dx": 0,
+        "dy": 0,
+        "anchor": {
+          "node": "zoomIn",
+          "place": "below",
+          "gap": 8
+        },
+        "maxWidth": 168
+      },
+      "orbit": "observe",
+      "readPaths": {
+        "scale": "zoomScaleProperty.value",
+        "addingPaths": "addingPathPoints",
+        "playing": "isPlayingProperty.value",
+        "pos0": "bodies[0].positionProperty.value",
+        "mass0": "bodies[0].massProperty.value",
+        "active0": "bodies[0].isActiveProperty.value",
+        "path0": "bodies[0].pathPoints",
+        "cr0": "bodies[0].colorProperty.value.r",
+        "cg0": "bodies[0].colorProperty.value.g",
+        "cb0": "bodies[0].colorProperty.value.b",
+        "pos1": "bodies[1].positionProperty.value",
+        "mass1": "bodies[1].massProperty.value",
+        "active1": "bodies[1].isActiveProperty.value",
+        "path1": "bodies[1].pathPoints",
+        "cr1": "bodies[1].colorProperty.value.r",
+        "cg1": "bodies[1].colorProperty.value.g",
+        "cb1": "bodies[1].colorProperty.value.b"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "paths": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "body0": {
+          "path": [
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "vel0": {
+          "path": [
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 2
+          }
+        },
+        "grav0": {
+          "path": [
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "body1": {
+          "path": [
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "vel1": {
+          "path": [
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 2
+          }
+        },
+        "grav1": {
+          "path": [
+            3,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "com": {
+          "path": [
+            3,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "grid": {
+          "path": [
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            4,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "zoomIn": {
+          "path": [
+            4,
+            5,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "tape": {
+          "path": [
+            5,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "paths",
+          "mode": "opacity"
+        },
+        {
+          "node": "body0",
+          "mode": "self"
+        },
+        {
+          "node": "body1",
+          "mode": "self"
+        }
+      ],
+      "orbitHide": [
+        "body0",
+        "vel0",
+        "grav0",
+        "body1",
+        "vel1",
+        "grav1",
+        "com",
+        "grid",
+        "tape"
+      ],
+      "objects": [
+        {
+          "id": "body0",
+          "node": "body0",
+          "ref": "origin",
+          "tol": 1.5,
+          "grabMargin": "phet-dilation"
+        },
+        {
+          "id": "body0Sphere",
+          "node": "body0",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "body1",
+          "node": "body1",
+          "ref": "origin",
+          "tol": 1.5,
+          "grabMargin": "phet-dilation"
+        },
+        {
+          "id": "body1Sphere",
+          "node": "body1",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "paths",
+          "node": "paths",
+          "prop": "visible",
+          "tol": 0
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "zoomIn": "zoomIn"
+      }
+    },
+    {
+      "index": 1,
+      "toggle": {
+        "corner": "top-left",
+        "dx": 0,
+        "dy": 0,
+        "anchor": {
+          "node": "zoomIn",
+          "place": "below",
+          "gap": 8
+        },
+        "maxWidth": 180
+      },
+      "orbit": "observe",
+      "readPaths": {
+        "scale": "zoomScaleProperty.value",
+        "addingPaths": "addingPathPoints",
+        "playing": "isPlayingProperty.value",
+        "pos0": "bodies[0].positionProperty.value",
+        "mass0": "bodies[0].massProperty.value",
+        "active0": "bodies[0].isActiveProperty.value",
+        "path0": "bodies[0].pathPoints",
+        "cr0": "bodies[0].colorProperty.value.r",
+        "cg0": "bodies[0].colorProperty.value.g",
+        "cb0": "bodies[0].colorProperty.value.b",
+        "pos1": "bodies[1].positionProperty.value",
+        "mass1": "bodies[1].massProperty.value",
+        "active1": "bodies[1].isActiveProperty.value",
+        "path1": "bodies[1].pathPoints",
+        "cr1": "bodies[1].colorProperty.value.r",
+        "cg1": "bodies[1].colorProperty.value.g",
+        "cb1": "bodies[1].colorProperty.value.b",
+        "pos2": "bodies[2].positionProperty.value",
+        "mass2": "bodies[2].massProperty.value",
+        "active2": "bodies[2].isActiveProperty.value",
+        "path2": "bodies[2].pathPoints",
+        "cr2": "bodies[2].colorProperty.value.r",
+        "cg2": "bodies[2].colorProperty.value.g",
+        "cb2": "bodies[2].colorProperty.value.b",
+        "pos3": "bodies[3].positionProperty.value",
+        "mass3": "bodies[3].massProperty.value",
+        "active3": "bodies[3].isActiveProperty.value",
+        "path3": "bodies[3].pathPoints",
+        "cr3": "bodies[3].colorProperty.value.r",
+        "cg3": "bodies[3].colorProperty.value.g",
+        "cb3": "bodies[3].colorProperty.value.b"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "paths": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "body0": {
+          "path": [
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "vel0": {
+          "path": [
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 2
+          }
+        },
+        "grav0": {
+          "path": [
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "body1": {
+          "path": [
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "vel1": {
+          "path": [
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 2
+          }
+        },
+        "grav1": {
+          "path": [
+            3,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "body2": {
+          "path": [
+            2,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "vel2": {
+          "path": [
+            3,
+            4
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 2
+          }
+        },
+        "grav2": {
+          "path": [
+            3,
+            5
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "body3": {
+          "path": [
+            2,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "vel3": {
+          "path": [
+            3,
+            6
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 2
+          }
+        },
+        "grav3": {
+          "path": [
+            3,
+            7
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "com": {
+          "path": [
+            3,
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "grid": {
+          "path": [
+            4,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "resetAll": {
+          "path": [
+            4,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "zoomIn": {
+          "path": [
+            4,
+            5,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "tape": {
+          "path": [
+            5,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "paths",
+          "mode": "opacity"
+        },
+        {
+          "node": "body0",
+          "mode": "self"
+        },
+        {
+          "node": "body1",
+          "mode": "self"
+        },
+        {
+          "node": "body2",
+          "mode": "self"
+        },
+        {
+          "node": "body3",
+          "mode": "self"
+        }
+      ],
+      "orbitHide": [
+        "body0",
+        "vel0",
+        "grav0",
+        "body1",
+        "vel1",
+        "grav1",
+        "body2",
+        "vel2",
+        "grav2",
+        "body3",
+        "vel3",
+        "grav3",
+        "com",
+        "grid",
+        "tape"
+      ],
+      "objects": [
+        {
+          "id": "body0",
+          "node": "body0",
+          "ref": "origin",
+          "tol": 1.5,
+          "grabMargin": "phet-dilation"
+        },
+        {
+          "id": "body0Sphere",
+          "node": "body0",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "body1",
+          "node": "body1",
+          "ref": "origin",
+          "tol": 1.5,
+          "grabMargin": "phet-dilation"
+        },
+        {
+          "id": "body1Sphere",
+          "node": "body1",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "body2",
+          "node": "body2",
+          "ref": "origin",
+          "tol": 1.5,
+          "grabMargin": "phet-dilation"
+        },
+        {
+          "id": "body2Sphere",
+          "node": "body2",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "body3",
+          "node": "body3",
+          "ref": "origin",
+          "tol": 1.5,
+          "grabMargin": "phet-dilation"
+        },
+        {
+          "id": "body3Sphere",
+          "node": "body3",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "paths",
+          "node": "paths",
+          "prop": "visible",
+          "tol": 0
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "zoomIn": "zoomIn"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "s0-paused",
+      "screen": 0,
+      "set": {
+        "isPlayingProperty": false
+      }
+    },
+    {
+      "name": "s0-moved",
+      "screen": 0,
+      "set": {
+        "bodies[1].positionProperty": {
+          "x": 1.2,
+          "y": 1.4
+        },
+        "bodies[0].positionProperty": {
+          "x": -0.4,
+          "y": -0.3
+        }
+      }
+    },
+    {
+      "name": "s0-heavy",
+      "screen": 0,
+      "set": {
+        "bodies[1].massProperty": 120,
+        "bodies[0].massProperty": 40
+      }
+    },
+    {
+      "name": "s0-far",
+      "screen": 0,
+      "set": {
+        "bodies[1].positionProperty": {
+          "x": 2.8,
+          "y": -1.0
+        },
+        "bodies[1].massProperty": 300
+      }
+    },
+    {
+      "name": "s0-light",
+      "screen": 0,
+      "set": {
+        "bodies[1].positionProperty": {
+          "x": -1.5,
+          "y": 0.8
+        },
+        "bodies[1].massProperty": 5
+      }
+    },
+    {
+      "name": "s1-paused",
+      "screen": 1,
+      "set": {
+        "isPlayingProperty": false
+      }
+    },
+    {
+      "name": "s1-four",
+      "screen": 1,
+      "set": {
+        "bodies[2].isActiveProperty": true,
+        "bodies[3].isActiveProperty": true
+      }
+    },
+    {
+      "name": "s1-moved",
+      "screen": 1,
+      "set": {
+        "bodies[0].positionProperty": {
+          "x": -2.0,
+          "y": 0.6
+        },
+        "bodies[1].positionProperty": {
+          "x": 1.0,
+          "y": -1.2
+        },
+        "bodies[2].positionProperty": {
+          "x": 2.5,
+          "y": 1.1
+        },
+        "bodies[3].positionProperty": {
+          "x": -0.5,
+          "y": -1.6
+        },
+        "bodies[2].massProperty": 60
+      }
+    },
+    {
+      "name": "s1-zoom-in",
+      "screen": 1,
+      "set": {
+        "zoomLevelProperty": 6
+      }
+    },
+    {
+      "name": "s1-zoom-mid",
+      "screen": 1,
+      "set": {
+        "zoomLevelProperty": 2
+      }
+    },
+    {
+      "name": "s1-zoom-out",
+      "screen": 1,
+      "set": {
+        "zoomLevelProperty": 1,
+        "bodies[3].isActiveProperty": false
+      }
+    },
+    {
+      "name": "s0-orbit-right",
+      "screen": 0,
+      "set": {
+        "isPlayingProperty": false,
+        "bodies[0].positionProperty": {
+          "x": 0,
+          "y": -0.011
+        },
+        "bodies[0].velocityProperty": {
+          "x": 0.13,
+          "y": -2.34
+        },
+        "bodies[1].positionProperty": {
+          "x": 1.997,
+          "y": 0.11
+        },
+        "bodies[1].velocityProperty": {
+          "x": -1.31,
+          "y": 23.41
+        }
+      }
+    },
+    {
+      "name": "s0-orbit-upright",
+      "screen": 0,
+      "set": {
+        "isPlayingProperty": false,
+        "bodies[0].positionProperty": {
+          "x": 0.052,
+          "y": -0.134
+        },
+        "bodies[0].velocityProperty": {
+          "x": 1.55,
+          "y": -1.69
+        },
+        "bodies[1].positionProperty": {
+          "x": 1.477,
+          "y": 1.339
+        },
+        "bodies[1].velocityProperty": {
+          "x": -15.53,
+          "y": 16.86
+        }
+      }
+    },
+    {
+      "name": "s0-orbit-top",
+      "screen": 0,
+      "set": {
+        "isPlayingProperty": false,
+        "bodies[0].positionProperty": {
+          "x": 0.205,
+          "y": -0.198
+        },
+        "bodies[0].velocityProperty": {
+          "x": 2.15,
+          "y": 0.06
+        },
+        "bodies[1].positionProperty": {
+          "x": -0.046,
+          "y": 1.98
+        },
+        "bodies[1].velocityProperty": {
+          "x": -21.46,
+          "y": -0.62
+        }
+      }
+    },
+    {
+      "name": "s0-orbit-upleft",
+      "screen": 0,
+      "set": {
+        "isPlayingProperty": false,
+        "bodies[0].positionProperty": {
+          "x": 0.345,
+          "y": -0.134
+        },
+        "bodies[0].velocityProperty": {
+          "x": 1.37,
+          "y": 1.48
+        },
+        "bodies[1].positionProperty": {
+          "x": -1.448,
+          "y": 1.345
+        },
+        "bodies[1].velocityProperty": {
+          "x": -13.75,
+          "y": -14.81
+        }
+      }
+    },
+    {
+      "name": "s0-orbit-left",
+      "screen": 0,
+      "set": {
+        "isPlayingProperty": false,
+        "bodies[0].positionProperty": {
+          "x": 0.398,
+          "y": 0.005
+        },
+        "bodies[0].velocityProperty": {
+          "x": -0.05,
+          "y": 1.97
+        },
+        "bodies[1].positionProperty": {
+          "x": -1.975,
+          "y": -0.048
+        },
+        "bodies[1].velocityProperty": {
+          "x": 0.48,
+          "y": -19.75
+        }
+      }
+    },
+    {
+      "name": "s0-orbit-left-tools",
+      "screen": 0,
+      "set": {
+        "isPlayingProperty": false,
+        "bodies[0].positionProperty": {
+          "x": 0.398,
+          "y": 0.005
+        },
+        "bodies[0].velocityProperty": {
+          "x": -0.05,
+          "y": 1.97
+        },
+        "bodies[1].positionProperty": {
+          "x": -1.975,
+          "y": -0.048
+        },
+        "bodies[1].velocityProperty": {
+          "x": 0.48,
+          "y": -19.75
+        }
+      },
+      "viewSet": {
+        "visibleProperties.speedVisibleProperty": true,
+        "visibleProperties.centerOfMassVisibleProperty": true,
+        "visibleProperties.pathVisibleProperty": true,
+        "visibleProperties.gridVisibleProperty": true,
+        "visibleProperties.measuringTapeVisibleProperty": true
+      }
+    },
+    {
+      "name": "s0-orbit-lowleft",
+      "screen": 0,
+      "set": {
+        "isPlayingProperty": false,
+        "bodies[0].positionProperty": {
+          "x": 0.339,
+          "y": 0.14
+        },
+        "bodies[0].velocityProperty": {
+          "x": -1.44,
+          "y": 1.43
+        },
+        "bodies[1].positionProperty": {
+          "x": -1.391,
+          "y": -1.403
+        },
+        "bodies[1].velocityProperty": {
+          "x": 14.38,
+          "y": -14.27
+        }
+      }
+    },
+    {
+      "name": "s0-orbit-bottom",
+      "screen": 0,
+      "set": {
+        "isPlayingProperty": false,
+        "bodies[0].positionProperty": {
+          "x": 0.195,
+          "y": 0.198
+        },
+        "bodies[0].velocityProperty": {
+          "x": -2.16,
+          "y": -0.04
+        },
+        "bodies[1].positionProperty": {
+          "x": 0.051,
+          "y": -1.98
+        },
+        "bodies[1].velocityProperty": {
+          "x": 21.55,
+          "y": 0.42
+        }
+      }
+    },
+    {
+      "name": "s0-orbit-lowright",
+      "screen": 0,
+      "set": {
+        "isPlayingProperty": false,
+        "bodies[0].positionProperty": {
+          "x": 0.065,
+          "y": 0.147
+        },
+        "bodies[0].velocityProperty": {
+          "x": -1.69,
+          "y": -1.53
+        },
+        "bodies[1].positionProperty": {
+          "x": 1.345,
+          "y": -1.469
+        },
+        "bodies[1].velocityProperty": {
+          "x": 16.93,
+          "y": 15.25
+        }
+      }
+    },
+    {
+      "name": "s1-orbit-upleft",
+      "screen": 1,
+      "set": {
+        "isPlayingProperty": false,
+        "bodies[0].positionProperty": {
+          "x": 0.345,
+          "y": -0.134
+        },
+        "bodies[0].velocityProperty": {
+          "x": 1.37,
+          "y": 1.48
+        },
+        "bodies[1].positionProperty": {
+          "x": -1.448,
+          "y": 1.345
+        },
+        "bodies[1].velocityProperty": {
+          "x": -13.75,
+          "y": -14.81
+        }
+      }
+    },
+    {
+      "name": "s1-orbit-left",
+      "screen": 1,
+      "set": {
+        "isPlayingProperty": false,
+        "bodies[0].positionProperty": {
+          "x": 0.398,
+          "y": 0.005
+        },
+        "bodies[0].velocityProperty": {
+          "x": -0.05,
+          "y": 1.97
+        },
+        "bodies[1].positionProperty": {
+          "x": -1.975,
+          "y": -0.048
+        },
+        "bodies[1].velocityProperty": {
+          "x": 0.48,
+          "y": -19.75
+        }
+      }
+    },
+    {
+      "name": "s1-orbit-lowleft",
+      "screen": 1,
+      "set": {
+        "isPlayingProperty": false,
+        "bodies[0].positionProperty": {
+          "x": 0.339,
+          "y": 0.14
+        },
+        "bodies[0].velocityProperty": {
+          "x": -1.44,
+          "y": 1.43
+        },
+        "bodies[1].positionProperty": {
+          "x": -1.391,
+          "y": -1.403
+        },
+        "bodies[1].velocityProperty": {
+          "x": 14.38,
+          "y": -14.27
+        }
+      }
+    },
+    {
+      "name": "s1-orbit-bottom",
+      "screen": 1,
+      "set": {
+        "isPlayingProperty": false,
+        "bodies[0].positionProperty": {
+          "x": 0.195,
+          "y": 0.198
+        },
+        "bodies[0].velocityProperty": {
+          "x": -2.16,
+          "y": -0.04
+        },
+        "bodies[1].positionProperty": {
+          "x": 0.051,
+          "y": -1.98
+        },
+        "bodies[1].velocityProperty": {
+          "x": 21.55,
+          "y": 0.42
+        }
+      }
+    },
+    {
+      "name": "s1-orbit-lowright",
+      "screen": 1,
+      "set": {
+        "isPlayingProperty": false,
+        "bodies[0].positionProperty": {
+          "x": 0.065,
+          "y": 0.147
+        },
+        "bodies[0].velocityProperty": {
+          "x": -1.69,
+          "y": -1.53
+        },
+        "bodies[1].positionProperty": {
+          "x": 1.345,
+          "y": -1.469
+        },
+        "bodies[1].velocityProperty": {
+          "x": 16.93,
+          "y": 15.25
+        }
+      }
+    },
+    {
+      "name": "s1-more-data-left",
+      "screen": 1,
+      "set": {
+        "isPlayingProperty": false,
+        "bodies[0].positionProperty": {
+          "x": 0.398,
+          "y": 0.005
+        },
+        "bodies[0].velocityProperty": {
+          "x": -0.05,
+          "y": 1.97
+        },
+        "bodies[1].positionProperty": {
+          "x": -1.975,
+          "y": -0.048
+        },
+        "bodies[1].velocityProperty": {
+          "x": 0.48,
+          "y": -19.75
+        }
+      },
+      "viewSet": {
+        "visibleProperties.moreDataVisibleProperty": true
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "modelToView",
+      "screen": 0,
+      "test": "tests/scenes/my-solar-system/derive.test.mjs",
+      "trend": {
+        "read": "pos1",
+        "scene": "body1",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "bodyRadius",
+      "screen": 0,
+      "test": "tests/scenes/my-solar-system/derive.test.mjs",
+      "trend": {
+        "read": "mass1",
+        "scene": "body1Sphere",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "pathFade",
+      "screen": 1,
+      "test": "tests/scenes/my-solar-system/derive.test.mjs",
+      "trend": {
+        "read": "scale",
+        "scene": "paths",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "sizeExaggeration",
+      "test": "tests/scenes/my-solar-system/derive.test.mjs",
+      "concept": "천체 크기는 실제보다 크게 그린 시뮬레이션 표시 크기입니다(태양 질량이면 약 29배, 지구 질량이면 약 700배). 위치와 궤도는 모델 값입니다"
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "screen": 0,
+      "node": "body0",
+      "dx": -60,
+      "dy": 40,
+      "read": [
+        "pos0"
+      ]
+    },
+    {
+      "op": "touch",
+      "screen": 1,
+      "node": "body0",
+      "dx": 40,
+      "dy": 30,
+      "read": [
+        "pos0"
+      ]
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order"
+    },
+    {
+      "op": "focus-highlight"
+    },
+    {
+      "op": "home-back"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover",
+      "states": [
+        "s0-orbit-right",
+        "s0-orbit-upright",
+        "s0-orbit-top",
+        "s0-orbit-upleft",
+        "s0-orbit-left",
+        "s0-orbit-lowleft",
+        "s0-orbit-bottom",
+        "s0-orbit-lowright",
+        "s1-orbit-upleft",
+        "s1-orbit-left",
+        "s1-orbit-lowleft",
+        "s1-orbit-bottom",
+        "s1-orbit-lowright",
+        "s1-more-data-left",
+        "s0-orbit-left-tools"
+      ]
+    },
+    {
+      "op": "hitbox",
+      "step": 6,
+      "tolPx": 4,
+      "maxShare": 0.04,
+      "views": [
+        {
+          "mode": "fixed"
+        }
+      ],
+      "poses": [
+        {
+          "name": "s0-start",
+          "screen": 0,
+          "set": {
+            "isPlayingProperty": false
+          }
+        },
+        {
+          "name": "s0-close",
+          "screen": 0,
+          "set": {
+            "isPlayingProperty": false,
+            "bodies[0].positionProperty": {
+              "x": 0,
+              "y": 0
+            },
+            "bodies[1].positionProperty": {
+              "x": 0.36,
+              "y": 0.05
+            }
+          }
+        },
+        {
+          "name": "s0-overlap",
+          "screen": 0,
+          "set": {
+            "isPlayingProperty": false,
+            "bodies[0].positionProperty": {
+              "x": 0,
+              "y": 0
+            },
+            "bodies[1].positionProperty": {
+              "x": 0.12,
+              "y": 0.06
+            }
+          }
+        },
+        {
+          "name": "s0-tiny",
+          "screen": 0,
+          "set": {
+            "isPlayingProperty": false,
+            "bodies[1].massProperty": 1e-06,
+            "zoomLevelProperty": 1
+          }
+        },
+        {
+          "name": "s1-four",
+          "screen": 1,
+          "set": {
+            "isPlayingProperty": false,
+            "bodies[2].isActiveProperty": true,
+            "bodies[3].isActiveProperty": true
+          }
+        },
+        {
+          "name": "s1-four-zoom-in",
+          "screen": 1,
+          "set": {
+            "isPlayingProperty": false,
+            "bodies[2].isActiveProperty": true,
+            "bodies[3].isActiveProperty": true,
+            "zoomLevelProperty": 6,
+            "bodies[2].massProperty": 300
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,703 @@
+{
+  "schemaVersion": 1,
+  "simId": "ohms-law",
+  "orbit": "observe",
+  "genuine3d": false,
+  "projection": "ortho",
+  "orbitView": {
+    "yaw": -0.5,
+    "pitch": 0.3,
+    "zoom": 1.25,
+    "portraitZoom": 1.1
+  },
+  "toggle": {
+    "corner": "bottom-left",
+    "dx": 0,
+    "dy": 66,
+    "landscape": {
+      "corner": "bottom-left",
+      "fraction": { "x": 0, "y": 0.4 },
+      "dx": 12,
+      "dy": -138
+    }
+  },
+  "screens": [
+    {
+      "index": 0,
+      "toggle": { "corner": "bottom-right", "dx": 0, "dy": 0, "anchor": { "node": "resetAll", "place": "left", "gap": 8 }, "orbit": { "corner": "bottom-right", "dx": 0, "dy": 0, "anchor": { "node": "resetAll", "place": "left", "gap": 8 }, "extras": "beside" }, "portrait": { "corner": "bottom-left", "dx": 0, "dy": 66 }, "landscape": { "corner": "bottom-right", "dx": 0, "dy": -5, "anchor": { "node": "resetAll", "place": "left", "gap": 4 }, "size": "small", "extras": "beside", "maxWidth": 190 } },
+      "readPaths": {
+        "voltage": "voltageProperty.value",
+        "resistance": "resistanceProperty.value",
+        "current": "currentProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "formula": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "currentLetter": {
+          "path": [
+            1,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "currentText": {
+          "path": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "wireBox": {
+          "path": [
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 7
+          }
+        },
+        "wireFrame": {
+          "path": [
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "batteries": {
+          "path": [
+            1,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "resistor": {
+          "path": [
+            1,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "resistorDots": {
+          "path": [
+            1,
+            1,
+            2,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 384
+          }
+        },
+        "arrowLeft": {
+          "path": [
+            1,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "arrowRight": {
+          "path": [
+            1,
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "readout": {
+          "path": [
+            1,
+            1,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "voltageSlider": {
+          "path": [
+            1,
+            2,
+            1,
+            0,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "resistanceSlider": {
+          "path": [
+            1,
+            2,
+            1,
+            1,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "resetAll": {
+          "path": [
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "battery0": {
+          "path": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "battery0Text": {
+          "path": [
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "battery1": {
+          "path": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "battery1Text": {
+          "path": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "battery2": {
+          "path": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "battery2Text": {
+          "path": [
+            1,
+            1,
+            1,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "battery3": {
+          "path": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "battery3Text": {
+          "path": [
+            1,
+            1,
+            1,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "battery4": {
+          "path": [
+            1,
+            1,
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "battery4Text": {
+          "path": [
+            1,
+            1,
+            1,
+            4,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "battery5": {
+          "path": [
+            1,
+            1,
+            1,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "battery5Text": {
+          "path": [
+            1,
+            1,
+            1,
+            5,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "battery0Body": {
+          "path": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "battery0Cap": {
+          "path": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "battery0Nub": {
+          "path": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "resistorBody": {
+          "path": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "resistorEnd": {
+          "path": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "wireFrame",
+          "mode": "opacity"
+        },
+        {
+          "node": "batteries",
+          "mode": "art"
+        },
+        {
+          "node": "resistor",
+          "mode": "opacity"
+        },
+        {
+          "node": "arrowLeft",
+          "mode": "opacity"
+        },
+        {
+          "node": "arrowRight",
+          "mode": "opacity"
+        },
+        {
+          "node": "currentLetter",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "battery0Text",
+        "battery1Text",
+        "battery2Text",
+        "battery3Text",
+        "battery4Text",
+        "battery5Text"
+      ],
+      "objects": [
+        {
+          "id": "batteries",
+          "node": "batteries",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "cell0",
+          "node": "battery0",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "cell1",
+          "node": "battery1",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "cell2",
+          "node": "battery2",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "cell3",
+          "node": "battery3",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "cell4",
+          "node": "battery4",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "cell5",
+          "node": "battery5",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "cell0Body",
+          "node": "battery0Body",
+          "prop": "width",
+          "tol": 1.5
+        },
+        {
+          "id": "resistorDots",
+          "node": "resistorDots",
+          "prop": "points",
+          "tol": 2.5
+        },
+        {
+          "id": "arrowLeft",
+          "node": "arrowLeft",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "arrowRight",
+          "node": "arrowRight",
+          "ref": "center",
+          "tol": 3
+        },
+        {
+          "id": "currentLetter",
+          "node": "currentLetter",
+          "prop": "width",
+          "tol": 2
+        },
+        {
+          "id": "currentLetterAt",
+          "node": "currentLetter",
+          "ref": "center",
+          "tol": 2
+        },
+        {
+          "id": "currentLetterHeight",
+          "node": "currentLetter",
+          "prop": "height",
+          "tol": 2
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "voltageSlider": "voltageSlider",
+        "resistanceSlider": "resistanceSlider"
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "v0.1-r1000",
+      "set": {
+        "voltageProperty": 0.1,
+        "resistanceProperty": 1000
+      }
+    },
+    {
+      "name": "v0.7-r10",
+      "set": {
+        "voltageProperty": 0.7,
+        "resistanceProperty": 10
+      }
+    },
+    {
+      "name": "v1.5-r120",
+      "set": {
+        "voltageProperty": 1.5,
+        "resistanceProperty": 120
+      }
+    },
+    {
+      "name": "v3.8-r250",
+      "set": {
+        "voltageProperty": 3.8,
+        "resistanceProperty": 250
+      }
+    },
+    {
+      "name": "v6-r640",
+      "set": {
+        "voltageProperty": 6,
+        "resistanceProperty": 640
+      }
+    },
+    {
+      "name": "v7.3-r40",
+      "set": {
+        "voltageProperty": 7.3,
+        "resistanceProperty": 40
+      }
+    },
+    {
+      "name": "v9-r10",
+      "set": {
+        "voltageProperty": 9,
+        "resistanceProperty": 10
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "currentMilliamps",
+      "test": "tests/scenes/ohms-law/derive.test.mjs",
+      "trend": {
+        "read": "current",
+        "scene": "arrowRight",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "arrowScale",
+      "test": "tests/scenes/ohms-law/derive.test.mjs",
+      "trend": {
+        "read": "current",
+        "scene": "arrowRight",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "currentLetterScale",
+      "test": "tests/scenes/ohms-law/derive.test.mjs",
+      "trend": {
+        "read": "current",
+        "scene": "currentLetter",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "batteryCells",
+      "test": "tests/scenes/ohms-law/derive.test.mjs",
+      "trend": {
+        "read": "voltage",
+        "scene": "batteries",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "resistorDotCount",
+      "test": "tests/scenes/ohms-law/derive.test.mjs",
+      "trend": {
+        "read": "resistance",
+        "scene": "resistorDots",
+        "relation": "increasing"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "node": "voltageSlider",
+      "dx": 0,
+      "dy": -70,
+      "read": [
+        "voltage",
+        "current"
+      ]
+    },
+    {
+      "op": "touch",
+      "node": "resistanceSlider",
+      "dx": 0,
+      "dy": 50,
+      "read": [
+        "resistance",
+        "current"
+      ]
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order"
+    },
+    {
+      "op": "focus-highlight"
+    },
+    {
+      "op": "home-back",
+      "na": "single-screen sim, no home screen"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "na": "this sim has no zoom control"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover"
+    },
+    {
+      "op": "hitbox",
+      "na": "no grabbable scene object: the circuit and the formula are pickable:false in PhET (WireBox, FormulaNode); every press goes to a PhET control (two sliders, Reset All) that stays 2D"
+    }
+  ]
+}

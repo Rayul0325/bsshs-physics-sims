@@ -1,0 +1,2537 @@
+{
+  "schemaVersion": 1,
+  "simId": "friction",
+  "orbit": "observe",
+  "orbitReason": "돌려 보기는 관찰만 합니다(observe). 책 두 권과 확대 창(원자)을 여러 방향에서 볼 수 있고, 온도계(측정 도구), 확대 창의 끌기 안내 화살표, 확대 표시(책 위 작은 사각형과 점선)는 2D라서 도는 동안 숨깁니다. 책을 끄는 일은 「고정」에서 PhET 그대로 합니다.",
+  "genuine3d": false,
+  "projection": "ortho",
+  "orbitView": {
+    "yaw": -0.55,
+    "pitch": 0.3,
+    "zoom": 1.45,
+    "portraitZoom": 1.35,
+    "targetX": 0,
+    "targetY": 0
+  },
+  "toggle": {
+    "corner": "bottom-left",
+    "dx": 0,
+    "dy": 80
+  },
+  "screenNotes": {
+    "0": "마찰(유일한 화면): 3D = 천 장정 하드커버 책 두 권(PhET CoverNode의 15도 비스듬한 그림을 「고정」 정사영 기울임으로 그대로 맞춤, 위 책은 모델 간격 macroGap만큼 띄우고 접촉하면 맞닿음), 확대 창은 깊은 액자 상자 안에 모델 원자 위치(207개, 매 프레임)를 광택 구로, 책의 몸체를 창에 맞춰 자른 판으로, 떨어져 나간 원자는 앞쪽 칸으로. 2D 위: 온도계, 끌기 안내 화살표, 확대 표시, 모두 초기화."
+  },
+  "screens": [
+    {
+      "index": 0,
+      "readPaths": {
+        "bookPos": "topBookPositionProperty.value",
+        "distance": "distanceBetweenBooksProperty.value",
+        "amplitude": "vibrationAmplitudeProperty.value",
+        "contact": "contactProperty.value",
+        "rowsLeft": "atomRowsToShearOffProperty.value",
+        "shearedCount": "numberOfAtomsShearedOffProperty.value",
+        "hint": "hintProperty.value",
+        "init0": "atoms[0].initialPosition",
+        "init120": "atoms[120].initialPosition",
+        "init121": "atoms[121].initialPosition",
+        "init206": "atoms[206].initialPosition",
+        "a0": "atoms[0].positionProperty.value",
+        "a1": "atoms[1].positionProperty.value",
+        "a2": "atoms[2].positionProperty.value",
+        "a3": "atoms[3].positionProperty.value",
+        "a4": "atoms[4].positionProperty.value",
+        "a5": "atoms[5].positionProperty.value",
+        "a6": "atoms[6].positionProperty.value",
+        "a7": "atoms[7].positionProperty.value",
+        "a8": "atoms[8].positionProperty.value",
+        "a9": "atoms[9].positionProperty.value",
+        "a10": "atoms[10].positionProperty.value",
+        "a11": "atoms[11].positionProperty.value",
+        "a12": "atoms[12].positionProperty.value",
+        "a13": "atoms[13].positionProperty.value",
+        "a14": "atoms[14].positionProperty.value",
+        "a15": "atoms[15].positionProperty.value",
+        "a16": "atoms[16].positionProperty.value",
+        "a17": "atoms[17].positionProperty.value",
+        "a18": "atoms[18].positionProperty.value",
+        "a19": "atoms[19].positionProperty.value",
+        "a20": "atoms[20].positionProperty.value",
+        "a21": "atoms[21].positionProperty.value",
+        "a22": "atoms[22].positionProperty.value",
+        "a23": "atoms[23].positionProperty.value",
+        "a24": "atoms[24].positionProperty.value",
+        "a25": "atoms[25].positionProperty.value",
+        "a26": "atoms[26].positionProperty.value",
+        "a27": "atoms[27].positionProperty.value",
+        "a28": "atoms[28].positionProperty.value",
+        "a29": "atoms[29].positionProperty.value",
+        "a30": "atoms[30].positionProperty.value",
+        "a31": "atoms[31].positionProperty.value",
+        "a32": "atoms[32].positionProperty.value",
+        "a33": "atoms[33].positionProperty.value",
+        "a34": "atoms[34].positionProperty.value",
+        "a35": "atoms[35].positionProperty.value",
+        "a36": "atoms[36].positionProperty.value",
+        "a37": "atoms[37].positionProperty.value",
+        "a38": "atoms[38].positionProperty.value",
+        "a39": "atoms[39].positionProperty.value",
+        "a40": "atoms[40].positionProperty.value",
+        "a41": "atoms[41].positionProperty.value",
+        "a42": "atoms[42].positionProperty.value",
+        "a43": "atoms[43].positionProperty.value",
+        "a44": "atoms[44].positionProperty.value",
+        "a45": "atoms[45].positionProperty.value",
+        "a46": "atoms[46].positionProperty.value",
+        "a47": "atoms[47].positionProperty.value",
+        "a48": "atoms[48].positionProperty.value",
+        "a49": "atoms[49].positionProperty.value",
+        "a50": "atoms[50].positionProperty.value",
+        "a51": "atoms[51].positionProperty.value",
+        "a52": "atoms[52].positionProperty.value",
+        "a53": "atoms[53].positionProperty.value",
+        "a54": "atoms[54].positionProperty.value",
+        "a55": "atoms[55].positionProperty.value",
+        "a56": "atoms[56].positionProperty.value",
+        "a57": "atoms[57].positionProperty.value",
+        "a58": "atoms[58].positionProperty.value",
+        "a59": "atoms[59].positionProperty.value",
+        "a60": "atoms[60].positionProperty.value",
+        "a61": "atoms[61].positionProperty.value",
+        "a62": "atoms[62].positionProperty.value",
+        "a63": "atoms[63].positionProperty.value",
+        "a64": "atoms[64].positionProperty.value",
+        "a65": "atoms[65].positionProperty.value",
+        "a66": "atoms[66].positionProperty.value",
+        "a67": "atoms[67].positionProperty.value",
+        "a68": "atoms[68].positionProperty.value",
+        "a69": "atoms[69].positionProperty.value",
+        "a70": "atoms[70].positionProperty.value",
+        "a71": "atoms[71].positionProperty.value",
+        "a72": "atoms[72].positionProperty.value",
+        "a73": "atoms[73].positionProperty.value",
+        "a74": "atoms[74].positionProperty.value",
+        "a75": "atoms[75].positionProperty.value",
+        "a76": "atoms[76].positionProperty.value",
+        "a77": "atoms[77].positionProperty.value",
+        "a78": "atoms[78].positionProperty.value",
+        "a79": "atoms[79].positionProperty.value",
+        "a80": "atoms[80].positionProperty.value",
+        "a81": "atoms[81].positionProperty.value",
+        "a82": "atoms[82].positionProperty.value",
+        "a83": "atoms[83].positionProperty.value",
+        "a84": "atoms[84].positionProperty.value",
+        "a85": "atoms[85].positionProperty.value",
+        "a86": "atoms[86].positionProperty.value",
+        "a87": "atoms[87].positionProperty.value",
+        "a88": "atoms[88].positionProperty.value",
+        "a89": "atoms[89].positionProperty.value",
+        "a90": "atoms[90].positionProperty.value",
+        "a91": "atoms[91].positionProperty.value",
+        "a92": "atoms[92].positionProperty.value",
+        "a93": "atoms[93].positionProperty.value",
+        "a94": "atoms[94].positionProperty.value",
+        "a95": "atoms[95].positionProperty.value",
+        "a96": "atoms[96].positionProperty.value",
+        "a97": "atoms[97].positionProperty.value",
+        "a98": "atoms[98].positionProperty.value",
+        "a99": "atoms[99].positionProperty.value",
+        "a100": "atoms[100].positionProperty.value",
+        "a101": "atoms[101].positionProperty.value",
+        "a102": "atoms[102].positionProperty.value",
+        "a103": "atoms[103].positionProperty.value",
+        "a104": "atoms[104].positionProperty.value",
+        "a105": "atoms[105].positionProperty.value",
+        "a106": "atoms[106].positionProperty.value",
+        "a107": "atoms[107].positionProperty.value",
+        "a108": "atoms[108].positionProperty.value",
+        "a109": "atoms[109].positionProperty.value",
+        "a110": "atoms[110].positionProperty.value",
+        "a111": "atoms[111].positionProperty.value",
+        "a112": "atoms[112].positionProperty.value",
+        "a113": "atoms[113].positionProperty.value",
+        "a114": "atoms[114].positionProperty.value",
+        "a115": "atoms[115].positionProperty.value",
+        "a116": "atoms[116].positionProperty.value",
+        "a117": "atoms[117].positionProperty.value",
+        "a118": "atoms[118].positionProperty.value",
+        "a119": "atoms[119].positionProperty.value",
+        "a120": "atoms[120].positionProperty.value",
+        "a121": "atoms[121].positionProperty.value",
+        "a122": "atoms[122].positionProperty.value",
+        "a123": "atoms[123].positionProperty.value",
+        "a124": "atoms[124].positionProperty.value",
+        "a125": "atoms[125].positionProperty.value",
+        "a126": "atoms[126].positionProperty.value",
+        "a127": "atoms[127].positionProperty.value",
+        "a128": "atoms[128].positionProperty.value",
+        "a129": "atoms[129].positionProperty.value",
+        "a130": "atoms[130].positionProperty.value",
+        "a131": "atoms[131].positionProperty.value",
+        "a132": "atoms[132].positionProperty.value",
+        "a133": "atoms[133].positionProperty.value",
+        "a134": "atoms[134].positionProperty.value",
+        "a135": "atoms[135].positionProperty.value",
+        "a136": "atoms[136].positionProperty.value",
+        "a137": "atoms[137].positionProperty.value",
+        "a138": "atoms[138].positionProperty.value",
+        "a139": "atoms[139].positionProperty.value",
+        "a140": "atoms[140].positionProperty.value",
+        "a141": "atoms[141].positionProperty.value",
+        "a142": "atoms[142].positionProperty.value",
+        "a143": "atoms[143].positionProperty.value",
+        "a144": "atoms[144].positionProperty.value",
+        "a145": "atoms[145].positionProperty.value",
+        "a146": "atoms[146].positionProperty.value",
+        "a147": "atoms[147].positionProperty.value",
+        "a148": "atoms[148].positionProperty.value",
+        "a149": "atoms[149].positionProperty.value",
+        "a150": "atoms[150].positionProperty.value",
+        "a151": "atoms[151].positionProperty.value",
+        "a152": "atoms[152].positionProperty.value",
+        "a153": "atoms[153].positionProperty.value",
+        "a154": "atoms[154].positionProperty.value",
+        "a155": "atoms[155].positionProperty.value",
+        "a156": "atoms[156].positionProperty.value",
+        "a157": "atoms[157].positionProperty.value",
+        "a158": "atoms[158].positionProperty.value",
+        "a159": "atoms[159].positionProperty.value",
+        "a160": "atoms[160].positionProperty.value",
+        "a161": "atoms[161].positionProperty.value",
+        "a162": "atoms[162].positionProperty.value",
+        "a163": "atoms[163].positionProperty.value",
+        "a164": "atoms[164].positionProperty.value",
+        "a165": "atoms[165].positionProperty.value",
+        "a166": "atoms[166].positionProperty.value",
+        "a167": "atoms[167].positionProperty.value",
+        "a168": "atoms[168].positionProperty.value",
+        "a169": "atoms[169].positionProperty.value",
+        "a170": "atoms[170].positionProperty.value",
+        "a171": "atoms[171].positionProperty.value",
+        "a172": "atoms[172].positionProperty.value",
+        "a173": "atoms[173].positionProperty.value",
+        "a174": "atoms[174].positionProperty.value",
+        "a175": "atoms[175].positionProperty.value",
+        "a176": "atoms[176].positionProperty.value",
+        "a177": "atoms[177].positionProperty.value",
+        "a178": "atoms[178].positionProperty.value",
+        "a179": "atoms[179].positionProperty.value",
+        "a180": "atoms[180].positionProperty.value",
+        "a181": "atoms[181].positionProperty.value",
+        "a182": "atoms[182].positionProperty.value",
+        "a183": "atoms[183].positionProperty.value",
+        "a184": "atoms[184].positionProperty.value",
+        "a185": "atoms[185].positionProperty.value",
+        "a186": "atoms[186].positionProperty.value",
+        "a187": "atoms[187].positionProperty.value",
+        "a188": "atoms[188].positionProperty.value",
+        "a189": "atoms[189].positionProperty.value",
+        "a190": "atoms[190].positionProperty.value",
+        "a191": "atoms[191].positionProperty.value",
+        "a192": "atoms[192].positionProperty.value",
+        "a193": "atoms[193].positionProperty.value",
+        "a194": "atoms[194].positionProperty.value",
+        "a195": "atoms[195].positionProperty.value",
+        "a196": "atoms[196].positionProperty.value",
+        "a197": "atoms[197].positionProperty.value",
+        "a198": "atoms[198].positionProperty.value",
+        "a199": "atoms[199].positionProperty.value",
+        "a200": "atoms[200].positionProperty.value",
+        "a201": "atoms[201].positionProperty.value",
+        "a202": "atoms[202].positionProperty.value",
+        "a203": "atoms[203].positionProperty.value",
+        "a204": "atoms[204].positionProperty.value",
+        "a205": "atoms[205].positionProperty.value",
+        "a206": "atoms[206].positionProperty.value",
+        "s30": "atoms[30].isShearedOff",
+        "s31": "atoms[31].isShearedOff",
+        "s32": "atoms[32].isShearedOff",
+        "s33": "atoms[33].isShearedOff",
+        "s34": "atoms[34].isShearedOff",
+        "s35": "atoms[35].isShearedOff",
+        "s36": "atoms[36].isShearedOff",
+        "s37": "atoms[37].isShearedOff",
+        "s38": "atoms[38].isShearedOff",
+        "s39": "atoms[39].isShearedOff",
+        "s40": "atoms[40].isShearedOff",
+        "s41": "atoms[41].isShearedOff",
+        "s42": "atoms[42].isShearedOff",
+        "s43": "atoms[43].isShearedOff",
+        "s44": "atoms[44].isShearedOff",
+        "s45": "atoms[45].isShearedOff",
+        "s46": "atoms[46].isShearedOff",
+        "s47": "atoms[47].isShearedOff",
+        "s48": "atoms[48].isShearedOff",
+        "s49": "atoms[49].isShearedOff",
+        "s50": "atoms[50].isShearedOff",
+        "s51": "atoms[51].isShearedOff",
+        "s52": "atoms[52].isShearedOff",
+        "s53": "atoms[53].isShearedOff",
+        "s54": "atoms[54].isShearedOff",
+        "s55": "atoms[55].isShearedOff",
+        "s56": "atoms[56].isShearedOff",
+        "s57": "atoms[57].isShearedOff",
+        "s58": "atoms[58].isShearedOff",
+        "s59": "atoms[59].isShearedOff",
+        "s60": "atoms[60].isShearedOff",
+        "s61": "atoms[61].isShearedOff",
+        "s62": "atoms[62].isShearedOff",
+        "s63": "atoms[63].isShearedOff",
+        "s64": "atoms[64].isShearedOff",
+        "s65": "atoms[65].isShearedOff",
+        "s66": "atoms[66].isShearedOff",
+        "s67": "atoms[67].isShearedOff",
+        "s68": "atoms[68].isShearedOff",
+        "s69": "atoms[69].isShearedOff",
+        "s70": "atoms[70].isShearedOff",
+        "s71": "atoms[71].isShearedOff",
+        "s72": "atoms[72].isShearedOff",
+        "s73": "atoms[73].isShearedOff",
+        "s74": "atoms[74].isShearedOff",
+        "s75": "atoms[75].isShearedOff",
+        "s76": "atoms[76].isShearedOff",
+        "s77": "atoms[77].isShearedOff",
+        "s78": "atoms[78].isShearedOff",
+        "s79": "atoms[79].isShearedOff",
+        "s80": "atoms[80].isShearedOff",
+        "s81": "atoms[81].isShearedOff",
+        "s82": "atoms[82].isShearedOff",
+        "s83": "atoms[83].isShearedOff",
+        "s84": "atoms[84].isShearedOff",
+        "s85": "atoms[85].isShearedOff",
+        "s86": "atoms[86].isShearedOff",
+        "s87": "atoms[87].isShearedOff",
+        "s88": "atoms[88].isShearedOff",
+        "s89": "atoms[89].isShearedOff",
+        "s90": "atoms[90].isShearedOff",
+        "s91": "atoms[91].isShearedOff",
+        "s92": "atoms[92].isShearedOff",
+        "s93": "atoms[93].isShearedOff",
+        "s94": "atoms[94].isShearedOff",
+        "s95": "atoms[95].isShearedOff",
+        "s96": "atoms[96].isShearedOff",
+        "s97": "atoms[97].isShearedOff",
+        "s98": "atoms[98].isShearedOff",
+        "s99": "atoms[99].isShearedOff",
+        "s100": "atoms[100].isShearedOff",
+        "s101": "atoms[101].isShearedOff",
+        "s102": "atoms[102].isShearedOff",
+        "s103": "atoms[103].isShearedOff",
+        "s104": "atoms[104].isShearedOff",
+        "s105": "atoms[105].isShearedOff",
+        "s106": "atoms[106].isShearedOff",
+        "s107": "atoms[107].isShearedOff",
+        "s108": "atoms[108].isShearedOff",
+        "s109": "atoms[109].isShearedOff",
+        "s110": "atoms[110].isShearedOff",
+        "s111": "atoms[111].isShearedOff",
+        "s112": "atoms[112].isShearedOff",
+        "s113": "atoms[113].isShearedOff",
+        "s114": "atoms[114].isShearedOff",
+        "s115": "atoms[115].isShearedOff",
+        "s116": "atoms[116].isShearedOff",
+        "s117": "atoms[117].isShearedOff",
+        "s118": "atoms[118].isShearedOff",
+        "s119": "atoms[119].isShearedOff",
+        "s120": "atoms[120].isShearedOff"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "bottomBookNode": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "bottomCover": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 13
+          }
+        },
+        "bottomTitle": {
+          "path": [
+            1,
+            0,
+            4
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "topBookNode": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "topCover": {
+          "path": [
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 13
+          }
+        },
+        "topTitle": {
+          "path": [
+            2,
+            0,
+            4
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        },
+        "magnifier": {
+          "path": [
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "container": {
+          "path": [
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "bottomBg": {
+          "path": [
+            3,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 36
+          }
+        },
+        "topBg": {
+          "path": [
+            3,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 109
+          }
+        },
+        "dragArea": {
+          "path": [
+            3,
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 1
+          }
+        },
+        "hintArrows": {
+          "path": [
+            3,
+            0,
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "hintBox": {
+          "path": [
+            3,
+            0,
+            1,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "atomCanvas": {
+          "path": [
+            3,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "mask": {
+          "path": [
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "magFrame": {
+          "path": [
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "target": {
+          "path": [
+            3,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "thermometer": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "resetAll": {
+          "path": [
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "topCircle0": {
+          "path": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle1": {
+          "path": [
+            3,
+            0,
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle2": {
+          "path": [
+            3,
+            0,
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle3": {
+          "path": [
+            3,
+            0,
+            1,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle4": {
+          "path": [
+            3,
+            0,
+            1,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle5": {
+          "path": [
+            3,
+            0,
+            1,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle6": {
+          "path": [
+            3,
+            0,
+            1,
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle7": {
+          "path": [
+            3,
+            0,
+            1,
+            9
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle8": {
+          "path": [
+            3,
+            0,
+            1,
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle9": {
+          "path": [
+            3,
+            0,
+            1,
+            11
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle10": {
+          "path": [
+            3,
+            0,
+            1,
+            12
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle11": {
+          "path": [
+            3,
+            0,
+            1,
+            13
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle12": {
+          "path": [
+            3,
+            0,
+            1,
+            14
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle13": {
+          "path": [
+            3,
+            0,
+            1,
+            15
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle14": {
+          "path": [
+            3,
+            0,
+            1,
+            16
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle15": {
+          "path": [
+            3,
+            0,
+            1,
+            17
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle16": {
+          "path": [
+            3,
+            0,
+            1,
+            18
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle17": {
+          "path": [
+            3,
+            0,
+            1,
+            19
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle18": {
+          "path": [
+            3,
+            0,
+            1,
+            20
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle19": {
+          "path": [
+            3,
+            0,
+            1,
+            21
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle20": {
+          "path": [
+            3,
+            0,
+            1,
+            22
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle21": {
+          "path": [
+            3,
+            0,
+            1,
+            23
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle22": {
+          "path": [
+            3,
+            0,
+            1,
+            24
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle23": {
+          "path": [
+            3,
+            0,
+            1,
+            25
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle24": {
+          "path": [
+            3,
+            0,
+            1,
+            26
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle25": {
+          "path": [
+            3,
+            0,
+            1,
+            27
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle26": {
+          "path": [
+            3,
+            0,
+            1,
+            28
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle27": {
+          "path": [
+            3,
+            0,
+            1,
+            29
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle28": {
+          "path": [
+            3,
+            0,
+            1,
+            30
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle29": {
+          "path": [
+            3,
+            0,
+            1,
+            31
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle30": {
+          "path": [
+            3,
+            0,
+            1,
+            32
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle31": {
+          "path": [
+            3,
+            0,
+            1,
+            33
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle32": {
+          "path": [
+            3,
+            0,
+            1,
+            34
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle33": {
+          "path": [
+            3,
+            0,
+            1,
+            35
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle34": {
+          "path": [
+            3,
+            0,
+            1,
+            36
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle35": {
+          "path": [
+            3,
+            0,
+            1,
+            37
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle36": {
+          "path": [
+            3,
+            0,
+            1,
+            38
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle37": {
+          "path": [
+            3,
+            0,
+            1,
+            39
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle38": {
+          "path": [
+            3,
+            0,
+            1,
+            40
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle39": {
+          "path": [
+            3,
+            0,
+            1,
+            41
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle40": {
+          "path": [
+            3,
+            0,
+            1,
+            42
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle41": {
+          "path": [
+            3,
+            0,
+            1,
+            43
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle42": {
+          "path": [
+            3,
+            0,
+            1,
+            44
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle43": {
+          "path": [
+            3,
+            0,
+            1,
+            45
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle44": {
+          "path": [
+            3,
+            0,
+            1,
+            46
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle45": {
+          "path": [
+            3,
+            0,
+            1,
+            47
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle46": {
+          "path": [
+            3,
+            0,
+            1,
+            48
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle47": {
+          "path": [
+            3,
+            0,
+            1,
+            49
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle48": {
+          "path": [
+            3,
+            0,
+            1,
+            50
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle49": {
+          "path": [
+            3,
+            0,
+            1,
+            51
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle50": {
+          "path": [
+            3,
+            0,
+            1,
+            52
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle51": {
+          "path": [
+            3,
+            0,
+            1,
+            53
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle52": {
+          "path": [
+            3,
+            0,
+            1,
+            54
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle53": {
+          "path": [
+            3,
+            0,
+            1,
+            55
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle54": {
+          "path": [
+            3,
+            0,
+            1,
+            56
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle55": {
+          "path": [
+            3,
+            0,
+            1,
+            57
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle56": {
+          "path": [
+            3,
+            0,
+            1,
+            58
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle57": {
+          "path": [
+            3,
+            0,
+            1,
+            59
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle58": {
+          "path": [
+            3,
+            0,
+            1,
+            60
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle59": {
+          "path": [
+            3,
+            0,
+            1,
+            61
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle60": {
+          "path": [
+            3,
+            0,
+            1,
+            62
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle61": {
+          "path": [
+            3,
+            0,
+            1,
+            63
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle62": {
+          "path": [
+            3,
+            0,
+            1,
+            64
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle63": {
+          "path": [
+            3,
+            0,
+            1,
+            65
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle64": {
+          "path": [
+            3,
+            0,
+            1,
+            66
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle65": {
+          "path": [
+            3,
+            0,
+            1,
+            67
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle66": {
+          "path": [
+            3,
+            0,
+            1,
+            68
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle67": {
+          "path": [
+            3,
+            0,
+            1,
+            69
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle68": {
+          "path": [
+            3,
+            0,
+            1,
+            70
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle69": {
+          "path": [
+            3,
+            0,
+            1,
+            71
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle70": {
+          "path": [
+            3,
+            0,
+            1,
+            72
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle71": {
+          "path": [
+            3,
+            0,
+            1,
+            73
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle72": {
+          "path": [
+            3,
+            0,
+            1,
+            74
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle73": {
+          "path": [
+            3,
+            0,
+            1,
+            75
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle74": {
+          "path": [
+            3,
+            0,
+            1,
+            76
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle75": {
+          "path": [
+            3,
+            0,
+            1,
+            77
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle76": {
+          "path": [
+            3,
+            0,
+            1,
+            78
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle77": {
+          "path": [
+            3,
+            0,
+            1,
+            79
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle78": {
+          "path": [
+            3,
+            0,
+            1,
+            80
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle79": {
+          "path": [
+            3,
+            0,
+            1,
+            81
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle80": {
+          "path": [
+            3,
+            0,
+            1,
+            82
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle81": {
+          "path": [
+            3,
+            0,
+            1,
+            83
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle82": {
+          "path": [
+            3,
+            0,
+            1,
+            84
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle83": {
+          "path": [
+            3,
+            0,
+            1,
+            85
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle84": {
+          "path": [
+            3,
+            0,
+            1,
+            86
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle85": {
+          "path": [
+            3,
+            0,
+            1,
+            87
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle86": {
+          "path": [
+            3,
+            0,
+            1,
+            88
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle87": {
+          "path": [
+            3,
+            0,
+            1,
+            89
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle88": {
+          "path": [
+            3,
+            0,
+            1,
+            90
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle89": {
+          "path": [
+            3,
+            0,
+            1,
+            91
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle90": {
+          "path": [
+            3,
+            0,
+            1,
+            92
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle91": {
+          "path": [
+            3,
+            0,
+            1,
+            93
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle92": {
+          "path": [
+            3,
+            0,
+            1,
+            94
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle93": {
+          "path": [
+            3,
+            0,
+            1,
+            95
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle94": {
+          "path": [
+            3,
+            0,
+            1,
+            96
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle95": {
+          "path": [
+            3,
+            0,
+            1,
+            97
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle96": {
+          "path": [
+            3,
+            0,
+            1,
+            98
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle97": {
+          "path": [
+            3,
+            0,
+            1,
+            99
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle98": {
+          "path": [
+            3,
+            0,
+            1,
+            100
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle99": {
+          "path": [
+            3,
+            0,
+            1,
+            101
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle100": {
+          "path": [
+            3,
+            0,
+            1,
+            102
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle101": {
+          "path": [
+            3,
+            0,
+            1,
+            103
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle102": {
+          "path": [
+            3,
+            0,
+            1,
+            104
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        },
+        "topCircle103": {
+          "path": [
+            3,
+            0,
+            1,
+            105
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "bottomCover",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCover",
+          "mode": "opacity"
+        },
+        {
+          "node": "bottomBg",
+          "mode": "opacity"
+        },
+        {
+          "node": "dragArea",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle0",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle1",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle2",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle3",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle4",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle5",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle6",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle7",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle8",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle9",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle10",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle11",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle12",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle13",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle14",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle15",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle16",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle17",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle18",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle19",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle20",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle21",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle22",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle23",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle24",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle25",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle26",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle27",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle28",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle29",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle30",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle31",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle32",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle33",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle34",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle35",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle36",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle37",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle38",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle39",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle40",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle41",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle42",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle43",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle44",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle45",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle46",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle47",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle48",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle49",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle50",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle51",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle52",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle53",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle54",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle55",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle56",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle57",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle58",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle59",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle60",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle61",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle62",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle63",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle64",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle65",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle66",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle67",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle68",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle69",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle70",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle71",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle72",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle73",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle74",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle75",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle76",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle77",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle78",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle79",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle80",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle81",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle82",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle83",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle84",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle85",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle86",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle87",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle88",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle89",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle90",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle91",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle92",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle93",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle94",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle95",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle96",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle97",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle98",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle99",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle100",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle101",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle102",
+          "mode": "opacity"
+        },
+        {
+          "node": "topCircle103",
+          "mode": "opacity"
+        },
+        {
+          "node": "atomCanvas",
+          "mode": "visible"
+        },
+        {
+          "node": "mask",
+          "mode": "opacity"
+        },
+        {
+          "node": "magFrame",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "thermometer",
+        "hintArrows",
+        "target"
+      ],
+      "objects": [
+        {
+          "id": "topBook",
+          "node": "topCover",
+          "ref": "center",
+          "tol": 2.5
+        },
+        {
+          "id": "bottomBook",
+          "node": "bottomCover",
+          "ref": "center",
+          "tol": 1
+        },
+        {
+          "id": "magnifiedBook",
+          "node": "dragArea",
+          "ref": "origin",
+          "tol": 1
+        },
+        {
+          "id": "lowerAtoms",
+          "node": "atomCanvas",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "flyingAtoms",
+          "node": "atomCanvas",
+          "prop": "visible",
+          "tol": 0
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "topBook": "topBookNode"
+      },
+      "toggle": {
+        "corner": "bottom-right",
+        "dx": 0,
+        "dy": 0,
+        "anchor": {
+          "node": "resetAll",
+          "place": "left",
+          "gap": 12
+        },
+        "orbit": {
+          "corner": "bottom-right",
+          "dx": 0,
+          "dy": 0,
+          "anchor": {
+            "node": "resetAll",
+            "place": "left",
+            "gap": 12
+          },
+          "extras": "beside",
+          "maxWidth": 200,
+          "concepts": {
+            "corner": "top-left",
+            "dx": 0,
+            "dy": 0
+          }
+        },
+        "portrait": {
+          "corner": "bottom-left",
+          "dx": 0,
+          "dy": 12
+        },
+        "landscape": {
+          "corner": "bottom-right",
+          "dx": 0,
+          "dy": 0,
+          "anchor": {
+            "node": "resetAll",
+            "place": "left",
+            "gap": 12
+          },
+          "size": "small",
+          "orbit": {
+            "corner": "bottom-right",
+            "dx": 0,
+            "dy": 0,
+            "anchor": {
+              "node": "resetAll",
+              "place": "left",
+              "gap": 12
+            },
+            "size": "small",
+            "back": {
+              "corner": "top-right",
+              "dx": 0,
+              "dy": 0
+            },
+            "caption": {
+              "corner": "top-right",
+              "dx": 0,
+              "dy": 54,
+              "maxWidth": 138
+            },
+            "concepts": {
+              "corner": "top-right",
+              "dx": 0,
+              "dy": 110,
+              "maxWidth": 138
+            }
+          }
+        }
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "book-right",
+      "set": {
+        "topBookPositionProperty": {
+          "x": 240,
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "book-left-contact",
+      "set": {
+        "topBookPositionProperty": {
+          "x": -260,
+          "y": 25
+        }
+      }
+    },
+    {
+      "name": "book-up",
+      "set": {
+        "topBookPositionProperty": {
+          "x": 120,
+          "y": -70
+        }
+      }
+    },
+    {
+      "name": "book-far-right-low",
+      "set": {
+        "topBookPositionProperty": {
+          "x": 590,
+          "y": 10
+        }
+      }
+    },
+    {
+      "name": "warm",
+      "set": {
+        "vibrationAmplitudeProperty": 5
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "macroGap",
+      "test": "tests/scenes/friction/derive.test.mjs",
+      "trend": {
+        "read": "distance",
+        "scene": "topBook",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "atomDepth",
+      "test": "tests/scenes/friction/derive.test.mjs",
+      "concept": "원자 앞뒤 배치만 그림용"
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "node": "topCover",
+      "dx": -90,
+      "dy": 0,
+      "read": [
+        "bookPos",
+        "distance"
+      ]
+    },
+    {
+      "op": "drag",
+      "node": "topCircle50",
+      "dx": 120,
+      "dy": 30,
+      "read": [
+        "bookPos",
+        "distance",
+        "contact"
+      ]
+    },
+    {
+      "op": "touch",
+      "node": "topCover",
+      "dx": 60,
+      "dy": 0,
+      "read": [
+        "bookPos",
+        "distance"
+      ]
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order"
+    },
+    {
+      "op": "focus-highlight"
+    },
+    {
+      "op": "home-back",
+      "na": "single-screen sim, no home screen"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "na": "this sim has no zoom control"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover",
+      "states": [
+        "book-left-contact",
+        "book-up",
+        "book-far-right-low"
+      ]
+    },
+    {
+      "op": "hitbox",
+      "step": 6,
+      "tolPx": 4,
+      "maxShare": 0.04,
+      "views": [
+        {
+          "mode": "fixed"
+        }
+      ],
+      "poses": [
+        {
+          "name": "start"
+        },
+        {
+          "name": "right",
+          "set": {
+            "topBookPositionProperty": {
+              "x": 250,
+              "y": 0
+            }
+          }
+        },
+        {
+          "name": "left-contact",
+          "set": {
+            "topBookPositionProperty": {
+              "x": -300,
+              "y": 25
+            }
+          }
+        },
+        {
+          "name": "up",
+          "set": {
+            "topBookPositionProperty": {
+              "x": 80,
+              "y": -70
+            }
+          }
+        },
+        {
+          "name": "far-left-up",
+          "set": {
+            "topBookPositionProperty": {
+              "x": -560,
+              "y": -40
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

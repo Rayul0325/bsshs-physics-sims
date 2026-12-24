@@ -1,0 +1,1885 @@
+{
+  "schemaVersion": 1,
+  "simId": "forces-and-motion-basics",
+  "orbit": "observe",
+  "orbitReason": "돌려 보기는 관찰만 합니다(observe, 네 화면 모두). 줄다리기 수레·밧줄·사람, 밀기 사람·물건·스케이트보드를 여러 방향에서 볼 수 있습니다. 힘 화살표와 값, 속력계(수레 위 계기 포함)·가속도계·스톱워치, 가운데 표시와 매듭 강조 원은 평면 기준의 읽는 값이라 도는 동안 숨깁니다. 끌기와 조작은 「고정」에서 PhET 그대로 합니다.",
+  "genuine3d": false,
+  "projection": "ortho",
+  "orbitView": {
+    "yaw": -0.5,
+    "pitch": 0.28,
+    "zoom": 1,
+    "portraitZoom": 0.9,
+    "targetX": 0,
+    "targetY": 30
+  },
+  "toggle": {
+    "corner": "top-left",
+    "dx": 0,
+    "dy": 0,
+    "landscape": {
+      "corner": "top-left",
+      "dx": 0,
+      "dy": 0,
+      "small": {
+        "corner": "top-left",
+        "dx": 0,
+        "dy": 0,
+        "size": "small"
+      }
+    }
+  },
+  "screenNotes": {
+    "0": "줄다리기: 3D = 들판(풀밭 위, 흙 단면), 광산 수레(사탕 짐, 바퀴는 수레 위치로 굴림, 앞면 속력계는 PhET 계기 바늘을 그대로 읽음), 매듭 밧줄, 멈춤 받침, 사람 8명(관절 마네킹, PhET 그림의 자세·자리, 끌 때 앞쪽 칸, 밧줄을 잡으면 밧줄 양옆으로 번갈아 섬), 사람 상자. 2D 위: 힘 화살표와 값, 가운데 표시, 시작·처음으로 단추, 조작판.",
+    "1": "운동: 3D = 벽돌 길(모델 위치로 흐름), 먼 산과 구름(PhET 시차), 미는 사람(PhET 31장 자세를 관절 마네킹으로), 스케이트보드(바퀴는 위치로 굴림), 물건(냉장고·나무 상자·쓰레기통·선물 상자·사람 둘), 물건 상자. 2D 위: 힘 화살표와 값, 질량 글자, 속력계, 스톱워치, 조작판.",
+    "2": "마찰: 운동 화면과 같고 스케이트보드 대신 바닥에 바로 놓임. 길 윗면의 자갈 수는 PhET 그림 규칙(마찰 계수에 비례), 마찰 0이면 얼음 막과 고드름.",
+    "3": "가속: 마찰 화면과 같고 쓰레기통 대신 물통. 물통 수면은 PhET 2D 물 그림을 그대로 읽어 그린 「개념도」(실제 기울기 tanθ = a/g 아님). 가속도계는 2D."
+  },
+  "peopleChoice": "PhET가 사람(줄다리기 8명, 미는 사람, 소녀·남자)을 잡는 영역은 그림 사각형 전체(PullerNode의 mouseArea = localBounds, ItemNode 안의 Image)라서 관절 마네킹 윤곽과 맞출 수 없습니다. friction·capacitor-lab-basics 선례대로 끌 수 있는 등록(draggable)으로 올리지 않고(누르는 동작은 2D와 똑같음) 위치는 V13 점 행으로 확인합니다. 물건 풀(toolItems/stackItems)은 사람과 같은 모델 목록(items)이라 풀 단위로만 정할 수 있어 같이 끌 수 없는 등록입니다(키트 요청: 원소별 draggable).",
+  "screens": [
+    {
+      "index": 0,
+      "readPaths": {
+        "cartX": "cart.positionProperty.value",
+        "speed": "speedProperty.value",
+        "showSpeed": "showSpeedProperty.value",
+        "hasStarted": "hasStartedProperty.value",
+        "running": "isRunningProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "sky": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "ground": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "grass0": {
+          "path": [
+            3
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "grass1": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "grass2": {
+          "path": [
+            5
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "centerMark": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "stopperR": {
+          "path": [
+            7
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "stopperL": {
+          "path": [
+            8
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "rope": {
+          "path": [
+            9
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "knot0": {
+          "path": [
+            10
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "knot1": {
+          "path": [
+            11
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "knot2": {
+          "path": [
+            12
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "knot3": {
+          "path": [
+            13
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "knot4": {
+          "path": [
+            14
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "knot5": {
+          "path": [
+            15
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "knot6": {
+          "path": [
+            16
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "knot7": {
+          "path": [
+            17
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "cart": {
+          "path": [
+            19
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 1
+          }
+        },
+        "cartGauge": {
+          "path": [
+            19,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "toolboxL": {
+          "path": [
+            20
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 2
+          }
+        },
+        "toolboxR": {
+          "path": [
+            21
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 2
+          }
+        },
+        "pullersL": {
+          "path": [
+            20,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "pullersR": {
+          "path": [
+            21,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "go": {
+          "path": [
+            22,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "returnBtn": {
+          "path": [
+            22,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "arrowL": {
+          "path": [
+            23
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "arrowR": {
+          "path": [
+            24
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "arrowSum": {
+          "path": [
+            25
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "panel": {
+          "path": [
+            26
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "resetAll": {
+          "path": [
+            27
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "sumZero": {
+          "path": [
+            28
+          ],
+          "sig": {
+            "kind": "text",
+            "children": 0
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "sky",
+          "mode": "opacity"
+        },
+        {
+          "node": "ground",
+          "mode": "opacity"
+        },
+        {
+          "node": "grass0",
+          "mode": "opacity"
+        },
+        {
+          "node": "grass1",
+          "mode": "opacity"
+        },
+        {
+          "node": "grass2",
+          "mode": "opacity"
+        },
+        {
+          "node": "stopperR",
+          "mode": "opacity"
+        },
+        {
+          "node": "stopperL",
+          "mode": "opacity"
+        },
+        {
+          "node": "rope",
+          "mode": "opacity"
+        },
+        {
+          "node": "cart",
+          "mode": "opacity"
+        },
+        {
+          "node": "toolboxL",
+          "mode": "opacity"
+        },
+        {
+          "node": "toolboxR",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "centerMark",
+        "knot0",
+        "knot1",
+        "knot2",
+        "knot3",
+        "knot4",
+        "knot5",
+        "knot6",
+        "knot7",
+        "arrowL",
+        "arrowR",
+        "arrowSum",
+        "sumZero"
+      ],
+      "pools": [
+        {
+          "id": "pullersL",
+          "list": "pullers",
+          "parent": "pullersL",
+          "match": "puller"
+        },
+        {
+          "id": "pullersR",
+          "list": "pullers",
+          "parent": "pullersR",
+          "match": "puller"
+        }
+      ],
+      "objects": [
+        {
+          "id": "cart",
+          "node": "cart",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "cartWheels",
+          "node": "cart",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "rope",
+          "node": "rope",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "cartGauge",
+          "node": "cartGauge",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "pullersL",
+          "pool": "pullersL",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "pullersR",
+          "pool": "pullersR",
+          "prop": "points",
+          "tol": 1.5
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "go": "go"
+      }
+    },
+    {
+      "index": 1,
+      "readPaths": {
+        "position": "positionProperty.value",
+        "applied": "appliedForceProperty.value",
+        "friction": "frictionCoefficientProperty.value",
+        "acceleration": "accelerationProperty.value",
+        "fallen": "fallenProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "sky": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "ground": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "movingBg": {
+          "path": [
+            3
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "mountains": {
+          "path": [
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "groundImage": {
+          "path": [
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "pusher": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "skateboard": {
+          "path": [
+            5
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "forceControl": {
+          "path": [
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "slider": {
+          "path": [
+            6,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "speedometer": {
+          "path": [
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "panel": {
+          "path": [
+            11
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "stopwatch": {
+          "path": [
+            12
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "timeControl": {
+          "path": [
+            13
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "resetAll": {
+          "path": [
+            14
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "toolboxes": {
+          "path": [
+            15
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "itemToolbox": {
+          "path": [
+            16
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "stackGroup": {
+          "path": [
+            17,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "tail0": {
+          "path": [
+            19
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "tail1": {
+          "path": [
+            20
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "tail2": {
+          "path": [
+            21
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "tail3": {
+          "path": [
+            22
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "tail4": {
+          "path": [
+            23
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "sky",
+          "mode": "opacity"
+        },
+        {
+          "node": "ground",
+          "mode": "opacity"
+        },
+        {
+          "node": "mountains",
+          "mode": "opacity"
+        },
+        {
+          "node": "groundImage",
+          "mode": "opacity"
+        },
+        {
+          "node": "pusher",
+          "mode": "opacity"
+        },
+        {
+          "node": "skateboard",
+          "mode": "opacity"
+        },
+        {
+          "node": "toolboxes",
+          "mode": "opacity"
+        },
+        {
+          "node": "itemToolbox",
+          "mode": "art"
+        },
+        {
+          "node": "stackGroup",
+          "mode": "art"
+        }
+      ],
+      "orbitHide": [
+        "speedometer",
+        "stopwatch",
+        "itemToolbox",
+        "stackGroup",
+        "tail0",
+        "tail1",
+        "tail2",
+        "tail3",
+        "tail4"
+      ],
+      "pools": [
+        {
+          "id": "toolItems",
+          "list": "items",
+          "parent": "itemToolbox",
+          "match": "item"
+        },
+        {
+          "id": "stackItems",
+          "list": "items",
+          "parent": "stackGroup",
+          "match": "item"
+        }
+      ],
+      "objects": [
+        {
+          "id": "pusher",
+          "node": "pusher",
+          "prop": "points",
+          "tol": 2
+        },
+        {
+          "id": "ground",
+          "node": "groundImage",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "scenery",
+          "node": "mountains",
+          "ref": "origin",
+          "tol": 1.5
+        },
+        {
+          "id": "skateboard",
+          "node": "skateboard",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "skateWheels",
+          "node": "skateboard",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "toolItems",
+          "pool": "toolItems",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "stackItems",
+          "pool": "stackItems",
+          "prop": "points",
+          "tol": 1.5
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll"
+      },
+      "orbit": "observe"
+    },
+    {
+      "index": 2,
+      "readPaths": {
+        "position": "positionProperty.value",
+        "applied": "appliedForceProperty.value",
+        "friction": "frictionCoefficientProperty.value",
+        "acceleration": "accelerationProperty.value",
+        "fallen": "fallenProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "sky": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "ground": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "movingBg": {
+          "path": [
+            3
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "mountains": {
+          "path": [
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "groundImage": {
+          "path": [
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 1
+          }
+        },
+        "iceOverlay": {
+          "path": [
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "iceLayer": {
+          "path": [
+            3,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "pusher": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "forceControl": {
+          "path": [
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "slider": {
+          "path": [
+            5,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "speedometer": {
+          "path": [
+            9
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "panel": {
+          "path": [
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "stopwatch": {
+          "path": [
+            11
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "timeControl": {
+          "path": [
+            12
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "resetAll": {
+          "path": [
+            13
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "toolboxes": {
+          "path": [
+            14
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "itemToolbox": {
+          "path": [
+            15
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "stackGroup": {
+          "path": [
+            16,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "tail0": {
+          "path": [
+            18
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "tail1": {
+          "path": [
+            19
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "tail2": {
+          "path": [
+            20
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "tail3": {
+          "path": [
+            21
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "tail4": {
+          "path": [
+            22
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "sky",
+          "mode": "opacity"
+        },
+        {
+          "node": "ground",
+          "mode": "opacity"
+        },
+        {
+          "node": "mountains",
+          "mode": "opacity"
+        },
+        {
+          "node": "groundImage",
+          "mode": "opacity"
+        },
+        {
+          "node": "iceOverlay",
+          "mode": "opacity"
+        },
+        {
+          "node": "iceLayer",
+          "mode": "opacity"
+        },
+        {
+          "node": "pusher",
+          "mode": "opacity"
+        },
+        {
+          "node": "toolboxes",
+          "mode": "opacity"
+        },
+        {
+          "node": "itemToolbox",
+          "mode": "art"
+        },
+        {
+          "node": "stackGroup",
+          "mode": "art"
+        }
+      ],
+      "orbitHide": [
+        "speedometer",
+        "stopwatch",
+        "itemToolbox",
+        "stackGroup",
+        "tail0",
+        "tail1",
+        "tail2",
+        "tail3",
+        "tail4"
+      ],
+      "pools": [
+        {
+          "id": "toolItems",
+          "list": "items",
+          "parent": "itemToolbox",
+          "match": "item"
+        },
+        {
+          "id": "stackItems",
+          "list": "items",
+          "parent": "stackGroup",
+          "match": "item"
+        }
+      ],
+      "objects": [
+        {
+          "id": "pusher",
+          "node": "pusher",
+          "prop": "points",
+          "tol": 2
+        },
+        {
+          "id": "ground",
+          "node": "groundImage",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "scenery",
+          "node": "mountains",
+          "ref": "origin",
+          "tol": 1.5
+        },
+        {
+          "id": "ice",
+          "node": "iceOverlay",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "icicles",
+          "node": "iceLayer",
+          "ref": "origin",
+          "tol": 1.5
+        },
+        {
+          "id": "toolItems",
+          "pool": "toolItems",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "stackItems",
+          "pool": "stackItems",
+          "prop": "points",
+          "tol": 1.5
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll"
+      },
+      "orbit": "observe"
+    },
+    {
+      "index": 3,
+      "readPaths": {
+        "position": "positionProperty.value",
+        "applied": "appliedForceProperty.value",
+        "friction": "frictionCoefficientProperty.value",
+        "acceleration": "accelerationProperty.value",
+        "fallen": "fallenProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "sky": {
+          "path": [
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "ground": {
+          "path": [
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "movingBg": {
+          "path": [
+            3
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "mountains": {
+          "path": [
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 6
+          }
+        },
+        "groundImage": {
+          "path": [
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 1
+          }
+        },
+        "iceOverlay": {
+          "path": [
+            3,
+            2
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "iceLayer": {
+          "path": [
+            3,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "pusher": {
+          "path": [
+            4
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "forceControl": {
+          "path": [
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "slider": {
+          "path": [
+            5,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "speedometer": {
+          "path": [
+            9
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "panel": {
+          "path": [
+            10
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "stopwatch": {
+          "path": [
+            11
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "timeControl": {
+          "path": [
+            12
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "resetAll": {
+          "path": [
+            13
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "accelerometer": {
+          "path": [
+            14
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "toolboxes": {
+          "path": [
+            15
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "itemToolbox": {
+          "path": [
+            16
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "stackGroup": {
+          "path": [
+            17,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "tail0": {
+          "path": [
+            19
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "tail1": {
+          "path": [
+            20
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "tail2": {
+          "path": [
+            21
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "tail3": {
+          "path": [
+            22
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "tail4": {
+          "path": [
+            23
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "sky",
+          "mode": "opacity"
+        },
+        {
+          "node": "ground",
+          "mode": "opacity"
+        },
+        {
+          "node": "mountains",
+          "mode": "opacity"
+        },
+        {
+          "node": "groundImage",
+          "mode": "opacity"
+        },
+        {
+          "node": "iceOverlay",
+          "mode": "opacity"
+        },
+        {
+          "node": "iceLayer",
+          "mode": "opacity"
+        },
+        {
+          "node": "pusher",
+          "mode": "opacity"
+        },
+        {
+          "node": "toolboxes",
+          "mode": "opacity"
+        },
+        {
+          "node": "itemToolbox",
+          "mode": "art"
+        },
+        {
+          "node": "stackGroup",
+          "mode": "art"
+        }
+      ],
+      "orbitHide": [
+        "speedometer",
+        "stopwatch",
+        "itemToolbox",
+        "stackGroup",
+        "accelerometer",
+        "tail0",
+        "tail1",
+        "tail2",
+        "tail3",
+        "tail4"
+      ],
+      "pools": [
+        {
+          "id": "toolItems",
+          "list": "items",
+          "parent": "itemToolbox",
+          "match": "item"
+        },
+        {
+          "id": "stackItems",
+          "list": "items",
+          "parent": "stackGroup",
+          "match": "item"
+        }
+      ],
+      "objects": [
+        {
+          "id": "pusher",
+          "node": "pusher",
+          "prop": "points",
+          "tol": 2
+        },
+        {
+          "id": "ground",
+          "node": "groundImage",
+          "ref": "center",
+          "tol": 1.5
+        },
+        {
+          "id": "scenery",
+          "node": "mountains",
+          "ref": "origin",
+          "tol": 1.5
+        },
+        {
+          "id": "ice",
+          "node": "iceOverlay",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "icicles",
+          "node": "iceLayer",
+          "ref": "origin",
+          "tol": 1.5
+        },
+        {
+          "id": "toolItems",
+          "pool": "toolItems",
+          "prop": "points",
+          "tol": 1.5
+        },
+        {
+          "id": "stackItems",
+          "pool": "stackItems",
+          "prop": "points",
+          "tol": 1.5
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll"
+      },
+      "orbit": "observe",
+      "toggle": {
+        "corner": "top-left",
+        "dx": 0,
+        "dy": 0,
+        "landscape": {
+          "corner": "top-left",
+          "dx": 0,
+          "dy": 0,
+          "concepts": {
+            "corner": "top-left",
+            "dx": 0,
+            "dy": 58,
+            "maxWidth": 170
+          },
+          "orbit": {
+            "corner": "top-left",
+            "dx": 0,
+            "dy": 0,
+            "concepts": {
+              "corner": "top-left",
+              "dx": 188,
+              "dy": 0,
+              "maxWidth": 200
+            }
+          },
+          "small": {
+            "corner": "top-left",
+            "dx": 0,
+            "dy": 0,
+            "size": "small",
+            "concepts": {
+              "corner": "top-left",
+              "dx": 0,
+              "dy": 56,
+              "maxWidth": 128
+            },
+            "orbit": {
+              "corner": "top-left",
+              "dx": 0,
+              "dy": 0,
+              "size": "small",
+              "concepts": {
+                "corner": "top-left",
+                "dx": 150,
+                "dy": 0,
+                "maxWidth": 200
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "cart-left",
+      "screen": 0,
+      "set": {
+        "cart.positionProperty": -150,
+        "showSpeedProperty": true
+      }
+    },
+    {
+      "name": "cart-right",
+      "screen": 0,
+      "set": {
+        "cart.positionProperty": 90
+      }
+    },
+    {
+      "name": "cart-far",
+      "screen": 0,
+      "set": {
+        "cart.positionProperty": 210,
+        "showSpeedProperty": false
+      }
+    },
+    {
+      "name": "pos-5",
+      "screen": 1,
+      "set": {
+        "positionProperty": 5
+      }
+    },
+    {
+      "name": "pos-14",
+      "screen": 1,
+      "set": {
+        "positionProperty": 13.7
+      }
+    },
+    {
+      "name": "pos-22",
+      "screen": 1,
+      "set": {
+        "positionProperty": 22.3
+      }
+    },
+    {
+      "name": "push-right-1",
+      "screen": 1,
+      "set": {
+        "isPlayingProperty": false,
+        "appliedForceProperty": 150
+      }
+    },
+    {
+      "name": "push-left-1",
+      "screen": 1,
+      "set": {
+        "isPlayingProperty": false,
+        "appliedForceProperty": -420
+      }
+    },
+    {
+      "name": "fallen-1",
+      "screen": 1,
+      "set": {
+        "isPlayingProperty": false,
+        "appliedForceProperty": 0,
+        "fallenDirectionProperty": "right",
+        "fallenProperty": true
+      }
+    },
+    {
+      "name": "push-right-2",
+      "screen": 2,
+      "set": {
+        "isPlayingProperty": false,
+        "appliedForceProperty": 150
+      }
+    },
+    {
+      "name": "push-left-2",
+      "screen": 2,
+      "set": {
+        "isPlayingProperty": false,
+        "appliedForceProperty": -420
+      }
+    },
+    {
+      "name": "fallen-2",
+      "screen": 2,
+      "set": {
+        "isPlayingProperty": false,
+        "appliedForceProperty": 0,
+        "fallenDirectionProperty": "right",
+        "fallenProperty": true
+      }
+    },
+    {
+      "name": "push-right-3",
+      "screen": 3,
+      "set": {
+        "isPlayingProperty": false,
+        "appliedForceProperty": 150
+      }
+    },
+    {
+      "name": "push-left-3",
+      "screen": 3,
+      "set": {
+        "isPlayingProperty": false,
+        "appliedForceProperty": -420
+      }
+    },
+    {
+      "name": "fallen-3",
+      "screen": 3,
+      "set": {
+        "isPlayingProperty": false,
+        "appliedForceProperty": 0,
+        "fallenDirectionProperty": "right",
+        "fallenProperty": true
+      }
+    },
+    {
+      "name": "stack-people-2",
+      "screen": 2,
+      "add": [
+        {
+          "factory": "items.at",
+          "args": [
+            3
+          ],
+          "as": "girl",
+          "set": {
+            "modeProperty": "onStack",
+            "positionProperty": {
+              "x": 456.2,
+              "y": 261.7
+            }
+          }
+        },
+        {
+          "factory": "stackedItems.add",
+          "args": [
+            {
+              "$ref": "girl"
+            }
+          ]
+        },
+        {
+          "factory": "items.at",
+          "args": [
+            1
+          ],
+          "as": "crate",
+          "set": {
+            "modeProperty": "onStack",
+            "positionProperty": {
+              "x": 441.4,
+              "y": 163.55
+            }
+          }
+        },
+        {
+          "factory": "stackedItems.add",
+          "args": [
+            {
+              "$ref": "crate"
+            }
+          ]
+        }
+      ],
+      "set": {
+        "showMassesProperty": true
+      }
+    },
+    {
+      "name": "stack-people-3",
+      "screen": 3,
+      "add": [
+        {
+          "factory": "items.at",
+          "args": [
+            3
+          ],
+          "as": "girl",
+          "set": {
+            "modeProperty": "onStack",
+            "positionProperty": {
+              "x": 456.2,
+              "y": 261.7
+            }
+          }
+        },
+        {
+          "factory": "stackedItems.add",
+          "args": [
+            {
+              "$ref": "girl"
+            }
+          ]
+        },
+        {
+          "factory": "items.at",
+          "args": [
+            1
+          ],
+          "as": "crate",
+          "set": {
+            "modeProperty": "onStack",
+            "positionProperty": {
+              "x": 441.4,
+              "y": 163.55
+            }
+          }
+        },
+        {
+          "factory": "stackedItems.add",
+          "args": [
+            {
+              "$ref": "crate"
+            }
+          ]
+        }
+      ],
+      "set": {
+        "showMassesProperty": true
+      }
+    },
+    {
+      "name": "ice-2",
+      "screen": 2,
+      "set": {
+        "isPlayingProperty": false,
+        "fallenProperty": false,
+        "frictionCoefficientProperty": 0
+      }
+    },
+    {
+      "name": "ice-3",
+      "screen": 3,
+      "set": {
+        "isPlayingProperty": false,
+        "fallenProperty": false,
+        "frictionCoefficientProperty": 0
+      }
+    },
+    {
+      "name": "tools-on-1",
+      "screen": 1,
+      "set": {
+        "showValuesProperty": true,
+        "showSumOfForcesProperty": true,
+        "showSpeedProperty": true,
+        "stopwatch.isVisibleProperty": true,
+        "showMassesProperty": true,
+        "showAccelerationProperty": true
+      }
+    },
+    {
+      "name": "tools-on-2",
+      "screen": 2,
+      "set": {
+        "showValuesProperty": true,
+        "showSumOfForcesProperty": true,
+        "showSpeedProperty": true,
+        "stopwatch.isVisibleProperty": true,
+        "showAccelerationProperty": true
+      }
+    },
+    {
+      "name": "tools-on-3",
+      "screen": 3,
+      "set": {
+        "showValuesProperty": true,
+        "showSumOfForcesProperty": true,
+        "showSpeedProperty": true,
+        "stopwatch.isVisibleProperty": true,
+        "showMassesProperty": true,
+        "showAccelerationProperty": true
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "rollAngle",
+      "screen": 0,
+      "test": "tests/scenes/forces-and-motion-basics/derive.test.mjs",
+      "trend": {
+        "read": "cartX",
+        "scene": "cartWheels",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "surfaceTilt",
+      "screen": 3,
+      "test": "tests/scenes/forces-and-motion-basics/derive.test.mjs",
+      "concept": "물통 수면은 PhET 2D 그림 규칙(최근 가속도 평균 ÷ 50)을 그대로 그린 것으로, 실제 수면 기울기(tanθ = a/g)와 다릅니다"
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "screen": 1,
+      "node": "slider",
+      "dx": 70,
+      "dy": 0,
+      "read": [
+        "applied"
+      ]
+    },
+    {
+      "op": "touch",
+      "screen": 1,
+      "node": "slider",
+      "dx": -70,
+      "dy": 0,
+      "read": [
+        "applied"
+      ]
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order"
+    },
+    {
+      "op": "focus-highlight"
+    },
+    {
+      "op": "home-back"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "na": "this sim has no zoom control"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover",
+      "states": [
+        "push-left-3",
+        "push-right-3",
+        "stack-people-3",
+        "tools-on-1",
+        "tools-on-2",
+        "tools-on-3"
+      ]
+    }
+  ]
+}

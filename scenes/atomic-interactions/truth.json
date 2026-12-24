@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "simId": "atomic-interactions",
+  "orbit": "none",
+  "orbitReason": "고정 3D만: 두 원자 사이 거리와 위치에너지 그래프는 평면 위의 읽기 값이라 돌려 보면 그래프 표시와 원자 거리가 어긋나 보인다(소유자 결정, 가능성 조사).",
+  "genuine3d": false,
+  "projection": "ortho",
+  "toggle": {
+    "corner": "bottom-right",
+    "dx": 0,
+    "dy": 128,
+    "landscape": {
+      "corner": "bottom-left",
+      "dx": 0,
+      "dy": 30,
+      "concepts": {
+        "corner": "top-left",
+        "dx": 0,
+        "dy": 0,
+        "maxWidth": 150
+      }
+    }
+  },
+  "screens": [
+    {
+      "index": 0,
+      "toggle": { "corner": "bottom-right", "dx": 0, "dy": 0, "anchor": { "node": "resetAll", "place": "above", "gap": 8 }, "portrait": { "corner": "bottom-left", "dx": 0, "dy": 24 }, "landscape": { "corner": "bottom-left", "dx": 0, "dy": 30, "concepts": { "corner": "top-right", "fraction": { "x": 1, "y": 0.5 }, "dx": 12, "maxWidth": 190 }, "small": { "corner": "bottom-left", "dx": 0, "dy": 30, "concepts": { "corner": "top-right", "anchor": { "node": "forcesBox", "place": "below", "gap": 6 }, "maxWidth": 130 } } } },
+      "readPaths": {
+        "fixedPos": "fixedAtom.positionProperty.value",
+        "movablePos": "movableAtom.positionProperty.value",
+        "fixedRadius": "fixedAtom.radiusProperty.value",
+        "movableRadius": "movableAtom.radiusProperty.value",
+        "attractive": "attractiveForce",
+        "repulsive": "repulsiveForce",
+        "forceMode": "forcesDisplayModeProperty.value.name",
+        "atomPair": "atomPairProperty.value.name",
+        "sigma": "ljPotentialCalculator.sigma",
+        "epsilon": "ljPotentialCalculator.epsilon",
+        "hintVisible": "movementHintVisibleProperty.value",
+        "playing": "isPlayingProperty.value"
+      },
+      "nodes": {
+        "view": { "path": [], "sig": { "kind": "node", "children": 10 } },
+        "graph": { "path": [ 1 ], "sig": { "kind": "node", "children": 8 } },
+        "zoomIn": { "path": [ 1, 0, 0 ], "sig": { "kind": "node", "children": 2 } },
+        "zoomOut": { "path": [ 1, 0, 1 ], "sig": { "kind": "node", "children": 2 } },
+        "xLabel": { "path": [ 1, 1 ], "sig": { "kind": "node", "children": 0 } },
+        "graphMarker": { "path": [ 1, 7 ], "sig": { "kind": "node", "children": 4 } },
+        "returnButton": { "path": [ 2 ], "sig": { "kind": "node", "children": 2 } },
+        "resetAll": { "path": [ 3 ], "sig": { "kind": "node", "children": 2 } },
+        "timeControls": { "path": [ 4 ], "sig": { "kind": "node", "children": 2 } },
+        "playPause": { "path": [ 4, 0, 0 ], "sig": { "kind": "node", "children": 2 } },
+        "stepButton": { "path": [ 4, 0, 1 ], "sig": { "kind": "node", "children": 2 } },
+        "speedRadios": { "path": [ 4, 1 ], "sig": { "kind": "node", "children": 2 } },
+        "fixedLayer": { "path": [ 5 ], "sig": { "kind": "node", "children": 1 } },
+        "fixedAtom": { "path": [ 5, 0 ], "sig": { "kind": "node", "children": 4 } },
+        "fixedCircle": { "path": [ 5, 0, 0 ], "sig": { "kind": "node", "children": 0 } },
+        "fixedAttr": { "path": [ 5, 0, 1 ], "sig": { "kind": "shape", "children": 0 } },
+        "fixedRep": { "path": [ 5, 0, 2 ], "sig": { "kind": "shape", "children": 0 } },
+        "fixedTotal": { "path": [ 5, 0, 3 ], "sig": { "kind": "shape", "children": 0 } },
+        "movableLayer": { "path": [ 6 ], "sig": { "kind": "node", "children": 2 } },
+        "movableAtom": { "path": [ 6, 0 ], "sig": { "kind": "node", "children": 4 } },
+        "movableCircle": { "path": [ 6, 0, 0 ], "sig": { "kind": "node", "children": 0 } },
+        "movableAttr": { "path": [ 6, 0, 1 ], "sig": { "kind": "shape", "children": 0 } },
+        "movableRep": { "path": [ 6, 0, 2 ], "sig": { "kind": "shape", "children": 0 } },
+        "movableTotal": { "path": [ 6, 0, 3 ], "sig": { "kind": "shape", "children": 0 } },
+        "hand": { "path": [ 6, 1 ], "sig": { "kind": "node", "children": 1 } },
+        "pin": { "path": [ 7 ], "sig": { "kind": "node", "children": 1 } },
+        "atomsPanel": { "path": [ 8 ], "sig": { "kind": "node", "children": 1 } },
+        "forcesBox": { "path": [ 9 ], "sig": { "kind": "node", "children": 2 } },
+        "forcesExpand": { "path": [ 9, 0, 4 ], "sig": { "kind": "node", "children": 2 } }
+      },
+      "hide": [
+        { "node": "fixedAtom", "mode": "opacity" },
+        { "node": "movableAtom", "mode": "opacity" },
+        { "node": "pin", "mode": "opacity" }
+      ],
+      "orbitHide": [],
+      "objects": [
+        { "id": "fixedAtom", "node": "fixedCircle", "ref": "center", "tol": 1 },
+        { "id": "fixedSize", "node": "fixedCircle", "prop": "width", "relation": "monotone", "tol": 1, "note": "monotone, not proportional: the drawn ball is radius x 0.25 px/pm x min(1, 0.9 sigma / (r1 + r2)) (derive drawnAtomRadius), so the ratio to PhET's circle (radius x 0.25 x 1.25) is 0.72 for pairs with sigma = r1 + r2 (adjustable, Ne-Ne, Ar-Ar) but 0.47 for O-O (sigma 200 pm < 304 pm); the states hold both kinds, the exact O-O number is in the derive test" },
+        { "id": "pushPin", "node": "pin", "ref": "center", "tol": 1 },
+        { "id": "movableAtom", "node": "movableCircle", "ref": "center", "tol": 1 },
+        { "id": "movableSize", "node": "movableCircle", "prop": "width", "relation": "monotone", "tol": 1, "note": "see fixedSize" },
+        { "id": "fixedArrows", "node": "fixedCircle", "ref": "center", "tol": 1 },
+        { "id": "movableArrows", "node": "movableCircle", "ref": "center", "tol": 1 },
+        { "id": "fixedAttr", "node": "fixedAttr", "prop": "width", "tol": 3 },
+        { "id": "fixedRep", "node": "fixedRep", "prop": "width", "tol": 3 },
+        { "id": "movableAttr", "node": "movableAttr", "prop": "width", "tol": 3 },
+        { "id": "movableRep", "node": "movableRep", "prop": "width", "tol": 3 },
+        { "id": "fixedAttrOn", "node": "fixedAttr", "prop": "visible", "tol": 0 },
+        { "id": "fixedRepOn", "node": "fixedRep", "prop": "visible", "tol": 0 },
+        { "id": "movableAttrOn", "node": "movableAttr", "prop": "visible", "tol": 0 },
+        { "id": "movableRepOn", "node": "movableRep", "prop": "visible", "tol": 0 },
+        { "id": "fixedTotal", "node": "fixedTotal", "prop": "visible", "tol": 0 },
+        { "id": "movableTotal", "node": "movableTotal", "prop": "visible", "tol": 0 }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "zoomIn": "zoomIn",
+        "zoomOut": "zoomOut",
+        "playPause": "playPause",
+        "step": "stepButton",
+        "forcesExpand": "forcesExpand",
+        "movableAtom": "movableAtom",
+        "hand": "hand"
+      }
+    }
+  ],
+  "states": [
+    { "name": "adjustable-320-at-300", "set": { "isPlayingProperty": false, "atomPairProperty": { "$enum": "ADJUSTABLE" }, "adjustableAtomDiameterProperty": 320, "movableAtom.positionProperty": { "x": 300, "y": 0 } } },
+    { "name": "adjustable-330-at-310", "set": { "isPlayingProperty": false, "atomPairProperty": { "$enum": "ADJUSTABLE" }, "adjustableAtomDiameterProperty": 330, "movableAtom.positionProperty": { "x": 310, "y": 0 } } },
+    { "name": "adjustable-340-at-400", "set": { "isPlayingProperty": false, "atomPairProperty": { "$enum": "ADJUSTABLE" }, "adjustableAtomDiameterProperty": 340, "movableAtom.positionProperty": { "x": 400, "y": 0 } } },
+    { "name": "adjustable-360-at-450", "set": { "isPlayingProperty": false, "atomPairProperty": { "$enum": "ADJUSTABLE" }, "adjustableAtomDiameterProperty": 360, "movableAtom.positionProperty": { "x": 450, "y": 0 } } },
+    { "name": "oxygen-pair-at-drag-limit", "set": { "isPlayingProperty": false, "atomPairProperty": { "$enum": "OXYGEN_OXYGEN" }, "movableAtom.positionProperty": { "x": 180, "y": 0 } } },
+    { "name": "oxygen-pair-near-limit", "set": { "isPlayingProperty": false, "atomPairProperty": { "$enum": "OXYGEN_OXYGEN" }, "movableAtom.positionProperty": { "x": 190, "y": 0 } } },
+    { "name": "forces-panel-open", "set": { "forcesExpandedProperty": true } }
+  ],
+  "statesNote": "the oxygen pair (sigma 200 pm, model radii 152 + 152 pm) is the only pair with sigma < r1 + r2: the drawn balls take derive drawnAtomRadius's fit < 0.9 branch and the push pin's needle point is pulled in to 0.8 x the smaller drawn radius (scene.mjs); the adjustable diameters start at 320 so the O-O ball (PhET circle 95 px, ball 45 px) ranks below every adjustable state on both sides of the monotone size rows. Both O-O states sit inside the potential minimum (x < 2^(1/6) sigma = 224.5 pm) with epsilon 1000 K, so their total force is larger than any adjustable state's (epsilon 100 K) and the forceArrows trend (total arrow vs movable x, monotone) keeps one order over all six states; an O-O state at the minimum (total 0) would sit between the repulsive adjustable states and break it",
+  "derived": [
+    {
+      "export": "drawnAtomRadius",
+      "test": "tests/scenes/atomic-interactions/derive.test.mjs",
+      "trend": { "read": "movableRadius", "scene": "movableSize", "relation": "monotone" },
+      "concept": "공 크기는 가장 가까이(0.9σ) 끌어도 맞닿기만 하게 줄인 크기",
+      "conceptNote": "원자는 단단한 공이 아니다. 3D 공은 두 원자의 모델 반지름(반데르발스 반지름, 인력 조정은 σ/2) 비율을 지키되, 끌 수 있는 가장 가까운 거리 0.9σ(AtomicInteractionsScreenView)에서 두 공이 맞닿기만 하도록 줄인 크기다(모델 반지름보다 크게 그리지 않음). 2D 그림(ParticleNode)은 모델 반지름 × 1.25로 겹쳐 그린다. 원자 사이 거리·힘 화살표·위치에너지 그래프는 모델 값이다"
+    },
+    {
+      "export": "forceArrows",
+      "test": "tests/scenes/atomic-interactions/derive.test.mjs",
+      "trend": { "read": "movablePos", "scene": "movableTotal", "relation": "monotone" }
+    }
+  ],
+  "operations": [
+    { "op": "drag", "node": "movableAtom", "dx": 90, "dy": 0, "read": [ "hintVisible" ], "readNote": "the atom moves on its own after release (Lennard-Jones dynamics, the sim keeps playing), so its end position depends on when it is read: 3D and 2D pages are read about 2 s apart and differ by 16-140 pm (measured). The drag end is read where it is deterministic: the movement hint turns off only when the press really grabbed the atom (GrabbableParticleNode end). Where the press grabs is measured by the hitbox row." },
+    { "op": "drag", "node": "hand", "dx": 60, "dy": 0, "read": [ "hintVisible" ] },
+    { "op": "touch", "node": "movableAtom", "dx": 40, "dy": 0, "read": [ "hintVisible" ] },
+    { "op": "pinch", "na": "orbit is none on this screen (fixed 3D only): no 돌려 보기, so nothing to pinch-zoom" },
+    { "op": "tab-order", "na": "this sim build (states-of-matter 2020, joist without keyboard navigation) has no Tab stops at all: the 2D page lists 0 (measured by V15 tab-order: 3D [] vs 2D [])" },
+    { "op": "focus-highlight", "na": "no Tab stops in this sim build, so no focus highlights (2D page lists 0)" },
+    { "op": "home-back", "na": "single-screen sim, no home screen" },
+    { "op": "screens" },
+    { "op": "reset-all" },
+    { "op": "pause" },
+    { "op": "zoom", "times": 2 },
+    { "op": "resize" },
+    { "op": "view-switch" },
+    { "op": "no-cover", "states": [ "forces-panel-open" ] },
+    {
+      "op": "hitbox",
+      "step": 4,
+      "tolPx": 4,
+      "maxShare": 0.04,
+      "views": [ { "mode": "fixed" } ],
+      "poses": [
+        { "name": "start" },
+        { "name": "far", "set": { "isPlayingProperty": false, "movableAtom.positionProperty": { "x": 700, "y": 0 } } },
+        { "name": "pressed", "set": { "isPlayingProperty": false, "movableAtom.positionProperty": { "x": 280, "y": 0 } } },
+        { "name": "under-panel", "set": { "isPlayingProperty": false, "movementHintVisibleProperty": false, "movableAtom.positionProperty": { "x": 1800, "y": 0 } } },
+        { "name": "big", "set": { "isPlayingProperty": false, "movementHintVisibleProperty": false, "movableAtom.radiusProperty": 250, "movableAtom.positionProperty": { "x": 420, "y": 0 } } },
+        { "name": "oxygen-pair", "set": { "isPlayingProperty": false, "movementHintVisibleProperty": false, "atomPairProperty": { "$enum": "OXYGEN_OXYGEN" }, "movableAtom.positionProperty": { "x": 180, "y": 0 } } }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,645 @@
+{
+ "schemaVersion": 1,
+ "simId": "bsshs-photoelectric",
+ "orbit": "observe",
+ "genuine3d": false,
+ "quality": { "minPixelRatio": 1 },
+ "orbitView": {
+  "yaw": -0.55,
+  "pitch": 0.24,
+  "zoom": 1.65,
+  "portraitZoom": 1.45,
+  "targetX": 0,
+  "portrait": { "zoom": 1.5, "targetX": -155, "targetY": -80 }
+ },
+ "toggle": {
+  "corner": "top-left",
+  "dx": 176,
+  "dy": 48,
+  "portrait": { "corner": "bottom-right", "dx": -9, "dy": 168 }
+ },
+ "screens": [
+  {
+   "index": 0,
+   "toggle": {
+    "corner": "top-left",
+    "dx": 0,
+    "dy": -52,
+    "maxWidth": 200,
+    "anchor": { "node": "lightButton", "place": "right", "gap": 8 },
+    "concepts": { "corner": "top-left", "anchor": { "node": "bandText", "place": "below", "gap": 8 } },
+    "orbit": {
+     "corner": "top-left",
+     "dx": 0,
+     "dy": -52,
+     "maxWidth": 200,
+     "anchor": { "node": "lightButton", "place": "right", "gap": 8 },
+     "concepts": { "corner": "top-left", "anchor": { "node": "bandText", "place": "below", "gap": 8 } },
+     "back": { "corner": "top-left", "anchor": { "node": "bandText", "place": "below", "gap": 40 } },
+     "caption": { "corner": "top-left", "anchor": { "node": "bandText", "place": "below", "gap": 90 }, "maxWidth": 220 }
+    },
+    "portrait": {
+     "corner": "top-left",
+     "dx": 0,
+     "dy": 0,
+     "collapse": true,
+     "anchor": { "node": "lightButton", "place": "right", "gap": 40 },
+     "concepts": { "corner": "bottom-right", "dx": 6, "anchor": { "node": "graph", "place": "above", "gap": -31 } },
+     "orbit": { "corner": "top-left", "dx": 0, "dy": 0, "collapse": true, "compact": true, "anchor": { "node": "lightButton", "place": "right", "gap": 40 }, "back": { "corner": "top-left", "anchor": { "node": "bandText", "place": "below", "gap": 17 } }, "caption": { "corner": "top-left", "anchor": { "node": "bandText", "place": "below", "gap": 67 }, "maxWidth": 180 }, "concepts": { "corner": "bottom-right", "dx": 6, "anchor": { "node": "graph", "place": "above", "gap": -31 } } }
+    },
+    "landscape": {
+     "corner": "top-left",
+     "dx": -12,
+     "dy": 32,
+     "size": "small",
+     "concepts": { "corner": "top-left", "dx": 0, "anchor": { "node": "supplyBox", "place": "below", "gap": 4 } },
+     "orbit": { "corner": "top-left", "dx": -12, "dy": 32, "size": "small", "compact": true, "maxWidth": 140, "concepts": { "corner": "top-left", "dx": 0, "anchor": { "node": "supplyBox", "place": "below", "gap": 4 } } },
+     "small": {
+      "corner": "top-left",
+      "dx": -12,
+      "dy": 32,
+      "size": "small",
+      "collapse": true,
+      "concepts": { "corner": "top-left", "dx": -12, "dy": 84, "maxWidth": 90 },
+      "orbit": { "corner": "top-left", "dx": -12, "dy": 32, "size": "small", "compact": true, "collapse": true, "concepts": { "corner": "top-left", "dx": 0, "anchor": { "node": "lightButton", "place": "right", "gap": 22 } }, "caption": { "corner": "top-left", "dx": -12, "dy": 132, "maxWidth": 140 } }
+     }
+    }
+   },
+   "readPaths": {
+    "lightOn": "lightOnProperty.value",
+    "wavelength": "wavelengthProperty.value",
+    "intensity": "intensityProperty.value",
+    "voltage": "voltageProperty.value",
+    "metal": "metalProperty.value.symbol",
+    "photonRate": "photonRateProperty.value",
+    "kMax": "kineticEnergyMaxProperty.value",
+    "stopping": "stoppingVoltageProperty.value",
+    "photocurrent": "photocurrentProperty.value",
+    "emits": "emitsElectronsProperty.value"
+   },
+   "nodes": {
+    "apparatus": {
+     "path": [
+      1
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 16
+     }
+    },
+    "wires": {
+     "path": [
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "beam2d": {
+     "path": [
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "glass2d": {
+     "path": [
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "cathode2d": {
+     "path": [
+      1,
+      3
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "anode2d": {
+     "path": [
+      1,
+      4
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "particles2d": {
+     "path": [
+      1,
+      5
+     ],
+     "sig": {
+      "kind": "node",
+      "children": 0
+     }
+    },
+    "cathodeSign": {
+     "path": [
+      1,
+      6
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 0
+     }
+    },
+    "anodeSign": {
+     "path": [
+      1,
+      7
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 0
+     }
+    },
+    "cathodeLabel": {
+     "path": [
+      1,
+      8
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 0
+     }
+    },
+    "anodeLabel": {
+     "path": [
+      1,
+      9
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 0
+     }
+    },
+    "lamp2d": {
+     "path": [
+      1,
+      10
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "lampLabel": {
+     "path": [
+      1,
+      11
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 0
+     }
+    },
+    "lightButton": {
+     "path": [
+      1,
+      12
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "bandText": {
+     "path": [
+      1,
+      13
+     ],
+     "sig": {
+      "kind": "text",
+      "children": 0
+     }
+    },
+    "supplyBox": {
+     "path": [
+      1,
+      14,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "supplyContent": {
+     "path": [
+      1,
+      14,
+      1
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "ammeterBox": {
+     "path": [
+      1,
+      15,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "ammeterContent": {
+     "path": [
+      1,
+      15,
+      1
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "wavelengthArrow": {
+     "path": [
+      4,
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "voltageSlider": {
+     "path": [
+      6,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "voltageArrow": {
+     "path": [
+      6,
+      1,
+      1,
+      0,
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "metalRadio": {
+     "path": [
+      5,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "energyCheckbox": {
+     "path": [
+      6,
+      1,
+      2
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "resetAll": {
+     "path": [
+      7
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    },
+    "graph": {
+     "path": [
+      3
+     ],
+     "sig": {
+      "kind": "node"
+     }
+    }
+   },
+   "hide": [
+    {
+     "node": "wires",
+     "mode": "opacity"
+    },
+    {
+     "node": "beam2d",
+     "mode": "opacity"
+    },
+    {
+     "node": "glass2d",
+     "mode": "opacity"
+    },
+    {
+     "node": "cathode2d",
+     "mode": "opacity"
+    },
+    {
+     "node": "anode2d",
+     "mode": "opacity"
+    },
+    {
+     "node": "particles2d",
+     "mode": "visible"
+    },
+    {
+     "node": "lamp2d",
+     "mode": "opacity"
+    },
+    {
+     "node": "supplyBox",
+     "mode": "opacity"
+    },
+    {
+     "node": "ammeterBox",
+     "mode": "opacity"
+    }
+   ],
+   "orbitHide": [
+    "cathodeSign",
+    "anodeSign",
+    "cathodeLabel",
+    "anodeLabel",
+    "lampLabel",
+    "supplyContent",
+    "ammeterContent"
+   ],
+   "pickYield": [],
+   "objects": [
+    {
+     "id": "tube",
+     "node": "glass2d",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "cathode",
+     "node": "cathode2d",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "anode",
+     "node": "anode2d",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "lamp",
+     "node": "lamp2d",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "supply",
+     "node": "supplyBox",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "ammeter",
+     "node": "ammeterBox",
+     "ref": "center",
+     "tol": 3
+    },
+    {
+     "id": "beam",
+     "node": "beam2d",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "photons",
+     "node": "particles2d",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "electrons",
+     "node": "particles2d",
+     "prop": "visible",
+     "tol": 0
+    }
+   ],
+   "controls": {
+    "resetAll": "resetAll",
+    "lightButton": "lightButton",
+    "wavelengthArrow": "wavelengthArrow",
+    "voltageArrow": "voltageArrow",
+    "metalRadio": "metalRadio",
+    "energyCheckbox": "energyCheckbox"
+   }
+  }
+ ],
+ "states": [
+  {
+   "name": "na-400-50-plus3",
+   "case": "나트륨, 400 nm, 세기 50 %, +3 V (광전류는 모델의 수집 규칙 a₀ = 0.7, V_c = 0.6 V 확인이며 이론값이 아님)"
+  },
+  {
+   "name": "na-400-100",
+   "case": "세기만 두 배 (100 %): 최대 운동 에너지는 그대로, 광전류만 두 배 (광전류의 크기는 모델의 수집 규칙 확인)"
+  },
+  {
+   "name": "light-off",
+   "case": "광원 끔: 광전류 0"
+  },
+  {
+   "name": "below-threshold-600",
+   "case": "문턱 진동수 아래 (나트륨, 600 nm, 세기 100 %, +10 V): 광전자 없음"
+  },
+  {
+   "name": "zn-280",
+   "case": "문턱 바로 위 (아연, 280 nm)"
+  },
+  {
+   "name": "cu-at-stopping",
+   "case": "정지 전압에서 광전류 0 (구리, 200 nm, V = −V₀)"
+  },
+  {
+   "name": "cu-beyond-stopping",
+   "case": "정지 전압보다 큰 역방향 전압 (구리, 200 nm, −2 V)"
+  },
+  {
+   "name": "cu-half-stopping",
+   "case": "역방향 전압이 정지 전압의 절반 (구리, 200 nm; 광전류 0.35·I_sat는 모델의 직선 규칙 확인이며 이론값이 아님)"
+  },
+  {
+   "name": "cu-zero-volt",
+   "case": "전압 0 V (구리, 200 nm; 광전류 0.7·I_sat는 모델의 수집 규칙 확인이며 이론값이 아님)"
+  },
+  {
+   "name": "cu-saturation",
+   "case": "포화 전류 (구리, 200 nm, +10 V)"
+  },
+  {
+   "name": "cs-550",
+   "case": "가시광선으로도 나옴: 세슘, 550 nm"
+  },
+  {
+   "name": "cs-120",
+   "case": "가장 짧은 파장 120 nm (세슘)"
+  }
+ ],
+ "derived": [
+  {
+   "export": "photonDrawRate",
+   "test": "tests/scenes/bsshs-photoelectric/derive.test.mjs",
+   "trend": {
+    "read": "photonRate",
+    "scene": "photons",
+    "relation": "increasing"
+   },
+   "concept": "수와 속도는 줄인 그림"
+  },
+  {
+   "export": "aimedFraction",
+   "test": "tests/scenes/bsshs-photoelectric/derive.test.mjs",
+   "trend": {
+    "read": "voltage",
+    "scene": "electrons",
+    "relation": "increasing"
+   }
+  },
+  {
+   "export": "emittedElectron",
+   "test": "tests/scenes/bsshs-photoelectric/derive.test.mjs",
+   "trend": {
+    "read": "kMax",
+    "scene": "cathode",
+    "relation": "increasing"
+   }
+  },
+  {
+   "export": "electronFate",
+   "test": "tests/scenes/bsshs-photoelectric/derive.test.mjs",
+   "trend": {
+    "read": "photocurrent",
+    "scene": "anode",
+    "relation": "increasing"
+   }
+  },
+  {
+   "export": "electronStep",
+   "test": "tests/scenes/bsshs-photoelectric/derive.test.mjs",
+   "trend": {
+    "read": "photocurrent",
+    "scene": "anode",
+    "relation": "increasing"
+   }
+  },
+  {
+   "export": "anodeShare",
+   "test": "tests/scenes/bsshs-photoelectric/derive.test.mjs",
+   "trend": {
+    "read": "photocurrent",
+    "scene": "anode",
+    "relation": "increasing"
+   }
+  },
+  {
+   "export": "gaugeAngle",
+   "test": "tests/scenes/bsshs-photoelectric/derive.test.mjs",
+   "trend": {
+    "read": "photocurrent",
+    "scene": "ammeter",
+    "relation": "increasing"
+   }
+  }
+ ],
+ "operations": [
+  {
+   "op": "drag",
+   "node": "voltageSlider",
+   "dx": 60,
+   "dy": 0,
+   "read": [
+    "voltage",
+    "photocurrent",
+    "lightOn"
+   ]
+  },
+  {
+   "op": "click",
+   "node": "lightButton",
+   "read": [
+    "lightOn",
+    "photonRate"
+   ]
+  },
+  {
+   "op": "touch",
+   "node": "voltageSlider",
+   "dx": -40,
+   "dy": 0,
+   "read": [
+    "voltage",
+    "photocurrent"
+   ]
+  },
+  {
+   "op": "pinch"
+  },
+  {
+   "op": "tab-order",
+   "na": "the 2D build of this sim exposes no focusable element (its accessibility tree is empty: Tab never leaves the page body), so there is no Tab sequence to compare"
+  },
+  {
+   "op": "focus-highlight",
+   "na": "the 2D build has no focusable element, so no focus highlight exists to compare (see tab-order)"
+  },
+  {
+   "op": "home-back",
+   "na": "single-screen sim, no home screen"
+  },
+  {
+   "op": "screens"
+  },
+  {
+   "op": "reset-all"
+  },
+  {
+   "op": "pause"
+  },
+  {
+   "op": "zoom",
+   "na": "this sim has no zoom control"
+  },
+  {
+   "op": "resize"
+  },
+  {
+   "op": "view-switch"
+  },
+  {
+   "op": "no-cover",
+   "states": [ "cu-saturation" ]
+  }
+ ]
+}

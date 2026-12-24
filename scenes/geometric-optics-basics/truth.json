@@ -1,0 +1,1930 @@
+{
+ "schemaVersion": 1,
+ "simId": "geometric-optics-basics",
+ "orbit": "none",
+ "genuine3d": false,
+ "projection": "ortho",
+ "quality": {
+  "minPixelRatio": 0.75
+ },
+ "toggle": {
+  "corner": "top-left",
+  "dx": 0,
+  "dy": 0,
+  "anchor": { "nav": "home", "place": "right", "gap": 16 },
+  "portrait": { "corner": "top-left", "dx": 0, "dy": 40 }
+ },
+ "notes": {
+  "rotation": "none on both screens: this sim is a ray diagram. PhET computes and draws every ray in the one plane through the optical axis (the paper plane) and the students measure object and image distances and heights with 2D rulers and position markers in that plane; turned, the rays would read as the whole light cone and the rulers would no longer lie on what they measure. The fixed view looks straight at the ray plane (orthographic, exactly on the 2D layout).",
+  "objects": "PhET's framed object (pencil, penguin, star) is a picture that is grabbed by its whole 68.5 x 209 px rectangle (137 x 418 px PNG at 0.25 cm per px). The 3D scene draws the object itself as a solid on an object card of exactly that rectangle, with the point of interest (pencil tip, head top, star top point) on the ray plane where PhET's rays start.",
+  "image": "The image is a see-through copy of the card and object, placed and scaled by the model (image position, magnification m, opacity). Across the axis it is scaled by m (y and z: an inverted real image is turned half a turn about the axis); behind the plane mirror it is also reversed front to back. Its width along the axis follows PhET's picture (|m|).",
+  "shapes": "lens and mirror outlines are read from PhET's own drawn outline (its lens width is PhET's approximation, kept so the rays meet the glass where PhET refracts them); the basics mirror is plane (PhET models it with f = 100000 cm, so m = 1.002 at 170 cm).",
+  "kept2D": "controls, labels, rulers, position markers and guides stay PhET 2D and are never covered"
+ },
+ "screens": [
+  {
+   "index": 0,
+   "readPaths": {
+    "choiceType": "opticalObjectChoiceProperty.value.type",
+    "choiceName": "opticalObjectChoiceProperty.value.tandemPrefix",
+    "raysType": "raysTypeProperty.value",
+    "opticType": "optic.opticSurfaceTypeProperty.value",
+    "opticDiameter": "optic.diameterProperty.value",
+    "opticRoc": "optic.radiusOfCurvatureProperty.value",
+    "opticF": "optic.focalLengthProperty.value",
+    "leftF": "optic.leftFocalPointProperty.value",
+    "rightF": "optic.rightFocalPointProperty.value",
+    "left2F": "optic.left2FProperty.value",
+    "right2F": "optic.right2FProperty.value",
+    "arrow1Pos": "arrowScene.arrowObject1.positionProperty.value",
+    "arrow2Pos": "arrowScene.arrowObject2.positionProperty.value",
+    "arrowImg1Pos": "arrowScene.arrowImage1.positionProperty.value",
+    "arrowImg2Pos": "arrowScene.arrowImage2.positionProperty.value",
+    "framedPos": "framedScene.framedObject.positionProperty.value",
+    "framedImgPos": "framedScene.framedImage1.positionProperty.value",
+    "framedImgM": "framedScene.framedImage1.magnificationProperty.value",
+    "framedImgOpacity": "framedScene.framedImage1.opacityProperty.value",
+    "framedImgDist": "framedScene.framedImage1.imageDistanceProperty.value",
+    "framedObjDist": "framedScene.framedObject.objectDistanceProperty.value",
+    "framedImgType": "framedScene.framedImage1.opticalImageTypeProperty.value",
+    "lensOpacity": "optic.opacityProperty.value",
+    "lamp1Pos": "lightScene.lightObject1.positionProperty.value",
+    "lamp2Pos": "lightScene.lightObject2.positionProperty.value",
+    "screenPos": "lightScene.projectionScreen.positionProperty.value",
+    "spot1Pos": "lightScene.lightSpot1.positionProperty.value",
+    "spot1Diameter": "lightScene.lightSpot1.diameterProperty.value",
+    "spot1Intensity": "lightScene.lightSpot1.intensityProperty.value",
+    "spot2Pos": "lightScene.lightSpot2.positionProperty.value",
+    "spot2Diameter": "lightScene.lightSpot2.diameterProperty.value",
+    "spot2Intensity": "lightScene.lightSpot2.intensityProperty.value",
+    "spot1On": "lightScene.lightSpot1.intersectsProjectionScreenProperty.value",
+    "spot2On": "lightScene.lightSpot2.intersectsProjectionScreenProperty.value"
+   },
+   "nodes": {
+    "view": {
+     "path": [],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "scenes": {
+     "path": [
+      1,
+      0
+     ]
+    },
+    "aAxis": {
+     "path": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "aAxisFg": {
+     "path": [
+      1,
+      0,
+      0,
+      4
+     ]
+    },
+    "aRayBg": {
+     "path": [
+      1,
+      0,
+      0,
+      2
+     ]
+    },
+    "aImgs": {
+     "path": [
+      1,
+      0,
+      0,
+      3
+     ]
+    },
+    "aOptic": {
+     "path": [
+      1,
+      0,
+      0,
+      5
+     ]
+    },
+    "aVAxis": {
+     "path": [
+      1,
+      0,
+      0,
+      6
+     ]
+    },
+    "aF1": {
+     "path": [
+      1,
+      0,
+      0,
+      7
+     ]
+    },
+    "aF2": {
+     "path": [
+      1,
+      0,
+      0,
+      8
+     ]
+    },
+    "aT1": {
+     "path": [
+      1,
+      0,
+      0,
+      9
+     ]
+    },
+    "aT2": {
+     "path": [
+      1,
+      0,
+      0,
+      10
+     ]
+    },
+    "aRayFg": {
+     "path": [
+      1,
+      0,
+      0,
+      11
+     ]
+    },
+    "fAxis": {
+     "path": [
+      1,
+      0,
+      1,
+      0
+     ]
+    },
+    "fAxisFg": {
+     "path": [
+      1,
+      0,
+      1,
+      4
+     ]
+    },
+    "fRayBg": {
+     "path": [
+      1,
+      0,
+      1,
+      2
+     ]
+    },
+    "fImgs": {
+     "path": [
+      1,
+      0,
+      1,
+      3
+     ]
+    },
+    "fOptic": {
+     "path": [
+      1,
+      0,
+      1,
+      5
+     ]
+    },
+    "fVAxis": {
+     "path": [
+      1,
+      0,
+      1,
+      6
+     ]
+    },
+    "fF1": {
+     "path": [
+      1,
+      0,
+      1,
+      7
+     ]
+    },
+    "fF2": {
+     "path": [
+      1,
+      0,
+      1,
+      8
+     ]
+    },
+    "fT1": {
+     "path": [
+      1,
+      0,
+      1,
+      9
+     ]
+    },
+    "fT2": {
+     "path": [
+      1,
+      0,
+      1,
+      10
+     ]
+    },
+    "fRayFg": {
+     "path": [
+      1,
+      0,
+      1,
+      11
+     ]
+    },
+    "lAxis": {
+     "path": [
+      1,
+      0,
+      2,
+      0
+     ]
+    },
+    "lAxisFg": {
+     "path": [
+      1,
+      0,
+      2,
+      4
+     ]
+    },
+    "lRayBg": {
+     "path": [
+      1,
+      0,
+      2,
+      2
+     ]
+    },
+    "lImgs": {
+     "path": [
+      1,
+      0,
+      2,
+      3
+     ]
+    },
+    "lOptic": {
+     "path": [
+      1,
+      0,
+      2,
+      5
+     ]
+    },
+    "lVAxis": {
+     "path": [
+      1,
+      0,
+      2,
+      6
+     ]
+    },
+    "lF1": {
+     "path": [
+      1,
+      0,
+      2,
+      7
+     ]
+    },
+    "lF2": {
+     "path": [
+      1,
+      0,
+      2,
+      8
+     ]
+    },
+    "lT1": {
+     "path": [
+      1,
+      0,
+      2,
+      9
+     ]
+    },
+    "lT2": {
+     "path": [
+      1,
+      0,
+      2,
+      10
+     ]
+    },
+    "lRayFg": {
+     "path": [
+      1,
+      0,
+      2,
+      11
+     ]
+    },
+    "opticShape": {
+     "path": [
+      1,
+      0,
+      1,
+      5,
+      2
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "opticVLine": {
+     "path": [
+      1,
+      0,
+      1,
+      6,
+      0
+     ]
+    },
+    "aObj1": {
+     "path": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    "aArrow1": {
+     "path": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "aCue1": {
+     "path": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    "aImg1": {
+     "path": [
+      1,
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    "aImgArrow1": {
+     "path": [
+      1,
+      0,
+      0,
+      3,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "aObj2": {
+     "path": [
+      1,
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    "aArrow2": {
+     "path": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "aCue2": {
+     "path": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    "aImg2": {
+     "path": [
+      1,
+      0,
+      0,
+      3,
+      1
+     ]
+    },
+    "aImgArrow2": {
+     "path": [
+      1,
+      0,
+      0,
+      3,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "aReal1": {
+     "path": [
+      1,
+      0,
+      0,
+      11,
+      0
+     ]
+    },
+    "aVirt1": {
+     "path": [
+      1,
+      0,
+      0,
+      11,
+      1
+     ]
+    },
+    "aReal2": {
+     "path": [
+      1,
+      0,
+      0,
+      11,
+      2
+     ]
+    },
+    "aVirt2": {
+     "path": [
+      1,
+      0,
+      0,
+      11,
+      3
+     ]
+    },
+    "fObj": {
+     "path": [
+      1,
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    "fObjArt": {
+     "path": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+     ]
+    },
+    "fCue": {
+     "path": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    "fImg": {
+     "path": [
+      1,
+      0,
+      1,
+      3,
+      0
+     ]
+    },
+    "fImgArt": {
+     "path": [
+      1,
+      0,
+      1,
+      3,
+      0,
+      0
+     ]
+    },
+    "fReal1": {
+     "path": [
+      1,
+      0,
+      1,
+      2,
+      0
+     ]
+    },
+    "fReal2": {
+     "path": [
+      1,
+      0,
+      1,
+      2,
+      1
+     ]
+    },
+    "fVirt1": {
+     "path": [
+      1,
+      0,
+      1,
+      11,
+      1
+     ]
+    },
+    "fVirt2": {
+     "path": [
+      1,
+      0,
+      1,
+      11,
+      3
+     ]
+    },
+    "lObj1": {
+     "path": [
+      1,
+      0,
+      2,
+      1,
+      0
+     ]
+    },
+    "lArt1": {
+     "path": [
+      1,
+      0,
+      2,
+      1,
+      0,
+      1
+     ]
+    },
+    "lCue1": {
+     "path": [
+      1,
+      0,
+      2,
+      1,
+      0,
+      0
+     ]
+    },
+    "lSpot1": {
+     "path": [
+      1,
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    "lObj2": {
+     "path": [
+      1,
+      0,
+      2,
+      1,
+      1
+     ]
+    },
+    "lArt2": {
+     "path": [
+      1,
+      0,
+      2,
+      1,
+      1,
+      1
+     ]
+    },
+    "lCue2": {
+     "path": [
+      1,
+      0,
+      2,
+      1,
+      1,
+      0
+     ]
+    },
+    "lSpot2": {
+     "path": [
+      1,
+      0,
+      2,
+      3,
+      2
+     ]
+    },
+    "lScreen": {
+     "path": [
+      1,
+      0,
+      2,
+      3,
+      0
+     ]
+    },
+    "lScreenArt": {
+     "path": [
+      1,
+      0,
+      2,
+      3,
+      0,
+      0
+     ]
+    },
+    "lScreenCue": {
+     "path": [
+      1,
+      0,
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    "lReal1": {
+     "path": [
+      1,
+      0,
+      2,
+      11,
+      0
+     ]
+    },
+    "lReal2": {
+     "path": [
+      1,
+      0,
+      2,
+      11,
+      1
+     ]
+    },
+    "resetAll": {
+     "path": [
+      1,
+      2,
+      6
+     ]
+    },
+    "zoomOut": {
+     "path": [
+      1,
+      2,
+      3,
+      0
+     ]
+    }
+   },
+   "hide": [
+    {
+     "node": "aAxis",
+     "mode": "opacity"
+    },
+    {
+     "node": "aAxisFg",
+     "mode": "opacity"
+    },
+    {
+     "node": "aOptic",
+     "mode": "opacity"
+    },
+    {
+     "node": "aVAxis",
+     "mode": "opacity"
+    },
+    {
+     "node": "aF1",
+     "mode": "opacity"
+    },
+    {
+     "node": "aF2",
+     "mode": "opacity"
+    },
+    {
+     "node": "aT1",
+     "mode": "opacity"
+    },
+    {
+     "node": "aT2",
+     "mode": "opacity"
+    },
+    {
+     "node": "aRayBg",
+     "mode": "layer"
+    },
+    {
+     "node": "aRayFg",
+     "mode": "layer"
+    },
+    {
+     "node": "aImgs",
+     "mode": "layer"
+    },
+    {
+     "node": "fAxis",
+     "mode": "opacity"
+    },
+    {
+     "node": "fAxisFg",
+     "mode": "opacity"
+    },
+    {
+     "node": "fOptic",
+     "mode": "opacity"
+    },
+    {
+     "node": "fVAxis",
+     "mode": "opacity"
+    },
+    {
+     "node": "fF1",
+     "mode": "opacity"
+    },
+    {
+     "node": "fF2",
+     "mode": "opacity"
+    },
+    {
+     "node": "fT1",
+     "mode": "opacity"
+    },
+    {
+     "node": "fT2",
+     "mode": "opacity"
+    },
+    {
+     "node": "fRayBg",
+     "mode": "layer"
+    },
+    {
+     "node": "fRayFg",
+     "mode": "layer"
+    },
+    {
+     "node": "fImgs",
+     "mode": "layer"
+    },
+    {
+     "node": "lAxis",
+     "mode": "opacity"
+    },
+    {
+     "node": "lAxisFg",
+     "mode": "opacity"
+    },
+    {
+     "node": "lOptic",
+     "mode": "opacity"
+    },
+    {
+     "node": "lVAxis",
+     "mode": "opacity"
+    },
+    {
+     "node": "lF1",
+     "mode": "opacity"
+    },
+    {
+     "node": "lF2",
+     "mode": "opacity"
+    },
+    {
+     "node": "lT1",
+     "mode": "opacity"
+    },
+    {
+     "node": "lT2",
+     "mode": "opacity"
+    },
+    {
+     "node": "lRayBg",
+     "mode": "layer"
+    },
+    {
+     "node": "lRayFg",
+     "mode": "layer"
+    },
+    {
+     "node": "lImgs",
+     "mode": "layer"
+    },
+    {
+     "node": "aArrow1",
+     "mode": "opacity"
+    },
+    {
+     "node": "aCue1",
+     "mode": "opacity"
+    },
+    {
+     "node": "aArrow2",
+     "mode": "opacity"
+    },
+    {
+     "node": "aCue2",
+     "mode": "opacity"
+    },
+    {
+     "node": "fObjArt",
+     "mode": "opacity"
+    },
+    {
+     "node": "fCue",
+     "mode": "opacity"
+    },
+    {
+     "node": "lArt1",
+     "mode": "opacity"
+    },
+    {
+     "node": "lSpot1",
+     "mode": "opacity"
+    },
+    {
+     "node": "lCue1",
+     "mode": "opacity"
+    },
+    {
+     "node": "lArt2",
+     "mode": "opacity"
+    },
+    {
+     "node": "lSpot2",
+     "mode": "opacity"
+    },
+    {
+     "node": "lCue2",
+     "mode": "opacity"
+    },
+    {
+     "node": "lScreenArt",
+     "mode": "opacity"
+    },
+    {
+     "node": "lScreenCue",
+     "mode": "opacity"
+    }
+   ],
+   "orbitHide": [],
+   "objects": [
+    {
+     "id": "optic",
+     "node": "opticShape",
+     "tol": 4
+    },
+    {
+     "id": "focalL",
+     "node": "fF1",
+     "tol": 4
+    },
+    {
+     "id": "focalR",
+     "node": "fF2",
+     "tol": 4
+    },
+    {
+     "id": "twoFL",
+     "node": "fT1",
+     "tol": 4
+    },
+    {
+     "id": "twoFR",
+     "node": "fT2",
+     "tol": 4
+    },
+    {
+     "id": "arrowObj1",
+     "node": "aArrow1",
+     "tol": 4
+    },
+    {
+     "id": "arrowObj2",
+     "node": "aArrow2",
+     "tol": 4
+    },
+    {
+     "id": "arrowObj2On",
+     "node": "aArrow2",
+     "tol": 0.5,
+     "prop": "visible"
+    },
+    {
+     "id": "arrowImg1",
+     "node": "aImgArrow1",
+     "tol": 4
+    },
+    {
+     "id": "arrowImg2",
+     "node": "aImgArrow2",
+     "tol": 4
+    },
+    {
+     "id": "arrowImg1On",
+     "node": "aImg1",
+     "tol": 0.5,
+     "prop": "visible"
+    },
+    {
+     "id": "arrowImg2On",
+     "node": "aImg2",
+     "tol": 0.5,
+     "prop": "visible"
+    },
+    {
+     "id": "framedObj",
+     "node": "fObjArt",
+     "tol": 4
+    },
+    {
+     "id": "framedImg",
+     "node": "fImgArt",
+     "tol": 4
+    },
+    {
+     "id": "railObjectTick",
+     "node": "fObjArt",
+     "prop": "visible",
+     "tol": 0
+    },
+    {
+     "id": "framedImgOn",
+     "node": "fImg",
+     "tol": 0.5,
+     "prop": "visible"
+    },
+    {
+     "id": "imagePointer",
+     "node": "fImg",
+     "tol": 0.5,
+     "prop": "visible"
+    },
+    {
+     "id": "lamp1",
+     "node": "lArt1",
+     "tol": 4
+    },
+    {
+     "id": "lamp2",
+     "node": "lArt2",
+     "tol": 4
+    },
+    {
+     "id": "lamp2On",
+     "node": "lArt2",
+     "tol": 0.5,
+     "prop": "visible"
+    },
+    {
+     "id": "screen",
+     "node": "lScreenArt",
+     "tol": 4
+    }
+   ],
+   "controls": {
+    "resetAll": "resetAll",
+    "zoomIn": "zoomOut"
+   }
+  },
+  {
+   "index": 1,
+   "readPaths": {
+    "choiceType": "opticalObjectChoiceProperty.value.type",
+    "choiceName": "opticalObjectChoiceProperty.value.tandemPrefix",
+    "raysType": "raysTypeProperty.value",
+    "opticType": "optic.opticSurfaceTypeProperty.value",
+    "opticDiameter": "optic.diameterProperty.value",
+    "opticRoc": "optic.radiusOfCurvatureProperty.value",
+    "opticF": "optic.focalLengthProperty.value",
+    "leftF": "optic.leftFocalPointProperty.value",
+    "rightF": "optic.rightFocalPointProperty.value",
+    "left2F": "optic.left2FProperty.value",
+    "right2F": "optic.right2FProperty.value",
+    "arrow1Pos": "arrowScene.arrowObject1.positionProperty.value",
+    "arrow2Pos": "arrowScene.arrowObject2.positionProperty.value",
+    "arrowImg1Pos": "arrowScene.arrowImage1.positionProperty.value",
+    "arrowImg2Pos": "arrowScene.arrowImage2.positionProperty.value",
+    "framedPos": "framedScene.framedObject.positionProperty.value",
+    "framedImgPos": "framedScene.framedImage1.positionProperty.value",
+    "framedImgM": "framedScene.framedImage1.magnificationProperty.value",
+    "framedImgOpacity": "framedScene.framedImage1.opacityProperty.value",
+    "framedImgDist": "framedScene.framedImage1.imageDistanceProperty.value",
+    "framedObjDist": "framedScene.framedObject.objectDistanceProperty.value",
+    "framedImgType": "framedScene.framedImage1.opticalImageTypeProperty.value"
+   },
+   "nodes": {
+    "view": {
+     "path": [],
+     "sig": {
+      "kind": "node",
+      "children": 2
+     }
+    },
+    "scenes": {
+     "path": [
+      1,
+      0
+     ]
+    },
+    "aAxis": {
+     "path": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "aAxisFg": {
+     "path": [
+      1,
+      0,
+      0,
+      4
+     ]
+    },
+    "aRayBg": {
+     "path": [
+      1,
+      0,
+      0,
+      2
+     ]
+    },
+    "aImgs": {
+     "path": [
+      1,
+      0,
+      0,
+      3
+     ]
+    },
+    "aOptic": {
+     "path": [
+      1,
+      0,
+      0,
+      5
+     ]
+    },
+    "aVAxis": {
+     "path": [
+      1,
+      0,
+      0,
+      6
+     ]
+    },
+    "aF1": {
+     "path": [
+      1,
+      0,
+      0,
+      7
+     ]
+    },
+    "aF2": {
+     "path": [
+      1,
+      0,
+      0,
+      8
+     ]
+    },
+    "aT1": {
+     "path": [
+      1,
+      0,
+      0,
+      9
+     ]
+    },
+    "aT2": {
+     "path": [
+      1,
+      0,
+      0,
+      10
+     ]
+    },
+    "aRayFg": {
+     "path": [
+      1,
+      0,
+      0,
+      11
+     ]
+    },
+    "fAxis": {
+     "path": [
+      1,
+      0,
+      1,
+      0
+     ]
+    },
+    "fAxisFg": {
+     "path": [
+      1,
+      0,
+      1,
+      4
+     ]
+    },
+    "fRayBg": {
+     "path": [
+      1,
+      0,
+      1,
+      2
+     ]
+    },
+    "fImgs": {
+     "path": [
+      1,
+      0,
+      1,
+      3
+     ]
+    },
+    "fOptic": {
+     "path": [
+      1,
+      0,
+      1,
+      5
+     ]
+    },
+    "fVAxis": {
+     "path": [
+      1,
+      0,
+      1,
+      6
+     ]
+    },
+    "fF1": {
+     "path": [
+      1,
+      0,
+      1,
+      7
+     ]
+    },
+    "fF2": {
+     "path": [
+      1,
+      0,
+      1,
+      8
+     ]
+    },
+    "fT1": {
+     "path": [
+      1,
+      0,
+      1,
+      9
+     ]
+    },
+    "fT2": {
+     "path": [
+      1,
+      0,
+      1,
+      10
+     ]
+    },
+    "fRayFg": {
+     "path": [
+      1,
+      0,
+      1,
+      11
+     ]
+    },
+    "opticShape": {
+     "path": [
+      1,
+      0,
+      1,
+      5,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "opticVLine": {
+     "path": [
+      1,
+      0,
+      1,
+      6,
+      0
+     ]
+    },
+    "aObj1": {
+     "path": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    "aArrow1": {
+     "path": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "aCue1": {
+     "path": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    "aImg1": {
+     "path": [
+      1,
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    "aImgArrow1": {
+     "path": [
+      1,
+      0,
+      0,
+      3,
+      0,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "aObj2": {
+     "path": [
+      1,
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    "aArrow2": {
+     "path": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "aCue2": {
+     "path": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    "aImg2": {
+     "path": [
+      1,
+      0,
+      0,
+      3,
+      1
+     ]
+    },
+    "aImgArrow2": {
+     "path": [
+      1,
+      0,
+      0,
+      3,
+      1,
+      0
+     ],
+     "sig": {
+      "kind": "shape",
+      "children": 0
+     }
+    },
+    "aReal1": {
+     "path": [
+      1,
+      0,
+      0,
+      11,
+      0
+     ]
+    },
+    "aVirt1": {
+     "path": [
+      1,
+      0,
+      0,
+      11,
+      1
+     ]
+    },
+    "aReal2": {
+     "path": [
+      1,
+      0,
+      0,
+      11,
+      2
+     ]
+    },
+    "aVirt2": {
+     "path": [
+      1,
+      0,
+      0,
+      11,
+      3
+     ]
+    },
+    "fObj": {
+     "path": [
+      1,
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    "fObjArt": {
+     "path": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+     ]
+    },
+    "fCue": {
+     "path": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    "fImg": {
+     "path": [
+      1,
+      0,
+      1,
+      3,
+      0
+     ]
+    },
+    "fImgArt": {
+     "path": [
+      1,
+      0,
+      1,
+      3,
+      0,
+      0
+     ]
+    },
+    "fReal1": {
+     "path": [
+      1,
+      0,
+      1,
+      2,
+      0
+     ]
+    },
+    "fReal2": {
+     "path": [
+      1,
+      0,
+      1,
+      2,
+      1
+     ]
+    },
+    "fVirt1": {
+     "path": [
+      1,
+      0,
+      1,
+      11,
+      1
+     ]
+    },
+    "fVirt2": {
+     "path": [
+      1,
+      0,
+      1,
+      11,
+      3
+     ]
+    },
+    "resetAll": {
+     "path": [
+      1,
+      2,
+      6
+     ]
+    },
+    "zoomOut": {
+     "path": [
+      1,
+      2,
+      3,
+      0
+     ]
+    }
+   },
+   "hide": [
+    {
+     "node": "aAxis",
+     "mode": "opacity"
+    },
+    {
+     "node": "aAxisFg",
+     "mode": "opacity"
+    },
+    {
+     "node": "aOptic",
+     "mode": "opacity"
+    },
+    {
+     "node": "aVAxis",
+     "mode": "opacity"
+    },
+    {
+     "node": "aF1",
+     "mode": "opacity"
+    },
+    {
+     "node": "aF2",
+     "mode": "opacity"
+    },
+    {
+     "node": "aT1",
+     "mode": "opacity"
+    },
+    {
+     "node": "aT2",
+     "mode": "opacity"
+    },
+    {
+     "node": "aRayBg",
+     "mode": "layer"
+    },
+    {
+     "node": "aRayFg",
+     "mode": "layer"
+    },
+    {
+     "node": "aImgs",
+     "mode": "layer"
+    },
+    {
+     "node": "fAxis",
+     "mode": "opacity"
+    },
+    {
+     "node": "fAxisFg",
+     "mode": "opacity"
+    },
+    {
+     "node": "fOptic",
+     "mode": "opacity"
+    },
+    {
+     "node": "fVAxis",
+     "mode": "opacity"
+    },
+    {
+     "node": "fF1",
+     "mode": "opacity"
+    },
+    {
+     "node": "fF2",
+     "mode": "opacity"
+    },
+    {
+     "node": "fT1",
+     "mode": "opacity"
+    },
+    {
+     "node": "fT2",
+     "mode": "opacity"
+    },
+    {
+     "node": "fRayBg",
+     "mode": "layer"
+    },
+    {
+     "node": "fRayFg",
+     "mode": "layer"
+    },
+    {
+     "node": "fImgs",
+     "mode": "layer"
+    },
+    {
+     "node": "aArrow1",
+     "mode": "opacity"
+    },
+    {
+     "node": "aCue1",
+     "mode": "opacity"
+    },
+    {
+     "node": "aArrow2",
+     "mode": "opacity"
+    },
+    {
+     "node": "aCue2",
+     "mode": "opacity"
+    },
+    {
+     "node": "fObjArt",
+     "mode": "opacity"
+    },
+    {
+     "node": "fCue",
+     "mode": "opacity"
+    }
+   ],
+   "orbitHide": [],
+   "objects": [
+    {
+     "id": "optic",
+     "node": "opticShape",
+     "tol": 4
+    },
+    {
+     "id": "focalL",
+     "node": "fF1",
+     "tol": 4
+    },
+    {
+     "id": "focalR",
+     "node": "fF2",
+     "tol": 4
+    },
+    {
+     "id": "twoFL",
+     "node": "fT1",
+     "tol": 4
+    },
+    {
+     "id": "twoFR",
+     "node": "fT2",
+     "tol": 4
+    },
+    {
+     "id": "arrowObj1",
+     "node": "aArrow1",
+     "tol": 4
+    },
+    {
+     "id": "arrowObj2",
+     "node": "aArrow2",
+     "tol": 4
+    },
+    {
+     "id": "arrowObj2On",
+     "node": "aArrow2",
+     "tol": 0.5,
+     "prop": "visible"
+    },
+    {
+     "id": "arrowImg1",
+     "node": "aImgArrow1",
+     "tol": 4
+    },
+    {
+     "id": "arrowImg2",
+     "node": "aImgArrow2",
+     "tol": 4
+    },
+    {
+     "id": "arrowImg1On",
+     "node": "aImg1",
+     "tol": 0.5,
+     "prop": "visible"
+    },
+    {
+     "id": "arrowImg2On",
+     "node": "aImg2",
+     "tol": 0.5,
+     "prop": "visible"
+    },
+    {
+     "id": "framedObj",
+     "node": "fObjArt",
+     "tol": 4
+    },
+    {
+     "id": "framedImg",
+     "node": "fImgArt",
+     "tol": 4
+    },
+    {
+     "id": "railObjectTick",
+     "node": "fObjArt",
+     "prop": "visible",
+     "tol": 0
+    }
+   ],
+   "controls": {
+    "resetAll": "resetAll",
+    "zoomIn": "zoomOut"
+   }
+  }
+ ],
+ "states": [
+  {
+   "name": "framed-a200",
+   "set": {
+    "framedScene.framedObject.positionProperty": {
+     "x": -200,
+     "y": 20
+    }
+   }
+  },
+  {
+   "name": "framed-a260",
+   "set": {
+    "framedScene.framedObject.positionProperty": {
+     "x": -260,
+     "y": 10
+    }
+   }
+  },
+  {
+   "name": "framed-a330",
+   "set": {
+    "framedScene.framedObject.positionProperty": {
+     "x": -330,
+     "y": -20
+    }
+   }
+  },
+  {
+   "name": "framed-inside-f",
+   "screen": 0,
+   "set": {
+    "framedScene.framedObject.positionProperty": {
+     "x": -60,
+     "y": 30
+    }
+   }
+  },
+  {
+   "name": "arrow1-low",
+   "set": {
+    "arrowScene.arrowObject1.positionProperty": {
+     "x": -240,
+     "y": -70
+    }
+   }
+  },
+  {
+   "name": "arrow2-high",
+   "set": {
+    "arrowScene.arrowObject2.positionProperty": {
+     "x": -180,
+     "y": 50
+    }
+   }
+  },
+  {
+   "name": "diameter-big",
+   "set": {
+    "optic.diameterProperty": 110
+   }
+  },
+  {
+   "name": "focal-short",
+   "screen": 0,
+   "set": {
+    "optic.directFocalLengthModel.focalLengthMagnitudeProperty": 50
+   }
+  },
+  {
+   "name": "lamp1-moved",
+   "screen": 0,
+   "set": {
+    "lightScene.lightObject1.positionProperty": {
+     "x": -250,
+     "y": -30
+    }
+   }
+  },
+  {
+   "name": "screen-moved",
+   "screen": 0,
+   "set": {
+    "lightScene.projectionScreen.positionProperty": {
+     "x": 260,
+     "y": 10
+    }
+   }
+  }
+ ],
+ "derived": [
+  {
+   "export": "imageDistance",
+   "test": "tests/scenes/geometric-optics-basics/derive.test.mjs",
+   "trend": {
+    "read": "framedImgDist",
+    "scene": "imagePointer",
+    "relation": "monotone"
+   }
+  },
+  {
+   "export": "railTicks",
+   "test": "tests/scenes/geometric-optics-basics/rail.test.mjs",
+   "trend": {
+    "read": "framedObjDist",
+    "scene": "railObjectTick",
+    "relation": "decreasing"
+   }
+  }
+ ],
+ "operations": [
+  {
+   "op": "drag",
+   "node": "fObj",
+   "dx": -60,
+   "dy": 50,
+   "read": [
+    "framedPos"
+   ]
+  },
+  {
+   "op": "touch",
+   "node": "fObj",
+   "dx": -40,
+   "dy": 30,
+   "read": [
+    "framedPos"
+   ]
+  },
+  {
+   "op": "pinch",
+   "na": "orbit is none on both screens (fixed experiment view only), so there is no camera to pinch"
+  },
+  {
+   "op": "tab-order"
+  },
+  {
+   "op": "focus-highlight"
+  },
+  {
+   "op": "home-back"
+  },
+  {
+   "op": "screens"
+  },
+  {
+   "op": "reset-all"
+  },
+  {
+   "op": "pause"
+  },
+  {
+   "op": "zoom"
+  },
+  {
+   "op": "resize"
+  },
+  {
+   "op": "view-switch"
+  },
+  {
+   "op": "no-cover"
+  },
+  {
+   "op": "hitbox",
+   "step": 6,
+   "tolPx": 4,
+   "maxShare": 0.04,
+   "views": [
+    {
+     "mode": "fixed"
+    }
+   ],
+   "poses": [
+    {
+     "name": "start"
+    },
+    {
+     "name": "low",
+     "set": {
+      "framedScene.framedObject.positionProperty": {
+       "x": -250,
+       "y": -60
+      }
+     }
+    },
+    {
+     "name": "high",
+     "set": {
+      "framedScene.framedObject.positionProperty": {
+       "x": -300,
+       "y": 70
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

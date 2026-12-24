@@ -1,0 +1,29 @@
+{
+  "simId": "geometric-optics",
+  "schemaVersion": 1,
+  "groups": [
+    { "id": "recip", "name": "역수 (그래프용)" },
+    { "id": "focal", "name": "초점 기준 거리" },
+    { "id": "lens", "name": "렌즈" },
+    { "id": "mirror", "name": "거울" }
+  ],
+  "measurements": [
+    { "key": "objectDistance", "name": "물체 거리 a", "short": "물체 거리 a", "unit": "cm", "primary": true, "order": 1, "hint": "렌즈(거울)에서 물체까지의 거리" },
+    { "key": "imageDistance", "name": "상 거리 b (실상 +, 허상 −)", "short": "상 거리 b", "unit": "cm", "primary": true, "order": 2, "hint": "실상은 +, 허상은 −. a = f이면 상이 없는데 10⁷ cm로 보임" },
+    { "key": "focalLength", "name": "초점거리 f (모이게 하면 +)", "short": "초점거리 f", "unit": "cm", "primary": true, "order": 3, "hint": "빛을 모으는 쪽이 +" },
+    { "key": "magnification", "name": "배율 m (정립 +, 도립 −)", "short": "배율 m", "unit": "", "primary": true, "order": 4, "hint": "정립이면 +, 도립이면 −" },
+    { "key": "objectDistanceInverse", "name": "물체 거리의 역수 1/a", "unit": "1/cm", "group": "recip" },
+    { "key": "imageDistanceInverse", "name": "상 거리의 역수 1/b", "unit": "1/cm", "group": "recip" },
+    { "key": "objectFocalDistance", "name": "물체 쪽 초점에서 물체까지의 변위 a − f (부호 있음)", "unit": "cm", "group": "focal" },
+    { "key": "imageFocalDistance", "name": "상 쪽 초점에서 상까지의 변위 b − f (부호 있음)", "unit": "cm", "group": "focal" },
+    { "key": "refractiveIndex", "name": "렌즈의 굴절률", "unit": "", "group": "lens" },
+    { "key": "radiusOfCurvature1", "name": "렌즈 첫째 면의 곡률반지름 R₁", "unit": "cm", "group": "lens" },
+    { "key": "radiusOfCurvature2", "name": "렌즈 둘째 면의 곡률반지름 R₂", "unit": "cm", "group": "lens" },
+    { "key": "radiusOfCurvature", "name": "거울의 곡률반지름 R (오목 +)", "unit": "cm", "group": "mirror" }
+  ],
+  "graphs": [
+    { "id": "inverse-distances", "title": "역수 그래프: 1/a와 1/b (절편 = 1/f)", "x": "objectDistanceInverse", "y": "imageDistanceInverse", "fit": "linear" },
+    { "id": "image-vs-object-distance", "title": "물체 거리와 상 거리", "x": "objectDistance", "y": "imageDistance", "fit": null },
+    { "id": "magnification-vs-object-distance", "title": "물체 거리와 배율", "x": "objectDistance", "y": "magnification", "fit": null }
+  ]
+}

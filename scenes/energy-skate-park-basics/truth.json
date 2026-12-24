@@ -1,0 +1,2340 @@
+{
+  "schemaVersion": 1,
+  "simId": "energy-skate-park-basics",
+  "orbit": "observe",
+  "genuine3d": false,
+  "orbitReason": "observe: 돌려 보기는 관찰 전용. 격자·기준선(측정 도구)과 원그래프(스케이터 위에 붙어 다녀 돌리면 3D 스케이터에서 떨어져 떠 보임)만 숨긴다. 에너지 막대그래프·원그래프 범례·속력계는 학생이 읽는 값이라 돌려 보기에서도 보인다",
+  "orbitView": {
+    "yaw": -0.45,
+    "pitch": 0.3,
+    "zoom": 1,
+    "portraitZoom": 0.9,
+    "targetY": -60,
+    "portrait": {
+      "yaw": -0.45,
+      "pitch": 0.3,
+      "zoom": 0.9
+    }
+  },
+  "toggle": {
+    "corner": "bottom-left",
+    "dx": 0,
+    "dy": 66,
+    "portrait": {
+      "corner": "top-left",
+      "dx": 0,
+      "dy": 0
+    },
+    "landscape": {
+      "corner": "bottom-left",
+      "dx": 0,
+      "dy": 66,
+      "orbit": {
+        "corner": "bottom-left",
+        "dx": 0,
+        "dy": 66,
+        "maxWidth": 130
+      }
+    }
+  },
+  "screens": [
+    {
+      "index": 0,
+      "readPaths": {
+        "skaterPos": "skater.positionProperty.value",
+        "skaterY": "skater.positionProperty.value.y",
+        "skaterU": "skater.parametricPositionProperty.value",
+        "skaterAngle": "skater.angleProperty.value",
+        "skaterDir": "skater.directionProperty.value",
+        "skaterMass": "skater.massProperty.value",
+        "skaterOnTrack": "skater.trackProperty.value.physicalProperty.value",
+        "tracks": "tracks",
+        "trackOn0": "tracks[0].physicalProperty.value",
+        "trackOn1": "tracks[1].physicalProperty.value",
+        "trackOn2": "tracks[2].physicalProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "background": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "sky": {
+          "path": [
+            1,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "earth": {
+          "path": [
+            1,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "cement": {
+          "path": [
+            1,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "grid": {
+          "path": [
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "pieLegend": {
+          "path": [
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "barGraph": {
+          "path": [
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "resetAll": {
+          "path": [
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "restartSkater": {
+          "path": [
+            1,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "speedometer": {
+          "path": [
+            1,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "controlPanel": {
+          "path": [
+            1,
+            7
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "trackLayer": {
+          "path": [
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "refLine": {
+          "path": [
+            2,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "skater": {
+          "path": [
+            2,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "skaterLeft": {
+          "path": [
+            2,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "skaterRight": {
+          "path": [
+            2,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "pieChart": {
+          "path": [
+            2,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "btnA": {
+          "path": [
+            2,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "btnB": {
+          "path": [
+            2,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "timeControls": {
+          "path": [
+            2,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "track0": {
+          "path": [
+            2,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "track1": {
+          "path": [
+            2,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "track2": {
+          "path": [
+            2,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "road0": {
+          "path": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "road1": {
+          "path": [
+            2,
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "road2": {
+          "path": [
+            2,
+            0,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "background",
+          "mode": "visible"
+        },
+        {
+          "node": "trackLayer",
+          "mode": "opacity"
+        },
+        {
+          "node": "skater",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "grid",
+        "pieChart",
+        "refLine"
+      ],
+      "objects": [
+        {
+          "id": "skater",
+          "node": "skater",
+          "tol": 3
+        },
+        {
+          "id": "track0",
+          "node": "road0",
+          "tol": 2
+        },
+        {
+          "id": "track1",
+          "node": "road1",
+          "tol": 2
+        },
+        {
+          "id": "track2",
+          "node": "road2",
+          "tol": 2
+        },
+        {
+          "id": "track0vis",
+          "node": "track0",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "track1vis",
+          "node": "track1",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "track2vis",
+          "node": "track2",
+          "prop": "visible",
+          "tol": 0
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "restartSkater": "restartSkater"
+      },
+      "pickYield": [
+        {
+          "node": "skater",
+          "yieldTo": [
+            "resetAll",
+            "restartSkater",
+            "controlPanel",
+            "barGraph",
+            "pieLegend",
+            "speedometer",
+            "timeControls",
+            "btnA",
+            "btnB"
+          ]
+        }
+      ],
+      "viewPaths": {
+        "skaterPictureWidth": "skaterNode.children[0].imageWidth"
+      },
+      "toggle": {
+        "corner": "top-right",
+        "dx": 0,
+        "dy": 0,
+        "anchor": {
+          "node": "controlPanel",
+          "place": "below",
+          "gap": 6
+        },
+        "portrait": {
+          "corner": "top-right",
+          "dx": 0,
+          "dy": 0
+        },
+        "landscape": {
+          "corner": "top-right",
+          "dx": 0,
+          "dy": 0,
+          "anchor": {
+            "node": "controlPanel",
+            "place": "below",
+            "gap": 6
+          },
+          "size": "small",
+          "orbit": {
+            "corner": "top-right",
+            "dx": 0,
+            "dy": 0,
+            "anchor": {
+              "node": "controlPanel",
+              "place": "below",
+              "gap": 6
+            },
+            "size": "small",
+            "back": {
+              "corner": "bottom-left",
+              "dx": 0,
+              "dy": 0,
+              "anchor": {
+                "node": "timeControls",
+                "place": "above",
+                "gap": 6
+              }
+            },
+            "caption": {
+              "corner": "top-right",
+              "dx": 0,
+              "dy": 0,
+              "anchor": {
+                "node": "controlPanel",
+                "place": "below",
+                "gap": 62
+              },
+              "maxWidth": 138
+            }
+          }
+        },
+        "orbit": {
+          "corner": "top-right",
+          "dx": 0,
+          "dy": 0,
+          "anchor": {
+            "node": "controlPanel",
+            "place": "below",
+            "gap": 6
+          },
+          "extras": "stacked"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "readPaths": {
+        "skaterPos": "skater.positionProperty.value",
+        "skaterY": "skater.positionProperty.value.y",
+        "skaterU": "skater.parametricPositionProperty.value",
+        "skaterAngle": "skater.angleProperty.value",
+        "skaterDir": "skater.directionProperty.value",
+        "skaterMass": "skater.massProperty.value",
+        "skaterOnTrack": "skater.trackProperty.value.physicalProperty.value",
+        "tracks": "tracks",
+        "trackOn0": "tracks[0].physicalProperty.value",
+        "trackOn1": "tracks[1].physicalProperty.value",
+        "trackOn2": "tracks[2].physicalProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "background": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "sky": {
+          "path": [
+            1,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "earth": {
+          "path": [
+            1,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "cement": {
+          "path": [
+            1,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "grid": {
+          "path": [
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "pieLegend": {
+          "path": [
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "barGraph": {
+          "path": [
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "resetAll": {
+          "path": [
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "restartSkater": {
+          "path": [
+            1,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "speedometer": {
+          "path": [
+            1,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "controlPanel": {
+          "path": [
+            1,
+            7
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "trackLayer": {
+          "path": [
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "refLine": {
+          "path": [
+            2,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "skater": {
+          "path": [
+            2,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "skaterLeft": {
+          "path": [
+            2,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "skaterRight": {
+          "path": [
+            2,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "pieChart": {
+          "path": [
+            2,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "btnA": {
+          "path": [
+            2,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "btnB": {
+          "path": [
+            2,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "timeControls": {
+          "path": [
+            2,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "track0": {
+          "path": [
+            2,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "track1": {
+          "path": [
+            2,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "track2": {
+          "path": [
+            2,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "road0": {
+          "path": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "road1": {
+          "path": [
+            2,
+            0,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "road2": {
+          "path": [
+            2,
+            0,
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "background",
+          "mode": "visible"
+        },
+        {
+          "node": "trackLayer",
+          "mode": "opacity"
+        },
+        {
+          "node": "skater",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "grid",
+        "pieChart",
+        "refLine"
+      ],
+      "objects": [
+        {
+          "id": "skater",
+          "node": "skater",
+          "tol": 3
+        },
+        {
+          "id": "track0",
+          "node": "road0",
+          "tol": 2
+        },
+        {
+          "id": "track1",
+          "node": "road1",
+          "tol": 2
+        },
+        {
+          "id": "track2",
+          "node": "road2",
+          "tol": 2
+        },
+        {
+          "id": "track0vis",
+          "node": "track0",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "track1vis",
+          "node": "track1",
+          "prop": "visible",
+          "tol": 0
+        },
+        {
+          "id": "track2vis",
+          "node": "track2",
+          "prop": "visible",
+          "tol": 0
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "restartSkater": "restartSkater"
+      },
+      "pickYield": [
+        {
+          "node": "skater",
+          "yieldTo": [
+            "resetAll",
+            "restartSkater",
+            "controlPanel",
+            "barGraph",
+            "pieLegend",
+            "speedometer",
+            "timeControls",
+            "btnA",
+            "btnB"
+          ]
+        }
+      ],
+      "viewPaths": {
+        "skaterPictureWidth": "skaterNode.children[0].imageWidth"
+      },
+      "toggle": {
+        "corner": "top-right",
+        "dx": 0,
+        "dy": 0,
+        "anchor": {
+          "node": "controlPanel",
+          "place": "below",
+          "gap": 6
+        },
+        "portrait": {
+          "corner": "top-right",
+          "dx": 0,
+          "dy": 0
+        },
+        "landscape": {
+          "corner": "top-right",
+          "dx": 0,
+          "dy": 0,
+          "anchor": {
+            "node": "controlPanel",
+            "place": "below",
+            "gap": 6
+          },
+          "size": "small",
+          "orbit": {
+            "corner": "top-right",
+            "dx": 0,
+            "dy": 0,
+            "anchor": {
+              "node": "controlPanel",
+              "place": "below",
+              "gap": 6
+            },
+            "size": "small",
+            "back": {
+              "corner": "top-left",
+              "dx": -57,
+              "dy": 6,
+              "fraction": {
+                "x": 0.5,
+                "y": 0.237
+              }
+            },
+            "caption": {
+              "corner": "bottom-right",
+              "dx": 0,
+              "dy": -8,
+              "anchor": {
+                "node": "resetAll",
+                "place": "left",
+                "gap": 75
+              },
+              "maxWidth": 130
+            }
+          },
+          "small": {
+            "corner": "top-right",
+            "dx": 0,
+            "dy": 0,
+            "anchor": {
+              "node": "controlPanel",
+              "place": "below",
+              "gap": 6
+            },
+            "size": "small",
+            "orbit": {
+              "corner": "top-right",
+              "dx": 0,
+              "dy": 0,
+              "anchor": {
+                "node": "controlPanel",
+                "place": "below",
+                "gap": 6
+              },
+              "size": "small",
+              "back": {
+                "corner": "top-left",
+                "dx": -57,
+                "dy": 6,
+                "fraction": {
+                  "x": 0.5,
+                  "y": 0.237
+                }
+              },
+              "caption": {
+                "corner": "top-right",
+                "dx": 140,
+                "dy": 0,
+                "anchor": {
+                  "node": "controlPanel",
+                  "place": "below",
+                  "gap": 6
+                },
+                "maxWidth": 124
+              }
+            }
+          }
+        },
+        "orbit": {
+          "corner": "top-right",
+          "dx": 0,
+          "dy": 0,
+          "anchor": {
+            "node": "controlPanel",
+            "place": "below",
+            "gap": 6
+          },
+          "extras": "stacked"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "readPaths": {
+        "skaterPos": "skater.positionProperty.value",
+        "skaterY": "skater.positionProperty.value.y",
+        "skaterU": "skater.parametricPositionProperty.value",
+        "skaterAngle": "skater.angleProperty.value",
+        "skaterDir": "skater.directionProperty.value",
+        "skaterMass": "skater.massProperty.value",
+        "skaterOnTrack": "skater.trackProperty.value.physicalProperty.value",
+        "stick": "isStickingToTrackProperty.value"
+      },
+      "nodes": {
+        "view": {
+          "path": [],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "background": {
+          "path": [
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "sky": {
+          "path": [
+            1,
+            0,
+            0
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "earth": {
+          "path": [
+            1,
+            0,
+            1
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "cement": {
+          "path": [
+            1,
+            0,
+            3
+          ],
+          "sig": {
+            "kind": "shape",
+            "children": 0
+          }
+        },
+        "grid": {
+          "path": [
+            1,
+            1
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "pieLegend": {
+          "path": [
+            1,
+            2
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "barGraph": {
+          "path": [
+            1,
+            3
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "resetAll": {
+          "path": [
+            1,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "restartSkater": {
+          "path": [
+            1,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "speedometer": {
+          "path": [
+            1,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "controlPanel": {
+          "path": [
+            1,
+            7
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "trackLayer": {
+          "path": [
+            2,
+            0
+          ],
+          "sig": {
+            "kind": "node"
+          }
+        },
+        "refLine": {
+          "path": [
+            2,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "skater": {
+          "path": [
+            2,
+            3
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 3
+          }
+        },
+        "skaterLeft": {
+          "path": [
+            2,
+            3,
+            0
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "skaterRight": {
+          "path": [
+            2,
+            3,
+            1
+          ],
+          "sig": {
+            "kind": "image",
+            "children": 0
+          }
+        },
+        "pieChart": {
+          "path": [
+            2,
+            4
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 4
+          }
+        },
+        "btnA": {
+          "path": [
+            2,
+            5
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "btnB": {
+          "path": [
+            2,
+            6
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "timeControls": {
+          "path": [
+            2,
+            7
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 1
+          }
+        },
+        "toolbox": {
+          "path": [
+            1,
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "eraser": {
+          "path": [
+            8
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 2
+          }
+        },
+        "trackIcon": {
+          "path": [
+            1,
+            8,
+            1,
+            0
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 5
+          }
+        },
+        "cpIcon": {
+          "path": [
+            1,
+            8,
+            1,
+            0,
+            2
+          ],
+          "sig": {
+            "kind": "node",
+            "children": 0
+          }
+        }
+      },
+      "hide": [
+        {
+          "node": "background",
+          "mode": "visible"
+        },
+        {
+          "node": "trackLayer",
+          "mode": "layer"
+        },
+        {
+          "node": "skater",
+          "mode": "opacity"
+        }
+      ],
+      "orbitHide": [
+        "grid",
+        "pieChart",
+        "refLine"
+      ],
+      "pools": [
+        {
+          "id": "tracks",
+          "list": "tracks",
+          "parent": "trackLayer",
+          "match": "track"
+        }
+      ],
+      "objects": [
+        {
+          "id": "skater",
+          "node": "skater",
+          "tol": 3
+        },
+        {
+          "id": "tracks",
+          "pool": "tracks",
+          "tol": 3
+        }
+      ],
+      "controls": {
+        "resetAll": "resetAll",
+        "restartSkater": "restartSkater",
+        "eraser": "eraser"
+      },
+      "pickYield": [
+        {
+          "node": "skater",
+          "yieldTo": [
+            "resetAll",
+            "restartSkater",
+            "controlPanel",
+            "barGraph",
+            "pieLegend",
+            "speedometer",
+            "timeControls",
+            "btnA",
+            "btnB",
+            "toolbox",
+            "eraser"
+          ]
+        }
+      ],
+      "viewPaths": {
+        "skaterPictureWidth": "skaterNode.children[0].imageWidth"
+      },
+      "toggle": {
+        "corner": "top-right",
+        "dx": 0,
+        "dy": 0,
+        "anchor": {
+          "node": "controlPanel",
+          "place": "below",
+          "gap": 6
+        },
+        "portrait": {
+          "corner": "top-right",
+          "dx": 0,
+          "dy": 0
+        },
+        "landscape": {
+          "corner": "top-right",
+          "dx": 0,
+          "dy": 0,
+          "anchor": {
+            "node": "controlPanel",
+            "place": "below",
+            "gap": 6
+          },
+          "size": "small",
+          "orbit": {
+            "corner": "top-right",
+            "dx": 0,
+            "dy": 0,
+            "anchor": {
+              "node": "controlPanel",
+              "place": "below",
+              "gap": 6
+            },
+            "size": "small",
+            "back": {
+              "corner": "bottom-right",
+              "dx": 0,
+              "dy": 0,
+              "anchor": {
+                "node": "timeControls",
+                "place": "above",
+                "gap": 6
+              }
+            },
+            "caption": {
+              "corner": "bottom-right",
+              "dx": 0,
+              "dy": 0,
+              "anchor": {
+                "node": "toolbox",
+                "place": "above",
+                "gap": 6
+              },
+              "maxWidth": 150
+            }
+          }
+        },
+        "orbit": {
+          "corner": "top-right",
+          "dx": 0,
+          "dy": 0,
+          "anchor": {
+            "node": "controlPanel",
+            "place": "below",
+            "gap": 6
+          },
+          "extras": "stacked"
+        }
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "parabola-high-s0",
+      "add": [
+        {
+          "factory": "isPlayingProperty.set",
+          "args": [
+            false
+          ]
+        },
+        {
+          "factory": "tracks.get",
+          "args": [
+            0
+          ],
+          "as": "t"
+        },
+        {
+          "factory": "skater.placeOnTrackAt",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.06
+          ]
+        },
+        {
+          "factory": "skater.released",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.06
+          ]
+        }
+      ],
+      "screen": 0
+    },
+    {
+      "name": "parabola-mid-s0",
+      "add": [
+        {
+          "factory": "isPlayingProperty.set",
+          "args": [
+            false
+          ]
+        },
+        {
+          "factory": "tracks.get",
+          "args": [
+            0
+          ],
+          "as": "t"
+        },
+        {
+          "factory": "skater.placeOnTrackAt",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.2
+          ]
+        },
+        {
+          "factory": "skater.released",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.2
+          ]
+        }
+      ],
+      "screen": 0
+    },
+    {
+      "name": "parabola-low-s0",
+      "add": [
+        {
+          "factory": "isPlayingProperty.set",
+          "args": [
+            false
+          ]
+        },
+        {
+          "factory": "tracks.get",
+          "args": [
+            0
+          ],
+          "as": "t"
+        },
+        {
+          "factory": "skater.placeOnTrackAt",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.31
+          ]
+        },
+        {
+          "factory": "skater.released",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.31
+          ]
+        }
+      ],
+      "screen": 0
+    },
+    {
+      "name": "parabola-right-s0",
+      "add": [
+        {
+          "factory": "isPlayingProperty.set",
+          "args": [
+            false
+          ]
+        },
+        {
+          "factory": "tracks.get",
+          "args": [
+            0
+          ],
+          "as": "t"
+        },
+        {
+          "factory": "skater.placeOnTrackAt",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.55
+          ]
+        },
+        {
+          "factory": "skater.released",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.55
+          ]
+        }
+      ],
+      "screen": 0
+    },
+    {
+      "name": "air-s0",
+      "screen": 0,
+      "set": {
+        "isPlayingProperty": false,
+        "skater.positionProperty": {
+          "x": -1.2,
+          "y": 3.4
+        }
+      }
+    },
+    {
+      "name": "ramp-s0",
+      "screen": 0,
+      "set": {
+        "isPlayingProperty": false,
+        "sceneProperty": "RAMP"
+      }
+    },
+    {
+      "name": "double-well-s0",
+      "screen": 0,
+      "set": {
+        "isPlayingProperty": false,
+        "sceneProperty": "DOUBLE_WELL",
+        "skater.massProperty": 100,
+        "skater.directionProperty": "right"
+      }
+    },
+    {
+      "name": "parabola-high-s1",
+      "add": [
+        {
+          "factory": "isPlayingProperty.set",
+          "args": [
+            false
+          ]
+        },
+        {
+          "factory": "tracks.get",
+          "args": [
+            0
+          ],
+          "as": "t"
+        },
+        {
+          "factory": "skater.placeOnTrackAt",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.06
+          ]
+        },
+        {
+          "factory": "skater.released",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.06
+          ]
+        }
+      ],
+      "screen": 1
+    },
+    {
+      "name": "parabola-mid-s1",
+      "add": [
+        {
+          "factory": "isPlayingProperty.set",
+          "args": [
+            false
+          ]
+        },
+        {
+          "factory": "tracks.get",
+          "args": [
+            0
+          ],
+          "as": "t"
+        },
+        {
+          "factory": "skater.placeOnTrackAt",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.2
+          ]
+        },
+        {
+          "factory": "skater.released",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.2
+          ]
+        }
+      ],
+      "screen": 1
+    },
+    {
+      "name": "parabola-low-s1",
+      "add": [
+        {
+          "factory": "isPlayingProperty.set",
+          "args": [
+            false
+          ]
+        },
+        {
+          "factory": "tracks.get",
+          "args": [
+            0
+          ],
+          "as": "t"
+        },
+        {
+          "factory": "skater.placeOnTrackAt",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.31
+          ]
+        },
+        {
+          "factory": "skater.released",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.31
+          ]
+        }
+      ],
+      "screen": 1
+    },
+    {
+      "name": "parabola-right-s1",
+      "add": [
+        {
+          "factory": "isPlayingProperty.set",
+          "args": [
+            false
+          ]
+        },
+        {
+          "factory": "tracks.get",
+          "args": [
+            0
+          ],
+          "as": "t"
+        },
+        {
+          "factory": "skater.placeOnTrackAt",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.55
+          ]
+        },
+        {
+          "factory": "skater.released",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.55
+          ]
+        }
+      ],
+      "screen": 1
+    },
+    {
+      "name": "air-s1",
+      "screen": 1,
+      "set": {
+        "isPlayingProperty": false,
+        "skater.positionProperty": {
+          "x": -1.2,
+          "y": 3.4
+        }
+      }
+    },
+    {
+      "name": "ramp-s1",
+      "screen": 1,
+      "set": {
+        "isPlayingProperty": false,
+        "sceneProperty": "RAMP"
+      }
+    },
+    {
+      "name": "double-well-s1",
+      "screen": 1,
+      "set": {
+        "isPlayingProperty": false,
+        "sceneProperty": "DOUBLE_WELL",
+        "skater.massProperty": 100,
+        "skater.directionProperty": "right"
+      }
+    },
+    {
+      "name": "one-track-s2",
+      "screen": 2,
+      "add": [
+        {
+          "factory": "isPlayingProperty.set",
+          "args": [
+            false
+          ]
+        },
+        {
+          "factory": "createDraggableTrack",
+          "into": "tracks",
+          "set": {
+            "physicalProperty": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "riding-s2",
+      "add": [
+        {
+          "factory": "isPlayingProperty.set",
+          "args": [
+            false
+          ]
+        },
+        {
+          "factory": "createDraggableTrack",
+          "into": "tracks",
+          "set": {
+            "physicalProperty": true
+          }
+        },
+        {
+          "factory": "tracks.get",
+          "args": [
+            0
+          ],
+          "as": "t"
+        },
+        {
+          "factory": "skater.placeOnTrackAt",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.3
+          ]
+        },
+        {
+          "factory": "skater.released",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.3
+          ]
+        }
+      ],
+      "screen": 2
+    },
+    {
+      "name": "cat-air-s0",
+      "screen": 0,
+      "set": {
+        "isPlayingProperty": false,
+        "skater.positionProperty": {
+          "x": -1.2,
+          "y": 3.4
+        }
+      },
+      "viewSet": {
+        "skaterNode.selectedSkaterProperty": 6
+      }
+    },
+    {
+      "name": "dog-right-s1",
+      "screen": 1,
+      "set": {
+        "isPlayingProperty": false,
+        "skater.directionProperty": "right",
+        "skater.positionProperty": {
+          "x": 1.8,
+          "y": 2.2
+        }
+      },
+      "viewSet": {
+        "skaterNode.selectedSkaterProperty": 7
+      }
+    },
+    {
+      "name": "tools-on",
+      "set": {
+        "pieChartVisibleProperty": true,
+        "barGraphVisibleProperty": true,
+        "gridVisibleProperty": true,
+        "speedometerVisibleProperty": true,
+        "speedValueVisibleProperty": true,
+        "referenceHeightVisibleProperty": true,
+        "measuringTapeVisibleProperty": true,
+        "stopwatch.isVisibleProperty": true
+      }
+    },
+    {
+      "name": "tools-high-left-s0",
+      "screen": 0,
+      "add": [
+        {
+          "factory": "isPlayingProperty.set",
+          "args": [
+            false
+          ]
+        },
+        {
+          "factory": "tracks.get",
+          "args": [
+            0
+          ],
+          "as": "t"
+        },
+        {
+          "factory": "skater.placeOnTrackAt",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.06
+          ]
+        },
+        {
+          "factory": "skater.released",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.06
+          ]
+        }
+      ],
+      "set": {
+        "pieChartVisibleProperty": true,
+        "barGraphVisibleProperty": true,
+        "gridVisibleProperty": true,
+        "speedometerVisibleProperty": true,
+        "speedValueVisibleProperty": true,
+        "referenceHeightVisibleProperty": true,
+        "measuringTapeVisibleProperty": true,
+        "stopwatch.isVisibleProperty": true
+      }
+    },
+    {
+      "name": "tools-high-right-s0",
+      "screen": 0,
+      "add": [
+        {
+          "factory": "isPlayingProperty.set",
+          "args": [
+            false
+          ]
+        },
+        {
+          "factory": "tracks.get",
+          "args": [
+            0
+          ],
+          "as": "t"
+        },
+        {
+          "factory": "skater.placeOnTrackAt",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.655
+          ]
+        },
+        {
+          "factory": "skater.released",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.655
+          ]
+        }
+      ],
+      "set": {
+        "pieChartVisibleProperty": true,
+        "barGraphVisibleProperty": true,
+        "gridVisibleProperty": true,
+        "speedometerVisibleProperty": true,
+        "speedValueVisibleProperty": true,
+        "referenceHeightVisibleProperty": true,
+        "measuringTapeVisibleProperty": true,
+        "stopwatch.isVisibleProperty": true
+      }
+    },
+    {
+      "name": "tools-riding-s2",
+      "screen": 2,
+      "add": [
+        {
+          "factory": "isPlayingProperty.set",
+          "args": [
+            false
+          ]
+        },
+        {
+          "factory": "createDraggableTrack",
+          "into": "tracks",
+          "set": {
+            "physicalProperty": true
+          }
+        },
+        {
+          "factory": "tracks.get",
+          "args": [
+            0
+          ],
+          "as": "t"
+        },
+        {
+          "factory": "skater.placeOnTrackAt",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.3
+          ]
+        },
+        {
+          "factory": "skater.released",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.3
+          ]
+        }
+      ],
+      "set": {
+        "pieChartVisibleProperty": true,
+        "barGraphVisibleProperty": true,
+        "gridVisibleProperty": true,
+        "speedometerVisibleProperty": true,
+        "speedValueVisibleProperty": true,
+        "referenceHeightVisibleProperty": true,
+        "measuringTapeVisibleProperty": true,
+        "stopwatch.isVisibleProperty": true
+      }
+    },
+    {
+      "name": "tools-riding-b-s2",
+      "screen": 2,
+      "add": [
+        {
+          "factory": "isPlayingProperty.set",
+          "args": [
+            false
+          ]
+        },
+        {
+          "factory": "createDraggableTrack",
+          "into": "tracks",
+          "set": {
+            "physicalProperty": true
+          }
+        },
+        {
+          "factory": "tracks.get",
+          "args": [
+            0
+          ],
+          "as": "t"
+        },
+        {
+          "factory": "skater.placeOnTrackAt",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.64
+          ]
+        },
+        {
+          "factory": "skater.released",
+          "args": [
+            {
+              "$ref": "t"
+            },
+            0.64
+          ]
+        }
+      ],
+      "set": {
+        "pieChartVisibleProperty": true,
+        "barGraphVisibleProperty": true,
+        "gridVisibleProperty": true,
+        "speedometerVisibleProperty": true,
+        "speedValueVisibleProperty": true,
+        "referenceHeightVisibleProperty": true,
+        "measuringTapeVisibleProperty": true,
+        "stopwatch.isVisibleProperty": true
+      }
+    }
+  ],
+  "derived": [
+    {
+      "export": "splineAt",
+      "screen": 0,
+      "test": "tests/scenes/energy-skate-park-basics/derive.test.mjs",
+      "trend": {
+        "read": "skaterY",
+        "scene": "skater",
+        "relation": "increasing"
+      }
+    },
+    {
+      "export": "characterKind",
+      "concept": "고양이·개는 키·색만 맞춘 마네킹",
+      "when": {
+        "viewPath": "skaterPictureWidth",
+        "equals": 240
+      }
+    }
+  ],
+  "operations": [
+    {
+      "op": "drag",
+      "node": "skater",
+      "dx": 60,
+      "dy": 80,
+      "read": [
+        "skaterPos"
+      ]
+    },
+    {
+      "op": "touch",
+      "node": "skater",
+      "dx": 20,
+      "dy": 40,
+      "read": [
+        "skaterPos"
+      ]
+    },
+    {
+      "op": "pinch"
+    },
+    {
+      "op": "tab-order"
+    },
+    {
+      "op": "focus-highlight"
+    },
+    {
+      "op": "home-back"
+    },
+    {
+      "op": "screens"
+    },
+    {
+      "op": "reset-all"
+    },
+    {
+      "op": "pause"
+    },
+    {
+      "op": "zoom",
+      "na": "energy-skate-park-basics has no zoom control on any screen"
+    },
+    {
+      "op": "resize"
+    },
+    {
+      "op": "view-switch"
+    },
+    {
+      "op": "no-cover",
+      "states": [
+        "tools-on",
+        "tools-high-left-s0",
+        "tools-high-right-s0",
+        "tools-riding-s2",
+        "tools-riding-b-s2"
+      ]
+    },
+    {
+      "op": "hitbox",
+      "step": 6,
+      "tolPx": 4,
+      "maxShare": 0.04,
+      "views": [
+        {
+          "mode": "fixed"
+        }
+      ],
+      "poses": [
+        {
+          "name": "start"
+        },
+        {
+          "name": "on-parabola",
+          "screen": 0,
+          "add": [
+            {
+              "factory": "isPlayingProperty.set",
+              "args": [
+                false
+              ]
+            },
+            {
+              "factory": "tracks.get",
+              "args": [
+                0
+              ],
+              "as": "t"
+            },
+            {
+              "factory": "skater.placeOnTrackAt",
+              "args": [
+                {
+                  "$ref": "t"
+                },
+                0.06
+              ]
+            },
+            {
+              "factory": "skater.released",
+              "args": [
+                {
+                  "$ref": "t"
+                },
+                0.06
+              ]
+            }
+          ]
+        },
+        {
+          "name": "parabola-bottom",
+          "screen": 0,
+          "add": [
+            {
+              "factory": "isPlayingProperty.set",
+              "args": [
+                false
+              ]
+            },
+            {
+              "factory": "tracks.get",
+              "args": [
+                0
+              ],
+              "as": "t"
+            },
+            {
+              "factory": "skater.placeOnTrackAt",
+              "args": [
+                {
+                  "$ref": "t"
+                },
+                0.33
+              ]
+            },
+            {
+              "factory": "skater.released",
+              "args": [
+                {
+                  "$ref": "t"
+                },
+                0.33
+              ]
+            }
+          ]
+        },
+        {
+          "name": "air",
+          "screen": 0,
+          "set": {
+            "isPlayingProperty": false,
+            "skater.positionProperty": {
+              "x": -1.2,
+              "y": 3.4
+            }
+          }
+        },
+        {
+          "name": "heavy-right",
+          "screen": 0,
+          "set": {
+            "isPlayingProperty": false,
+            "skater.massProperty": 100,
+            "skater.directionProperty": "right",
+            "skater.positionProperty": {
+              "x": 1.8,
+              "y": 2.2
+            }
+          }
+        },
+        {
+          "name": "light",
+          "screen": 0,
+          "set": {
+            "isPlayingProperty": false,
+            "skater.massProperty": 25,
+            "skater.positionProperty": {
+              "x": -2.5,
+              "y": 0
+            }
+          }
+        },
+        {
+          "name": "on-parabola",
+          "screen": 1,
+          "add": [
+            {
+              "factory": "isPlayingProperty.set",
+              "args": [
+                false
+              ]
+            },
+            {
+              "factory": "tracks.get",
+              "args": [
+                0
+              ],
+              "as": "t"
+            },
+            {
+              "factory": "skater.placeOnTrackAt",
+              "args": [
+                {
+                  "$ref": "t"
+                },
+                0.5
+              ]
+            },
+            {
+              "factory": "skater.released",
+              "args": [
+                {
+                  "$ref": "t"
+                },
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "one-track",
+          "screen": 2,
+          "add": [
+            {
+              "factory": "isPlayingProperty.set",
+              "args": [
+                false
+              ]
+            },
+            {
+              "factory": "createDraggableTrack",
+              "into": "tracks",
+              "set": {
+                "physicalProperty": true
+              }
+            }
+          ]
+        },
+        {
+          "name": "riding",
+          "screen": 2,
+          "add": [
+            {
+              "factory": "isPlayingProperty.set",
+              "args": [
+                false
+              ]
+            },
+            {
+              "factory": "createDraggableTrack",
+              "into": "tracks",
+              "set": {
+                "physicalProperty": true
+              }
+            },
+            {
+              "factory": "tracks.get",
+              "args": [
+                0
+              ],
+              "as": "t"
+            },
+            {
+              "factory": "skater.placeOnTrackAt",
+              "args": [
+                {
+                  "$ref": "t"
+                },
+                0.3
+              ]
+            },
+            {
+              "factory": "skater.released",
+              "args": [
+                {
+                  "$ref": "t"
+                },
+                0.3
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
