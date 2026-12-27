@@ -4,7 +4,7 @@
 
 ## 순서
 
-1. **2D 빌드를 연다.** `build/bsshs-theme/<id>/<id>_ko.html`(없으면 `node tools/build-sim.mjs <id> --brand bsshs --theme`). 회전을 허용할지(`orbit`)는 분류표와 멈춤 0 결과(`~/.claude/plans/2026-11-05-sim-3d-realistic.md`)에서 정한 값을 따른다.
+1. **2D 빌드를 연다.** `build/bsshs-theme/<id>/<id>_ko.html`(없으면 `node tools/build-sim.mjs <id> --brand bsshs --theme`). 회전을 허용할지(`orbit`)는 장면마다 `truth.json`에 정한 값을 따른다.
 2. **노드와 모델 경로를 찾는다.** `node tools/discover-nodes.mjs <html> --screen 0 --list --set "magnet.positionProperty=x:300,y:200"`. 모델 속성 하나를 바꿔 보고 반응한 노드의 자식 번호 경로(`path`)를 출력한다. 이 도구만 모델에 쓴다(개발용 임시 페이지). 숨길 것(그림 노드, 입력이 없는 자체 캔버스), 그대로 둘 것(조작 부품, 글자), `orbitHide`로 숨길 측정 도구를 가른다.
 3. **`scenes/<id>/truth.json`을 쓴다.** 형식은 `AGENTS.md`의 「truth.json」. `readPaths`는 모델 안 경로(`magnet.positionProperty.value`), `nodes`는 2단계에서 찾은 경로와 `sig`, `hide`, `objects`(장면 물체마다 한 행), `controls`(모두 초기화 `resetAll`, 확대 `zoomIn` 등), `states`(모델을 움직여 볼 상태 둘 이상), `operations`(13가지 모두, 해당 없으면 `na: "이유"`).
 4. **`scenes/<id>/derive.mjs`를 쓴다.** 화면에 뜻이 있는 값을 계산하는 순수 함수만 내보낸다(계산이 없으면 아무것도 내보내지 않는다). 내보낸 함수마다 독립 시험 파일(`tests/scenes/<id>/<이름>.test.mjs`: 수치 적분이나 표 값과 비교, `derive.mjs`를 가져와 함수 이름을 부른다)과 `trend`를 `truth.json`의 `derived`에 적거나, 맞출 수 없으면 `concept`(화면에 「개념도 · …」가 뜬다)로 선언한다.

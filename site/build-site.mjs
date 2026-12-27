@@ -19,6 +19,7 @@ import { loadTokens, toCssVariables, fontFaces } from '../theme/index.mjs';
 import { physicsHash } from '../drawer/hash.mjs';
 import { assertExamComplete } from '../drawer/inject.mjs';
 import { listNewSimIds } from '../tools/lib/new-sims.mjs';
+import { unpublishedIds } from '../tools/lib/unpublished.mjs';
 import { loadSceneDone, SCENE_DONE_FILE } from '../kit3d/scene-list.mjs';
 import { loadStatusFile, resolveStatus } from '../drawer/status.mjs';
 import { ADAPTED_NOTICE, ATTRIBUTION, REPO_URL, WORDMARK } from '../brand/bsshs/attribution.mjs';
@@ -217,7 +218,8 @@ export async function main( argv ) {
   const exam = readJson( 'data/exam-scope.json' );
   assertExamComplete( exam.ids );
   const originals = listNewSimIds(); // the same definition of "new sim" as tools/verify.mjs
-  const allIds = [ ...sims, ...originals ].filter( id => !o.exclude.includes( id ) );
+  const held = unpublishedIds( [ ...sims, ...originals ] ); // data/unpublished.json: never on the site, whatever the arguments
+  const allIds = [ ...sims, ...originals ].filter( id => !o.exclude.includes( id ) && !held.includes( id ) );
   const titles = readJson( 'data/titles.json' );
   const units = readJson( 'data/units.json' );
   const statusFile = loadStatusFile();
@@ -265,7 +267,7 @@ export async function main( argv ) {
   for ( const id of exam.ids ) { status[ id ] = resolveStatus( statusFile[ id ], physicsHash( id ) ); }
   const sections = catalogueModel( { ids: present.map( p => p.id ), titles, units, exam, status, originals: new Set( originals ), thumbs } );
   writeFileSync( path.join( o.out, 'index.html' ), indexHtml( sections, tokens, present.length ) );
-  console.log( JSON.stringify( { out: o.out, sims: present.length, scenes: done.ids.filter( id => present.some( p => p.id === id ) ), missing, excluded: o.exclude, noDrawer: o.noDrawer.filter( id => exam.ids.includes( id ) ), thumbs: thumbs.size } ) );
+  console.log( JSON.stringify( { out: o.out, sims: present.length, scenes: done.ids.filter( id => present.some( p => p.id === id ) ), missing, excluded: o.exclude, unpublished: held, noDrawer: o.noDrawer.filter( id => exam.ids.includes( id ) ), thumbs: thumbs.size } ) );
   return { present: present.length, missing, thumbs: thumbs.size };
 }
 

@@ -17,8 +17,9 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { isMain } from './lib/cli.mjs';
 import { loadFingerprints, refreshFingerprints } from './lib/phet-logos.mjs';
-import { WORDMARK, REQUIRED_ABOUT_STRINGS, THREE_NOTICE, ADAPTED_NOTICE, MODIFIED_NOTICE } from '../brand/bsshs/attribution.mjs';
+import { WORDMARK, REQUIRED_ABOUT_STRINGS, NEW_SIM_ABOUT_STRINGS, NEW_SIM_CREDIT, THREE_NOTICE, ADAPTED_NOTICE, MODIFIED_NOTICE } from '../brand/bsshs/attribution.mjs';
 import { hasScene } from '../kit3d/inject.mjs';
+import { listNewSimIds } from './lib/new-sims.mjs';
 
 export const SCHEMA_VERSION = 1;
 const ABOUT_LABELS = [ '개요', 'About' ]; // joist menuItem.about in ko / en
@@ -83,11 +84,12 @@ const squash = s => plain( s ).replace( /\s+/g, '' );
  * because wrapped RichText may split a line across several text nodes).
  * @param {string[]} texts
  * @param {string[]} [extra] - more required strings (the three.js notice of a sim that carries the 3D kit)
+ * @param {readonly string[]} [required] - the six strings of this kind of sim (NEW_SIM_ABOUT_STRINGS for sims/)
  * @returns {string[]}
  */
-export function missingAttribution( texts, extra = [] ) {
+export function missingAttribution( texts, extra = [], required = REQUIRED_ABOUT_STRINGS ) {
   const all = squash( texts.join( '' ) );
-  return [ ...REQUIRED_ABOUT_STRINGS, ...extra ].filter( s => !all.includes( squash( s ) ) );
+  return [ ...required, ...extra ].filter( s => !all.includes( squash( s ) ) );
 }
 
 /**
@@ -102,7 +104,7 @@ export function phetMentions( entries ) {
   const seen = new Set();
   // SVG text uses no-break spaces, and wrapped About lines arrive as fragments of an attribution string.
   const norm = s => plain( s ).replace( /[\s\u00A0]+/g, ' ' ).trim();
-  const allowed = [ ...REQUIRED_ABOUT_STRINGS, ADAPTED_NOTICE ].map( norm );
+  const allowed = [ ...REQUIRED_ABOUT_STRINGS, NEW_SIM_CREDIT, ADAPTED_NOTICE ].map( norm );
   for ( const e of entries ) {
     let t = norm( e.text );
     if ( t.length >= 15 && allowed.some( a => a.includes( t ) ) ) { continue; } // a wrapped attribution line
@@ -318,6 +320,9 @@ export async function checkSim( o ) {
   const fps = loadFingerprints();
   const phetLogoShas = new Set( fps.map( f => f.sha256 ) );
 
+  // <id>.html, <id>_ko.html or …/sims/<id>: a simulation of sims/ carries its own credit line
+  const simId = path.basename( new URL( url ).pathname ).replace( /(_ko)?(\.html)?$/, '' );
+  const aboutRequired = listNewSimIds().includes( simId ) ? NEW_SIM_ABOUT_STRINGS : REQUIRED_ABOUT_STRINGS;
   const report = {
     tool: 'check-sim', schemaVersion: SCHEMA_VERSION, target: o.target, url,
     viewport: { requestedWidth: o.width, emulated: o.width !== null, innerWidth: null, innerHeight: null },
@@ -327,7 +332,7 @@ export async function checkSim( o ) {
       errors: { ok: false, uncaught: [], console: [] },
       wordmark: { ok: false, method: 'scenery-image-sha256', expected: WORDMARK, markerSha256: [], visibleMatches: 0 },
       phetLogo: { ok: false, staticHits: [], displayedHits: [], displayedImages: 0 },
-      about: { ok: false, method: 'menu-click', opened: false, missing: [ ...REQUIRED_ABOUT_STRINGS ] },
+      about: { ok: false, method: 'menu-click', opened: false, missing: [ ...aboutRequired ] },
       network: { ok: false, requests: [], external: [] },
       fonts: { ok: true, applicable: false, families: [], loaded: null, readyBeforeSim: null },
       phetName: { ok: false, method: 'pdom-and-accessible-names', scanned: 0, hits: [] },
@@ -466,7 +471,7 @@ export async function checkSim( o ) {
           // so wrapped lines join back up without sim labels in between.
           const ordered = scene.texts.filter( t => t.bounds && !before.has( key( t ) ) ).sort( ( a, b ) =>
             ( Math.abs( a.bounds.y - b.bounds.y ) > 2 ? a.bounds.y - b.bounds.y : a.bounds.x - b.bounds.x ) );
-          c.about.missing = missingAttribution( ordered.map( t => t.text ), aboutExtra );
+          c.about.missing = missingAttribution( ordered.map( t => t.text ), aboutExtra, aboutRequired );
           c.about.ok = c.about.missing.length === 0;
           await shoot( 'about' );
           await sweep(); // with the menu and the About dialog open

@@ -38,7 +38,7 @@ node tools/compare-bounds.mjs faradays-law              # 고정본과 요소 �
 (검사 대상: `theme/`, `brand/`, `tools/`의 코드. 16진 색, `rgb()`류 색 함수, 값이 적힌 `font-family:`, 토큰의 글꼴 이름).
 PhET 원본 값을 **찾는** 패턴은 정규식으로 적어서(예: `/rgb\(\s*50, …/`) 검사에 걸리지 않습니다.
 
-값의 출처는 학생 앱 BSS Drive(`~/orca/projects/BSS-Drive`, 읽기 전용)입니다: `src/app/globals.css`의 `:root`(밝은 테마)·`.dark`(어두운 테마) 변수,
+값의 출처는 학생 앱 BSS Drive(다른 저장소, 읽기 전용)입니다: `src/app/globals.css`의 `:root`(밝은 테마)·`.dark`(어두운 테마) 변수,
 `src/app/layout.tsx`의 Geist + Instrument Serif와 `tracking-[-0.02em]`. 성공·경고·위험 색은 BSS Drive가 쓰는 Tailwind v4 `green/amber/red-600`(oklch)을 sRGB 16진으로 바꾼 값입니다.
 
 | 키 | 뜻 (BSS Drive 출처) |

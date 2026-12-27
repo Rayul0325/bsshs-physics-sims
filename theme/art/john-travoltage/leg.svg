@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="157" viewBox="0 0 130 157">
+ <!-- lower leg, knee at (25, 28) -->
+ <path d="M8.5 36.4 L26.2 71.0 A15.5 15.5 0 0 0 54.7 59.2 L42.6 22.2 A18.5 18.5 0 1 0 8.5 36.4 Z" fill="{{color.inverseSurface}}"/>
+ <path d="M26.9 72.3 L51.5 111.3 A10.0 10.0 0 0 0 69.5 102.8 L54.7 59.0 A15.5 15.5 0 1 0 26.9 72.3 Z" fill="{{color.inverseSurface}}"/>
+ <path d="M51.4 113.0 L64.5 135.5 A11.0 11.0 0 1 0 83.0 123.7 L68.2 102.3 A10.0 10.0 0 0 0 51.4 113.0 Z" fill="{{color.textSubtle}}"/>
+ <path d="M79.7 139.4 L120.9 114.4 A7.5 7.5 0 0 0 114.1 101.1 L69.7 119.9 A11.0 11.0 0 1 0 79.7 139.4 Z" fill="{{color.textSubtle}}"/>
+</svg>

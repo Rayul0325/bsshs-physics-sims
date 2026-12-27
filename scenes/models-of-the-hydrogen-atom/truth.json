@@ -41,7 +41,7 @@
           "dx": 0,
           "dy": 0,
           "back": { "corner": "bottom-right", "anchor": { "node": "resetAll", "place": "above", "gap": 8 } },
-          "caption": { "corner": "bottom-right", "anchor": { "node": "resetAll", "place": "left", "gap": 8 }, "maxWidth": 320 }
+          "caption": { "corner": "top-left", "anchor": { "node": "lightControls", "place": "right", "gap": 16 }, "maxWidth": 320 }
         },
         "portrait": { "corner": "bottom-right", "dx": 0, "dy": 24 },
         "landscape": {
@@ -895,16 +895,18 @@
       "index": 1,
       "toggle": {
         "corner": "top-left",
-        "dx": 0,
+        "dx": -40,
         "dy": 0,
-        "anchor": { "node": "modelPanel", "place": "below", "gap": 10 },
+        "size": "small",
+        "anchor": { "node": "boxH", "place": "above", "gap": 8 },
         "orbit": {
           "corner": "top-left",
-          "dx": 0,
+          "dx": -40,
           "dy": 0,
-          "anchor": { "node": "modelPanel", "place": "below", "gap": 10 },
-          "back": { "corner": "bottom-right", "anchor": { "node": "resetAll", "place": "above", "gap": 8 } },
-          "caption": { "corner": "bottom-right", "anchor": { "node": "resetAll", "place": "left", "gap": 8 }, "maxWidth": 320 }
+          "size": "small",
+          "anchor": { "node": "boxH", "place": "above", "gap": 8 },
+          "back": { "corner": "bottom-left", "anchor": { "node": "lightControls", "place": "right", "gap": 16 } },
+          "caption": { "corner": "top-left", "anchor": { "node": "lightControls", "place": "right", "gap": 16 }, "maxWidth": 320 }
         },
         "portrait": { "corner": "bottom-right", "dx": 0, "dy": 24 },
         "landscape": {
@@ -1856,6 +1858,20 @@
           "name": "spectrometer-open",
           "viewSet": {
             "children[1].children[9].children[1].expandedProperty": true
+          }
+        },
+        {
+          "name": "transitions-table-open-spectra",
+          "screen": 0,
+          "viewSet": {
+            "children[1].children[11].visibleProperty": true
+          }
+        },
+        {
+          "name": "transitions-table-open",
+          "screen": 1,
+          "viewSet": {
+            "children[1].children[12].visibleProperty": true
           }
         }
       ],

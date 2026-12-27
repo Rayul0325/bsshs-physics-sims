@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="238" height="513" viewBox="0 0 238 513">
+ <!-- student in profile, new flat drawing -->
+ <path d="M73.2 279.0 L56.6 395.2 A17.6 17.6 0 0 0 91.3 401.9 L119.3 288.0 A23.5 23.5 0 1 0 73.2 279.0 Z" fill="{{color.inverseSurface}}"/>
+ <path d="M57.9 392.4 L37.1 457.2 A12.9 12.9 0 0 0 61.2 466.6 L89.6 404.8 A17.1 17.1 0 1 0 57.9 392.4 Z" fill="{{color.inverseSurface}}"/>
+ <path d="M44.7 476.5 L94.1 476.5 A8.2 8.2 0 0 0 94.5 460.0 L45.2 457.7 A9.4 9.4 0 1 0 44.7 476.5 Z" fill="{{color.textSubtle}}"/>
+ <path d="M159.5 116.8 L186.8 80.8 A12.9 12.9 0 0 0 166.6 64.6 L137.4 99.1 A14.1 14.1 0 1 0 159.5 116.8 Z" fill="{{sim.physics.insulator}}"/>
+ <path d="M163.9 49.7 L171.5 66.0 A22.4 22.4 0 0 0 213.7 60.7 L217.1 43.0 A28.2 28.2 0 1 0 163.9 49.7 Z" fill="{{sim.physics.insulator}}"/>
+ <path d="M215.3 40.0 L224.7 54.1 L212.9 56.5 Z" fill="{{sim.physics.insulator}}"/>
+ <path d="M216.5 28.2 C207.1 0.0 164.7 -2.4 160.0 30.6 C157.6 49.4 162.4 63.5 169.4 68.2 C176.5 47.1 185.9 28.2 216.5 28.2 Z" fill="{{color.text}}"/>
+ <path d="M53.7 114.9 L31.3 195.9 A50.6 50.6 0 0 0 127.4 227.0 L156.6 148.2 A54.1 54.1 0 1 0 53.7 114.9 Z" fill="{{color.textMuted}}"/>
+ <path d="M52.1 103.4 L32.3 155.0 A43.5 43.5 0 1 0 115.2 180.8 L128.3 127.1 A40.0 40.0 0 0 0 52.1 103.4 Z" fill="{{color.textMuted}}"/>
+ <path d="M32.8 270.5 L55.9 307.2 A42.4 42.4 0 0 0 134.0 281.2 L130.4 238.0 A52.9 52.9 0 1 0 32.8 270.5 Z" fill="{{color.textMuted}}"/>
+ <path d="M71.8 172.2 L75.3 272.2 A47.1 47.1 0 1 0 169.3 267.8 L163.5 167.9 A45.9 45.9 0 0 0 71.8 172.2 Z" fill="{{color.textMuted}}"/>
+ <path d="M137.7 122.0 L165.6 92.0 A14.1 14.1 0 0 0 154.5 68.3 L113.5 70.6 A30.6 30.6 0 1 0 137.7 122.0 Z" fill="{{color.textMuted}}"/>
+ <path d="M162.4 152.9 L164.7 296.5" stroke="{{color.textSubtle}}" stroke-width="3" fill="none"/>
+ <path d="M119.1 109.2 L127.3 158.0 A16.5 16.5 0 0 0 160.0 154.9 L158.8 105.4 A20.0 20.0 0 1 0 119.1 109.2 Z" fill="{{color.textMuted}}"/>
+</svg>

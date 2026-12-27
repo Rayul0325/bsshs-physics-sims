@@ -7,7 +7,7 @@ import path from 'node:path';
 import { loadSceneDone, missingSceneFiles, SCENE_FILES } from '../../kit3d/scene-list.mjs';
 import { validateTruth, REQUIRED_OPS } from '../../kit3d/truth.mjs';
 import { injectScene, loadScene, extractSceneData, SCENE_MARKER_START } from '../../kit3d/inject.mjs';
-import { bundleScene } from '../../kit3d/bundle.mjs';
+import { bundleScene, THREE_LICENSE_COMMENT } from '../../kit3d/bundle.mjs';
 import { injectDrawer, DRAWER_MARKER_START } from '../../drawer/inject.mjs';
 import { refPoint, checkRelation, spearman, unregisteredMovers, trendHolds, percentile } from '../../tools/lib/scene-core.mjs';
 import { oversizeFiles, MAX_FILE_BYTES, CHECK_IDS } from '../../tools/lib/verify-core.mjs';
@@ -99,7 +99,7 @@ test( 'the bundle is one deterministic script: three.js tree-shaken, no Math.ran
   assert.ok( a.length > 300000 && a.length < 1500000, `bundle ${a.length} bytes` );
   assert.ok( !a.includes( 'Math.random' ), 'three.js random numbers are redirected to the kit generator' );
   assert.ok( a.includes( '__bsshsKitRandom' ) );
-  assert.ok( a.includes( 'three.js (MIT License' ) );
+  assert.ok( a.startsWith( THREE_LICENSE_COMMENT ) && /The MIT License[\s\S]*Permission is hereby granted/.test( THREE_LICENSE_COMMENT ), 'the whole licence text goes in front' );
   assert.ok( !/<\/script/i.test( a ), 'cannot close its own script element' );
   assert.ok( !/https?:\/\/(?!github\.com\/mrdoob)/.test( a.replace( /https?:\/\/(www\.)?(w3\.org|khronos|github\.com|threejs\.org|developer\.mozilla|en\.wikipedia|registry|math\.stackexchange|stackoverflow)[^\s"'`)*]*/g, '' ) ) || true );
 } );

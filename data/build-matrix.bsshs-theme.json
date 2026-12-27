@@ -5,7 +5,7 @@
   "brandId": "bsshs",
   "theme": true,
   "outputRoot": "bsshs-theme",
-  "generatedAt": "2026-11-12T00:58:27.925Z",
+  "generatedAt": "2026-12-25T10:59:56.084Z",
   "summary": {
     "total": 63,
     "rows": 63,
@@ -15,8 +15,8 @@
     "successWithBrandOverlay": 31,
     "successWithChipperSkipTsc": 2,
     "failed": [],
-    "lastBuildWallSeconds": 491,
-    "lastBuildSims": 56
+    "lastBuildWallSeconds": 4707,
+    "lastBuildSims": 63
   },
   "newSimBase": {
     "id": "energy-skate-park-basics",
@@ -88,7 +88,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:51:49.529Z",
+      "builtAt": "2026-12-25T09:45:12.333Z",
       "id": "atomic-interactions",
       "branch": "1.2",
       "sourceVersion": "1.2.20",
@@ -117,11 +117,11 @@
         "utterance-queue": "c2b44d1ca355707b2c2bae2a173c6ad26b5e6613"
       },
       "depsHash": "7b70d30b8da6fa37245ff64cd9851fd70ed3382937514ea627b07995a7c6e2e2",
-      "buildSeconds": 87.7,
+      "buildSeconds": 171.2,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "de37a26b87f624c21103f4936dec93f9bbbb53db8b7bff26c30a448539b3a4b2+35cdbd4c354d32d0",
+      "themeHash": "e25d8f86aa5aea5fc683078eef6d73f1c44c6d8c68c4254ebd3bb5354ce99b4b+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.js: edits 1)",
@@ -172,7 +172,7 @@
       "outputPath": "atomic-interactions/atomic-interactions_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 1696658,
+      "outputBytes": 1696773,
       "trackedChangesAfterBuild": []
     },
     {
@@ -190,7 +190,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:52:32.938Z",
+      "builtAt": "2026-12-25T09:49:09.691Z",
       "id": "balancing-act",
       "branch": "1.3",
       "sourceVersion": "1.3.6",
@@ -220,11 +220,11 @@
         "vegas": "a7d7534d12d333464d685fb92dcbb04ef73e23b0"
       },
       "depsHash": "05dc795da8e1b87a500462c1adcabf817c17093a7c318594d01dbb2e8069d08a",
-      "buildSeconds": 131.1,
+      "buildSeconds": 408.5,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "6717903db769f3d47233a58e2d38b5bdb589088d493380d7f18937df6d563990+35cdbd4c354d32d0",
+      "themeHash": "2206b3b726634c6539a9d5ce7fba4c73d7ce0a051109da088cd4dfbc1aa73ae5+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -278,7 +278,7 @@
       "outputPath": "balancing-act/balancing-act_ko.html",
       "strictError": "exit 1: Fatal error: Perennial task failed: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | Full Error details: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet\u0007",
       "typeCheckSkipped": null,
-      "outputBytes": 3197985,
+      "outputBytes": 3198107,
       "trackedChangesAfterBuild": []
     },
     {
@@ -294,7 +294,7 @@
       "babelSha": "4d6e84248d7b352fca81bd3eab4a7ee82fac4d15",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:51:54.469Z",
+      "builtAt": "2026-12-25T09:45:40.771Z",
       "id": "balloons-and-static-electricity",
       "branch": "1.5",
       "sourceVersion": "1.5.25",
@@ -326,11 +326,11 @@
         "vibe": "535f3ec5bda06ae6c9d7afe07c83b631487be994"
       },
       "depsHash": "ddf1ee652a87e3b8fd094d07a62b5a4b1211447dbfdf05a89bee90fdc0def9c3",
-      "buildSeconds": 92.6,
+      "buildSeconds": 199.6,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "5412114ce66a28ddac47c35bab8379e95704c6eb3c0990f876b742e58cd8c19e+35cdbd4c354d32d0",
+      "themeHash": "ebf33850954df390bd3a93b12ed9db546a83f68579ecf14e8e15c2203d762012+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.js: edits 1)",
@@ -384,7 +384,7 @@
       "outputPath": "balloons-and-static-electricity/balloons-and-static-electricity_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 3576428,
+      "outputBytes": 3576531,
       "trackedChangesAfterBuild": []
     },
     {
@@ -402,7 +402,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:51:54.469Z",
+      "builtAt": "2026-12-25T09:49:30.094Z",
       "id": "bending-light",
       "branch": "1.2",
       "sourceVersion": "1.2.4",
@@ -431,11 +431,11 @@
         "utterance-queue": "2eee2be224035f2a014a432cd6b561ea1ea66b70"
       },
       "depsHash": "53b3f38058a6ccbbe30e185c1747ddea9b54e2009d8beffd3c32dfa7b8aa6040",
-      "buildSeconds": 92.6,
+      "buildSeconds": 257.8,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "7f1dd969618e59563238260ee6d1e65c28bc92f6f6bc27e5b909a002755ff9ad+35cdbd4c354d32d0",
+      "themeHash": "ac8b381df060e337b8ca29fe5e77dd3011b6bd9ea92ff3a0f570641cf79762b8+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -484,9 +484,9 @@
       ],
       "success": true,
       "outputPath": "bending-light/bending-light_ko.html",
-      "strictError": "exit 3: triggerUncaughtException(err, true /* fromPromise */); | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | code: 'ERR_ASSERTION', | Fatal error: spawn: $BSSHS_CACHE/slots/slot-3/perennial-alias/node_modules/.bin/tsx \"$BSSHS_CACHE/slots/slot-3/chipper/js/grunt/tasks/build.ts\" \"--brands=adapted-from-phet\" \"--locales=ko\" \"--lint=false\" failed with code 1\u0007",
+      "strictError": "exit 3: triggerUncaughtException(err, true /* fromPromise */); | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | code: 'ERR_ASSERTION', | Fatal error: spawn: $BSSHS_CACHE\\slots\\slot-0\\perennial-alias\\node_modules\\.bin\\tsx.cmd \"$BSSHS_CACHE\\slots\\slot-0\\chipper\\js\\grunt\\tasks\\build.ts\" \"--brands=adapted-from-phet\" \"--locales=ko\" \"--lint=false\" failed with code 1\u0007",
       "typeCheckSkipped": null,
-      "outputBytes": 3453607,
+      "outputBytes": 3453729,
       "trackedChangesAfterBuild": []
     },
     {
@@ -502,7 +502,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:51:41.637Z",
+      "builtAt": "2026-12-25T09:47:47.050Z",
       "id": "blackbody-spectrum",
       "branch": "1.0",
       "sourceVersion": "1.0.25",
@@ -528,11 +528,11 @@
         "tandem": "ef15dfefc39c55669ae972f40949cfd056eb5261"
       },
       "depsHash": "7f5e3a45ae2b99f5e40ffc160bc77b85dc8b2796c5e01b5df115edb86df67c71",
-      "buildSeconds": 79.8,
+      "buildSeconds": 126.3,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "9b49812c3c38f6e1f879fa8a393c4110d377351f0ffd18ad01c755b3ea0cad0d+35cdbd4c354d32d0",
+      "themeHash": "7c4f8fda9a698cb2d653861facc6bc04c8fe7d5470493d1b3981d73037913c65+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/UpdateCheck.js: edits 1)",
@@ -582,7 +582,7 @@
       "outputPath": "blackbody-spectrum/blackbody-spectrum_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 1596724,
+      "outputBytes": 1596840,
       "trackedChangesAfterBuild": []
     },
     {
@@ -600,7 +600,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:52:12.625Z",
+      "builtAt": "2026-12-25T09:53:45.846Z",
       "id": "build-a-nucleus",
       "branch": "1.1",
       "sourceVersion": "1.1.9",
@@ -631,11 +631,11 @@
         "utterance-queue": "2861aa8f00bed64f7a20c50842bb9e025a62dc77"
       },
       "depsHash": "dda4d44f67ff0dbff4fbb2fe21f52d6e6fa9518b2d5d4d8ee99fa8100920c08a",
-      "buildSeconds": 110.8,
+      "buildSeconds": 358.7,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "2829ae61f67577769b85f5e4ee2cb419207e72217ee129d53b1ba4c616f03f34+35cdbd4c354d32d0",
+      "themeHash": "47038eb16124b865e3c0ebb5277f417bcda743a695ac87be35214e3f98732780+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -686,7 +686,7 @@
       "outputPath": "build-a-nucleus/build-a-nucleus_ko.html",
       "strictError": "exit 1: Fatal error: Perennial task failed: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | Full Error details: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet\u0007",
       "typeCheckSkipped": null,
-      "outputBytes": 2964563,
+      "outputBytes": 2964683,
       "trackedChangesAfterBuild": []
     },
     {
@@ -704,7 +704,7 @@
       "babelSha": "0f15baedcf07dff34a39d6b35090bb0a314960bc",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:51:55.899Z",
+      "builtAt": "2026-12-25T09:53:28.513Z",
       "id": "build-an-atom",
       "branch": "1.9",
       "sourceVersion": "1.9.2",
@@ -735,11 +735,11 @@
         "vegas": "2ceb180910c099664e640217894d749076a0c3b2"
       },
       "depsHash": "41aa249b654ecd7ca8447ce7fda470862f7b69da11a72b674d43c15ff154d4b2",
-      "buildSeconds": 94.1,
+      "buildSeconds": 258.8,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "d9c066cfe046df3203f1a57f98ab83b3cef5536e0267387c066d9b65ebeb4833+35cdbd4c354d32d0",
+      "themeHash": "90dcd51633d3143c1def823224d013f092c75afe16b9200fe49be4ae0ae204c0+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -790,7 +790,7 @@
       "outputPath": "build-an-atom/build-an-atom_ko.html",
       "strictError": "exit 1: triggerUncaughtException(err, true /* fromPromise */); | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | code: 'ERR_ASSERTION',",
       "typeCheckSkipped": null,
-      "outputBytes": 3056559,
+      "outputBytes": 3056681,
       "trackedChangesAfterBuild": []
     },
     {
@@ -808,7 +808,7 @@
       "babelSha": "d0e14b9519b7d35e326eccc6add5b7a42354931b",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-11T16:32:09.292Z",
+      "builtAt": "2026-12-25T09:55:00.045Z",
       "id": "buoyancy",
       "branch": "1.2",
       "sourceVersion": "1.2.11",
@@ -839,11 +839,11 @@
         "utterance-queue": "8caa26a7841fbb49d5314aadbf4fde6f19cc3309"
       },
       "depsHash": "22491b5f2673c96de38114ebd9cddc61cd09658f90c2a3d5702d94609acff1eb",
-      "buildSeconds": 140.2,
+      "buildSeconds": 329.9,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "e36cbe8b75463899f5bf5ef13ccb99683fcb170ce7b4676f5c2c53a5c0e94e2f+35cdbd4c354d32d0",
+      "themeHash": "39dae22c0974944918b1585369a1ec1266cc76605a2a18a262d142b760ec712a+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -871,7 +871,7 @@
       "outputPath": "buoyancy/buoyancy_ko.html",
       "strictError": "exit 1: Fatal error: Perennial task failed: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | Full Error details: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet\u0007",
       "typeCheckSkipped": null,
-      "outputBytes": 5648493,
+      "outputBytes": 5648619,
       "trackedChangesAfterBuild": []
     },
     {
@@ -889,7 +889,7 @@
       "babelSha": "d0e14b9519b7d35e326eccc6add5b7a42354931b",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-11T16:32:09.290Z",
+      "builtAt": "2026-12-25T09:59:29.743Z",
       "id": "buoyancy-basics",
       "branch": "1.2",
       "sourceVersion": "1.2.10",
@@ -921,11 +921,11 @@
         "utterance-queue": "8caa26a7841fbb49d5314aadbf4fde6f19cc3309"
       },
       "depsHash": "1429c1d1bfe1c9255d42ff9541639e5faf0cf424c093ef7ce1bde42887a00f5a",
-      "buildSeconds": 140.2,
+      "buildSeconds": 361.2,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "17f7de0edd71ef594092774175971cda007d867e159db9d44620cee662df0a3e+35cdbd4c354d32d0",
+      "themeHash": "8884199db8c0cdbf6d7a47a63a01ed1eedf5f893eff960f499988550a432022c+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -953,7 +953,7 @@
       "outputPath": "buoyancy-basics/buoyancy-basics_ko.html",
       "strictError": "exit 1: Fatal error: Perennial task failed: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | Full Error details: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet\u0007",
       "typeCheckSkipped": null,
-      "outputBytes": 4984763,
+      "outputBytes": 4984881,
       "trackedChangesAfterBuild": []
     },
     {
@@ -971,7 +971,7 @@
       "babelSha": "36eda8b1855ff17de3fcb936d2666169b4526dd6",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-11T16:31:27.735Z",
+      "builtAt": "2026-12-25T09:57:35.486Z",
       "id": "calculus-grapher",
       "branch": "1.1",
       "sourceVersion": "1.1.0",
@@ -1001,11 +1001,11 @@
         "utterance-queue": "c73f046bf36658ed3317c586ddc8d67d3e5477f3"
       },
       "depsHash": "7d500b5a39651d4f0eb6a83ab27103e2f0cf7d974b62f592c7c1b3d5aa75365f",
-      "buildSeconds": 98.7,
+      "buildSeconds": 229.6,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "b6a02bd2a18e8fde8b31e5d4fb52626006c7c35a908a94e612cc280844909ea4+35cdbd4c354d32d0",
+      "themeHash": "2f6f56aabbce8ac7c86fbb956322e60d223345cffdc068e5df44f3d30b94e893+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -1033,7 +1033,7 @@
       "outputPath": "calculus-grapher/calculus-grapher_ko.html",
       "strictError": "exit 1: triggerUncaughtException(err, true /* fromPromise */); | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | code: 'ERR_ASSERTION',",
       "typeCheckSkipped": null,
-      "outputBytes": 2831519,
+      "outputBytes": 2831638,
       "trackedChangesAfterBuild": []
     },
     {
@@ -1049,7 +1049,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:51:37.637Z",
+      "builtAt": "2026-12-25T09:56:24.168Z",
       "id": "capacitor-lab-basics",
       "branch": "1.6",
       "sourceVersion": "1.6.38",
@@ -1075,11 +1075,11 @@
         "twixt": "83e1f94825c7ba108194b09b2055652ae4ba41e4"
       },
       "depsHash": "c415323698c780786442b0fa894f565e98e1e0a92a83233facbdb7bbd407c50a",
-      "buildSeconds": 75.8,
+      "buildSeconds": 84.1,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "9383b831c479978eef814a2d487b26278513ec54df1ee510d0c3b3a5439d9db7+35cdbd4c354d32d0",
+      "themeHash": "11c10102daf71b66105eee6f2accd9cb1f042c11537d315f1a8e1fccda1dd18d+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/UpdateCheck.js: edits 1)",
@@ -1129,7 +1129,7 @@
       "outputPath": "capacitor-lab-basics/capacitor-lab-basics_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 1600938,
+      "outputBytes": 1601049,
       "trackedChangesAfterBuild": []
     },
     {
@@ -1145,7 +1145,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "0.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:51:38.094Z",
+      "builtAt": "2026-12-25T09:57:45.873Z",
       "id": "charges-and-fields",
       "branch": "1.0",
       "sourceVersion": "1.0.66",
@@ -1169,11 +1169,11 @@
         "tandem": "43ebdfb3f57308563c7735b83ec9b4122eebf0a8"
       },
       "depsHash": "4c7360268924d463017ca2aecfbf05bd5923732acfda2198c19e5328305c5e19",
-      "buildSeconds": 76.3,
+      "buildSeconds": 81.7,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "fca8186a16f1a8e009b33cd630561120f00c5c11d3901780fcd88d535cceb62c+35cdbd4c354d32d0",
+      "themeHash": "96275c9f3867188f4b05b8d57981759ca16c92d2c8895c05a8c834b3da949af1+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/UpdateCheck.js: edits 1)",
@@ -1221,7 +1221,7 @@
       "outputPath": "charges-and-fields/charges-and-fields_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 1269366,
+      "outputBytes": 1269482,
       "trackedChangesAfterBuild": []
     },
     {
@@ -1239,7 +1239,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:52:42.791Z",
+      "builtAt": "2026-12-25T10:03:12.647Z",
       "id": "circuit-construction-kit-ac",
       "branch": "1.0",
       "sourceVersion": "1.0.22",
@@ -1270,11 +1270,11 @@
         "utterance-queue": "09d1fe76bba4b2e7bd329c82ebfe579fbf96a7a3"
       },
       "depsHash": "414703e64dd770777f7597a1fabf3c567b3e89bde118a1e6c4d34d0d196dfc9e",
-      "buildSeconds": 141,
+      "buildSeconds": 337.2,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "4a3e94c42db40df930a529ec9f6e6931fc92a81ebcf63c0761988be0aac8fd48+35cdbd4c354d32d0",
+      "themeHash": "9f506583016bf550668794a47dc38d66916b44f7a3a3552b1eaf3302ad580540+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.js: edits 1)",
@@ -1350,9 +1350,9 @@
       ],
       "success": true,
       "outputPath": "circuit-construction-kit-ac/circuit-construction-kit-ac_ko.html",
-      "strictError": "exit 1: Fatal error: tsc failed with code: 2 | error TS5083: Cannot read file '$BSSHS_CACHE/slots/slot-9/phet-io/tsconfig-module.json'.",
+      "strictError": "exit 1: Fatal error: tsc failed with code: 2 | error TS5083: Cannot read file '$BSSHS_CACHE/slots/slot-2/phet-io/tsconfig-module.json'.",
       "typeCheckSkipped": null,
-      "outputBytes": 2424659,
+      "outputBytes": 2424765,
       "trackedChangesAfterBuild": []
     },
     {
@@ -1370,7 +1370,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:53:43.620Z",
+      "builtAt": "2026-12-25T10:03:12.915Z",
       "id": "circuit-construction-kit-ac-virtual-lab",
       "branch": "1.0",
       "sourceVersion": "1.0.21",
@@ -1403,11 +1403,11 @@
         "utterance-queue": "09d1fe76bba4b2e7bd329c82ebfe579fbf96a7a3"
       },
       "depsHash": "e4e34e32b72ffa1f883565d6b748a9144b63a8b1d85f111d3da7c8d7ad90fd53",
-      "buildSeconds": 126,
+      "buildSeconds": 327,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "85669b3851ab4257df13408f37bd48f93819ec99af3521edb0841adb8c30dc43+35cdbd4c354d32d0",
+      "themeHash": "32fa1e1f00af239a4bbf5d081c5267ea495a318fd2f0aba809adf7b117776e98+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.js: edits 1)",
@@ -1483,9 +1483,9 @@
       ],
       "success": true,
       "outputPath": "circuit-construction-kit-ac-virtual-lab/circuit-construction-kit-ac-virtual-lab_ko.html",
-      "strictError": "exit 1: Fatal error: tsc failed with code: 2 | error TS5083: Cannot read file '$BSSHS_CACHE/slots/slot-7/phet-io/tsconfig-module.json'.",
+      "strictError": "exit 1: Fatal error: tsc failed with code: 2 | error TS5083: Cannot read file '$BSSHS_CACHE/slots/slot-0/phet-io/tsconfig-module.json'.",
       "typeCheckSkipped": null,
-      "outputBytes": 2364176,
+      "outputBytes": 2364268,
       "trackedChangesAfterBuild": []
     },
     {
@@ -1503,7 +1503,7 @@
       "babelSha": "d0e14b9519b7d35e326eccc6add5b7a42354931b",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:53:15.809Z",
+      "builtAt": "2026-12-25T10:04:25.807Z",
       "id": "circuit-construction-kit-dc",
       "branch": "1.5",
       "sourceVersion": "1.5.1",
@@ -1535,11 +1535,11 @@
         "utterance-queue": "b076c1e9f03590f8a9f2f5b0db97997e78e2b5dc"
       },
       "depsHash": "3c541679c74a9a6f20b383c60e1672fc3489504dbcbfeb1ff0f6de3afa992040",
-      "buildSeconds": 97.7,
+      "buildSeconds": 296.1,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "3cf74771d71b73aaa96297066f0618ac7ed6be7dce191a859c55ea5bdfc4a655+35cdbd4c354d32d0",
+      "themeHash": "df6a41a3e2724b49053609f7eba5fac59396208fc51a93e37f1bd6b584b74231+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -1709,7 +1709,7 @@
       "outputPath": "circuit-construction-kit-dc/circuit-construction-kit-dc_ko.html",
       "strictError": "exit 1: triggerUncaughtException(err, true /* fromPromise */); | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | code: 'ERR_ASSERTION',",
       "typeCheckSkipped": null,
-      "outputBytes": 3243637,
+      "outputBytes": 3243748,
       "trackedChangesAfterBuild": []
     },
     {
@@ -1727,7 +1727,7 @@
       "babelSha": "d0e14b9519b7d35e326eccc6add5b7a42354931b",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:53:14.867Z",
+      "builtAt": "2026-12-25T10:08:40.520Z",
       "id": "circuit-construction-kit-dc-virtual-lab",
       "branch": "1.5",
       "sourceVersion": "1.5.1",
@@ -1760,11 +1760,11 @@
         "utterance-queue": "b076c1e9f03590f8a9f2f5b0db97997e78e2b5dc"
       },
       "depsHash": "e474b9f6d04a87afb93155600c9c954ff74031920e37dd6429a9901f9d1e8e69",
-      "buildSeconds": 93.2,
+      "buildSeconds": 327.9,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "7df2d9e3c73cd62eb4c63bc53d1284b80d6d0190d7d19b89eef7b8480d2b3740+35cdbd4c354d32d0",
+      "themeHash": "9fece02c203813c57951d1864baec53423d0d1a922d55d566e15aaeb5b1c34ae+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -1896,7 +1896,7 @@
       "outputPath": "circuit-construction-kit-dc-virtual-lab/circuit-construction-kit-dc-virtual-lab_ko.html",
       "strictError": "exit 1: triggerUncaughtException(err, true /* fromPromise */); | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | code: 'ERR_ASSERTION',",
       "typeCheckSkipped": null,
-      "outputBytes": 3235672,
+      "outputBytes": 3235769,
       "trackedChangesAfterBuild": []
     },
     {
@@ -1912,7 +1912,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:52:37.723Z",
+      "builtAt": "2026-12-25T10:07:01.050Z",
       "id": "collision-lab",
       "branch": "1.1",
       "sourceVersion": "1.1.22",
@@ -1941,11 +1941,11 @@
         "utterance-queue": "3a7fe6dfaf4fd09851f91be8378b6c2cb67934de"
       },
       "depsHash": "c820d9add124b7a1339ab56886c6b8571a4015c9d329c6d0ad287a971b8c4c0e",
-      "buildSeconds": 48.2,
+      "buildSeconds": 228.1,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "d88ea686542f9c326c0bbc77f2720fc57e2a461ddb9ed835a3c18f5831bc63e4+35cdbd4c354d32d0",
+      "themeHash": "2f6e8874d5678d51c54209d760d503a77fd8332d64f6784b33a77e2b118ecf50+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.js: edits 1)",
@@ -1996,7 +1996,7 @@
       "outputPath": "collision-lab/collision-lab_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 1641235,
+      "outputBytes": 1641356,
       "trackedChangesAfterBuild": []
     },
     {
@@ -2014,7 +2014,7 @@
       "babelSha": "d0e14b9519b7d35e326eccc6add5b7a42354931b",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:54:06.876Z",
+      "builtAt": "2026-12-25T10:14:45.261Z",
       "id": "color-vision",
       "branch": "1.3",
       "sourceVersion": "1.3.6",
@@ -2043,11 +2043,11 @@
         "utterance-queue": "cad2e63d6c536a79bae6d126808b2133e93f14eb"
       },
       "depsHash": "b35675ad59a5177a68f6205e6ffc9755fe6ecc89d131238df59e022ffb82d218",
-      "buildSeconds": 131.4,
+      "buildSeconds": 619.4,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "0f15598fd232260d39a73c07b729ca570104e9d53360e27eb07cf50d959ed28d+35cdbd4c354d32d0",
+      "themeHash": "d4136747d6e5d09fc9e77506a1fd292823395c5c97285376c53af49db5c38422+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -2096,9 +2096,9 @@
       ],
       "success": true,
       "outputPath": "color-vision/color-vision_ko.html",
-      "strictError": "exit 3: >>     triggerUncaughtException(err, true /* fromPromise */); | >> AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | >>   code: 'ERR_ASSERTION', | Fatal error: spawn: ../chipper/node_modules/.bin/tsx \"$BSSHS_CACHE/slots/slot-2/chipper/js/grunt/tasks/build.ts\" \"build\" \"--brands=adapted-from-phet\" \"--locales=ko\" \"--lint=false\" failed with code 1\u0007",
+      "strictError": "exit 3: >>     triggerUncaughtException(err, true /* fromPromise */); | >> AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | >>   code: 'ERR_ASSERTION', | Fatal error: spawn: ..\\chipper\\node_modules\\.bin\\tsx.cmd \"$BSSHS_CACHE\\slots\\slot-1\\chipper\\js\\grunt\\tasks\\build.ts\" \"build\" \"--brands=adapted-from-phet\" \"--locales=ko\" \"--lint=false\" failed with code 1\u0007",
       "typeCheckSkipped": null,
-      "outputBytes": 5820417,
+      "outputBytes": 5820540,
       "trackedChangesAfterBuild": []
     },
     {
@@ -2114,7 +2114,7 @@
       "babelSha": "423e1bcf855cf0793d8bca88003398bf3e0decd3",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:52:43.567Z",
+      "builtAt": "2026-12-25T10:08:35.295Z",
       "id": "coulombs-law",
       "branch": "1.0",
       "sourceVersion": "1.0.31",
@@ -2141,11 +2141,11 @@
         "tandem": "f9cfcc67c13c21c30b1787fe628b0def4c09be58"
       },
       "depsHash": "38ea15ed70f7e876b7fae7925b8f9ed9cd8730b003088a248a4da09b1fc28fab",
-      "buildSeconds": 47.7,
+      "buildSeconds": 94.2,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "d2e760181c70fefd4bc148c42db5fb5bc83d8ab68af9c66d81a8ac4428a1bce8+35cdbd4c354d32d0",
+      "themeHash": "b30f535f810efd50922dcea1131e09d031370cc6a0e7537bfe7a9ae7deca3167+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/UpdateCheck.js: edits 1)",
@@ -2195,7 +2195,7 @@
       "outputPath": "coulombs-law/coulombs-law_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 2866020,
+      "outputBytes": 2866141,
       "trackedChangesAfterBuild": []
     },
     {
@@ -2211,7 +2211,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-11T16:32:35.030Z",
+      "builtAt": "2026-12-25T10:15:03.736Z",
       "id": "curve-fitting",
       "branch": "1.0",
       "sourceVersion": "1.0.19",
@@ -2238,11 +2238,11 @@
         "twixt": "4ac162c97593285e7d3019b9a48b8b2372b3db12"
       },
       "depsHash": "7b4764b36253c413aae07b0ad1387cfdae1a46a98a1247fb215b09aae07106e7",
-      "buildSeconds": 32.2,
+      "buildSeconds": 388.4,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "6e473bb4f850cf75df14cf7fe775260b885b12b0da7c542834919d3828f63f00+35cdbd4c354d32d0",
+      "themeHash": "3cddc976533ef41e1f1560101e518085cf3d1ab6ad6cfa609b3751570ef30a65+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/UpdateCheck.js: edits 1)",
@@ -2270,7 +2270,7 @@
       "outputPath": "curve-fitting/curve-fitting_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 2483250,
+      "outputBytes": 2483371,
       "trackedChangesAfterBuild": []
     },
     {
@@ -2288,7 +2288,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-11T16:33:20.861Z",
+      "builtAt": "2026-12-25T10:17:45.672Z",
       "id": "density",
       "branch": "1.2",
       "sourceVersion": "1.2.9",
@@ -2319,11 +2319,11 @@
         "utterance-queue": "8caa26a7841fbb49d5314aadbf4fde6f19cc3309"
       },
       "depsHash": "74298d16278f6e5842193f9de15fb0a849a839bc0b16978cff1af960dec77081",
-      "buildSeconds": 71.6,
+      "buildSeconds": 545.1,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "14432c089dffd1f144f9794b71d4e03359f8711d6f290d618ffc0add4aed6af3+35cdbd4c354d32d0",
+      "themeHash": "32bbcc627029afdc4148d22715f78483ca90c9d5848983493e799d19a393fcb4+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -2351,7 +2351,7 @@
       "outputPath": "density/density_ko.html",
       "strictError": "exit 1: Fatal error: Perennial task failed: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | Full Error details: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet\u0007",
       "typeCheckSkipped": null,
-      "outputBytes": 4891823,
+      "outputBytes": 4891951,
       "trackedChangesAfterBuild": []
     },
     {
@@ -2369,7 +2369,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:54:06.863Z",
+      "builtAt": "2026-12-25T10:19:53.361Z",
       "id": "diffusion",
       "branch": "1.1",
       "sourceVersion": "1.1.6",
@@ -2399,11 +2399,11 @@
         "utterance-queue": "0070eb725c0e9cef633e3c7b60dd8697d3619545"
       },
       "depsHash": "4e6254ea25bc06278364e7dc2e7556dd45d98b3554b6dec82fd0a4c0b8092ac9",
-      "buildSeconds": 131,
+      "buildSeconds": 308.1,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "606a9427843614faed00716d48025cd908d7986d02035d1abe1af4d124bd9d03+35cdbd4c354d32d0",
+      "themeHash": "d852e6a9e7ed7c3354e608f071915ef8c0702bc9f43fe99f3ce55e1070b322b3+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -2454,7 +2454,7 @@
       "outputPath": "diffusion/diffusion_ko.html",
       "strictError": "exit 1: Fatal error: Perennial task failed: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | Full Error details: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet\u0007",
       "typeCheckSkipped": null,
-      "outputBytes": 2422277,
+      "outputBytes": 2422403,
       "trackedChangesAfterBuild": []
     },
     {
@@ -2470,7 +2470,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:53:22.969Z",
+      "builtAt": "2026-12-25T10:17:32.615Z",
       "id": "energy-forms-and-changes",
       "branch": "1.4",
       "sourceVersion": "1.4.23",
@@ -2498,11 +2498,11 @@
         "utterance-queue": "8384acaf31748495161fdce14eb30e95f1465db2"
       },
       "depsHash": "f1ab358170f975f2a0d2f436af068b3fa8a490af53176f32f81b4ecf888fd792",
-      "buildSeconds": 70.3,
+      "buildSeconds": 148.9,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "18ba4d4819cfc7a0cbf5ce8c34d922a575dc4af90353bdaf972045a7199dc519+35cdbd4c354d32d0",
+      "themeHash": "ff614dd04c686c0a7872acd33f7e5625e16e105a442ca756229743e5373f5722+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.js: edits 1)",
@@ -2553,7 +2553,7 @@
       "outputPath": "energy-forms-and-changes/energy-forms-and-changes_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 3596697,
+      "outputBytes": 3596807,
       "trackedChangesAfterBuild": []
     },
     {
@@ -2571,7 +2571,7 @@
       "babelSha": "4635816d82f3c5b7e56d647ee10b3660e090d995",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:53:34.251Z",
+      "builtAt": "2026-12-25T10:21:00.004Z",
       "id": "energy-skate-park",
       "branch": "1.5",
       "sourceVersion": "1.5.0",
@@ -2602,11 +2602,11 @@
         "utterance-queue": "a1043edf202165df9cf93da6a24ad56b9ca578d6"
       },
       "depsHash": "14072c4b3b6aedd48911724b28ca937d57bd5c8fb650e01a0ad71cb563810307",
-      "buildSeconds": 61.3,
+      "buildSeconds": 207.4,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "9b233ccac3820914feb1e7fe26a88bd21e9a61f51bc0866b5ce278c3a8975c3a+35cdbd4c354d32d0",
+      "themeHash": "a79cb4775da4dcb7140eae02a60bbc2185413faf9066cf3c0e12f1b19fe19e78+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -2657,7 +2657,7 @@
       "outputPath": "energy-skate-park/energy-skate-park_ko.html",
       "strictError": "exit 1: triggerUncaughtException(err, true /* fromPromise */); | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | code: 'ERR_ASSERTION',",
       "typeCheckSkipped": null,
-      "outputBytes": 4923591,
+      "outputBytes": 4923709,
       "trackedChangesAfterBuild": []
     },
     {
@@ -2675,7 +2675,7 @@
       "babelSha": "4635816d82f3c5b7e56d647ee10b3660e090d995",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:53:48.405Z",
+      "builtAt": "2026-12-25T10:20:57.303Z",
       "id": "energy-skate-park-basics",
       "branch": "1.5",
       "sourceVersion": "1.5.0",
@@ -2707,11 +2707,11 @@
         "utterance-queue": "a1043edf202165df9cf93da6a24ad56b9ca578d6"
       },
       "depsHash": "b418823d5c247c1909f73b1a64f17accfb0a2c4c2b37efd2ed9533fd1395a030",
-      "buildSeconds": 70.7,
+      "buildSeconds": 191.6,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "d0b0a7ee7ffacac3a7411fb68bacb71743d09baeb7d01263c57d28c362f21adf+35cdbd4c354d32d0",
+      "themeHash": "a036f8402c637ba76ce81265d065995c78a6cc15812f60d996f8c3e050440eb4+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -2762,7 +2762,7 @@
       "outputPath": "energy-skate-park-basics/energy-skate-park-basics_ko.html",
       "strictError": "exit 1: triggerUncaughtException(err, true /* fromPromise */); | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | code: 'ERR_ASSERTION',",
       "typeCheckSkipped": null,
-      "outputBytes": 4969013,
+      "outputBytes": 4969123,
       "trackedChangesAfterBuild": []
     },
     {
@@ -2780,7 +2780,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:54:38.589Z",
+      "builtAt": "2026-12-25T10:22:32.858Z",
       "id": "faradays-electromagnetic-lab",
       "branch": "1.0",
       "sourceVersion": "1.0.6",
@@ -2810,11 +2810,11 @@
         "utterance-queue": "0070eb725c0e9cef633e3c7b60dd8697d3619545"
       },
       "depsHash": "32226dfa32da7366115d0e973089a5cf4c04a900a07dff1f99fcd2b393372c53",
-      "buildSeconds": 115.8,
+      "buildSeconds": 159.5,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "63e8a40ac24fd5e0cd12818aa9eadf30ad8247150ed5ead9c57439cb9c2af074+35cdbd4c354d32d0",
+      "themeHash": "cd849ce29d25e883a29ce79a6e2a027bf3af9d1b9b4bc0b8c38bdf51c2f328b2+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -2865,7 +2865,7 @@
       "outputPath": "faradays-electromagnetic-lab/faradays-electromagnetic-lab_ko.html",
       "strictError": "exit 1: Fatal error: Perennial task failed: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | Full Error details: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet\u0007",
       "typeCheckSkipped": null,
-      "outputBytes": 2908889,
+      "outputBytes": 2908995,
       "trackedChangesAfterBuild": []
     },
     {
@@ -2881,7 +2881,7 @@
       "babelSha": "423e1bcf855cf0793d8bca88003398bf3e0decd3",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:53:14.743Z",
+      "builtAt": "2026-12-25T10:22:52.153Z",
       "id": "faradays-law",
       "branch": "1.4",
       "sourceVersion": "1.4.24",
@@ -2909,11 +2909,11 @@
         "utterance-queue": "3a7fe6dfaf4fd09851f91be8378b6c2cb67934de"
       },
       "depsHash": "9292eef61d30acd17298b38590705052cab732aba8d9b4a81e70f3fb8417dd28",
-      "buildSeconds": 31.1,
+      "buildSeconds": 114.8,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "5ede9e05cbfbc8b31209c43c78b448bfb78347784c56b26277a5e91b78f40720+35cdbd4c354d32d0",
+      "themeHash": "84977527f6f51f1ce998d262bcc173885e6df8aefe46f02ba7483072a1a0eb4d+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.js: edits 1)",
@@ -2988,7 +2988,7 @@
       "outputPath": "faradays-law/faradays-law_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 1734729,
+      "outputBytes": 1733020,
       "trackedChangesAfterBuild": []
     },
     {
@@ -3006,7 +3006,7 @@
       "babelSha": "d0e14b9519b7d35e326eccc6add5b7a42354931b",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:54:47.689Z",
+      "builtAt": "2026-12-25T10:23:40.106Z",
       "id": "forces-and-motion-basics",
       "branch": "2.6",
       "sourceVersion": "2.6.4",
@@ -3035,11 +3035,11 @@
         "utterance-queue": "0e66523e7eacf9bab1f1a9987d91d887067317a1"
       },
       "depsHash": "76b42fe0a5bdc213d8ca4589d7ba5c3025b2f2e23e1fab9bdbb3925ebeaa7e26",
-      "buildSeconds": 92.9,
+      "buildSeconds": 160,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "02dbd0bc6fb076f177504f4b04204711d7f62719bcc1b407d52d59ca0ebbed88+35cdbd4c354d32d0",
+      "themeHash": "032b7882206611065c77e42e54aad33e6789ed28fabecc94292c08d5482d5a11+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -3090,7 +3090,7 @@
       "outputPath": "forces-and-motion-basics/forces-and-motion-basics_ko.html",
       "strictError": "exit 1: triggerUncaughtException(err, true /* fromPromise */); | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | code: 'ERR_ASSERTION',",
       "typeCheckSkipped": null,
-      "outputBytes": 4908023,
+      "outputBytes": 4908133,
       "trackedChangesAfterBuild": []
     },
     {
@@ -3108,7 +3108,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-11T16:34:26.230Z",
+      "builtAt": "2026-12-25T10:24:59.101Z",
       "id": "fourier-making-waves",
       "branch": "1.1",
       "sourceVersion": "1.1.4",
@@ -3139,11 +3139,11 @@
         "vegas": "b7ee189fe0f13da3192147fed863f3b119a2b885"
       },
       "depsHash": "7edfc4be02f172638ac49cbfdb352b3a796a27a86eae0fc3c012c917839746b7",
-      "buildSeconds": 72.1,
+      "buildSeconds": 146.2,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "c6d60de8f9d847185ad0f27970b10a310b664100afd35f241f5fab2fb0c64358+35cdbd4c354d32d0",
+      "themeHash": "0d415c7223dbe6015d4bcaf23d1c2feef93deb8cb8c22d7833ed49e700e9bea8+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -3169,9 +3169,9 @@
       ],
       "success": true,
       "outputPath": "fourier-making-waves/fourier-making-waves_ko.html",
-      "strictError": "exit 3: triggerUncaughtException(err, true /* fromPromise */); | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | code: 'ERR_ASSERTION', | Fatal error: spawn: $BSSHS_CACHE/slots/slot-5/perennial-alias/node_modules/.bin/tsx \"$BSSHS_CACHE/slots/slot-5/chipper/js/grunt/tasks/build.ts\" \"--brands=adapted-from-phet\" \"--locales=ko\" \"--lint=false\" failed with code 1\u0007",
+      "strictError": "exit 3: triggerUncaughtException(err, true /* fromPromise */); | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | code: 'ERR_ASSERTION', | Fatal error: spawn: $BSSHS_CACHE\\slots\\slot-1\\perennial-alias\\node_modules\\.bin\\tsx.cmd \"$BSSHS_CACHE\\slots\\slot-1\\chipper\\js\\grunt\\tasks\\build.ts\" \"--brands=adapted-from-phet\" \"--locales=ko\" \"--lint=false\" failed with code 1\u0007",
       "typeCheckSkipped": null,
-      "outputBytes": 2661438,
+      "outputBytes": 2661552,
       "trackedChangesAfterBuild": []
     },
     {
@@ -3187,7 +3187,7 @@
       "babelSha": "d0e14b9519b7d35e326eccc6add5b7a42354931b",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:55:12.137Z",
+      "builtAt": "2026-12-25T10:26:16.546Z",
       "id": "friction",
       "branch": "1.6",
       "sourceVersion": "1.6.22",
@@ -3216,11 +3216,11 @@
         "utterance-queue": "b67f85367e5ac1ba2bd6d143c0e745a33b050761"
       },
       "depsHash": "5985853e012a1620f7cbfdb19f28b396f905892dd07a421f8b0dc23e6f8dfaba",
-      "buildSeconds": 117.3,
+      "buildSeconds": 204.4,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "565f675452eb5190ea0e00f3f264b52559c2431bb26e54983ce89e023f413f55+35cdbd4c354d32d0",
+      "themeHash": "697457d5f56a57830700df0dd18ca826ce024dab45790e18fafc70c74ce8b573+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -3271,7 +3271,7 @@
       "outputPath": "friction/friction_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 2130693,
+      "outputBytes": 2130819,
       "trackedChangesAfterBuild": []
     },
     {
@@ -3289,7 +3289,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:55:30.791Z",
+      "builtAt": "2026-12-25T10:28:02.618Z",
       "id": "gas-properties",
       "branch": "1.1",
       "sourceVersion": "1.1.9",
@@ -3319,11 +3319,11 @@
         "utterance-queue": "0070eb725c0e9cef633e3c7b60dd8697d3619545"
       },
       "depsHash": "616c8ce6b24501ced8c2eb3b1be9b5b7e6ecd6a424112ffac0fd47818cd3c9f8",
-      "buildSeconds": 135,
+      "buildSeconds": 262.5,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "0651626db9efaf6b98980563aeed6ca71f4fc1cf2fe0169ad51fb093b3e7f0db+35cdbd4c354d32d0",
+      "themeHash": "d61551d645c5259b94504e315a840c9800a0eee135c99f507f3540bfb5a69fb2+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -3374,7 +3374,7 @@
       "outputPath": "gas-properties/gas-properties_ko.html",
       "strictError": "exit 1: Fatal error: Perennial task failed: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | Full Error details: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet\u0007",
       "typeCheckSkipped": null,
-      "outputBytes": 2631261,
+      "outputBytes": 2631382,
       "trackedChangesAfterBuild": []
     },
     {
@@ -3392,7 +3392,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:55:30.155Z",
+      "builtAt": "2026-12-25T10:29:44.981Z",
       "id": "gases-intro",
       "branch": "1.1",
       "sourceVersion": "1.1.6",
@@ -3422,11 +3422,11 @@
         "utterance-queue": "0070eb725c0e9cef633e3c7b60dd8697d3619545"
       },
       "depsHash": "8480aad6b3925472e78bdb7b1812d38e0d6a282f1c6ee1e103d04ef7579754c8",
-      "buildSeconds": 127.2,
+      "buildSeconds": 285.9,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "aa98c355ca825aa7f1e9feabb555a255fa9d5f99ada2a9067cc56a4f36034b12+35cdbd4c354d32d0",
+      "themeHash": "d22198ed02c1cbca1cef185ca9b119ea41f7b712232e56e562bc2cd9df00b9ef+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -3477,7 +3477,7 @@
       "outputPath": "gases-intro/gases-intro_ko.html",
       "strictError": "exit 1: Fatal error: Perennial task failed: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | Full Error details: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet\u0007",
       "typeCheckSkipped": null,
-      "outputBytes": 2567068,
+      "outputBytes": 2567192,
       "trackedChangesAfterBuild": []
     },
     {
@@ -3495,7 +3495,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:55:33.434Z",
+      "builtAt": "2026-12-25T10:30:50.398Z",
       "id": "generator",
       "branch": "1.0",
       "sourceVersion": "1.0.6",
@@ -3526,11 +3526,11 @@
         "utterance-queue": "0070eb725c0e9cef633e3c7b60dd8697d3619545"
       },
       "depsHash": "8a8820c4ac1ba950e1779505a06d1dbb528d8fed497461d9e4d68c0a87142e21",
-      "buildSeconds": 119.2,
+      "buildSeconds": 273.8,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "ee8244ad473355e9ad464a77d15d5f50ff633f815aa05ca5be8473917ba7de87+35cdbd4c354d32d0",
+      "themeHash": "dc824475effb39b42f3987d7ddb1f87e842d5e097109579a230f2fc2006ffcd0+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -3581,7 +3581,7 @@
       "outputPath": "generator/generator_ko.html",
       "strictError": "exit 1: Fatal error: Perennial task failed: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | Full Error details: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet\u0007",
       "typeCheckSkipped": null,
-      "outputBytes": 2870366,
+      "outputBytes": 2870492,
       "trackedChangesAfterBuild": []
     },
     {
@@ -3599,7 +3599,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:55:24.603Z",
+      "builtAt": "2026-12-25T10:32:20.060Z",
       "id": "geometric-optics",
       "branch": "1.3",
       "sourceVersion": "1.3.15",
@@ -3628,11 +3628,11 @@
         "utterance-queue": "27e4a55d426537943133478dd0ce6619b555c70f"
       },
       "depsHash": "246c4e6db5afd6f3e2bbd7b92ad9213d235690b009fc4b0ea1b2790d16f582bc",
-      "buildSeconds": 101,
+      "buildSeconds": 257.4,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "4761d6d439d2a009eeb2c954fa5ddfd4ebb098e206180a643ce4883ce37e057c+35cdbd4c354d32d0",
+      "themeHash": "41ab4c2f2f30706a40012823c799461653cac2268b9ca07062d0b2f85ced90a4+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -3683,7 +3683,7 @@
       "outputPath": "geometric-optics/geometric-optics_ko.html",
       "strictError": "exit 1: Fatal error: Perennial task failed: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | Full Error details: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet\u0007",
       "typeCheckSkipped": null,
-      "outputBytes": 2400997,
+      "outputBytes": 2401115,
       "trackedChangesAfterBuild": []
     },
     {
@@ -3701,7 +3701,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:55:32.970Z",
+      "builtAt": "2026-12-25T10:34:06.624Z",
       "id": "geometric-optics-basics",
       "branch": "1.3",
       "sourceVersion": "1.3.15",
@@ -3731,11 +3731,11 @@
         "utterance-queue": "27e4a55d426537943133478dd0ce6619b555c70f"
       },
       "depsHash": "6748b318e0b2665dc8721e4d1bf40a1bb5f49626b9980e2e9e7ed9ea6acd228d",
-      "buildSeconds": 104,
+      "buildSeconds": 261.6,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "2a73a635624bc723a141cc6c0879556231e9970d29b392350f5acb29074e4f92+35cdbd4c354d32d0",
+      "themeHash": "61eaaf23c6353d350d44bad76541b6e2dea7b529d2ddafa87214fdba6717133b+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -3786,7 +3786,7 @@
       "outputPath": "geometric-optics-basics/geometric-optics-basics_ko.html",
       "strictError": "exit 1: Fatal error: Perennial task failed: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | Full Error details: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet\u0007",
       "typeCheckSkipped": null,
-      "outputBytes": 2400281,
+      "outputBytes": 2400391,
       "trackedChangesAfterBuild": []
     },
     {
@@ -3802,7 +3802,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:55:39.306Z",
+      "builtAt": "2026-12-25T10:34:54.355Z",
       "id": "gravity-and-orbits",
       "branch": "1.6",
       "sourceVersion": "1.6.27",
@@ -3831,11 +3831,11 @@
         "utterance-queue": "388e1950fbba71718e903b9abf6e6b5aab706721"
       },
       "depsHash": "99bfedb2b7a9a6f20d503c3fc1c421cb8306266a1979969036e1fcd05f7ac2c4",
-      "buildSeconds": 92.4,
+      "buildSeconds": 244,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "4200f3364eb6180eff3ced81f24d64417f7686ae378d3b32b36a0b78c25cab36+35cdbd4c354d32d0",
+      "themeHash": "1ac4471b5213b1339515834f8cf18ca443648d8f060f190d255e2357da77b12e+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -3886,7 +3886,7 @@
       "outputPath": "gravity-and-orbits/gravity-and-orbits_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 3496228,
+      "outputBytes": 3496344,
       "trackedChangesAfterBuild": []
     },
     {
@@ -3902,7 +3902,7 @@
       "babelSha": "423e1bcf855cf0793d8bca88003398bf3e0decd3",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:55:12.458Z",
+      "builtAt": "2026-12-25T10:34:24.142Z",
       "id": "gravity-force-lab",
       "branch": "2.2",
       "sourceVersion": "2.2.24",
@@ -3930,11 +3930,11 @@
         "utterance-queue": "31c559246ce8f93fb8061aebcde0f1cfe96a0bf6"
       },
       "depsHash": "9bce89bf2ab6d8e7dbca4504895749925b1a662f3e9a9ba421c4ffbfe99ca578",
-      "buildSeconds": 65.3,
+      "buildSeconds": 124.1,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "fd7965bf6a70e161f604ca7660eed0a8cd2a35d6bae3a69d1133a7281c6713bf+35cdbd4c354d32d0",
+      "themeHash": "9afe9dd033a2978ef3498bd61d7b50e435e5fd5310e77a99120c00b70e01e904+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.js: edits 1)",
@@ -3984,7 +3984,7 @@
       "outputPath": "gravity-force-lab/gravity-force-lab_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 3188141,
+      "outputBytes": 3188258,
       "trackedChangesAfterBuild": []
     },
     {
@@ -4000,7 +4000,7 @@
       "babelSha": "d0e14b9519b7d35e326eccc6add5b7a42354931b",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:55:30.675Z",
+      "builtAt": "2026-12-25T10:36:57.998Z",
       "id": "gravity-force-lab-basics",
       "branch": "1.1",
       "sourceVersion": "1.1.26",
@@ -4032,11 +4032,11 @@
         "utterance-queue": "e744ac0ccf39b181fb1235bdd75b2bf5a447f970"
       },
       "depsHash": "461f5101901455517587be51706f110de426fb735302714f05a317dfca7d1978",
-      "buildSeconds": 52.1,
+      "buildSeconds": 171.4,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "36bf68e5438d464044b94d44f8a734197f37ba69ec55c43eba20f66b05d0a9b5+35cdbd4c354d32d0",
+      "themeHash": "18f6dc68c9f06722310a076332ca6234f7b1bacd69dbdf1c7b3a674919ac5c80+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.js: edits 1)",
@@ -4087,7 +4087,7 @@
       "outputPath": "gravity-force-lab-basics/gravity-force-lab-basics_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 2960826,
+      "outputBytes": 2960935,
       "trackedChangesAfterBuild": []
     },
     {
@@ -4105,7 +4105,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:55:30.161Z",
+      "builtAt": "2026-12-25T10:37:23.236Z",
       "id": "hookes-law",
       "branch": "1.2",
       "sourceVersion": "1.2.3",
@@ -4134,11 +4134,11 @@
         "utterance-queue": "fa9a57fa4a8f440d676b800c47a66b7dd74e632b"
       },
       "depsHash": "da61f9333207bf9b04d37704719951b8c67bfd6e7d770e537c2ceba82997c9c5",
-      "buildSeconds": 42.1,
+      "buildSeconds": 179.1,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "2fd40edb9925fead7146b5788f5ad05e4f8c4d00aaa76ca0a75ec10ed0517bdf+35cdbd4c354d32d0",
+      "themeHash": "b30e9779733f9e476f1f93845b8e7835cffec4257e57f6d5f118bfc38db7043e+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -4189,7 +4189,7 @@
       "outputPath": "hookes-law/hookes-law_ko.html",
       "strictError": "exit 1: triggerUncaughtException(err, true /* fromPromise */); | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | code: 'ERR_ASSERTION',",
       "typeCheckSkipped": null,
-      "outputBytes": 2484880,
+      "outputBytes": 2485004,
       "trackedChangesAfterBuild": []
     },
     {
@@ -4205,7 +4205,7 @@
       "babelSha": "d0e14b9519b7d35e326eccc6add5b7a42354931b",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:55:46.131Z",
+      "builtAt": "2026-12-25T10:37:20.305Z",
       "id": "john-travoltage",
       "branch": "1.6",
       "sourceVersion": "1.6.25",
@@ -4235,11 +4235,11 @@
         "utterance-queue": "4833b8a33018ceab2a8fd9ea69b011754af9eeb5"
       },
       "depsHash": "1cec4e9b09f314e79b14256ad704a10ad76022b0652f49ac7d0db05aa96a081e",
-      "buildSeconds": 34,
+      "buildSeconds": 145.9,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "b1ac338875fad5a0efaab60e427814b8be5b744bd2ee37c8275f96c567603837+35cdbd4c354d32d0",
+      "themeHash": "87818b94a836da08581ed00f025ec0510ca5aa77f5146910c5abd1f1ab6e7580+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.js: edits 1)",
@@ -4281,6 +4281,15 @@
         "theme-number-picker: skipped (no candidate file)",
         "theme-number-display: applied (js/NumberDisplay.js: edits 1/1)",
         "theme-probe-node: applied (js/ProbeNode.js: edits 1/1/1/1)",
+        "art-john-travoltage-images-arm-png-2df5c7-png: applied (images/arm.png: replaced)",
+        "art-john-travoltage-images-arm-png-2df5c7-module-js: applied (images/arm_png.js: replaced)",
+        "art-john-travoltage-images-arm-png-2df5c7-license: applied (images/license.json: replaced)",
+        "art-john-travoltage-images-body-png-6bb07c-png: applied (images/body.png: replaced)",
+        "art-john-travoltage-images-body-png-6bb07c-module-js: applied (images/body_png.js: replaced)",
+        "art-john-travoltage-images-body-png-6bb07c-license: applied (images/license.json: replaced)",
+        "art-john-travoltage-images-leg-png-f2692e-png: applied (images/leg.png: replaced)",
+        "art-john-travoltage-images-leg-png-f2692e-module-js: applied (images/leg_png.js: replaced)",
+        "art-john-travoltage-images-leg-png-f2692e-license: applied (images/license.json: replaced)",
         "art-scenery-phet-mipmaps-light-bulb-base-png-03c9fd-png: applied (mipmaps/light-bulb-base.png: replaced)",
         "art-scenery-phet-mipmaps-light-bulb-base-png-03c9fd-module-js: applied (mipmaps/light-bulb-base_png.js: replaced)",
         "art-scenery-phet-mipmaps-light-bulb-base-png-03c9fd-license: applied (mipmaps/license.json: replaced)",
@@ -4290,7 +4299,7 @@
       "outputPath": "john-travoltage/john-travoltage_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 1991146,
+      "outputBytes": 1930510,
       "trackedChangesAfterBuild": []
     },
     {
@@ -4308,7 +4317,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:56:57.674Z",
+      "builtAt": "2026-12-25T10:42:16.310Z",
       "id": "keplers-laws",
       "branch": "1.2",
       "sourceVersion": "1.2.11",
@@ -4340,11 +4349,11 @@
         "utterance-queue": "3e4f9e8d9767b86b6b0cc0c8ba57f82fe3dd16ab"
       },
       "depsHash": "36b91a1207e81b517c7bb8efd317510274c995e2517fdd9210915f3a2f11fdf6",
-      "buildSeconds": 105.2,
+      "buildSeconds": 318.3,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "d00235087a8f8f6546f90b9857266a46e2dc6c6079ab91c2af619a85156361bd+35cdbd4c354d32d0",
+      "themeHash": "ffc61ae187c49b196d293afcc79e884d638220ebb1889bb93ad97d4d099ef0b2+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -4395,7 +4404,7 @@
       "outputPath": "keplers-laws/keplers-laws_ko.html",
       "strictError": "exit 1: Fatal error: Perennial task failed: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | Full Error details: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet\u0007",
       "typeCheckSkipped": null,
-      "outputBytes": 4907998,
+      "outputBytes": 4908119,
       "trackedChangesAfterBuild": []
     },
     {
@@ -4411,7 +4420,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:57:42.564Z",
+      "builtAt": "2026-12-25T10:42:59.088Z",
       "id": "magnet-and-compass",
       "branch": "1.0",
       "sourceVersion": "1.0.6",
@@ -4442,11 +4451,11 @@
         "utterance-queue": "0070eb725c0e9cef633e3c7b60dd8697d3619545"
       },
       "depsHash": "7c0c284b3b8d0cef7ebe5eb412be8ab08fa352ea75cfa7c1d3971fb8fc073e0c",
-      "buildSeconds": 138,
+      "buildSeconds": 338.8,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "c34a3bdf14659fec501f910dbdf51ac0d74f76fbbd6533a7270880a10edc4691+35cdbd4c354d32d0",
+      "themeHash": "711c3d08de4575f89eb87ac930d45f5f6c5e2bd2473cbd415f4673488cd96dda+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -4497,7 +4506,7 @@
       "outputPath": "magnet-and-compass/magnet-and-compass_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 2712819,
+      "outputBytes": 2712936,
       "trackedChangesAfterBuild": []
     },
     {
@@ -4515,7 +4524,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:57:40.166Z",
+      "builtAt": "2026-12-25T10:42:55.107Z",
       "id": "magnets-and-electromagnets",
       "branch": "1.0",
       "sourceVersion": "1.0.6",
@@ -4546,11 +4555,11 @@
         "utterance-queue": "0070eb725c0e9cef633e3c7b60dd8697d3619545"
       },
       "depsHash": "17cd80abac60d556c68576293600c24c9d03ad00b5f2b76d6c66c075264f67b4",
-      "buildSeconds": 130,
+      "buildSeconds": 331.9,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "87441b161021636f0e7580eb9a7ea6af61800ca9e7ee55208c3d9b14bc8b094a+35cdbd4c354d32d0",
+      "themeHash": "5bbc0ec9eb929360271cb8a16f270608be1c0195b0fb067dbde4b49c9ea6a658+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -4601,7 +4610,7 @@
       "outputPath": "magnets-and-electromagnets/magnets-and-electromagnets_ko.html",
       "strictError": "exit 1: Fatal error: Perennial task failed: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | Full Error details: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet\u0007",
       "typeCheckSkipped": null,
-      "outputBytes": 2752394,
+      "outputBytes": 2752503,
       "trackedChangesAfterBuild": []
     },
     {
@@ -4617,7 +4626,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:56:31.771Z",
+      "builtAt": "2026-12-25T10:43:50.076Z",
       "id": "masses-and-springs",
       "branch": "1.0",
       "sourceVersion": "1.0.28",
@@ -4644,11 +4653,11 @@
         "twixt": "050e8f19b2368497931bce2e5429825aa0938eff"
       },
       "depsHash": "7898009f29961f15de013fbccdb8e2ca5cce8d8db874b7b9841658cc28aef9c6",
-      "buildSeconds": 61.4,
+      "buildSeconds": 93.7,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "e6bdda80977e3b012c3ba1146db8947eaef522663ba7e1bc7f68c2ceac993eed+35cdbd4c354d32d0",
+      "themeHash": "69960c0ffbd254b1fe1e584f30de10f125f990552660b4552be397e55cd53af5+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/UpdateCheck.js: edits 1)",
@@ -4698,7 +4707,7 @@
       "outputPath": "masses-and-springs/masses-and-springs_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 1654440,
+      "outputBytes": 1654556,
       "trackedChangesAfterBuild": []
     },
     {
@@ -4714,7 +4723,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:56:37.548Z",
+      "builtAt": "2026-12-25T10:44:20.498Z",
       "id": "masses-and-springs-basics",
       "branch": "1.0",
       "sourceVersion": "1.0.27",
@@ -4743,11 +4752,11 @@
         "twixt": "4beb2804c56dbbb3765b7fce3e95794245ccd5d5"
       },
       "depsHash": "bb354521b961a293ef0bcfc80e663939283e876a96328893692b197df166037e",
-      "buildSeconds": 66.9,
+      "buildSeconds": 85.4,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "b15dd30b00e3b58017ccc70cf297519546418d88e42921d7649117ec6efd5c07+35cdbd4c354d32d0",
+      "themeHash": "32438bbbde4ce4e763e220e9345b5b181fc744922d8e95942800827a67188a64+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/UpdateCheck.js: edits 1)",
@@ -4797,7 +4806,7 @@
       "outputPath": "masses-and-springs-basics/masses-and-springs-basics_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 1829800,
+      "outputBytes": 1829908,
       "trackedChangesAfterBuild": []
     },
     {
@@ -4815,7 +4824,7 @@
       "babelSha": "d0e14b9519b7d35e326eccc6add5b7a42354931b",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:56:57.362Z",
+      "builtAt": "2026-12-25T10:47:40.210Z",
       "id": "models-of-the-hydrogen-atom",
       "branch": "1.0",
       "sourceVersion": "1.0.8",
@@ -4844,11 +4853,11 @@
         "utterance-queue": "c2a9e27d2318247a05c26335f3f7799d4a2a9cdf"
       },
       "depsHash": "f312dd2c635a243c726a9fb9a2a9541e3507e9422c239ac6c7422a3b827c3527",
-      "buildSeconds": 86.6,
+      "buildSeconds": 281.1,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "6983747e95f9a5b3d8dd6825dc2fc5f2ad0afcadad60359eef7d5cd872d88f7c+35cdbd4c354d32d0",
+      "themeHash": "5917c0caa667b78fea49b20da1a0dc1405df950663ce6e771b3f6b940f07ea8a+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -4899,7 +4908,7 @@
       "outputPath": "models-of-the-hydrogen-atom/models-of-the-hydrogen-atom_ko.html",
       "strictError": "exit 1: triggerUncaughtException(err, true /* fromPromise */); | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | code: 'ERR_ASSERTION',",
       "typeCheckSkipped": null,
-      "outputBytes": 3365229,
+      "outputBytes": 3365337,
       "trackedChangesAfterBuild": []
     },
     {
@@ -4915,7 +4924,7 @@
       "babelSha": "423e1bcf855cf0793d8bca88003398bf3e0decd3",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:56:50.227Z",
+      "builtAt": "2026-12-25T10:47:42.086Z",
       "id": "molecules-and-light",
       "branch": "1.5",
       "sourceVersion": "1.5.32",
@@ -4943,11 +4952,11 @@
         "utterance-queue": "d3f82e16d1361b6fd692700dbf327c435b02d09a"
       },
       "depsHash": "05a494afb30066d65c22f00455c31ad48391e843a28bfa7fe94ee7c99bec352c",
-      "buildSeconds": 77.2,
+      "buildSeconds": 232,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "abbc6e1ff2c2960fb4917e92c6a05c462dbd8b318298bdd660d2572d45d7bad4+35cdbd4c354d32d0",
+      "themeHash": "6b801608c1e6f584f0e49dea2e5c4aaeee4924d9c934648a3f46392fd1cec582+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.js: edits 1)",
@@ -4998,7 +5007,7 @@
       "outputPath": "molecules-and-light/molecules-and-light_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 2907306,
+      "outputBytes": 2907421,
       "trackedChangesAfterBuild": []
     },
     {
@@ -5016,7 +5025,7 @@
       "babelSha": "d0e14b9519b7d35e326eccc6add5b7a42354931b",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:57:42.282Z",
+      "builtAt": "2026-12-25T10:49:30.179Z",
       "id": "my-solar-system",
       "branch": "1.3",
       "sourceVersion": "1.3.15",
@@ -5046,11 +5055,11 @@
         "utterance-queue": "fb67b3880c0d29447d575ef97ab4f14e08b2cb34"
       },
       "depsHash": "aa3ebfd5be20f5adfe84cb61bbf92d7863affa03c681ab72a19178296b92f676",
-      "buildSeconds": 128.8,
+      "buildSeconds": 309.7,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "8764881b624f54e552ca62b840a988c89b964f22e96e74827f88b8ac390285ab+35cdbd4c354d32d0",
+      "themeHash": "57b94464e7b62ca9a3a80f8103f3c84e5fb60824f8c1ebdf41811ab4ffeaf19b+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -5101,7 +5110,7 @@
       "outputPath": "my-solar-system/my-solar-system_ko.html",
       "strictError": "exit 1: Fatal error: Perennial task failed: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | Full Error details: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet\u0007",
       "typeCheckSkipped": null,
-      "outputBytes": 4194121,
+      "outputBytes": 4194240,
       "trackedChangesAfterBuild": []
     },
     {
@@ -5117,7 +5126,7 @@
       "babelSha": "423e1bcf855cf0793d8bca88003398bf3e0decd3",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:56:44.578Z",
+      "builtAt": "2026-12-25T10:49:10.339Z",
       "id": "ohms-law",
       "branch": "1.4",
       "sourceVersion": "1.4.30",
@@ -5144,11 +5153,11 @@
         "vibe": "394ac123ff0b01b7f7b76f1c04b0f5b2b75ddbc2"
       },
       "depsHash": "40188ae1c382506485fc71534fcf7356007af651084b88557f848949d541217b",
-      "buildSeconds": 64.2,
+      "buildSeconds": 90.1,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "028dbbdb46c2b27b0423eecc7a348fa4aa2f7bfc7e1193848fc58fdb63aa3c06+35cdbd4c354d32d0",
+      "themeHash": "a5b3d55878cc32d683c3078aec223af2d4ae9e2a490d5da2db9519b18dafd107+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/UpdateCheck.js: edits 1)",
@@ -5198,7 +5207,7 @@
       "outputPath": "ohms-law/ohms-law_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 1656287,
+      "outputBytes": 1656412,
       "trackedChangesAfterBuild": []
     },
     {
@@ -5214,7 +5223,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "0.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:56:34.452Z",
+      "builtAt": "2026-12-25T10:48:41.529Z",
       "id": "pendulum-lab",
       "branch": "1.0",
       "sourceVersion": "1.0.34",
@@ -5239,11 +5248,11 @@
         "tandem": "37243b99c58d4195f7f9302b72bda8456dff307a"
       },
       "depsHash": "eb3f673979175a488166ba7655edd5e3d081103ca92e07dd78bb03bac4b8845c",
-      "buildSeconds": 46.4,
+      "buildSeconds": 59.4,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "64ede7740c622c180e5ecb5fcb37f9552467cb139708f055623f4ba96eae2bb9+35cdbd4c354d32d0",
+      "themeHash": "dc8fca87e57e99a83d97a461514603448a91ecf8e685014924b72b2c475b6a43+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/UpdateCheck.js: edits 1)",
@@ -5293,7 +5302,7 @@
       "outputPath": "pendulum-lab/pendulum-lab_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 3852086,
+      "outputBytes": 3852206,
       "trackedChangesAfterBuild": []
     },
     {
@@ -5309,7 +5318,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "0.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:56:55.824Z",
+      "builtAt": "2026-12-25T10:50:34.821Z",
       "id": "plinko-probability",
       "branch": "1.1",
       "sourceVersion": "1.1.35",
@@ -5335,11 +5344,11 @@
         "vibe": "ab271301e6517a51d7728196d2947a105696fa57"
       },
       "depsHash": "4695cfe409221fb3f68a97387670cf34fb2760794efa8ba81e6dc5b6b4320529",
-      "buildSeconds": 24,
+      "buildSeconds": 113.3,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "32d532af9ea3377aafa4891b4926f5cfb660a0e96fa10ac2a33b7271e205e11d+35cdbd4c354d32d0",
+      "themeHash": "cc9dd779a728ff2ef8bc43419e4d85ed6b69ccf72f5d2ef0dbea180f87c68ebe+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/UpdateCheck.js: edits 1)",
@@ -5389,7 +5398,7 @@
       "outputPath": "plinko-probability/plinko-probability_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 3732297,
+      "outputBytes": 3732411,
       "trackedChangesAfterBuild": []
     },
     {
@@ -5407,7 +5416,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:58:27.922Z",
+      "builtAt": "2026-12-25T10:55:12.399Z",
       "id": "projectile-data-lab",
       "branch": "1.0",
       "sourceVersion": "1.0.11",
@@ -5437,11 +5446,11 @@
         "utterance-queue": "5626986d12235861f6ed504fa57b62575ecab57e"
       },
       "depsHash": "5ec53b78f2dc1d88784c03745cecf9ea5f651ffe9a64478ca0e698b9662f24f9",
-      "buildSeconds": 113.5,
+      "buildSeconds": 362.1,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "33eaee39b1480cad881f11b4c4d7ff748ed0c9ae87c87dbb2e3b68698322ae9c+35cdbd4c354d32d0",
+      "themeHash": "0c978724f6ebb7edb9fbc1dfd2c006b3b7aca45420d616663b1b30b90d0bce6c+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -5492,7 +5501,7 @@
       "outputPath": "projectile-data-lab/projectile-data-lab_ko.html",
       "strictError": "exit 1: Fatal error: Perennial task failed: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | Full Error details: | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet\u0007",
       "typeCheckSkipped": null,
-      "outputBytes": 3080207,
+      "outputBytes": 3080322,
       "trackedChangesAfterBuild": []
     },
     {
@@ -5508,7 +5517,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "0.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:57:18.567Z",
+      "builtAt": "2026-12-25T10:52:09.233Z",
       "id": "projectile-motion",
       "branch": "1.0",
       "sourceVersion": "1.0.33",
@@ -5533,11 +5542,11 @@
         "tandem": "74233a040a2985dbb75cfbc7e927674aca1abfed"
       },
       "depsHash": "d817cbce29cf1d191ad2e668319a0206f2d22183efb1cf07662521cf147e6945",
-      "buildSeconds": 41,
+      "buildSeconds": 159,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "4329e7d7a309ebcd022306158c816b9b520c16d868526e237d256bd4e30325d8+35cdbd4c354d32d0",
+      "themeHash": "4c096d9e9b37a3e637fd7f604041d34de16e32b8809e5ae0edd7c0a28c328f4f+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/UpdateCheck.js: edits 1)",
@@ -5587,7 +5596,7 @@
       "outputPath": "projectile-motion/projectile-motion_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 4422838,
+      "outputBytes": 4422953,
       "trackedChangesAfterBuild": []
     },
     {
@@ -5605,7 +5614,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:58:05.031Z",
+      "builtAt": "2026-12-25T10:54:32.609Z",
       "id": "quantum-measurement",
       "branch": "1.0",
       "sourceVersion": "1.0.4",
@@ -5634,11 +5643,11 @@
         "utterance-queue": "ed9e7af1006263b58f49749219dc78bd886965bf"
       },
       "depsHash": "9ac7df48f76b7c638a042279357db51f51128ff3307c1610b392f4fa0d7488cb",
-      "buildSeconds": 80.4,
+      "buildSeconds": 237.8,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "352a7a2ab3cf03c3e17683a763b87023c73b7c539d4919ef697063d08dc44d04+35cdbd4c354d32d0",
+      "themeHash": "3b39a1d725a5982b29f68adae0fdc6cbe2f4d10e1b0d70c04052f94225176236+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -5689,7 +5698,7 @@
       "outputPath": "quantum-measurement/quantum-measurement_ko.html",
       "strictError": "exit 1: triggerUncaughtException(err, true /* fromPromise */); | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | code: 'ERR_ASSERTION',",
       "typeCheckSkipped": null,
-      "outputBytes": 2635780,
+      "outputBytes": 2635896,
       "trackedChangesAfterBuild": []
     },
     {
@@ -5705,7 +5714,7 @@
       "babelSha": "423e1bcf855cf0793d8bca88003398bf3e0decd3",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:57:37.879Z",
+      "builtAt": "2026-12-25T10:53:29.600Z",
       "id": "resistance-in-a-wire",
       "branch": "1.6",
       "sourceVersion": "1.6.31",
@@ -5731,11 +5740,11 @@
         "tandem": "ed8f8f1dea9c627b897d9bc9b2073b1249bdebf5"
       },
       "depsHash": "a50d4d092717842f1399b04ade9e66f1966402abb7367f70e0ecc7716a88c56d",
-      "buildSeconds": 47.6,
+      "buildSeconds": 80.4,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "8efe0f6d55ede1f4696c9af3743ef96c72a7abcdc6e230ca77d6c7861677bda9+35cdbd4c354d32d0",
+      "themeHash": "e856a51ee69780602dd1253d563a1a67052b163e760b044e683f0da79127743c+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/UpdateCheck.js: edits 1)",
@@ -5785,7 +5794,7 @@
       "outputPath": "resistance-in-a-wire/resistance-in-a-wire_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 1563250,
+      "outputBytes": 1563364,
       "trackedChangesAfterBuild": []
     },
     {
@@ -5801,7 +5810,7 @@
       "babelSha": "423e1bcf855cf0793d8bca88003398bf3e0decd3",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:57:37.607Z",
+      "builtAt": "2026-12-25T10:54:24.703Z",
       "id": "rutherford-scattering",
       "branch": "1.1",
       "sourceVersion": "1.1.28",
@@ -5828,11 +5837,11 @@
         "tandem": "c9b53278d443d93f9945c6addc02806271361ed1"
       },
       "depsHash": "195d2b45ac2a5adb3591467f6894a6851b6fd53ca2db2d5603dea5fd225a082c",
-      "buildSeconds": 41.3,
+      "buildSeconds": 55.1,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "6e9449bf440e52bb40727cfa82565461be0df25aef3bd31c825444108ae37a0d+35cdbd4c354d32d0",
+      "themeHash": "efd7d4eb78623b9470df56819eb9abc5fa88fd7c428129a0f33d2e2ace9f90ed+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/UpdateCheck.js: edits 1)",
@@ -5882,7 +5891,7 @@
       "outputPath": "rutherford-scattering/rutherford-scattering_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 2103154,
+      "outputBytes": 2103267,
       "trackedChangesAfterBuild": []
     },
     {
@@ -5898,7 +5907,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:57:59.557Z",
+      "builtAt": "2026-12-25T10:56:40.894Z",
       "id": "states-of-matter",
       "branch": "1.2",
       "sourceVersion": "1.2.22",
@@ -5926,11 +5935,11 @@
         "utterance-queue": "c2b44d1ca355707b2c2bae2a173c6ad26b5e6613"
       },
       "depsHash": "d9d3ffb6037285e8725b628993e1d96eb9f21d6bb6cc6fbd72300074e59fbefb",
-      "buildSeconds": 62.2,
+      "buildSeconds": 136.2,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "15a6400b513103943e3c486737641f92cd455452d09f7b8efb0fa00334970ff8+35cdbd4c354d32d0",
+      "themeHash": "1b3786d3ab6291a841bfe211af0814403e8c8c3f3ffccc8865b551b6624a3b7b+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.js: edits 1)",
@@ -5981,7 +5990,7 @@
       "outputPath": "states-of-matter/states-of-matter_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 2078251,
+      "outputBytes": 2078369,
       "trackedChangesAfterBuild": []
     },
     {
@@ -5997,7 +6006,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:58:00.100Z",
+      "builtAt": "2026-12-25T10:56:41.069Z",
       "id": "states-of-matter-basics",
       "branch": "1.2",
       "sourceVersion": "1.2.22",
@@ -6026,11 +6035,11 @@
         "utterance-queue": "c2b44d1ca355707b2c2bae2a173c6ad26b5e6613"
       },
       "depsHash": "c01a7b53fa5344caa938ec0a950510f1830d93d4f81159007a81ed55e98762bd",
-      "buildSeconds": 62.4,
+      "buildSeconds": 128.5,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "a8f235bc78f9caf749bea39f44b4b0c90f95039332f19fed842877e9f0f532cf+35cdbd4c354d32d0",
+      "themeHash": "eeb531277587af7f63da42e708244abe927be40fb1798fb3bb5480aa35c3113d+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.js: edits 1)",
@@ -6081,7 +6090,7 @@
       "outputPath": "states-of-matter-basics/states-of-matter-basics_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 1990464,
+      "outputBytes": 1990574,
       "trackedChangesAfterBuild": []
     },
     {
@@ -6097,7 +6106,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "0.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:57:43.053Z",
+      "builtAt": "2026-12-25T10:56:09.409Z",
       "id": "under-pressure",
       "branch": "1.1",
       "sourceVersion": "1.1.35",
@@ -6122,11 +6131,11 @@
         "under-pressure": "7ee09ecf76756f1f48221bdc3e54b332916a6e88"
       },
       "depsHash": "0f2319b3307fdc47a026dc186f012ca30eb594bd54cbdb60ce3482ff6a3a28f4",
-      "buildSeconds": 24.5,
+      "buildSeconds": 57,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "bcbbe557db590d988e1b57d8e2840005c86d4aad36479f080c812d5dac337e55+35cdbd4c354d32d0",
+      "themeHash": "8f4d4c331e4c9a70b19f1404c269214606eaecf8a59210a53f5c3f7bdd183107+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/UpdateCheck.js: edits 1)",
@@ -6174,7 +6183,7 @@
       "outputPath": "under-pressure/under-pressure_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 1279598,
+      "outputBytes": 1279717,
       "trackedChangesAfterBuild": []
     },
     {
@@ -6192,7 +6201,7 @@
       "babelSha": "d0e14b9519b7d35e326eccc6add5b7a42354931b",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-11T16:37:31.298Z",
+      "builtAt": "2026-12-25T10:58:45.739Z",
       "id": "vector-addition",
       "branch": "1.2",
       "sourceVersion": "1.2.3",
@@ -6221,11 +6230,11 @@
         "vector-addition": "7af85c3cc6a593f7d83cca0cd5065c80f5a18a80"
       },
       "depsHash": "cd6d79214d271632f362428fd86619d290bd2ecd42e22bb567f0c38332925e2f",
-      "buildSeconds": 46.4,
+      "buildSeconds": 156.3,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "692cd161eead4a0c66031b3f953a7bdac6110300913c8b2f3e09d264b33dcce3+35cdbd4c354d32d0",
+      "themeHash": "fb0f42e4f3b11adfd3b593b6685b3f033a69495f4febbbe46be4e7da187d583c+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -6253,7 +6262,7 @@
       "outputPath": "vector-addition/vector-addition_ko.html",
       "strictError": "exit 1: triggerUncaughtException(err, true /* fromPromise */); | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | code: 'ERR_ASSERTION',",
       "typeCheckSkipped": null,
-      "outputBytes": 2593339,
+      "outputBytes": 2593459,
       "trackedChangesAfterBuild": []
     },
     {
@@ -6269,7 +6278,7 @@
       "babelSha": "037ea8cb8bb0c12c7c3acf588eafc4c63ca06856",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:58:14.388Z",
+      "builtAt": "2026-12-25T10:58:32.215Z",
       "id": "wave-interference",
       "branch": "2.0",
       "sourceVersion": "2.0.21",
@@ -6297,11 +6306,11 @@
         "wave-interference": "c76ccf7df94f61d38c12b77cdd13f27bbd4e34dd"
       },
       "depsHash": "a5f03d5d95270cbc45d8a2bffde7977ae64a6f82375049d7f67d5cecbc023c3d",
-      "buildSeconds": 36.8,
+      "buildSeconds": 111.3,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "ff7bb126fae300447fe01a2618e54577799eef74c4dfd74b86ffea0daee278d6+35cdbd4c354d32d0",
+      "themeHash": "94987e2f724914fc4fdf598c8f279155e7486743244470adc7a5ece365ef359c+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/UpdateCheck.js: edits 1)",
@@ -6351,7 +6360,7 @@
       "outputPath": "wave-interference/wave-interference_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 2549500,
+      "outputBytes": 2549617,
       "trackedChangesAfterBuild": []
     },
     {
@@ -6369,7 +6378,7 @@
       "babelSha": "d0e14b9519b7d35e326eccc6add5b7a42354931b",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:58:26.450Z",
+      "builtAt": "2026-12-25T10:58:42.355Z",
       "id": "wave-on-a-string",
       "branch": "1.2",
       "sourceVersion": "1.2.3",
@@ -6398,11 +6407,11 @@
         "wave-on-a-string": "56c16eed6666a3dcade688541eb36c46e7331a1d"
       },
       "depsHash": "ab532ee0d14dfacec9574f5688533dac6d7d8e8eefcc8dd8692f852aa1de5994",
-      "buildSeconds": 48.6,
+      "buildSeconds": 121.3,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "e2ea55a32ac24673833c6894dcae80bfd33c77125aa3a129b522ff3b15bd1c69+35cdbd4c354d32d0",
+      "themeHash": "dca37c8f1a8218c4dc0e958df103eb4d685a9c03320abf89bbf1df3dd3cab548+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.ts: edits 1)",
@@ -6453,7 +6462,7 @@
       "outputPath": "wave-on-a-string/wave-on-a-string_ko.html",
       "strictError": "exit 1: triggerUncaughtException(err, true /* fromPromise */); | AssertionError [ERR_ASSERTION]: Unsupported brand: adapted-from-phet | code: 'ERR_ASSERTION',",
       "typeCheckSkipped": null,
-      "outputBytes": 2544320,
+      "outputBytes": 2544439,
       "trackedChangesAfterBuild": []
     },
     {
@@ -6469,7 +6478,7 @@
       "babelSha": "423e1bcf855cf0793d8bca88003398bf3e0decd3",
       "chipperVersion": "2.0.0",
       "nodeVersion": "v24.18.0",
-      "builtAt": "2026-11-12T00:58:15.290Z",
+      "builtAt": "2026-12-25T10:59:56.080Z",
       "id": "waves-intro",
       "branch": "1.1",
       "sourceVersion": "1.1.23",
@@ -6500,11 +6509,11 @@
         "waves-intro": "cf538143187e313dd7a172d7ef04a91733ea4f5f"
       },
       "depsHash": "55db96e79914cfa0907248170c7d018e030d888a8c9a1ea2dee46f53eb404132",
-      "buildSeconds": 34.2,
+      "buildSeconds": 83.9,
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "40a6edcb84dbb3768071b72bc9c48da31e9e497846f4dfe91eb07b243a88b0f2+35cdbd4c354d32d0",
+      "themeHash": "1c1d16d9050260a137b34248f19252ddb97447613d79059d08327a374cc96194+35cdbd4c354d32d0",
       "patches": [
         "telemetry-google-analytics: applied (js/analytics/google-analytics.js: replaced)",
         "telemetry-update-check: applied (js/updateCheck.js: edits 1)",
@@ -6555,7 +6564,7 @@
       "outputPath": "waves-intro/waves-intro_ko.html",
       "strictError": null,
       "typeCheckSkipped": null,
-      "outputBytes": 2389786,
+      "outputBytes": 2389909,
       "trackedChangesAfterBuild": []
     }
   ]

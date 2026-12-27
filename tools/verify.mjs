@@ -20,6 +20,7 @@ import { REPO_ROOT } from './lib/paths.mjs';
 import { isMain } from './lib/cli.mjs';
 import { killTree } from './lib/proc-tree.mjs';
 import { listNewSimIds } from './lib/new-sims.mjs';
+import { unpublishedIds } from './lib/unpublished.mjs';
 import { readManifest } from './lib/manifest.mjs';
 import {
   parseOnly, makeResult, aggregate, summaryLine, exclusionsFromV3, buildCount, checkPatchAllowlist, oversizeFiles,
@@ -125,8 +126,12 @@ function walk( dir ) {
 
 /** Everything the checks share: ids, paths and the per-sim build records. */
 function context( o ) {
-  const phetIds = readJson( path.join( REPO_ROOT, 'data', 'sims.json' ) ).map( s => s.id );
-  const newIds = listNewSimIds();
+  const everyPhetId = readJson( path.join( REPO_ROOT, 'data', 'sims.json' ) ).map( s => s.id );
+  const everyNewId = listNewSimIds();
+  const held = unpublishedIds( [ ...everyPhetId, ...everyNewId ] ); // data/unpublished.json: not expected anywhere; V1 fails when one is on the site
+  const shown = ids => ids.filter( id => !held.includes( id ) );
+  const phetIds = shown( everyPhetId );
+  const newIds = shown( everyNewId );
   const examIds = readJson( path.join( REPO_ROOT, 'data', 'exam-scope.json' ) ).ids;
   const themeMatrix = readJson( path.join( REPO_ROOT, 'data', 'build-matrix.bsshs-theme.json' ) );
   const newMatrix = existsSync( path.join( REPO_ROOT, 'data', 'build-matrix.new-sims.json' ) ) ?
@@ -134,10 +139,12 @@ function context( o ) {
   const records = new Map( [ ...themeMatrix.sims, ...newMatrix.sims ].filter( r => phetIds.includes( r.id ) || newIds.includes( r.id ) ).map( r => [ r.id, r ] ) );
   const work = path.join( path.dirname( o.report ) );
   const allIds = [ ...phetIds, ...newIds ];
+  const sceneDone = loadSceneDone( o.sceneDone, [ ...everyPhetId, ...everyNewId ] );
   return {
+    held, shown,
     phetIds, newIds, examIds, allIds, records,
     /** data/scene-done.json: the sims that ship the 3D scene (and the new look) */
-    sceneDone: loadSceneDone( o.sceneDone, allIds ),
+    sceneDone: { ...sceneDone, ids: shown( sceneDone.ids ) },
     /** the scene injected, no drawer: the 3D page V9 compares the drawer version with */
     sceneOnly: id => path.join( work, 'scene-only', `${id}.html` ),
     built: id => path.join( o.simsDir, id, `${id}_ko.html` ),
@@ -217,7 +224,7 @@ async function checkV1( o, ctx, exclusions ) {
   const seen = new Set( counted.failures.map( f => f.id ) );
   for ( const f of failures ) { if ( !seen.has( f.id ) ) { counted.failures.push( f ); } }
   return makeResult( 'V1', { ...counted, ms: Date.now() - t0,
-    notes: [ `PhET ${ctx.phetIds.length} + 새 시뮬레이션 ${ctx.newIds.length} = ${ctx.allIds.length}개 기대, 사이트에 ${publishedIds.length}개`, `themeHash ${String( themeHashes.get( ctx.allIds[ 0 ] ) ).slice( 0, 12 )}… (시뮬레이션마다 다름)` ] } );
+    notes: [ `PhET ${ctx.phetIds.length} + 새 시뮬레이션 ${ctx.newIds.length} = ${ctx.allIds.length}개 기대, 사이트에 ${publishedIds.length}개${ctx.held.length ? ` (공개 안 함: ${ctx.held.join( ', ' )})` : ''}`, `themeHash ${String( themeHashes.get( ctx.allIds[ 0 ] ) ).slice( 0, 12 )}… (시뮬레이션마다 다름)` ] } );
 }
 
 // ---------------------------------------------------------------------------------------------------- V2
@@ -336,7 +343,8 @@ function styleReason( rep ) {
  */
 async function runV11( o, ctx ) {
   const t0 = Date.now();
-  const done = loadStyleDone( o.styleDone, ctx.allIds );
+  const list = loadStyleDone( o.styleDone, [ ...ctx.allIds, ...ctx.held ] );
+  const done = { ...list, ids: ctx.shown( list.ids ) };
   if ( done.problems.length ) {
     return makeResult( 'V11', { passed: 0, total: 0, failures: done.problems.map( p => ( { id: 'style-done', reason: p } ) ), ms: Date.now() - t0 } );
   }
@@ -646,7 +654,7 @@ export async function main( argv ) {
         failures: [ ...g.failures, ...extra ], ms: t.ms,
         exitCode: id === 'TEST' ? t.exitCode : 0,
         notes: id === 'TEST' ? [ `건너뜀 ${g.skipped}개`, ...( t.exitCode && !g.failures.length ? [ firstLine( t.stderr ) ] : [] ) ] :
-               id === 'V6' ? [ `BSSHS_SITE_DIR=${path.relative( REPO_ROOT, o.siteDir ) || '.'}`, '+1 = 카드 68개·시험 범위 14개 확인' ] : []
+               id === 'V6' ? [ `BSSHS_SITE_DIR=${path.relative( REPO_ROOT, o.siteDir ) || '.'}`, `+1 = 카드 ${ctx.allIds.length}개·시험 범위 ${ctx.examIds.length}개 확인` ] : []
       } ) );
     }
   }

@@ -51,7 +51,7 @@ THE SOFTWARE.
 
 ## 4. 새로 그린 그림과 손본 그림 (`theme/art/`)
 
-- SVG 32개는 이 프로젝트가 새로 그렸습니다(GPL-3.0).
+- SVG 35개는 이 프로젝트가 새로 그렸습니다(GPL-3.0).
 - PNG 3개(`default-image-no-name`, `sweater-no-label`, `dollar-bill-no-name`)는 PhET 그림에서 글자만 지운 것입니다. 원본의 라이선스 기록을 남기고 바꾼 점을 덧붙입니다.
 
 ## 5. 빌드한 HTML에 들어가는 라이브러리

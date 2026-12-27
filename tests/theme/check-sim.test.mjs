@@ -3,7 +3,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { phetMentions, classifyRequest, missingAttribution, parseCheckArgs } from '../../tools/check-sim.mjs';
-import { ATTRIBUTION, REQUIRED_ABOUT_STRINGS } from '../../brand/bsshs/attribution.mjs';
+import { ATTRIBUTION, REQUIRED_ABOUT_STRINGS, NEW_SIM_ABOUT_STRINGS } from '../../brand/bsshs/attribution.mjs';
 
 test( 'phetMentions flags accessible names and PDOM text that name PhET', () => {
   const hits = phetMentions( [
@@ -38,6 +38,8 @@ test( 'classifyRequest: file pages allow only local/file URLs; http pages compar
 } );
 
 test( 'missingAttribution ignores whitespace and bidi marks; parseCheckArgs reads the flags', () => {
+  assert.deepEqual( missingAttribution( NEW_SIM_ABOUT_STRINGS ), [ ATTRIBUTION.phetCredit ] );
+  assert.deepEqual( missingAttribution( NEW_SIM_ABOUT_STRINGS, [], NEW_SIM_ABOUT_STRINGS ), [] );
   assert.deepEqual( missingAttribution( REQUIRED_ABOUT_STRINGS.map( s => `‪${s.replace( / /g, '  ' )}‬` ) ), [] );
   assert.equal( missingAttribution( [] ).length, 6 );
   const o = parseCheckArgs( [ 'a.html', '--width', '390', '--no-about' ] );

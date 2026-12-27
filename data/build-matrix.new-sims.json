@@ -110,7 +110,7 @@
       "version": "1.0.0",
       "sourceDir": "sims/bsshs-compton",
       "sourceHash": "b1d11b2918fe74586ba42dc48ea00941ced54e5ac2524afab4b4fdcd3158a22c",
-      "stagedSha": "07c14a1d07ad77dea151bff2e391b7a702a7a642",
+      "stagedSha": "ed1b94bc3b5e221ccc7fcc8b15d5262339e189a8",
       "base": {
         "id": "energy-skate-park-basics",
         "version": "1.5.0",
@@ -147,12 +147,12 @@
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "d6f71b77507e9ec3fe4d8930c0ad666a099f028cd96a9a1918b3e47c3e52a9db+35cdbd4c354d32d0",
+      "themeHash": "c02dc1f8a33e7fca7152894e79fd74a67cbd0f52dc7f67421f755d518693157f+35cdbd4c354d32d0",
       "slot": 8,
       "slotShasMatchBase": true,
       "success": true,
       "outputPath": "bsshs-compton/bsshs-compton_ko.html",
-      "outputBytes": 2528718,
+      "outputBytes": 2528861,
       "error": null,
       "typeCheck": {
         "ran": true,
@@ -219,18 +219,18 @@
       ],
       "trackedChangesAfterBuild": [],
       "slotCleanAfterCleanup": true,
-      "physicsHash": "187efbfc59a778e8fffadc6c4e79ec27119313a6d85ba303fb10ea432e63bb4d",
+      "physicsHash": "0471a3eb2d89023a8f1237abc08025415d7726d1501a0483ad001da14609434c",
       "logPath": "logs/new-sims/bsshs-compton.log",
-      "buildSeconds": 96.1,
-      "builtAt": "2026-11-12T01:00:04.825Z"
+      "buildSeconds": 243,
+      "builtAt": "2026-12-25T11:04:01.430Z"
     },
     {
       "id": "bsshs-laser",
       "repo": "bsshs-laser",
       "version": "1.0.0",
       "sourceDir": "sims/bsshs-laser",
-      "sourceHash": "40e0c258e1a6bb27de212dbbb45e9c6f73293a492fa71ce600a20e96c54502df",
-      "stagedSha": "870a0e3a938f697bb3f0b326eba06df0e496bdf1",
+      "sourceHash": "d7ddb741284434dd56babdf8f406e68aed8d4f6b5c8cc335be536a8e102ff140",
+      "stagedSha": "d757692b7be9d058ed3419d67c41f33fc5747a92",
       "base": {
         "id": "energy-skate-park-basics",
         "version": "1.5.0",
@@ -267,12 +267,12 @@
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "59df2f653dd1136917e9af83c8c0bc64435f914ab096bf60d80cb2d33c2b3138+35cdbd4c354d32d0",
-      "slot": 7,
+      "themeHash": "0e8d8b8c4d8a1ee8806e12cfaf473124002e25d3723b87758d1223fba9187079+35cdbd4c354d32d0",
+      "slot": 9,
       "slotShasMatchBase": true,
       "success": true,
       "outputPath": "bsshs-laser/bsshs-laser_ko.html",
-      "outputBytes": 2543155,
+      "outputBytes": 2543465,
       "error": null,
       "typeCheck": {
         "ran": true,
@@ -339,10 +339,10 @@
       ],
       "trackedChangesAfterBuild": [],
       "slotCleanAfterCleanup": true,
-      "physicsHash": "63a3b1fe9426be4ded6e2eaa11f44d34b0a9153b7c68515c13527b930b5e897a",
+      "physicsHash": "f43cef89b16f0fded9893f2062de584577ce6cc11cc524320620c4f1ec4a8228",
       "logPath": "logs/new-sims/bsshs-laser.log",
-      "buildSeconds": 95.4,
-      "builtAt": "2026-11-12T01:00:04.062Z"
+      "buildSeconds": 242.9,
+      "builtAt": "2026-12-25T11:04:01.276Z"
     },
     {
       "id": "bsshs-photoelectric",
@@ -350,7 +350,7 @@
       "version": "1.0.0",
       "sourceDir": "sims/bsshs-photoelectric",
       "sourceHash": "20edc4307aaed398d8b7cf43068fc9c3d028f5a258b661203073ff19c768f1a1",
-      "stagedSha": "1eb1e4d26db94cf3cc86e811b5aa367aea02d64e",
+      "stagedSha": "17d29e9574c5b05614d7547dd0c518f76879d3a9",
       "base": {
         "id": "energy-skate-park-basics",
         "version": "1.5.0",
@@ -387,12 +387,12 @@
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "c14cb521069ddf3c0b1df14433ad7ffd21c3896e3fc6c8f4a8f0e691ab1a1089+35cdbd4c354d32d0",
-      "slot": 5,
+      "themeHash": "78cb4a0917b4ccdb80fa8f93559a51da807fae15f9f44fa05b68ccff30119213+35cdbd4c354d32d0",
+      "slot": 7,
       "slotShasMatchBase": true,
       "success": true,
       "outputPath": "bsshs-photoelectric/bsshs-photoelectric_ko.html",
-      "outputBytes": 2552038,
+      "outputBytes": 2552184,
       "error": null,
       "typeCheck": {
         "ran": true,
@@ -459,10 +459,10 @@
       ],
       "trackedChangesAfterBuild": [],
       "slotCleanAfterCleanup": true,
-      "physicsHash": "70c9c026f91c4e760b8d672136188933bd9bc30dae9e0376afabc3e62bef97a1",
+      "physicsHash": "efb7a0f6ed22fd85c75634a1dbbbc69b855b7bf22716f218ea9e54641332425b",
       "logPath": "logs/new-sims/bsshs-photoelectric.log",
-      "buildSeconds": 97.8,
-      "builtAt": "2026-11-12T01:00:06.444Z"
+      "buildSeconds": 243.4,
+      "builtAt": "2026-12-25T11:04:01.750Z"
     },
     {
       "id": "bsshs-polarization",
@@ -470,7 +470,7 @@
       "version": "1.0.0",
       "sourceDir": "sims/bsshs-polarization",
       "sourceHash": "10f69627bccd16de0260bdec08611207b4796d101fb16d8cf2f4577873355db4",
-      "stagedSha": "9fe1f73c8306f345a06bd0171dd21a738126bfac",
+      "stagedSha": "b654e6d6a0395a1d47be73ede197934c3bd7994d",
       "base": {
         "id": "energy-skate-park-basics",
         "version": "1.5.0",
@@ -507,12 +507,12 @@
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "d333fe93388bf4ebb6fc170b23379b80a0a039618c316a1ed96c0b54c8e680ae+35cdbd4c354d32d0",
+      "themeHash": "7daf75c091c01fff34cbc848fd2df8570ba55fd664329e60d3d8687c69913fc6+35cdbd4c354d32d0",
       "slot": 9,
       "slotShasMatchBase": true,
       "success": true,
       "outputPath": "bsshs-polarization/bsshs-polarization_ko.html",
-      "outputBytes": 2547085,
+      "outputBytes": 2547219,
       "error": null,
       "typeCheck": {
         "ran": true,
@@ -579,10 +579,10 @@
       ],
       "trackedChangesAfterBuild": [],
       "slotCleanAfterCleanup": true,
-      "physicsHash": "d5e8af989621ba5d7e725fc8b5605bb4ab21247b8c0cc91c530c5fdc34644f38",
+      "physicsHash": "01520a6dbc96e9d07a56da2b0e86dc830c77d1f6609cd07f0b87efc2fdbab372",
       "logPath": "logs/new-sims/bsshs-polarization.log",
-      "buildSeconds": 99.2,
-      "builtAt": "2026-11-12T01:00:07.895Z"
+      "buildSeconds": 73.4,
+      "builtAt": "2026-12-25T11:05:14.647Z"
     },
     {
       "id": "bsshs-semiconductor",
@@ -590,7 +590,7 @@
       "version": "1.0.0",
       "sourceDir": "sims/bsshs-semiconductor",
       "sourceHash": "962702a6c63c83da03062dcc7478c8c7e1e8f31fc8a9cd62b45b6561e31220bf",
-      "stagedSha": "00779c880a5f8bb0d3511e734445ce77a66b1f38",
+      "stagedSha": "5643b785e01392652d0a1537db5047e6f248e921",
       "base": {
         "id": "energy-skate-park-basics",
         "version": "1.5.0",
@@ -627,12 +627,12 @@
       "variant": "bsshs-theme",
       "brandId": "bsshs",
       "theme": true,
-      "themeHash": "068a372bd0554d7707ebf98e04176386aacfd96f3d47755561ced1537834785f+35cdbd4c354d32d0",
-      "slot": 6,
+      "themeHash": "f99cb35414a30cd15dbf46967391104f044a0955066b4912cc611735231224ea+35cdbd4c354d32d0",
+      "slot": 8,
       "slotShasMatchBase": true,
       "success": true,
       "outputPath": "bsshs-semiconductor/bsshs-semiconductor_ko.html",
-      "outputBytes": 2584171,
+      "outputBytes": 2584305,
       "error": null,
       "typeCheck": {
         "ran": true,
@@ -699,10 +699,10 @@
       ],
       "trackedChangesAfterBuild": [],
       "slotCleanAfterCleanup": true,
-      "physicsHash": "3fd9935a94530c15951af21137e40ded33417a3145a992a5f356443b3b64bf00",
+      "physicsHash": "d7805c5b5bc8bcea24d547674e7802fef5ac8192e29a65052ef98aae4096a739",
       "logPath": "logs/new-sims/bsshs-semiconductor.log",
-      "buildSeconds": 99.6,
-      "builtAt": "2026-11-12T01:00:08.322Z"
+      "buildSeconds": 73.6,
+      "builtAt": "2026-12-25T11:05:15.020Z"
     }
   ]
 }

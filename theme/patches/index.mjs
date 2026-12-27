@@ -50,7 +50,7 @@ export function rulesFor( { brand, theme, newLook }, simId = null, simRules = []
 /**
  * Values the rules need. The wordmark images are rendered from text by brand/bsshs/wordmark.mjs.
  * @param {any} tokens
- * @param {{ brand: string, theme: boolean, newLook?: boolean }} opts
+ * @param {{ brand: string, theme: boolean, newLook?: boolean, newSim?: boolean }} opts
  * @param {{ onWhite: Buffer, onBlack: Buffer, splashSvg: string }|null} wordmark
  * @param {string|null} [simId] - the sim being built (per-sim rules read it; global rules ignore it)
  * @returns {object} (`opts.newLook`: true = the sim is in data/scene-done.json: new look and the three.js About line)
@@ -63,7 +63,7 @@ export function patchContext( tokens, opts, wordmark, simId = null ) {
     simId,
     phet,
     brand: opts.brand === 'bsshs' ? {
-      fields: brandFields( { three: opts.newLook === true } ),
+      fields: brandFields( { three: opts.newLook === true, newSim: opts.newSim === true } ),
       logoOnWhitePng: wordmark.onWhite,
       logoOnBlackPng: wordmark.onBlack,
       splashSvg: wordmark.splashSvg
@@ -134,7 +134,7 @@ export function variantHash( tokens, opts, simId = null, simInput = null ) {
     phetColors: toPhetColors( tokens ),
     rules: rulesFor( opts ).map( ruleText ),
     brand: opts.brand, theme: opts.theme,
-    fields: opts.brand === 'bsshs' ? brandFields( { three: opts.newLook === true } ) : null,
+    fields: opts.brand === 'bsshs' ? brandFields( { three: opts.newLook === true, newSim: opts.newSim === true } ) : null,
     // the look is part of what a sim's build injects (old look = fewer rules, other panel outline, no kit notice)
     sim: simId === null ? null : { id: simId, newLook: opts.newLook !== false, input: simInput, tokens: opts.newSim ? simTokens : null }
   } );

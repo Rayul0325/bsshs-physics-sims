@@ -153,9 +153,10 @@
   1. `Simulation by PhET Interactive Simulations, University of Colorado Boulder (https://phet.colorado.edu)`
   2. `원작: PhET Interactive Simulations, University of Colorado Boulder`
   3. `부산과학고 학생이 수정함`
-  4. `소스 라이선스: GPL-3.0 · 원본 배포본: CC BY-NC 4.0`
+  4. `소스 라이선스: GPL-3.0 · 원본 배포본: CC BY-NC 4.0 또는 CC BY 4.0` (2026-12-25에 고침: 2026-03-29 전에 나온 원본은 CC BY 4.0)
   5. 소스 저장소 주소 `https://github.com/Rayul0325/bsshs-physics-sims`
   6. `부산과학고 학생 제작 · 학교 공식 자료 아님`
+- 새로 만든 시뮬레이션 5개의 About 창에서는 1번 대신 `PhET 부품으로 만듦: …`(`NEW_SIM_CREDIT`)을 쓴다. PhET이 만든 시뮬레이션이 아니기 때문이다.
 - 여기에 두 줄을 더한다(`ADAPTED_NOTICE`, `MODIFIED_NOTICE`): PhET 소스 안내가 요구하는 `Adapted from PhET Interactive Simulations`와 GPL-3.0 5조 a항의 고친 때. 사이트 바닥에는 앞의 것만 넣는다.
 - 모든 공개 시뮬레이션의 About 창(⋮ 메뉴 → 「개요」)에서 6개 모두에 닿을 수 있어야 한다. 학생 이름은 넣지 않는다.
 - 학교 표시는 글자 로고 「부산과학고」뿐이다. 교표 그림은 쓰지 않는다. PhET 로고와 이름은 출처 문구 밖에서 쓰지 않는다.

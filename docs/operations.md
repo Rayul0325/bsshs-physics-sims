@@ -145,6 +145,8 @@ node tools/check-sim.mjs "$SITE/sims/bsshs-photoelectric" --width 1600    # ok: 
 
 ## 7. 공개 소스 저장소 내보내기
 
+`~/.config/bsshs-physics-sims/`에 `private-names.txt`와 `class-notes-rules.json`(`recordsDir`·`recordsFile`·`remarkPattern`·`docsPattern`)이 있는 컴퓨터에서 검사한다. 없으면 이름·수업 기록 검사가 건너뛰어지므로 공개 전 검사로 치지 않는다.
+
 공개 저장소 `https://github.com/Rayul0325/bsshs-physics-sims`(공개, GPL-3.0)는 이 저장소의 기록과 별개다. 이 저장소에서 공개 저장소로 push하지 않는다. 내보내기 폴더는 `~/.local/share/bsshs-physics-sims/export/bsshs-physics-sims-3d`이고, 그 폴더의 git 설정은 이미 되어 있다(remote `origin` = 공개 저장소, `user.name` = `Rayul0325`, `user.email` = `206921773+Rayul0325@users.noreply.github.com`).
 
 ```sh

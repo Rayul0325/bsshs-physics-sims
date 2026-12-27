@@ -251,6 +251,9 @@
       ],
       "png": "balancing-act/default-image-no-name.png",
       "note": "removed the name lettered on the placeholder; the name may appear only in the attribution."
-    }
+    },
+    { "repo": "john-travoltage", "files": [ "images/arm.png" ], "svg": "john-travoltage/arm.svg" },
+    { "repo": "john-travoltage", "files": [ "images/body.png" ], "svg": "john-travoltage/body.svg" },
+    { "repo": "john-travoltage", "files": [ "images/leg.png" ], "svg": "john-travoltage/leg.svg" }
   ]
 }

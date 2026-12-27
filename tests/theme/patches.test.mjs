@@ -8,8 +8,8 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { loadTokens, toPhetTheme } from '../../theme/index.mjs';
 import { transformFile, applyPatchRules, revertTouched } from '../../theme/patches/engine.mjs';
-import { rulesFor, ALL_RULES } from '../../theme/patches/index.mjs';
-import { brandFields } from '../../brand/bsshs/attribution.mjs';
+import { rulesFor, ALL_RULES, patchContext, variantHash } from '../../theme/patches/index.mjs';
+import { brandFields, NEW_SIM_CREDIT } from '../../brand/bsshs/attribution.mjs';
 import { MENU_NAME, MENU_BUTTON_NAME, renameStrings } from '../../brand/bsshs/patches.mjs';
 
 const tokens = loadTokens();
@@ -103,6 +103,14 @@ test( 'telemetry rules remove the analytics script and disable update checks', (
   assert.ok( u2.includes( 'areUpdatesChecked: false,' ) && u2.includes( 'areUpdatesChecked: boolean;' ), u2 );
   const y = once( 'telemetry-yotta-default', "    yotta: {\n      type: 'boolean',\n      defaultValue: true,\n      public: true\n    }," );
   assert.ok( y.includes( 'defaultValue: false,' ), y );
+} );
+
+test( 'the credit line of a new sim reaches the rule context and changes the build hash', () => {
+  const wordmark = { onWhite: PNG_WHITE, onBlack: PNG_BLACK, splashSvg: '' };
+  const v = { brand: 'bsshs', theme: true };
+  assert.ok( patchContext( tokens, { ...v, newSim: true }, wordmark ).brand.fields.license.includes( NEW_SIM_CREDIT ) );
+  assert.ok( !patchContext( tokens, v, wordmark ).brand.fields.license.includes( NEW_SIM_CREDIT ) );
+  assert.notEqual( variantHash( tokens, { ...v, newSim: true } ), variantHash( tokens, v ) );
 } );
 
 test( 'brand rules fill the About fields, swap logo data and splash, drop "adapted from" text', () => {
